@@ -59,7 +59,7 @@ def pending_guard(attempt,config):
             bound['authorization_total_cap_usd']=g['max_compute_usd'];bound['spent_before_usd_upper']=remaining['spent_gpu_compute_usd_upper']
             bound['max_compute_usd']=g['max_compute_usd']-remaining['spent_gpu_compute_usd_upper'];bound['max_runtime_seconds']=remaining['runtime_remaining_seconds']
             maximum_by_cost=remaining['gpu_compute_remaining_usd']/pod['cost']*3600
-            bound['deadline_epoch']=s['started_epoch']+min(bound['max_runtime_seconds'],maximum_by_cost)
+            bound['deadline_epoch']=s['started_epoch']+min(bound['max_runtime_seconds'],maximum_by_cost)-1
             atomic(attempt/'bound-grant.json',bound);atomic(attempt/'creation-receipt.json',{'id':pod['id'],'name':s['name'],'created_by':'online-spatial-formal-acquisition'})
             state['id']=pod['id'];atomic(attempt/'attempt.json',state)
             os.execv(sys.executable,[sys.executable,'-B','-m','ocamo.online_spatial.ops.lease_guard','--authorization',str(attempt/'bound-grant.json'),'--creation-receipt',str(attempt/'creation-receipt.json'),'--state-dir',str(attempt),'--persistent-output',cfg['persistent_output'],'--local-output',cfg['local_output']])

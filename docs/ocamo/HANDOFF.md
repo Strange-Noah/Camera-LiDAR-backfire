@@ -392,3 +392,21 @@ GPU on reserve/limit/failure/completion. Cumulative spend/runtime ledger is carr
 across a funded resume; accepted predictions remain reusable by receipts.
 Budget/ledger policy unit checks PASS; live GPU run not yet claimed. Only standard
 local account credentials are used; no container-credential probing. GitHub read-only.
+
+
+## Authoritative GPU outcome —2026-11-17
+
+Formal production is BLOCKED, not running. The79-frame/two-scene zero-correction
+replay completed but the unchanged original validator failed boxes_3d. Do not
+waive tolerances, infer historical B64 prediction identity, rerun automatically,
+or launch25conditions. Concrete logs and FAIL evidence recovered locally in
+reports/ocamo-online-spatial-2026-11-17/GPU_EXECUTION_REPORT.md (relative to the
+recovered rotation working copy), plus its acquisition evidence. Both owned GPUs
+o4py5hsfr6srkh and14qby9icvgnitt independently GET404; original150GB/EU-RO-1
+volume preserved. GPU compute upper estimate$0.104715, not invoice. Current cash
+API$9.477370, may lag. No10min production measurements or valid ETA; top-up
+recommendation$0 pending pairing repair. Acquisition disabled/root STOP; original
+read-only inventory continues to its deadline. Original $27 cumulative cap and
+$2 balance reserve remain recorded. No GitHub changes or scientific output
+overwrite. Completed CPU trajectories remain accepted. Shortened bound deadline
+one second fixes floating-point cost-boundary arming, with offline check PASS.
