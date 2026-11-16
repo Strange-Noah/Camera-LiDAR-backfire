@@ -248,3 +248,61 @@ Current owned recovery GPU reads logs before any resumed inference; fix staged
 in-place, no further allocation necessary. Source numerical infer/eval/analysis
 identities unchanged; only missing predictions resume after archive/hash checks.
 No Zero investigation or tolerance change. TotalGPU cap remains$27, no reset.
+
+
+## Corrected formal run: unattended admission PASS —2026-11-17 07:07 Asia/Shanghai
+
+Current GPU7rp2pzrpzlagyt is actual NVIDIAL4 (compatibleAda24GB-class),$0.69/h,
+EU-RO-1/originalvolume. First617s real production:2168 fresh forwards,3.51075fps,
+2557 durable predictions including recovered481. Sampled GPU mean82.44%,
+VRAM peak10352MiB; durable progression3.54087samples/s; allocated-size net growth
+62202B/s (not physical IO bandwidth). Packed tar/NPZ/geometry readback PASS;
+corrected per-frame/per-condition storage projection3.7368GB vs5.6514GB budget.
+Current container RAM point sample34.77/62.00GB including cache; host RAM is not
+Pod usage. Source production8f1c359, local observer2cc8ab5; no live source change.
+
+Remaining pure inference11.70h at observed rate. Conservative planning19.46h
+includes15% inference margin+6h unmeasured scoring allowance. Projected cumulative
+GPU/container$14.15 incl prior attempts/reserve, not invoice; existingstorage
+excluded. Balance$24.10; recommended topup$0 with20% cash margin+$2 reserve.
+$27/30h cumulative cap unchanged. Independent local guard PID19412 fresh/alive,
+Mac idle-sleep inhibitor active; Mac must remain powered/online for cloud deletion.
+Remote deadline and balance/resource stop retain outputs; delete only ownedGPU.
+
+Full25 grid NOT completed yet; no full-condition metric claimed in this snapshot.
+Detached controller continues infer→full/early/late scores→all25 aggregation and
+figures→retrieval/deletion. No new Zero, training or extra ablation. First10min
+observer deliberately exits; use remoteoutputs/progress.json or guard heartbeat/
+cleanup.json for current status, not its now-frozen supervision-latest snapshot.
+Private latest report under recoveredroot:reports/ocamo-online-spatial-2026-11-17/
+CORRECTED_ONLY_EXECUTION.md. Guard/evidence/results:
+acquisition/4f26ece50ee74d679b9623da60f61ae6/{ten-minute-report.json,
+unattended-admission.json,guard-heartbeat.json,cleanup.json,collected-results/}.
+Last two appear on cleanup. Remote outputs remain
+/workspace/results/ocamo/2026-11-17-online-spatial-formal/outputs/.
+All new results unpublished; GitHub remains read-only.
+
+
+## First full-population Corrected metric verified —2026-11-17 07:30 Asia/Shanghai
+
+sigma1/seed0 completed6019/6019 unique-token predictions and official full score.
+mAP68.13258160%,NDS71.11429330%,versus historical67.97043411%/70.99459409%;
+differences+0.16214749/+0.11969921 percentage points. Observed cross-path loss
+recovery28.1034%/30.5416%, descriptive only; inference-path limitation unchanged.
+Exact metric bytes/evaluation receipt retrieved locally and match SHA256
+3c07577c7b4c1674cd918ec6d24fa13022e798e353ebab2edf59b089df4bb7a8.
+Full scorer303.15s,earlyCorrected91.77s,exit0. Remaining time plan about20h and
+cumulative GPU/container about$15 after allowing roughly7h scoring; not invoice,
+not all scoring measured. Lastbalance$24.10,topup recommendation remains$0.
+
+Private first-result report under recovered root:
+reports/ocamo-online-spatial-2026-11-17/first-result/sigma1_seed0/REPORT.md,
+with exact metrics/receipts and comparison CSV/JSON. Current full-grid report:
+reports/ocamo-online-spatial-2026-11-17/CORRECTED_ONLY_EXECUTION.md.
+First full metric1/25 is complete; temporal subsets/condition manifest and
+remaining24 conditions continue automatically on currentGPU. No full-grid means,
+figures or general recovery claim yet. Production8f1c359 unchanged; no additional
+resource or repeated inference. Do not create a duplicate GPU. Inspect current
+progress/guard/cleanup before continuation; the first10min observer has exited.
+GitHub read-only; current live$27/30h cumulative grant, $2reserve and originalvolume
+retain/delete-only-ownedGPU protections remain in force.
