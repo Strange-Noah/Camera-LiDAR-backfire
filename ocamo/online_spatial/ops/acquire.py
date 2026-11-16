@@ -78,6 +78,13 @@ def deploy(attempt,cfg):
             if json.loads(result)['status']=='READY' and json.loads(result)['pod_id']==state['id']:break
         except Exception:time.sleep(15)
     else:raise TimeoutError('GPU bootstrap did not become ready')
+    if cfg.get('recover_failure_before_launch'):
+        diagnostic="from pathlib import Path;import json;r=Path('/workspace/results/ocamo/2026-11-17-online-spatial-formal');print(json.dumps({n:(r/n).read_text()[-60000:] for n in ['chain.log','pilot.log'] if (r/n).exists()}))"
+        atomic(attempt/'previous-failure-logs.json',json.loads(ssh(state,'python3 -c '+shlex.quote(diagnostic),timeout=20)))
+        end=time.time()+900
+        while not (attempt/'RECOVERY_RELEASE').exists():
+            if time.time()>end:raise TimeoutError('Recovered logs await concrete repair; release GPU')
+            time.sleep(5)
     patch=json.loads(Path(cfg['code_patch']).read_text());arguments=patch['command'];assert arguments[-2]=='-c'
     # Stream the source installer over stdin: a complete overlay exceeds normal
     # SSH/exec single-argument limits, and need not be encoded in a shell command.
@@ -126,7 +133,7 @@ except BaseException as error:
 from pathlib import Path
 data=json.load(sys.stdin)
 for name,value in data['documents'].items():
- p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(value,indent=2)+'\\n')
+ p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(value,indent=2)+'\n')
 root=Path('/workspace/results/ocamo/2026-11-17-online-spatial-formal');script=root/'run-chain.py';script.write_text(data['chain'])
 env=dict(os.environ,PYTHONPATH='/opt/management:/opt/bevfusion')
 log=(root/'chain.log').open('ab',buffering=0)
@@ -139,13 +146,23 @@ print(json.dumps({'pid':child.pid,'pod_id':data['pod_id'],'status':'DETACHED_CHA
     # Supervision clock starts with actual formal PREDICTED lines, not bootstrap.
     while time.time()<bound['deadline_epoch']-90:
         probe="""from pathlib import Path
-import json,time,subprocess
-r=Path('/workspace/results/ocamo/2026-11-17-online-spatial-formal');p=r/('production-'+__OWNED_POD_ID__+'.log');first=None
+import json,time,subprocess,shutil
+r=Path('/workspace/results/ocamo/2026-11-17-online-spatial-formal');p=r/('production-'+__OWNED_POD_ID__+'.log');first=None;events=[]
 if p.exists():
  with p.open() as f:
   for line in f:
-   if line.startswith('PREDICTED '):first=float(line.split()[-1]);break
-out={'epoch':time.time(),'first_formal_inference_epoch':first}
+   if line.startswith('PREDICTED '):events.append(float(line.split()[-1]))
+ if events:first=events[0]
+out={'epoch':time.time(),'first_formal_inference_epoch':first,'fresh_frames':len(events),'last_formal_inference_epoch':events[-1] if events else None}
+out['ephemeral_free_bytes']=shutil.disk_usage('/home/bfbaseline').free
+out['host_meminfo']=Path('/proc/meminfo').read_text().splitlines()[:5]
+for field,name in [('cgroup_memory_bytes','/sys/fs/cgroup/memory.current'),('cgroup_memory_limit','/sys/fs/cgroup/memory.max')]:
+ p=Path(name)
+ if p.exists():out[field]=p.read_text().strip()
+p=r/'storage-admission.json'
+if p.exists():out['storage_admission']=json.loads(p.read_text())
+try:out['persistent_output_allocated_bytes']=int(subprocess.check_output(['du','-sx','--block-size=1',str(r/'outputs')],text=True,timeout=5).split()[0])
+except Exception:out['persistent_output_allocated_bytes']=None
 commits=[]
 for p in (r/'outputs/predictions').glob('*/progress.json'):
  try:commits.append(json.loads(p.read_text()))

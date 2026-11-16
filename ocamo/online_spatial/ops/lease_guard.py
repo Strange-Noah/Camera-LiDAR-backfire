@@ -22,12 +22,13 @@ def retrieve_reports(pod,source,destination):
     script="""import base64,hashlib,json
 from pathlib import Path
 r=Path(ROOT);paths=[r/n for n in ['owner.json','progress.json','completed-index.json','figure-receipt.json']]
+paths+=[r.parent/n for n in ['chain.log','pilot.log','storage-admission.json']]
 paths+=list((r/'figures').glob('*'))+list((r/'predictions').glob('*/complete.json'));result={};total=0
 for p in paths:
  if not p.is_file() or p.is_symlink():continue
  data=p.read_bytes();total+=len(data)
  if total>25*1024**2:raise ValueError('Bounded report retrieval exceeds25MiB; volume originals retained')
- result[str(p.relative_to(r))]={'sha256':hashlib.sha256(data).hexdigest(),'base64':base64.b64encode(data).decode()}
+ result[(str(p.relative_to(r)) if r in p.parents else 'execution-logs/'+p.name)]={'sha256':hashlib.sha256(data).hexdigest(),'base64':base64.b64encode(data).decode()}
 print(json.dumps(result))
 """.replace('Path(ROOT)','Path('+repr(source)+')')
     command=['ssh','-i',str(Path.home()/'.ssh/id_ed25519'),'-o','BatchMode=yes','-o','ConnectTimeout=8','-o','StrictHostKeyChecking=accept-new','-o','UserKnownHostsFile='+str(destination.parent/'known_hosts'),'-p',str(direct['port']),direct['username']+'@'+direct['host'],'python3 -c '+shlex.quote(script)]
