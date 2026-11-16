@@ -79,7 +79,7 @@ def deploy(attempt,cfg):
         except Exception:time.sleep(15)
     else:raise TimeoutError('GPU bootstrap did not become ready')
     if cfg.get('recover_failure_before_launch'):
-        diagnostic="from pathlib import Path;import json;r=Path('/workspace/results/ocamo/2026-11-17-online-spatial-formal');names=['chain.log','outputs/publisher-error.json','storage-admission-packed-v1.json'];names += [p.name for p in r.glob('production-*.log')];print(json.dumps({n:(r/n).read_text()[-60000:] for n in names if (r/n).exists()}))"
+        diagnostic="from pathlib import Path;import json;r=Path('/workspace/results/ocamo/2026-11-17-online-spatial-formal');names=['chain.log','outputs/publisher-error.json','storage-admission-packed-v2.json'];names += [p.name for p in r.glob('production-*.log')];print(json.dumps({n:(r/n).read_text()[-60000:] for n in names if (r/n).exists()}))"
         atomic(attempt/'previous-failure-logs.json',json.loads(ssh(state,'python3 -c '+shlex.quote(diagnostic),timeout=20)))
         end=time.time()+900
         while not (attempt/'RECOVERY_RELEASE').exists():
@@ -150,7 +150,7 @@ out['host_meminfo']=Path('/proc/meminfo').read_text().splitlines()[:5]
 for field,name in [('cgroup_memory_bytes','/sys/fs/cgroup/memory.current'),('cgroup_memory_limit','/sys/fs/cgroup/memory.max')]:
  p=Path(name)
  if p.exists():out[field]=p.read_text().strip()
-p=r/'storage-admission-packed-v1.json'
+p=r/'storage-admission-packed-v2.json'
 if p.exists():out['storage_admission']=json.loads(p.read_text())
 try:out['persistent_output_allocated_bytes']=int(subprocess.check_output(['du','-sx','--block-size=1',str(r/'outputs')],text=True,timeout=5).split()[0])
 except Exception:out['persistent_output_allocated_bytes']=None

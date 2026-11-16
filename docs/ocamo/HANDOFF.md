@@ -500,3 +500,22 @@ Actual packed NV allocation/readback still must PASS in resumed production.
 Continue under same cumulative$27/30h and original volume; no budget reset or
 storage purchase. Zero investigation remains closed; corrected-only decision
 and acknowledged path limitation unchanged. GitHub read-only.
+
+
+## Exact storage root cause and in-place recovery —2026-11-17
+
+Recovered NV files show GNUdu includes synthetic~1–2MB directory allocations.
+The admission formula had extrapolated that fixed directory overhead per frame;
+this caused both the original loose11.64GB and packed7.40GB overprojections.
+This was a capacity-estimation bug; packing itself successfully saved325 new
+frames.481 total predictions are durable(156loose+325packed), all preserved.
+
+Measured regular files7,653,888B +directories7,144,960B =14,798,848B GNUdu.
+Packed payload/receipt files2,931,712B, legacyloose1,198,080B. Corrected formula
+projects per-frame **regular files** and per-condition directory overhead, with
+unchanged20% margin+512MiB extra:3,704,241,666B vs~5.66GB budget.
+Prior FAIL records retained; new admission is storage-admission-packed-v2.json.
+Current owned recovery GPU reads logs before any resumed inference; fix staged
+in-place, no further allocation necessary. Source numerical infer/eval/analysis
+identities unchanged; only missing predictions resume after archive/hash checks.
+No Zero investigation or tolerance change. TotalGPU cap remains$27, no reset.

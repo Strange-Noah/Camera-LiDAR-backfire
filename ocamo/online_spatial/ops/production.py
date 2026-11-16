@@ -111,7 +111,7 @@ def main():
             try:
                 check_output_budget()
                 publish(local,persistent)
-                admission=persistent.parent/'storage-admission-packed-v1.json'
+                admission=persistent.parent/'storage-admission-packed-v2.json'
                 if not admission.exists():
                     from ocamo.online_spatial.packed_persistence import durable_tokens,manifests
                     roots=list((persistent/'predictions').glob('*'))
@@ -119,12 +119,16 @@ def main():
                     packed_count=sum(len(d['tokens']) for root in roots for _,d in manifests(root))
                     if packed_count>=79:
                         used=int(subprocess.check_output(['du','-sx','--block-size=1',str(persistent/'predictions')],text=True,timeout=30).split()[0])
-                        packed_used=sum(int(subprocess.check_output(['du','-sx','--block-size=1',str(root/'bundles')],text=True,timeout=30).split()[0]) for root in roots if (root/'bundles').exists())
-                        loose_used=sum(p.stat().st_blocks*512 for root in roots for p in root.iterdir() if p.suffix=='.npz' or p.name.endswith('.receipt.json'))
-                        shared_used=max(0,used-packed_used-loose_used)
-                        projected=loose_used+int((packed_used/packed_count+shared_used/count)*150475*1.2)+512*1024**2
+                        file_bytes=sum(p.stat().st_blocks*512 for root in roots for p in root.rglob('*') if p.is_file())
+                        packed_used=sum(p.stat().st_blocks*512 for root in roots for p in (root/'bundles').glob('*') if p.is_file())
+                        loose_used=sum(p.stat().st_blocks*512 for root in roots for p in root.iterdir() if p.is_file() and (p.suffix=='.npz' or p.name.endswith('.receipt.json')))
+                        directory_bytes=sum(p.stat().st_blocks*512 for root in roots for p in [root,*root.rglob('*')] if p.is_dir())
+                        shared_used=max(0,file_bytes-packed_used-loose_used)
+                        # This FUSE volume reports ~1-2MB for directory inodes.
+                        # They are per-condition overhead, not bytes per frame.
+                        projected=loose_used+int(((packed_used/packed_count+shared_used/count)*150475+directory_bytes/max(1,len(roots))*25)*1.2)+512*1024**2
                         ok=projected<=cfg['persistent_budget_bytes'] and shutil.disk_usage('/home/bfbaseline').free>projected-used+2*1024**3
-                        atomic(admission,{'status':'PASS' if ok else 'FAIL','format':'packed-predictions-v1','measured_durable_production_samples':count,'packed_samples':packed_count,'persistent_prediction_allocated_bytes':used,'packed_allocated_bytes':packed_used,'preserved_legacy_loose_bytes':loose_used,'projected_full_outputs_with_20_percent_margin_and_512MiB_extra':projected,'new_output_budget_bytes':cfg['persistent_budget_bytes'],'conservative_initial_volume_free_bytes':cfg['initial_volume_free_bytes']})
+                        atomic(admission,{'status':'PASS' if ok else 'FAIL','format':'packed-predictions-v1','measured_durable_production_samples':count,'packed_samples':packed_count,'persistent_prediction_allocated_bytes':used,'packed_file_allocated_bytes':packed_used,'directory_allocated_bytes':directory_bytes,'regular_file_allocated_bytes':file_bytes,'projection_basis':'Per-frame regular files plus per-condition directory allocation; directory inodes not extrapolated per frame','preserved_legacy_loose_bytes':loose_used,'projected_full_outputs_with_20_percent_margin_and_512MiB_extra':projected,'new_output_budget_bytes':cfg['persistent_budget_bytes'],'conservative_initial_volume_free_bytes':cfg['initial_volume_free_bytes']})
                         if not ok:raise OSError('Measured packed corrected-output allocation exceeds existing storage; no expansion')
                 try:
                     gpu=subprocess.check_output(['nvidia-smi','--query-gpu=utilization.gpu,memory.used,memory.total','--format=csv,noheader,nounits'],timeout=10,text=True).strip()

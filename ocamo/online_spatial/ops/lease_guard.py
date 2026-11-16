@@ -22,7 +22,7 @@ def retrieve_reports(pod,source,destination):
     script="""import base64,hashlib,json
 from pathlib import Path
 r=Path(ROOT);paths=[r/n for n in ['owner.json','progress.json','publisher-error.json','completed-index.json','figure-receipt.json']]
-paths+=[r.parent/n for n in ['chain.log','pilot.log','storage-admission.json','storage-admission-packed-v1.json']]
+paths+=[r.parent/n for n in ['chain.log','pilot.log','storage-admission.json','storage-admission-packed-v1.json','storage-admission-packed-v2.json']]
 paths+=list((r/'figures').glob('*'))+list((r/'predictions').glob('*/complete.json'));result={};total=0
 for p in paths:
  if not p.is_file() or p.is_symlink():continue
