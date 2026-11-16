@@ -12,6 +12,11 @@ def load_raw(root,tokens):
     for token in tokens:
         path=root/(token+'.npz');receipt=json.loads((root/(token+'.receipt.json')).read_text())
         assert receipt['recovery_id']==completion['recovery_id'] and digest(path)==receipt['sha256']
+        import hashlib
+        geometry=receipt['geometry']
+        with (root/'geometry.jsonl').open('rb') as evidence:evidence.seek(geometry['offset']);record=evidence.read(geometry['bytes'])
+        assert hashlib.sha256(record).hexdigest()==geometry['sha256']
+        state=json.loads(record);assert state['token']==token and state['recovery_id']==completion['recovery_id'] and len(state['cameras'])==6
         with np.load(path,allow_pickle=False) as x:
             raw.append({'boxes_3d':LiDARInstance3DBoxes(torch.from_numpy(x['boxes']),box_dim=x['boxes'].shape[1]),'scores_3d':torch.from_numpy(x['scores']),'labels_3d':torch.from_numpy(x['labels'].astype(np.int64))})
     return raw

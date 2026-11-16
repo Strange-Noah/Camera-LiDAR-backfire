@@ -4,7 +4,7 @@ The control host must stay awake and online. This survives chat/SSH interruption
 not host power loss or a prolonged Runpod control-plane outage. No remote API key
 is passed to scientific processes.
 """
-import argparse,json,time,tomllib,urllib.request,urllib.error
+import argparse,base64,hashlib,json,os,shlex,subprocess,time,tomllib,urllib.request,urllib.error
 from pathlib import Path
 from ocamo.online_spatial.ops.production import atomic,checked_authorization
 
@@ -13,6 +13,32 @@ def api(method,path,data=None):
     request=urllib.request.Request('https://api.runpod.io/v2/'+path,method=method,data=json.dumps(data).encode() if data is not None else None,headers={'Authorization':'Bearer '+key,'Content-Type':'application/json'})
     with urllib.request.urlopen(request,timeout=25) as response:raw=response.read()
     return json.loads(raw) if raw else {}
+
+
+def retrieve_reports(pod,source,destination):
+    direct=(pod.get('ssh') or {}).get('direct')
+    if not direct:return {'status':'UNVERIFIED','reason':'SSH unavailable; durable outputs remain on volume'}
+    script="""import base64,hashlib,json
+from pathlib import Path
+r=Path(ROOT);paths=[r/n for n in ['owner.json','progress.json','completed-index.json','figure-receipt.json']]
+paths+=list((r/'figures').glob('*'))+list((r/'predictions').glob('*/complete.json'));result={};total=0
+for p in paths:
+ if not p.is_file() or p.is_symlink():continue
+ data=p.read_bytes();total+=len(data)
+ if total>25*1024**2:raise ValueError('Bounded report retrieval exceeds25MiB; volume originals retained')
+ result[str(p.relative_to(r))]={'sha256':hashlib.sha256(data).hexdigest(),'base64':base64.b64encode(data).decode()}
+print(json.dumps(result))
+""".replace('Path(ROOT)','Path('+repr(source)+')')
+    command=['ssh','-i',str(Path.home()/'.ssh/id_ed25519'),'-o','BatchMode=yes','-o','ConnectTimeout=8','-o','StrictHostKeyChecking=accept-new','-o','UserKnownHostsFile='+str(destination.parent/'known_hosts'),'-p',str(direct['port']),direct['username']+'@'+direct['host'],'python3 -c '+shlex.quote(script)]
+    response=subprocess.run(command,capture_output=True,timeout=25,check=True)
+    returned=json.loads(response.stdout);destination.mkdir(parents=True,exist_ok=True)
+    for name,record in returned.items():
+        relative=Path(name);assert not relative.is_absolute() and '..' not in relative.parts
+        data=base64.b64decode(record['base64']);assert hashlib.sha256(data).hexdigest()==record['sha256']
+        target=destination/relative;target.parent.mkdir(parents=True,exist_ok=True)
+        if target.exists():assert hashlib.sha256(target.read_bytes()).hexdigest()==record['sha256']
+        else:target.write_bytes(data)
+    return {'status':'RETRIEVED_AND_HASH_VERIFIED','files':{n:r['sha256'] for n,r in returned.items()},'raw_prediction_arrays':'retained remotely; not bulk-downloaded'}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--authorization',type=Path,required=True);p.add_argument('--creation-receipt',type=Path,required=True);p.add_argument('--state-dir',type=Path,required=True);p.add_argument('--persistent-output',required=True);p.add_argument('--local-output',required=True);a=p.parse_args()
@@ -23,15 +49,18 @@ def main():
     pod_id=g['pod_id'];pod=api('GET','pods/'+pod_id)
     assert pod['name']==created['name'] and pod['gpu'] and pod['cost']<=g['max_hourly_usd']
     assert {'path':'/workspace','volumeId':g['volume_id']} in pod['mounts']['network']
-    receipt={'status':'ARMED','pod_id':pod_id,'deadline_epoch':g['deadline_epoch']-60,'mechanism':'independent local process; awake/online control host required'}
+    receipt={'status':'ARMED','pod_id':pod_id,'pid':os.getpid(),'deadline_epoch':g['deadline_epoch']-180,'mechanism':'independent local process; awake/online control host required'}
     deadline=checked_authorization(g,receipt,time.time());atomic(a.state_dir/'guard-armed.json',receipt)
     marker=str(Path(a.persistent_output)/'termination-request.json')
     while time.time()<deadline:
+        if (a.state_dir/'STOP').exists():break
         try:
             pod=api('GET','pods/'+pod_id)
+            atomic(a.state_dir/'guard-heartbeat.json',{'pod_id':pod_id,'pid':os.getpid(),'epoch':time.time(),'deadline_epoch':deadline})
             if pod['status']=='EXITED':break
-            result=api('POST','pods/'+pod_id+'/exec',{'command':['/opt/venvs/bevfusion/bin/python','-B','-c','from pathlib import Path; print("TERMINATION_REQUESTED" if Path('+repr(marker)+').is_file() else "CONTINUE")'],'timeoutSeconds':5})
-            if 'TERMINATION_REQUESTED' in json.dumps(result):break
+            code='from pathlib import Path; import json; p=Path('+repr(marker)+'); d=json.loads(p.read_text()) if p.exists() else {}; print("TERMINATION_REQUESTED" if d.get("pod_id")=='+repr(pod_id)+' else "CONTINUE")'
+            result=api('POST','pods/'+pod_id+'/exec',{'command':['/opt/venvs/bevfusion/bin/python','-B','-c',code],'timeoutSeconds':5})
+            if result.get('stdout','').strip()=='TERMINATION_REQUESTED':break
         except urllib.error.HTTPError as error:
             if error.code==404:atomic(a.state_dir/'cleanup.json',{'status':'DELETED_GET404','pod_id':pod_id});return
             # Bootstrap may not yet have Python/exec ready. Deadline still runs.
@@ -44,6 +73,10 @@ def main():
                 code='from pathlib import Path; from ocamo.online_spatial.publish_pilot import main; main(Path('+repr(a.local_output)+'),Path('+repr(a.persistent_output)+'))'
                 api('POST','pods/'+pod_id+'/exec',{'command':['env','PYTHONPATH=/opt/management:/opt/bevfusion','/opt/venvs/bevfusion/bin/python','-B','-c',code],'timeoutSeconds':15})
             except Exception:pass
+            if attempt==0:
+                try:retrieval=retrieve_reports(pod,a.persistent_output,a.state_dir/'collected-results')
+                except Exception as error:retrieval={'status':'UNVERIFIED','error_type':type(error).__name__,'source':a.persistent_output}
+                atomic(a.state_dir/'retrieval.json',retrieval)
             if pod['status']!='EXITED':api('POST','pods/'+pod_id+'/action',{'action':'stop'})
             api('DELETE','pods/'+pod_id)
             try:api('GET','pods/'+pod_id)

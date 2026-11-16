@@ -320,3 +320,28 @@ originalCPU24h/$1.44 plus GPU30h/$27 = combined$28.44 excluding existing storage
 48h acquisition window. Do not enable without explicit user approval. Preserve
 all old outputs; no GitHub publication. Operational bridge to auto-acquire/deploy
 still needs connection/verification under a valid grant and CPU-ready receipt.
+
+
+## CPU execution and B64 restoration —2026-11-17
+
+Latest FORMAL_READINESS.md supersedes earlier unapproved-CPU/partial-runner notes.
+User explicitly approved only originalCPU24h/$1.44. It is RUNNING full25-condition
+calibration from immutable package2c0bff459bce; don't change live CPU source or
+reset its deadline. Private full-cpu/CPU_STATUS.md reports live committed counts;
+guard retrieves final admission/space metadata then stops and GET-verifies CPU.
+Readonly30s inventory stays active through its original deadline. Formal GPU
+budget remains unapproved; automatic acquisition bridge is prepared, not started.
+
+Fresh physical inputs:42133 OCaMo keyframe files and53215 detector LiDAR paths
+including selected sweeps readable, zero missing; free conservative7.1788GB before
+calibration.25 original archive headers/receipt hashes/shard sizes accessible.
+Full-grid storage still awaits actual pilot allocation projection; no expansion.
+
+Historical A64/B64 recovered:56.50565/28.92979s,1.95320x; throughput PASS but strict
+boxes3d FAIL_UNCHANGED, overallINCONCLUSIVE. New source keeps4 workers/prefetch2,
+restores original bounded writer via compact commit adapter, verifies geometry
+and skips verified cached preprocessing. Existing CPU roundtrip/queue/cache tests
+PASS; GPU prediction equivalence/throughput NOT VERIFIED. No tolerance waiver,
+new benchmark, training or scientific-method change. GPU bridge/lease/publisher
+control tests are offline only. See readiness report for exact gate sequence.
+No GitHub mutation. Frozen baseline and all prior outputs remain unchanged.

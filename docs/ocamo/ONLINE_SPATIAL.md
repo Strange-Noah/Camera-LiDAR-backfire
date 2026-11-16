@@ -152,7 +152,7 @@ python -m ocamo.online_spatial.infer \
   --checkpoint /workspace/checkpoints/bevfusion/bevfusion-det.pth \
   --calibration /workspace/results/ocamo/2026-11-16-online-spatial/cpu-component \
   --expected-inputs /workspace/results/validation-baseline-preparation/validation-full-preflight-fusion/input-selection.jsonl \
-  --condition sigma1_seed0 --output /home/bfbaseline/results/online-spatial/predictions \
+  --condition sigma1_seed0 --execution-id CURRENT_OWNED_POD_ID --output /home/bfbaseline/results/online-spatial/predictions \
   --output-budget-bytes 3758096384 --execute-gpu
 ```
 
@@ -246,3 +246,13 @@ trajectories, live storage proof, GPU zero gate and formal end-to-end controller
 acceptance remain pending. Formal grant proposal is separate from the existing
 $1.15 two-scene grant; no full-grid spending is inferred. Source/configuration
 entrypoints are prepared, not represented as runtime PASS.
+
+
+## Current CPU/B64 readiness —2026-11-17
+
+FORMAL_READINESS.md now records the authorized running full CPU preparation and
+B64 restoration. Earlier “CPU unauthorized” and synchronous-writer descriptions
+are historical. Actual full CPU admission is pending; GPU budget is still pending.
+Use live full-cpu/CPU_STATUS.md under recovered reports for completion/shutdown.
+New current GPU source/bridge is staged locally with hashes, not executed. Original
+B64 performance passed while numerical identity failed; new GPU gates are mandatory.

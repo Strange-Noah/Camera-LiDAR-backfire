@@ -4,7 +4,7 @@
   "guard_receipt": "/workspace/results/ocamo/2026-11-17-online-spatial-formal/guard-armed.json",
   "pairs": "/opt/management/paired-plan.json",
   "calibration_admission": "/workspace/results/ocamo/2026-11-17-online-spatial-formal/calibration-admission.json",
-  "pilot_zero_gate": "/home/bfbaseline/results/online-spatial/evaluation-zero/zero-prediction-gate.json",
+  "pilot_zero_gate": null,
   "local_output": "/home/bfbaseline/results/online-spatial-formal-v1",
   "persistent_output": "/workspace/results/ocamo/2026-11-17-online-spatial-formal/outputs",
   "original_index": "/opt/management/original-index.json",

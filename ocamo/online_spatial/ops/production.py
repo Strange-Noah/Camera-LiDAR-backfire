@@ -6,7 +6,7 @@ terminates the owned GPU on this controller's completion marker or deadline.
 """
 import argparse,csv,gzip,hashlib,importlib.util,json,os,shutil,signal,subprocess,threading,time,uuid
 from pathlib import Path
-from ocamo.online_spatial.publish_pilot import main as publish
+from ocamo.online_spatial.publish_pilot import main as publish,retained
 
 
 def sha(p):
@@ -29,6 +29,22 @@ def checked_authorization(grant,guard,now):
     assert now<guard['deadline_epoch'] and grant['deadline_epoch']-grant['started_epoch']<=grant['max_runtime_seconds']
     assert (grant['deadline_epoch']-grant['started_epoch'])/3600*grant['actual_hourly_usd']+grant['container_cost_reserve_usd']<=grant['max_compute_usd']
     return min(grant['deadline_epoch'],guard['deadline_epoch'])
+
+def restore_outputs(persistent,local,identity):
+    owner=persistent/'owner.json'
+    if owner.exists():assert json.loads(owner.read_text())==identity
+    else:assert all(p.name=='termination-request.json' for p in persistent.rglob('*') if p.is_file())
+    for source in persistent.rglob('*'):
+        if not source.is_file() or source.name in ['termination-request.json','.publisher.lock']:continue
+        assert not source.is_symlink()
+        target=local/source.relative_to(persistent);target.parent.mkdir(parents=True,exist_ok=True)
+        if target.exists():
+            if sha(target)==sha(source):continue
+            if source.suffix=='.jsonl' or source.name in ['progress.json','publisher-error.json']:
+                shutil.copy2(source,target.with_name(target.name+'.durable-'+uuid.uuid4().hex));continue
+            raise ValueError('Conflicting local/durable scientific artifact: '+str(target))
+        shutil.copy2(source,target)
+
 
 def decode_reference(row,index,archive_path,dest):
     # Use original bounded-shards reader, retain only seven original handoff files.
@@ -60,18 +76,17 @@ def main():
     local=Path(cfg['local_output']).resolve();persistent=Path(cfg['persistent_output']).resolve()
     assert str(local).startswith('/home/bfbaseline/results/') and str(persistent).startswith('/workspace/results/ocamo/')
     assert 0<cfg['persistent_budget_bytes']<=cfg['initial_volume_free_bytes']-cfg['minimum_free_bytes']
-    identity={'job_id':cfg['job_id'],'inference_sha256':sha(Path(__file__).parents[1]/'infer.py'),'pairs_sha256':sha(Path(cfg['pairs'])),'calibration_admission_sha256':sha(Path(cfg['calibration_admission']))}
+    identity={'job_id':cfg['job_id'],'inference_sha256':sha(Path(__file__).parents[1]/'infer.py'),'controller_sha256':sha(Path(__file__)),'evaluation_sha256':sha(Path(__file__).parents[1]/'evaluate.py'),'analysis_sha256':sha(Path(__file__).parents[1]/'analyze.py'),'pairs_sha256':sha(Path(cfg['pairs'])),'calibration_admission_sha256':sha(Path(cfg['calibration_admission'])),'accepted_metrics_sha256':sha(Path(cfg['accepted_metrics_csv']))}
     # Restore only this owned output namespace, never another run or accepted data.
     if persistent.exists():
-        assert json.loads((persistent/'owner.json').read_text())==identity
-        shutil.copytree(persistent,local,dirs_exist_ok=True)
+        restore_outputs(persistent,local,identity)
     local.mkdir(parents=True,exist_ok=True);atomic(local/'owner.json',identity)
     for p in [local,*local.rglob('*')]:os.chown(p,20002,20002)
     status={'job_id':cfg['job_id'],'status':'RUNNING','completed':[],'started_epoch':time.time()};stop=threading.Event();active=[]
     def check_output_budget():
         used=0
         for p in local.rglob('*'):
-            if not p.is_file() or any(part.startswith('formatted') and part!='formatted-receipt.json' for part in p.relative_to(local).parts):continue
+            if not retained(p,local):continue
             size=p.stat();used+=max(size.st_blocks*512,((size.st_size+4095)//4096)*4096)
         if used>cfg['persistent_budget_bytes']:raise OSError('New output budget exhausted; preserve results without expanding storage')
     def mirror():
@@ -101,7 +116,7 @@ def main():
         env=['env','-u','RUNPOD_API_KEY','PROJECT_OUTPUT_MODE=local','PROJECT_CUDA_SANDBOX=1','PYTHONPATH=/opt/management:/opt/bevfusion','OMP_NUM_THREADS=2','MKL_NUM_THREADS=2','OPENBLAS_NUM_THREADS=1','MPLBACKEND=Agg']
         if cpu:env+=['CUDA_VISIBLE_DEVICES=']
         cmd=['runuser','-u','bfbaseline','--',*env,'/usr/bin/python3','/opt/management/scripts/run_readonly_experiment.py','--','/opt/venvs/bevfusion/bin/python','-B','-m',module,*map(str,args)]
-        child=subprocess.Popen(cmd,start_new_session=True);active[:]=[child]
+        invoked=time.time();child=subprocess.Popen(cmd,start_new_session=True);active[:]=[child]
         try:
             child.wait(timeout=max(1,deadline-time.time()-45))
             if child.returncode:raise subprocess.CalledProcessError(child.returncode,cmd[:5])
@@ -111,7 +126,9 @@ def main():
                 try:child.wait(timeout=15)
                 except subprocess.TimeoutExpired:os.killpg(child.pid,signal.SIGKILL);child.wait(timeout=10)
             raise
-        finally:active.clear()
+        finally:
+            active.clear()
+            with (local/'execution-commands.jsonl').open('a') as log:log.write(json.dumps({'module':module,'arguments':list(map(str,args)),'cpu_only':cpu,'started_epoch':invoked,'elapsed_seconds':time.time()-invoked,'returncode':child.poll()})+'\n')
     def receipt_eval(output,args):
         receipt=output/'evaluation-receipt.json'
         if receipt.exists():
@@ -131,7 +148,7 @@ def main():
                 assert all(sha(local/p)==digest for p,digest in saved['files'].items())
                 completed.append(saved['entry']);status['completed'].append(name);status.update(condition=name,stage='VERIFIED_RESUME_SKIP');progress();continue
             status.update(condition=name,stage='INFERENCE');progress()
-            run('ocamo.online_spatial.infer',['--pairs',cfg['pairs'],'--manifest',str(Path(cfg['manifests'])/row['manifest_filename']),'--config',cfg['resolved_config'],'--checkpoint',cfg['checkpoint'],'--calibration',cfg['calibration'],'--expected-inputs',cfg['expected_inputs'],'--output',str(local/'predictions'),'--output-budget-bytes',cfg['prediction_budget_bytes'],'--condition',name,'--execute-gpu'])
+            run('ocamo.online_spatial.infer',['--pairs',cfg['pairs'],'--manifest',str(Path(cfg['manifests'])/row['manifest_filename']),'--config',cfg['resolved_config'],'--checkpoint',cfg['checkpoint'],'--calibration',cfg['calibration'],'--expected-inputs',cfg['expected_inputs'],'--output',str(local/'predictions'),'--output-budget-bytes',cfg['prediction_budget_bytes'],'--condition',name,'--execution-id',grant['pod_id'],'--execute-gpu'])
             matched=[p for p in (local/'predictions').glob('*/complete.json') if json.loads(p.read_text())['original_condition_id']==row['condition_id'] and not json.loads(p.read_text())['identity']['zero_correction_check']]
             assert len(matched)==1;completion=matched[0];predictions=completion.parent;body=json.loads(completion.read_text());assert len(body['tokens'])==6019 and len(set(body['tokens']))==6019
             condition_dir=local/'evaluation'/name;common=['--infos',cfg['infos'],'--dataroot',cfg['dataroot']]
@@ -150,7 +167,7 @@ def main():
                     output=condition_dir/(period+'-'+kind)
                     args=['--predictions',predictions] if kind=='corrected' else ['--cached-reference',scratch,'--condition-id',row['condition_id']]
                     receipt_eval(output,[*args,*common,'--subset-tokens',token_file,'--output',output]);entry[period+'_'+kind+'_metrics']=str(output/'subset-metrics.json')
-            files=[p for p in predictions.rglob('*') if p.is_file()]+[p for p in condition_dir.rglob('*.json') if p.name!='condition-complete.json']
+            files=[p for p in predictions.rglob('*') if retained(p,local)]+[p for p in condition_dir.rglob('*.json') if p.name!='condition-complete.json' and retained(p,local)]
             atomic(saved_condition,{'entry':entry,'files':{str(p.relative_to(local)):sha(p) for p in files}})
             completed.append(entry);status['completed'].append(name);status.update(stage='CONDITION_DURABLE',samples=6019);progress()
             # Scratch is disposable copied bytes on ephemeral container disk only.
@@ -160,10 +177,16 @@ def main():
         complete_index={'conditions':completed,'clean':references['clean_fusion'],'lidar':references['lidar_only']}
         # Reference names are validated from the actual plan; do not infer aliases.
         atomic(local/'completed-index.json',complete_index)
-        run('ocamo.online_spatial.analyze',['--completed-index',local/'completed-index.json','--calibration',cfg['calibration'],'--output',local/'figures'],True)
+        figure_receipt=local/'figure-receipt.json'
+        if figure_receipt.exists():
+            saved=json.loads(figure_receipt.read_text());assert all(sha(local/p)==digest for p,digest in saved.items())
+        else:
+            if (local/'figures').exists():(local/'figures').rename(local/('figures.incomplete-'+uuid.uuid4().hex))
+            run('ocamo.online_spatial.analyze',['--completed-index',local/'completed-index.json','--calibration',cfg['calibration'],'--output',local/'figures'],True)
+            atomic(figure_receipt,{str(p.relative_to(local)):sha(p) for p in (local/'figures').rglob('*') if p.is_file()})
         status.update(status='COMPLETE',stage='FINAL_PERSISTENCE');progress()
         for p in local.rglob('*'):
-            if p.is_file():assert sha(p)==sha(persistent/p.relative_to(local))
+            if retained(p,local):assert sha(p)==sha(persistent/p.relative_to(local))
         atomic(persistent/'termination-request.json',{'status':'COMPLETE','pod_id':grant['pod_id'],'at':time.time()})
     except BaseException as error:
         status.update(status='FAILED',error_type=type(error).__name__,error=str(error));progress()
