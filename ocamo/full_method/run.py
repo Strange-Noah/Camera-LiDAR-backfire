@@ -104,11 +104,15 @@ class MinimalReference:
         return centered, tree, objective
 
 
-def evaluate(inventory, root, model, baseline, upstream, out):
-    reference = MinimalReference(baseline, upstream)
+def evaluate(inventory, root, model, baseline, upstream, out, *, include_minimal=True,
+             cadences=('keyframes', 'higher_frequency'), objective_factory=None):
+    reference = MinimalReference(baseline, upstream) if include_minimal else None
+    methods = ['full_no_preselection', 'full_preselection']
+    if include_minimal:
+        methods.insert(0, 'minimal')
     summaries = []; eval_pop = inventory['populations']['evaluation_previous']+inventory['populations']['evaluation_heldout']
     with (out/'trajectories.jsonl').open('x') as stream:
-        for cadence in ['keyframes', 'higher_frequency']:
+        for cadence in cadences:
             for scene in eval_pop:
                 rows = inventory['scenes'][scene][cadence]['paired']
                 if not rows:
@@ -121,7 +125,7 @@ def evaluate(inventory, root, model, baseline, upstream, out):
                 states = {}; histories = {}
                 for seed in [0, 1]:
                     omega = perturbation(scene, seed); q = exp_rotation(omega)
-                    for method in ['minimal', 'full_no_preselection', 'full_preselection']:
+                    for method in methods:
                         tracker = reference.optimizer.SGDSchaul(np.array([0, 1, 2])) if method == 'minimal' else PaperTracker()
                         states[(seed, method)] = {'omega': omega, 'q': q, 'tracker': tracker, 'accepted': 0, 'updates': 0}
                         histories[(seed, method)] = []
@@ -147,8 +151,11 @@ def evaluate(inventory, root, model, baseline, upstream, out):
                                     raise FloatingPointError('Frozen minimal estimator nonfinite')
                                 update = {'status': 'UPDATED' if valid else 'BURN_IN'}
                             else:
-                                objective = lambda theta: loss(frame['tree'], frame['corners'], corrupt,
-                                                               frame['k'], frame['shape'], theta)
+                                if objective_factory is None:
+                                    objective = lambda theta: loss(frame['tree'], frame['corners'], corrupt,
+                                                                   frame['k'], frame['shape'], theta)
+                                else:
+                                    objective = objective_factory(frame, corrupt)
                                 update = tracker.update(objective); valid = update['status'] == 'UPDATED'
                             state['updates'] += int(valid)
                         if method == 'minimal':

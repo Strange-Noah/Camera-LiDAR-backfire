@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "trajectories": 108,
+  "observations_including_paired_reuses": 4320,
+  "common_protocol": "identical across all runs",
+  "per_trajectory_observations": 40,
+  "paired_CARLA_nuScenes_vectors": "exactly equal",
+  "C0_model": "unchanged",
+  "sigma05_comparison_repeat": "exact final match",
+  "source_files_hash_matched": 17,
+  "source_base": "85f489a840a65bacbbe139b9781fc062faac58e0",
+  "publication": "local only"
+}

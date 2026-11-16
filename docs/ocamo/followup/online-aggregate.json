@@ -1,0 +1,35 @@
+{
+  "full_no_preselection": {
+    "outcomes": {
+      "DEGRADED": 3,
+      "IMPROVED": 9
+    },
+    "mean_initial_degrees": 0.6925687479068259,
+    "mean_final_degrees": 0.5168142330208453,
+    "accepted": 482,
+    "rejected": 0,
+    "updates": 362,
+    "updates_range": [
+      30,
+      31
+    ],
+    "severe_final_errors": 0
+  },
+  "full_preselection": {
+    "outcomes": {
+      "DEGRADED": 5,
+      "IMPROVED": 5,
+      "NO_VALID_UPDATE": 2
+    },
+    "mean_initial_degrees": 0.6925687479068259,
+    "mean_final_degrees": 0.5776232242801236,
+    "accepted": 313,
+    "rejected": 169,
+    "updates": 198,
+    "updates_range": [
+      0,
+      29
+    ],
+    "severe_final_errors": 0
+  }
+}

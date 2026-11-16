@@ -1,0 +1,12 @@
+{
+  "C0": {
+    "paired_frames": 1440,
+    "unique_sensor_files": 2880,
+    "scenes": 90
+  },
+  "C_available": {
+    "paired_frames": 3609,
+    "unique_sensor_files": 7218,
+    "scenes": 90
+  }
+}

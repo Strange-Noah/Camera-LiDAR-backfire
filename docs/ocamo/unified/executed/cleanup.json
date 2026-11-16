@@ -1,0 +1,9 @@
+{
+  "status": "EXITED",
+  "elapsed_upper_seconds": 758.6763195991516,
+  "hourly_usd": 0.06,
+  "compute_upper_estimate_usd": 0.012644605326652526,
+  "within_authorized_limits": true,
+  "storage_excluded": true,
+  "network_volume_retained": true
+}

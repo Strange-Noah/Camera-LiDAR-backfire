@@ -1,0 +1,52 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": "C0",
+      "training_frames": 1440,
+      "class_counts": {
+        "0": 1001,
+        "1": 439
+      },
+      "training_scenes": 90,
+      "validation": {
+        "tp": 120,
+        "tn": 178,
+        "fp": 168,
+        "fn": 14,
+        "accuracy": 0.6208333333333333,
+        "suitable_precision": 0.4166666666666667,
+        "suitable_recall": 0.8955223880597015,
+        "balanced_accuracy": 0.7049866275558623,
+        "majority_accuracy": 0.7208333333333333,
+        "actual_rejection": 0.4,
+        "suitable_rate_accepted": 0.4166666666666667,
+        "suitable_rate_rejected": 0.07291666666666667
+      }
+    },
+    {
+      "checkpoint": "C_available",
+      "training_frames": 3609,
+      "class_counts": {
+        "0": 2461,
+        "1": 1148
+      },
+      "training_scenes": 90,
+      "validation": {
+        "tp": 120,
+        "tn": 178,
+        "fp": 168,
+        "fn": 14,
+        "accuracy": 0.6208333333333333,
+        "suitable_precision": 0.4166666666666667,
+        "suitable_recall": 0.8955223880597015,
+        "balanced_accuracy": 0.7049866275558623,
+        "majority_accuracy": 0.7208333333333333,
+        "actual_rejection": 0.4,
+        "suitable_rate_accepted": 0.4166666666666667,
+        "suitable_rate_rejected": 0.07291666666666667
+      }
+    }
+  ],
+  "selected": "C_available",
+  "selection_rule": "highest fixed validation balanced accuracy, tie larger training population"
+}

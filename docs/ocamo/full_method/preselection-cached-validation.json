@@ -1,0 +1,820 @@
+{
+  "populations": {
+    "train": {
+      "scenes": 12,
+      "frames": 96,
+      "classes": {
+        "0": 67,
+        "1": 29
+      }
+    },
+    "validation": {
+      "scenes": 4,
+      "frames": 32,
+      "classes": {
+        "1": 15,
+        "0": 17
+      }
+    }
+  },
+  "sizes": [
+    {
+      "train": {
+        "scenes": 6,
+        "frames": 48,
+        "classes": {
+          "0": 35,
+          "1": 13
+        }
+      },
+      "scenes": [
+        "04219bfdc9004ba2af16d3079ecc4353",
+        "07aed9dae37340a997535ad99138e243",
+        "080a52cb8f59489b9cddc7b721808088",
+        "0ac05652a4c44374998be876ba5cd6fd",
+        "0dae482684ce4cd69a7258f55bc98d73",
+        "0e7ede02718341558414865d5c604745"
+      ],
+      "thresholds": [
+        {
+          "requested_rejection": 0.0,
+          "threshold": null,
+          "validation": {
+            "tp": 15,
+            "tn": 0,
+            "fp": 17,
+            "fn": 0,
+            "accuracy": 0.46875,
+            "suitable_precision": 0.46875,
+            "suitable_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "majority_accuracy": 0.53125,
+            "actual_rejection": 0.0,
+            "suitable_rate_accepted": 0.46875,
+            "suitable_rate_rejected": null
+          }
+        },
+        {
+          "requested_rejection": 0.2,
+          "threshold": -8.441357938562781,
+          "validation": {
+            "tp": 13,
+            "tn": 5,
+            "fp": 12,
+            "fn": 2,
+            "accuracy": 0.5625,
+            "suitable_precision": 0.52,
+            "suitable_recall": 0.8666666666666667,
+            "balanced_accuracy": 0.5803921568627451,
+            "majority_accuracy": 0.53125,
+            "actual_rejection": 0.21875,
+            "suitable_rate_accepted": 0.52,
+            "suitable_rate_rejected": 0.2857142857142857
+          }
+        },
+        {
+          "requested_rejection": 0.4,
+          "threshold": -7.1153614299017125,
+          "validation": {
+            "tp": 10,
+            "tn": 8,
+            "fp": 9,
+            "fn": 5,
+            "accuracy": 0.5625,
+            "suitable_precision": 0.5263157894736842,
+            "suitable_recall": 0.6666666666666666,
+            "balanced_accuracy": 0.5686274509803921,
+            "majority_accuracy": 0.53125,
+            "actual_rejection": 0.40625,
+            "suitable_rate_accepted": 0.5263157894736842,
+            "suitable_rate_rejected": 0.38461538461538464
+          }
+        },
+        {
+          "requested_rejection": 0.6,
+          "threshold": -6.140957277672222,
+          "validation": {
+            "tp": 6,
+            "tn": 10,
+            "fp": 7,
+            "fn": 9,
+            "accuracy": 0.5,
+            "suitable_precision": 0.46153846153846156,
+            "suitable_recall": 0.4,
+            "balanced_accuracy": 0.49411764705882355,
+            "majority_accuracy": 0.53125,
+            "actual_rejection": 0.59375,
+            "suitable_rate_accepted": 0.46153846153846156,
+            "suitable_rate_rejected": 0.47368421052631576
+          }
+        }
+      ]
+    },
+    {
+      "train": {
+        "scenes": 12,
+        "frames": 96,
+        "classes": {
+          "0": 67,
+          "1": 29
+        }
+      },
+      "scenes": [
+        "04219bfdc9004ba2af16d3079ecc4353",
+        "07aed9dae37340a997535ad99138e243",
+        "080a52cb8f59489b9cddc7b721808088",
+        "0ac05652a4c44374998be876ba5cd6fd",
+        "0dae482684ce4cd69a7258f55bc98d73",
+        "0e7ede02718341558414865d5c604745",
+        "112ca771e318478a88cfa692f61ffcac",
+        "16be583c31a2403caa6c158bb55ae616",
+        "16e50a63b809463099cb4c378fe0641e",
+        "197a7e4d3de84e57af17b3d65fcb3893",
+        "19d97841d6f64eba9f6eb9b6e8c257dc",
+        "1aa633b683174280b243e0a9a7ad9171"
+      ],
+      "thresholds": [
+        {
+          "requested_rejection": 0.0,
+          "threshold": null,
+          "validation": {
+            "tp": 15,
+            "tn": 0,
+            "fp": 17,
+            "fn": 0,
+            "accuracy": 0.46875,
+            "suitable_precision": 0.46875,
+            "suitable_recall": 1.0,
+            "balanced_accuracy": 0.5,
+            "majority_accuracy": 0.53125,
+            "actual_rejection": 0.0,
+            "suitable_rate_accepted": 0.46875,
+            "suitable_rate_rejected": null
+          }
+        },
+        {
+          "requested_rejection": 0.2,
+          "threshold": -3.223033757304976,
+          "validation": {
+            "tp": 11,
+            "tn": 3,
+            "fp": 14,
+            "fn": 4,
+            "accuracy": 0.4375,
+            "suitable_precision": 0.44,
+            "suitable_recall": 0.7333333333333333,
+            "balanced_accuracy": 0.4549019607843137,
+            "majority_accuracy": 0.53125,
+            "actual_rejection": 0.21875,
+            "suitable_rate_accepted": 0.44,
+            "suitable_rate_rejected": 0.5714285714285714
+          }
+        },
+        {
+          "requested_rejection": 0.4,
+          "threshold": -2.330928636492756,
+          "validation": {
+            "tp": 8,
+            "tn": 6,
+            "fp": 11,
+            "fn": 7,
+            "accuracy": 0.4375,
+            "suitable_precision": 0.42105263157894735,
+            "suitable_recall": 0.5333333333333333,
+            "balanced_accuracy": 0.44313725490196076,
+            "majority_accuracy": 0.53125,
+            "actual_rejection": 0.40625,
+            "suitable_rate_accepted": 0.42105263157894735,
+            "suitable_rate_rejected": 0.5384615384615384
+          }
+        },
+        {
+          "requested_rejection": 0.6,
+          "threshold": -1.2109818304072808,
+          "validation": {
+            "tp": 3,
+            "tn": 7,
+            "fp": 10,
+            "fn": 12,
+            "accuracy": 0.3125,
+            "suitable_precision": 0.23076923076923078,
+            "suitable_recall": 0.2,
+            "balanced_accuracy": 0.3058823529411765,
+            "majority_accuracy": 0.53125,
+            "actual_rejection": 0.59375,
+            "suitable_rate_accepted": 0.23076923076923078,
+            "suitable_rate_rejected": 0.631578947368421
+          }
+        }
+      ]
+    }
+  ],
+  "model": {
+    "algorithm": "binary LogitBoost",
+    "base_learner": "regression stump",
+    "rounds": 100,
+    "trees": [
+      {
+        "axis": 40,
+        "threshold": 4978.0,
+        "left": -0.1935483870967742,
+        "right": -1.8823529411764706
+      },
+      {
+        "axis": 2,
+        "threshold": 113.0,
+        "left": -0.3217295068924261,
+        "right": 2.448172432889286
+      },
+      {
+        "axis": 39,
+        "threshold": 9.481863930363538,
+        "left": -0.2023555159902945,
+        "right": 2.405281139592191
+      },
+      {
+        "axis": 38,
+        "threshold": 1747.5,
+        "left": 1.1393764467755298,
+        "right": -0.42438003576506855
+      },
+      {
+        "axis": 34,
+        "threshold": 1282.5,
+        "left": 4.133070285803921,
+        "right": -0.16451796557952666
+      },
+      {
+        "axis": 4,
+        "threshold": 12.5,
+        "left": -1.1280948662268466,
+        "right": 0.47311600959819183
+      },
+      {
+        "axis": 19,
+        "threshold": 3.5,
+        "left": 0.5135204346758773,
+        "right": -0.688544187850768
+      },
+      {
+        "axis": 40,
+        "threshold": 653.0,
+        "left": 5.581193664366232,
+        "right": -0.1151362404402231
+      },
+      {
+        "axis": 18,
+        "threshold": 0.5,
+        "left": -0.9956890138005029,
+        "right": 0.2706801906953473
+      },
+      {
+        "axis": 16,
+        "threshold": 2.5,
+        "left": 0.785094172223749,
+        "right": -0.4311806083368792
+      },
+      {
+        "axis": 32,
+        "threshold": 9747.0,
+        "left": 0.7449808411688715,
+        "right": -0.33164117664886755
+      },
+      {
+        "axis": 0,
+        "threshold": 6.0,
+        "left": -0.08550332303377395,
+        "right": 3.527353737473995
+      },
+      {
+        "axis": 2,
+        "threshold": 102.5,
+        "left": -0.2002293121462682,
+        "right": 1.2553709648058622
+      },
+      {
+        "axis": 37,
+        "threshold": 2.4460501195150846,
+        "left": -1.348863388975115,
+        "right": 0.19688975085000487
+      },
+      {
+        "axis": 14,
+        "threshold": 10.5,
+        "left": -0.45915186760959975,
+        "right": 0.5835943099576824
+      },
+      {
+        "axis": 38,
+        "threshold": 1885.5,
+        "left": 0.576277841266323,
+        "right": -0.4525617172220079
+      },
+      {
+        "axis": 6,
+        "threshold": 12.5,
+        "left": -0.499493645797437,
+        "right": 0.46259557174335453
+      },
+      {
+        "axis": 14,
+        "threshold": 0.5,
+        "left": -1.6279996012557116,
+        "right": 0.1174460290745983
+      },
+      {
+        "axis": 8,
+        "threshold": 42.5,
+        "left": -0.18983245582510838,
+        "right": 1.2982770798150383
+      },
+      {
+        "axis": 3,
+        "threshold": 13.5,
+        "left": -1.1589292769451545,
+        "right": 0.14227872440157935
+      },
+      {
+        "axis": 36,
+        "threshold": 5966.0,
+        "left": 0.217389487576435,
+        "right": -0.7395427352931537
+      },
+      {
+        "axis": 25,
+        "threshold": 1.5,
+        "left": -0.32853885241375225,
+        "right": 0.45737281392005835
+      },
+      {
+        "axis": 35,
+        "threshold": 6.8044523101654315,
+        "left": -0.1619698314742298,
+        "right": 0.926172817241162
+      },
+      {
+        "axis": 35,
+        "threshold": 3.572222183220225,
+        "left": 0.6841575088873846,
+        "right": -0.20137696335868674
+      },
+      {
+        "axis": 35,
+        "threshold": 3.2140847860790362,
+        "left": -1.083208269652141,
+        "right": 0.15013984060896232
+      },
+      {
+        "axis": 16,
+        "threshold": 3.5,
+        "left": 0.3539491272037564,
+        "right": -0.36338623704627504
+      },
+      {
+        "axis": 36,
+        "threshold": 1117.5,
+        "left": -1.101095192551602,
+        "right": 0.10995559740617598
+      },
+      {
+        "axis": 29,
+        "threshold": 0.5,
+        "left": 0.21083113515409388,
+        "right": -0.5361226172250038
+      },
+      {
+        "axis": 5,
+        "threshold": 31.0,
+        "left": 0.22534597908707293,
+        "right": -0.5461684793312291
+      },
+      {
+        "axis": 9,
+        "threshold": 19.5,
+        "left": 0.28155183959990415,
+        "right": -0.4567000556335351
+      },
+      {
+        "axis": 38,
+        "threshold": 2813.5,
+        "left": 0.31203033626785526,
+        "right": -0.4468617498926806
+      },
+      {
+        "axis": 2,
+        "threshold": 102.5,
+        "left": -0.1645775083676046,
+        "right": 0.8903132355456624
+      },
+      {
+        "axis": 22,
+        "threshold": 1.5,
+        "left": 0.28806140494626953,
+        "right": -0.45668258955131996
+      },
+      {
+        "axis": 26,
+        "threshold": 3.5,
+        "left": 0.1562489103171572,
+        "right": -0.926896169401461
+      },
+      {
+        "axis": 30,
+        "threshold": 3265.5,
+        "left": 0.5722788215882554,
+        "right": -0.2652168503203294
+      },
+      {
+        "axis": 9,
+        "threshold": 33.5,
+        "left": 0.11893477375366691,
+        "right": -1.108439342193926
+      },
+      {
+        "axis": 39,
+        "threshold": 9.481863930363538,
+        "left": -0.14604015747281382,
+        "right": 1.0376721035652907
+      },
+      {
+        "axis": 8,
+        "threshold": 9.5,
+        "left": -0.5310618401355217,
+        "right": 0.2708874556445603
+      },
+      {
+        "axis": 6,
+        "threshold": 34.5,
+        "left": 0.20558996685785372,
+        "right": -0.4765230365470913
+      },
+      {
+        "axis": 31,
+        "threshold": 3.33457019307178,
+        "left": 0.6018096657969872,
+        "right": -0.20651806012330678
+      },
+      {
+        "axis": 40,
+        "threshold": 4978.0,
+        "left": 0.1350383623215078,
+        "right": -0.915676345482219
+      },
+      {
+        "axis": 14,
+        "threshold": 0.5,
+        "left": -1.0952726122752732,
+        "right": 0.06890745991937398
+      },
+      {
+        "axis": 12,
+        "threshold": 9.5,
+        "left": 0.29326615440928616,
+        "right": -0.34965554554636014
+      },
+      {
+        "axis": 18,
+        "threshold": 0.5,
+        "left": -0.6344569052242791,
+        "right": 0.1574515990295873
+      },
+      {
+        "axis": 10,
+        "threshold": 6.5,
+        "left": -0.5101100885851098,
+        "right": 0.18801265446169121
+      },
+      {
+        "axis": 7,
+        "threshold": 26.5,
+        "left": -0.22793563124104108,
+        "right": 0.4920346348606527
+      },
+      {
+        "axis": 6,
+        "threshold": 62.0,
+        "left": -0.07513472228219333,
+        "right": 1.1509535379651459
+      },
+      {
+        "axis": 39,
+        "threshold": 9.481863930363538,
+        "left": -0.0740637064495968,
+        "right": 1.021904694820867
+      },
+      {
+        "axis": 14,
+        "threshold": 14.5,
+        "left": 0.19324115492739513,
+        "right": -0.6928240232347989
+      },
+      {
+        "axis": 35,
+        "threshold": 6.8044523101654315,
+        "left": -0.1491929548548003,
+        "right": 0.8403232593191159
+      },
+      {
+        "axis": 2,
+        "threshold": 102.5,
+        "left": -0.12691634004782065,
+        "right": 0.7799791685331204
+      },
+      {
+        "axis": 38,
+        "threshold": 1820.5,
+        "left": 0.41421703397264,
+        "right": -0.25101974954977196
+      },
+      {
+        "axis": 2,
+        "threshold": 9.5,
+        "left": -1.0667953072697833,
+        "right": 0.1117764307769836
+      },
+      {
+        "axis": 20,
+        "threshold": 8.5,
+        "left": 0.06347419225539047,
+        "right": -0.8868109836856626
+      },
+      {
+        "axis": 29,
+        "threshold": 2.5,
+        "left": -0.11419569308123846,
+        "right": 0.8750093525598612
+      },
+      {
+        "axis": 35,
+        "threshold": 3.2140847860790362,
+        "left": -0.8581341285478524,
+        "right": 0.10888548853271802
+      },
+      {
+        "axis": 10,
+        "threshold": 3.5,
+        "left": -0.7391414080959945,
+        "right": 0.09655204118287199
+      },
+      {
+        "axis": 12,
+        "threshold": 5.5,
+        "left": 0.4614028687823596,
+        "right": -0.20212559628864918
+      },
+      {
+        "axis": 14,
+        "threshold": 0.5,
+        "left": -1.0371670175378034,
+        "right": 0.09101767076010849
+      },
+      {
+        "axis": 9,
+        "threshold": 26.5,
+        "left": 0.09075641801194288,
+        "right": -0.6897217096821481
+      },
+      {
+        "axis": 11,
+        "threshold": 15.5,
+        "left": -0.35929421641246106,
+        "right": 0.2707081813637366
+      },
+      {
+        "axis": 11,
+        "threshold": 3.5,
+        "left": 0.7706899432271023,
+        "right": -0.12398657935004744
+      },
+      {
+        "axis": 27,
+        "threshold": 1.5,
+        "left": -0.21893594850734321,
+        "right": 0.4809124638160946
+      },
+      {
+        "axis": 26,
+        "threshold": 3.5,
+        "left": 0.1153156169631796,
+        "right": -0.8986792463219803
+      },
+      {
+        "axis": 3,
+        "threshold": 13.5,
+        "left": -1.0144196775923524,
+        "right": 0.06158171292311725
+      },
+      {
+        "axis": 6,
+        "threshold": 3.5,
+        "left": 0.7714319564512234,
+        "right": -0.15150724770561633
+      },
+      {
+        "axis": 4,
+        "threshold": 12.5,
+        "left": -0.515581568517656,
+        "right": 0.17929269177210955
+      },
+      {
+        "axis": 9,
+        "threshold": 12.5,
+        "left": 0.4853586960247294,
+        "right": -0.21713534645400595
+      },
+      {
+        "axis": 40,
+        "threshold": 4978.0,
+        "left": 0.1153883687594085,
+        "right": -0.835683428046093
+      },
+      {
+        "axis": 17,
+        "threshold": 13.5,
+        "left": 0.15418696241831034,
+        "right": -0.507312572982025
+      },
+      {
+        "axis": 25,
+        "threshold": 1.5,
+        "left": -0.2784001773311987,
+        "right": 0.343471619949053
+      },
+      {
+        "axis": 22,
+        "threshold": 1.5,
+        "left": 0.27600415875593937,
+        "right": -0.4982548670959498
+      },
+      {
+        "axis": 10,
+        "threshold": 3.5,
+        "left": -0.7178079354493826,
+        "right": 0.09286064035723125
+      },
+      {
+        "axis": 12,
+        "threshold": 5.5,
+        "left": 0.4386265378630479,
+        "right": -0.2035356934830627
+      },
+      {
+        "axis": 14,
+        "threshold": 0.5,
+        "left": -1.015064411323543,
+        "right": 0.08158133519108984
+      },
+      {
+        "axis": 32,
+        "threshold": 9747.0,
+        "left": 0.3526067422469038,
+        "right": -0.2257286855497267
+      },
+      {
+        "axis": 36,
+        "threshold": 1117.5,
+        "left": -0.819246073741637,
+        "right": 0.10408383626457002
+      },
+      {
+        "axis": 6,
+        "threshold": 34.5,
+        "left": 0.19423987572321633,
+        "right": -0.476422760721487
+      },
+      {
+        "axis": 16,
+        "threshold": 2.5,
+        "left": 0.48112402876448956,
+        "right": -0.25775761400703145
+      },
+      {
+        "axis": 40,
+        "threshold": 1524.5,
+        "left": 0.5208629042962314,
+        "right": -0.16581605026845886
+      },
+      {
+        "axis": 3,
+        "threshold": 13.5,
+        "left": -1.009207651877816,
+        "right": 0.10024009337103704
+      },
+      {
+        "axis": 15,
+        "threshold": 28.5,
+        "left": -0.14314591817682568,
+        "right": 0.7284184251703227
+      },
+      {
+        "axis": 24,
+        "threshold": 1.5,
+        "left": 0.23868924046031442,
+        "right": -0.4811646392927387
+      },
+      {
+        "axis": 16,
+        "threshold": 18.5,
+        "left": 0.08472413026730842,
+        "right": -0.8269929100098561
+      },
+      {
+        "axis": 35,
+        "threshold": 6.8044523101654315,
+        "left": -0.13977371512418194,
+        "right": 0.8250369760204719
+      },
+      {
+        "axis": 23,
+        "threshold": 3.5,
+        "left": 0.17271698041001754,
+        "right": -0.6385343422170099
+      },
+      {
+        "axis": 5,
+        "threshold": 35.5,
+        "left": 0.17935906221500042,
+        "right": -0.4213263420197209
+      },
+      {
+        "axis": 18,
+        "threshold": 0.5,
+        "left": -0.5787131689747946,
+        "right": 0.14637229705089322
+      },
+      {
+        "axis": 6,
+        "threshold": 50.0,
+        "left": -0.1675544756738545,
+        "right": 0.74212092055329
+      },
+      {
+        "axis": 8,
+        "threshold": 42.5,
+        "left": -0.11481960778378338,
+        "right": 0.7414082308715019
+      },
+      {
+        "axis": 7,
+        "threshold": 20.0,
+        "left": -0.24932614785501375,
+        "right": 0.3283704959578507
+      },
+      {
+        "axis": 37,
+        "threshold": 2.4460501195150846,
+        "left": -1.003907141367389,
+        "right": 0.08073962508490032
+      },
+      {
+        "axis": 2,
+        "threshold": 102.5,
+        "left": -0.13928185725439926,
+        "right": 0.6695365856862237
+      },
+      {
+        "axis": 4,
+        "threshold": 28.0,
+        "left": 0.23594047266688647,
+        "right": -0.4395409593356265
+      },
+      {
+        "axis": 26,
+        "threshold": 3.5,
+        "left": 0.09097196726109437,
+        "right": -0.9198830103467546
+      },
+      {
+        "axis": 9,
+        "threshold": 26.5,
+        "left": 0.09577095976293755,
+        "right": -0.6787021754988439
+      },
+      {
+        "axis": 5,
+        "threshold": 35.5,
+        "left": 0.17706993434715762,
+        "right": -0.41151681773777504
+      },
+      {
+        "axis": 6,
+        "threshold": 62.0,
+        "left": -0.09450528215490867,
+        "right": 0.9778499841368355
+      },
+      {
+        "axis": 6,
+        "threshold": 34.5,
+        "left": 0.1920701265035825,
+        "right": -0.48118364811359315
+      },
+      {
+        "axis": 6,
+        "threshold": 13.5,
+        "left": -0.31295367775605887,
+        "right": 0.3942671080926386
+      }
+    ],
+    "threshold": -2.330928636492756
+  }
+}

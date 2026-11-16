@@ -1,0 +1,66 @@
+{
+  "development": {
+    "full_no_preselection": {
+      "outcomes": {
+        "DEGRADED": 2,
+        "IMPROVED": 4
+      },
+      "mean_final_degrees": 0.47665032494686665,
+      "mean_ratio": 0.9424910255961069,
+      "median_ratio": 0.6990118762524564,
+      "accepted": 240,
+      "updates": 180
+    },
+    "full_preselection": {
+      "outcomes": {
+        "DEGRADED": 2,
+        "IMPROVED": 2,
+        "NO_VALID_UPDATE": 2
+      },
+      "mean_final_degrees": 0.5752682566376561,
+      "mean_ratio": 1.1096183605337901,
+      "median_ratio": 0.9999999999999998,
+      "accepted": 151,
+      "updates": 96
+    }
+  },
+  "final": {
+    "full_no_preselection": {
+      "outcomes": {
+        "IMPROVED": 5,
+        "DEGRADED": 1
+      },
+      "mean_final_degrees": 0.559030864832262,
+      "mean_ratio": 0.8324213063082191,
+      "median_ratio": 0.7994786755116334,
+      "accepted": 240,
+      "updates": 180
+    },
+    "full_preselection": {
+      "outcomes": {
+        "IMPROVED": 3,
+        "DEGRADED": 3
+      },
+      "mean_final_degrees": 0.579978191922591,
+      "mean_ratio": 0.8927403735684094,
+      "median_ratio": 0.9818172118680965,
+      "accepted": 162,
+      "updates": 102
+    }
+  },
+  "validation": {
+    "tp": 120,
+    "tn": 178,
+    "fp": 168,
+    "fn": 14,
+    "accuracy": 0.6208333333333333,
+    "suitable_precision": 0.4166666666666667,
+    "suitable_recall": 0.8955223880597015,
+    "balanced_accuracy": 0.7049866275558623,
+    "majority_accuracy": 0.7208333333333333,
+    "actual_rejection": 0.4,
+    "suitable_rate_accepted": 0.4166666666666667,
+    "suitable_rate_rejected": 0.07291666666666667
+  },
+  "provenance": "Cached 2026-11-13 C0 trajectory prefix, exactly first40 observations, no new optimizer execution."
+}

@@ -1,0 +1,9 @@
+{
+  "support": "dynamic",
+  "seeds": [
+    0,
+    1
+  ],
+  "sigma_degrees_per_axis": 0.5,
+  "target_rejection": 0.4
+}

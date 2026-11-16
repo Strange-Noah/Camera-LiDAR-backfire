@@ -123,3 +123,62 @@ training/validation data before calibration changes; resolve existing high-frequ
 camera availability separately if needed. Do not tune on final scenes, start Gate B,
 resume compute or download data without a new agreed scope/required authorization.
 All historical/main/teammate/ocamo-experiments branches remain untouched.
+
+## Support and preselection follow-up — 2026-11-13
+
+Base checkpoint 85f489a840a65bacbbe139b9781fc062faac58e0. Both stages completed.
+[Support Selection](SUPPORT_ABLATION.md) found equal dynamic/oracle endpoint
+wins (18/24), 98.69% nominal-to-clean overlap and no fixed-runtime benefit.
+Four fixed-support trajectories exceeded the certified probe range.
+
+[Preselection training and validation](PRESELECTION_STUDY.md) audited 150
+development scenes plus six frozen online scenes, then trained on up to 1,440
+frames. Independent runtime test balanced accuracy reached 61.66–62.00% at
+the 40% validation rejection target. Accepted frames more often favored clean
+alignment, but only 5/12 online trajectories improved with preselection versus
+9/12 without it. Two preselected runs had zero valid updates. Keep the full
+unweighted OCaMo baseline with dynamic support and preselection disabled.
+
+The first audit hit the CPU container memory limit. Streaming metadata resolved
+it within the same authorized session. The CPU is confirmed EXITED. Compute
+estimate $0.01567 excluding storage. Raw artifacts stay on the volume.
+The local reports, plots, validation records and source hashes are unpublished.
+
+## Unified short-sequence protocol — 2026-11-16
+
+Current requested scope supersedes prior diagnostic gates. See
+[shared protocol](UNIFIED_SHORT_BENCHMARK.md). New local drivers freeze 40
+observations, persistent camera-local error, shared vectors across CARLA/nuScenes,
+development/final populations and seeds. C0 retains its existing model. The audited
+90-scene training population supports up to 3,609 unique keyframes, short of C1
+by 1,391 frames. Extend C0 cumulatively on those scenes and retain the fixed
+validation/classifier-test partitions. No new numerical recovery results exist yet.
+Phase 3 is in current scope once checkpoint and core comparisons execute.
+The user authorized the original CPU for90 minutes/$0.09 on2026-11-16. Runpod rejected resume with HTTP402 due to low account balance. A read confirmed EXITED and the unused guard was disabled. Cached C0 first40 summaries are in docs/ocamo/unified. New checkpoint/CARLA/noise execution awaits account funding. New artifacts remain local and unpublished.
+
+
+## Unified short-sequence execution completed — 2026-11-16
+
+Read [UNIFIED_SHORT_RESULTS.md](UNIFIED_SHORT_RESULTS.md). All experiments
+use40 real observations and fixed camera-local errors. C0 is unchanged.
+C_available adds2,169 unique observations, totaling3,609 in90 scenes and7,218
+sensor files. Further checkpoint targets require more actual training pairs.
+Validation confusion totals are unchanged (62.08% accuracy,70.50% balanced).
+The predefined larger-checkpoint tie rule selected C_available.
+
+Development improved counts are4/6 Off,2/6 C0 On and2/6 C_available On.
+Final matched comparison improved5/6 for adapted official CARLA, nuScenes Off
+and selected On. Mean final errors are0.517754°,0.559031°,0.543035°.
+All six noise levels0.5/1/2/3/4/5° executed on frozen final scenes/seeds.
+At sigma>=2°, neither nuScenes arm recovers within1° in any of six trials.
+Retain the full dynamic-support, preselection-Off reconstruction as main baseline.
+
+Execution base85f489a840a65bacbbe139b9781fc062faac58e0 plus17 verified source hashes.
+108 trajectories/4,320 paired observation evaluations. No model tuning used
+final trajectories. Both final groups had historical exposure, recorded in protocol.
+Raw data remain /workspace/results/ocamo/2026-11-16-unified-short. Local artifacts
+are docs/ocamo/unified/executed. GitHub publication remains unauthorized.
+
+After funding, original CPU completed within758.68 seconds and was GET-confirmed
+EXITED. Estimated compute upper$0.01265 excluding storage. Full documentation,
+models, figures, sensor manifests and current local source preserve this milestone.
