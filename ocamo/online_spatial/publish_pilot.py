@@ -18,8 +18,15 @@ def main(source_root=SOURCE,destination=DEST):
 
 def publish_locked(source_root,destination):
     destination.mkdir(parents=True,exist_ok=True);copied=0
+    owner=source_root/'owner.json';packed=owner.exists() and json.loads(owner.read_text()).get('storage_format')=='packed-predictions-v1'
+    if packed:
+        from ocamo.online_spatial.packed_persistence import publish_predictions
+        for root in (source_root/'predictions').glob('*'):
+            if root.is_dir():publish_predictions(root,destination/'predictions'/root.name)
     for source in source_root.rglob('*'):
         if not retained(source,source_root):continue
+        relative=source.relative_to(source_root)
+        if packed and relative.parts[0]=='predictions' and (source.suffix=='.npz' or source.name.endswith('.receipt.json') or source.name=='geometry.jsonl'):continue
         # Formatter JSON is disposable scratch, not a retained prediction format.
         # Mirroring it before CPU scoring deletes it would accumulate full JSON
         # copies on the volume and defeat the incremental storage budget.

@@ -33,10 +33,17 @@ def checked_authorization(grant,guard,now):
 
 def restore_outputs(persistent,local,identity):
     owner=persistent/'owner.json'
-    if owner.exists():assert json.loads(owner.read_text())==identity
+    if owner.exists():
+        prior=json.loads(owner.read_text())
+        if prior!=identity:
+            transport={'controller_sha256','storage_format','publisher_sha256','packed_persistence_sha256'}
+            assert {k:v for k,v in prior.items() if k not in transport}=={k:v for k,v in identity.items() if k not in transport},'Scientific identity differs; no transport-only resume'
+            archive=persistent/'owner-history'/('owner-'+sha(owner)+'.json');archive.parent.mkdir(exist_ok=True)
+            if not archive.exists():shutil.copy2(owner,archive)
     else:assert all(p.name=='termination-request.json' for p in persistent.rglob('*') if p.is_file())
     for source in persistent.rglob('*'):
         if not source.is_file() or source.name in ['termination-request.json','.publisher.lock']:continue
+        if 'bundles' in source.relative_to(persistent).parts:continue
         assert not source.is_symlink()
         target=local/source.relative_to(persistent);target.parent.mkdir(parents=True,exist_ok=True)
         if target.exists():
@@ -45,6 +52,9 @@ def restore_outputs(persistent,local,identity):
                 shutil.copy2(source,target.with_name(target.name+'.durable-'+uuid.uuid4().hex));continue
             raise ValueError('Conflicting local/durable scientific artifact: '+str(target))
         shutil.copy2(source,target)
+    from ocamo.online_spatial.packed_persistence import restore_predictions
+    for root in (persistent/'predictions').glob('*'):
+        if root.is_dir():restore_predictions(root,local/'predictions'/root.name)
 
 
 def decode_reference(row,index,archive_path,dest):
@@ -80,11 +90,14 @@ def main():
     local=Path(cfg['local_output']).resolve();persistent=Path(cfg['persistent_output']).resolve()
     assert str(local).startswith('/home/bfbaseline/results/') and str(persistent).startswith('/workspace/results/ocamo/')
     assert 0<cfg['persistent_budget_bytes']<=cfg['initial_volume_free_bytes']-cfg['minimum_free_bytes']
-    identity={'job_id':cfg['job_id'],'inference_sha256':sha(Path(__file__).parents[1]/'infer.py'),'controller_sha256':sha(Path(__file__)),'evaluation_sha256':sha(Path(__file__).parents[1]/'evaluate.py'),'analysis_sha256':sha(Path(__file__).parents[1]/'analyze.py'),'pairs_sha256':sha(Path(cfg['pairs'])),'calibration_admission_sha256':sha(Path(cfg['calibration_admission'])),'accepted_metrics_sha256':sha(Path(cfg['accepted_metrics_csv'])),'execution_mode':cfg['execution_mode'],'research_decision_sha256':sha(Path(cfg['research_decision']))}
+    identity={'job_id':cfg['job_id'],'inference_sha256':sha(Path(__file__).parents[1]/'infer.py'),'controller_sha256':sha(Path(__file__)),'evaluation_sha256':sha(Path(__file__).parents[1]/'evaluate.py'),'analysis_sha256':sha(Path(__file__).parents[1]/'analyze.py'),'pairs_sha256':sha(Path(cfg['pairs'])),'calibration_admission_sha256':sha(Path(cfg['calibration_admission'])),'accepted_metrics_sha256':sha(Path(cfg['accepted_metrics_csv'])),'execution_mode':cfg['execution_mode'],'research_decision_sha256':sha(Path(cfg['research_decision'])),'storage_format':'packed-predictions-v1','publisher_sha256':sha(Path(__file__).parents[1]/'publish_pilot.py'),'packed_persistence_sha256':sha(Path(__file__).parents[1]/'packed_persistence.py')}
     # Restore only this owned output namespace, never another run or accepted data.
     if persistent.exists():
         restore_outputs(persistent,local,identity)
     local.mkdir(parents=True,exist_ok=True);atomic(local/'owner.json',identity)
+    for profile in (local/'predictions').glob('*/throughput-profile.json'):
+        archive=local/'execution-history'/sha(profile)/'throughput-profile.json';archive.parent.mkdir(parents=True,exist_ok=True)
+        if not archive.exists():shutil.copy2(profile,archive)
     for p in [local,*local.rglob('*')]:os.chown(p,20002,20002)
     status={'job_id':cfg['job_id'],'status':'RUNNING','completed':[],'started_epoch':time.time()};stop=threading.Event();active=[]
     def check_output_budget():
@@ -98,26 +111,30 @@ def main():
             try:
                 check_output_budget()
                 publish(local,persistent)
-                admission=persistent.parent/'storage-admission.json'
+                admission=persistent.parent/'storage-admission-packed-v1.json'
                 if not admission.exists():
+                    from ocamo.online_spatial.packed_persistence import durable_tokens,manifests
                     roots=list((persistent/'predictions').glob('*'))
-                    count=sum(1 for root in roots for r in root.glob('*.receipt.json') if r.with_name(r.name.replace('.receipt.json','.npz')).is_file())
-                    if count>=79:
+                    count=sum(len(durable_tokens(root)) for root in roots)
+                    packed_count=sum(len(d['tokens']) for root in roots for _,d in manifests(root))
+                    if packed_count>=79:
                         used=int(subprocess.check_output(['du','-sx','--block-size=1',str(persistent/'predictions')],text=True,timeout=30).split()[0])
-                        projected=int(used/count*150475*1.2)+512*1024**2
+                        packed_used=sum(int(subprocess.check_output(['du','-sx','--block-size=1',str(root/'bundles')],text=True,timeout=30).split()[0]) for root in roots if (root/'bundles').exists())
+                        loose_used=sum(p.stat().st_blocks*512 for root in roots for p in root.iterdir() if p.suffix=='.npz' or p.name.endswith('.receipt.json'))
+                        shared_used=max(0,used-packed_used-loose_used)
+                        projected=loose_used+int((packed_used/packed_count+shared_used/count)*150475*1.2)+512*1024**2
                         ok=projected<=cfg['persistent_budget_bytes'] and shutil.disk_usage('/home/bfbaseline').free>projected-used+2*1024**3
-                        atomic(admission,{'status':'PASS' if ok else 'FAIL','measured_durable_production_samples':count,'persistent_prediction_allocated_bytes':used,'projected_full_outputs_with_20_percent_margin_and_512MiB_extra':projected,'new_output_budget_bytes':cfg['persistent_budget_bytes'],'conservative_initial_volume_free_bytes':cfg['initial_volume_free_bytes']})
-                        if not ok:raise OSError('Measured corrected-output allocation exceeds existing storage; no expansion')
+                        atomic(admission,{'status':'PASS' if ok else 'FAIL','format':'packed-predictions-v1','measured_durable_production_samples':count,'packed_samples':packed_count,'persistent_prediction_allocated_bytes':used,'packed_allocated_bytes':packed_used,'preserved_legacy_loose_bytes':loose_used,'projected_full_outputs_with_20_percent_margin_and_512MiB_extra':projected,'new_output_budget_bytes':cfg['persistent_budget_bytes'],'conservative_initial_volume_free_bytes':cfg['initial_volume_free_bytes']})
+                        if not ok:raise OSError('Measured packed corrected-output allocation exceeds existing storage; no expansion')
                 try:
                     gpu=subprocess.check_output(['nvidia-smi','--query-gpu=utilization.gpu,memory.used,memory.total','--format=csv,noheader,nounits'],timeout=10,text=True).strip()
                 except Exception as error:gpu=type(error).__name__
                 telemetry={'epoch':time.time(),'gpu_utilization_and_vram':gpu,'volume_free_bytes':shutil.disk_usage('/workspace').free,'host_memory':Path('/proc/meminfo').read_text().splitlines()[:5],'completed_conditions':list(status['completed']),'condition':status.get('condition')}
                 with (local/'telemetry.jsonl').open('a') as f:f.write(json.dumps(telemetry)+'\n')
                 if not (local/'persisted-readback.json').exists():
-                    for receipt in (persistent/'predictions').glob('*/*.receipt.json'):
-                        r=json.loads(receipt.read_text());prediction=receipt.with_name(r['token']+'.npz')
-                        if prediction.exists() and sha(prediction)==r['sha256']:
-                            atomic(local/'persisted-readback.json',{'status':'PASS','token':r['token'],'sha256':r['sha256'],'epoch':time.time()});break
+                    from ocamo.online_spatial.packed_persistence import packed_readback
+                    readback=packed_readback(persistent)
+                    if readback:atomic(local/'persisted-readback.json',dict(readback,epoch=time.time()))
             except Exception as error:
                 atomic(local/'publisher-error.json',{'error_type':type(error).__name__,'at':time.time()})
                 for child in list(active):
@@ -202,7 +219,10 @@ def main():
             atomic(figure_receipt,{str(p.relative_to(local)):sha(p) for p in (local/'figures').rglob('*') if p.is_file()})
         status.update(status='COMPLETE',stage='FINAL_PERSISTENCE');progress()
         for p in local.rglob('*'):
-            if retained(p,local):assert sha(p)==sha(persistent/p.relative_to(local))
+            if retained(p,local):
+                relative=p.relative_to(local)
+                if relative.parts[0]=='predictions' and (p.suffix=='.npz' or p.name.endswith('.receipt.json')):continue
+                assert sha(p)==sha(persistent/relative)
         atomic(persistent/'termination-request.json',{'status':'COMPLETE','pod_id':grant['pod_id'],'at':time.time()})
     except ResourcePause as error:
         status.update(status='PAUSED_RESOURCE_RESERVE',error=str(error));progress()

@@ -203,3 +203,29 @@ against attributing small mAP/NDS changes solely to OCaMo. Acquisition and live
 measurements are recorded privately under recoveredroot/reports/
 ocamo-online-spatial-2026-11-17/acquisition. GPU live success not yet claimed here.
 GitHub read-only; all previous evidence/results retained.
+
+
+## Production storage adjustment —2026-11-17
+
+First corrected production allocation q88burnwtd3cq1 committed156 frames, then
+physical-volume projection failed:11.6367GB projected vs5.6704GB output budget
+(6.7441GB free). Guard saved results and deletedGPU, GET404. This is a capacity
+failure, not a new Zero or calibration investigation. No complete metric yet.
+
+Resume preserves all156 original loose files and their scientific source hashes.
+Only durable transport now packs committed NPZ/receipts into immutable<=128-token
+tar shards, with archive/file hashes and an immutable geometry prefix. POSIX
+scientific file layout/values unchanged; restores unpack and hash-check before
+existing per-token receipt validation skips completed inference. Old ownership
+record and partial timing profile archived; scientific identity mismatch still
+blocks resume. Existing loose files are never deleted. Packed projection uses
+new marginal allocation plus shared logs and preserves legacy allocation.
+
+131-record byte-identical payload/receipt/geometry restore, repeat-publish without
+duplicate shards, corrupted archive rejection and nested-command syntax checks
+PASS offline. No dependencies installed, no sensor data copied, no extra inference.
+Original frozen infer/evaluate/analyze source identities unchanged by packing.
+Actual packed NV allocation/readback still must PASS in resumed production.
+Continue under same cumulative$27/30h and original volume; no budget reset or
+storage purchase. Zero investigation remains closed; corrected-only decision
+and acknowledged path limitation unchanged. GitHub read-only.

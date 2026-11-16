@@ -150,7 +150,7 @@ out['host_meminfo']=Path('/proc/meminfo').read_text().splitlines()[:5]
 for field,name in [('cgroup_memory_bytes','/sys/fs/cgroup/memory.current'),('cgroup_memory_limit','/sys/fs/cgroup/memory.max')]:
  p=Path(name)
  if p.exists():out[field]=p.read_text().strip()
-p=r/'storage-admission.json'
+p=r/'storage-admission-packed-v1.json'
 if p.exists():out['storage_admission']=json.loads(p.read_text())
 try:out['persistent_output_allocated_bytes']=int(subprocess.check_output(['du','-sx','--block-size=1',str(r/'outputs')],text=True,timeout=5).split()[0])
 except Exception:out['persistent_output_allocated_bytes']=None
@@ -158,7 +158,9 @@ commits=[]
 for p in (r/'outputs/predictions').glob('*/progress.json'):
  try:commits.append(json.loads(p.read_text()))
  except ValueError:pass
-out['prediction_commits']=sum(p['committed'] for p in commits);out['last_prediction_epoch']=max([p['epoch'] for p in commits] or [0])
+import sys;sys.path.insert(0,'/opt/management')
+from ocamo.online_spatial.packed_persistence import durable_tokens
+out['prediction_commits']=sum(len(durable_tokens(root)) for root in (r/'outputs/predictions').glob('*') if root.is_dir());out['last_prediction_epoch']=max([p['epoch'] for p in commits] or [0])
 for name in ['progress.json','persisted-readback.json','termination-request.json']:
  p=r/'outputs'/name
  if p.exists():
