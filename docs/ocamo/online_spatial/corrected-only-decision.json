@@ -1,0 +1,11 @@
+{
+  "decision": "USER_EXPLICIT_CORRECTED_ONLY_PROCEED",
+  "date": "2026-11-17",
+  "execution_mode": "corrected-only-historical-reference",
+  "strict_zero_identity": "FAIL_UNCHANGED",
+  "zero_geometry_and_sample_alignment": "PASS",
+  "quantitative_acceptance": "Prior FAIL retained; user accepts proceeding with acknowledged inference-path limitation",
+  "reference": "Historical original Spatial Perturbed; existing Clean and LiDAR-only",
+  "no_new_zero_replay": true,
+  "interpretation": "Small detection differences cannot be attributed exclusively to calibration; yaw outliers exceed recoverable historical observations"
+}

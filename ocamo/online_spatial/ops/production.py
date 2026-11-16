@@ -73,11 +73,14 @@ def main():
     grant=json.loads(Path(cfg['authorization']).read_text());guard=json.loads(Path(cfg['guard_receipt']).read_text());deadline=checked_authorization(grant,guard,time.time())
     plan=json.loads(Path(cfg['pairs']).read_text());assert len(plan['conditions'])==25
     calibration_receipt=json.loads(Path(cfg['calibration_admission']).read_text());assert calibration_receipt['status']=='PASS' and len(calibration_receipt['conditions'])==25
-    assert json.loads(Path(cfg['pilot_zero_gate']).read_text())['status']=='PASS'
+    decision=json.loads(Path(cfg['research_decision']).read_text())
+    assert cfg['execution_mode']==decision['execution_mode']=='corrected-only-historical-reference'
+    assert decision['decision']=='USER_EXPLICIT_CORRECTED_ONLY_PROCEED' and decision['strict_zero_identity']=='FAIL_UNCHANGED'
+    assert grant.get('corrected_only_explicit_authorization') is True
     local=Path(cfg['local_output']).resolve();persistent=Path(cfg['persistent_output']).resolve()
     assert str(local).startswith('/home/bfbaseline/results/') and str(persistent).startswith('/workspace/results/ocamo/')
     assert 0<cfg['persistent_budget_bytes']<=cfg['initial_volume_free_bytes']-cfg['minimum_free_bytes']
-    identity={'job_id':cfg['job_id'],'inference_sha256':sha(Path(__file__).parents[1]/'infer.py'),'controller_sha256':sha(Path(__file__)),'evaluation_sha256':sha(Path(__file__).parents[1]/'evaluate.py'),'analysis_sha256':sha(Path(__file__).parents[1]/'analyze.py'),'pairs_sha256':sha(Path(cfg['pairs'])),'calibration_admission_sha256':sha(Path(cfg['calibration_admission'])),'accepted_metrics_sha256':sha(Path(cfg['accepted_metrics_csv']))}
+    identity={'job_id':cfg['job_id'],'inference_sha256':sha(Path(__file__).parents[1]/'infer.py'),'controller_sha256':sha(Path(__file__)),'evaluation_sha256':sha(Path(__file__).parents[1]/'evaluate.py'),'analysis_sha256':sha(Path(__file__).parents[1]/'analyze.py'),'pairs_sha256':sha(Path(cfg['pairs'])),'calibration_admission_sha256':sha(Path(cfg['calibration_admission'])),'accepted_metrics_sha256':sha(Path(cfg['accepted_metrics_csv'])),'execution_mode':cfg['execution_mode'],'research_decision_sha256':sha(Path(cfg['research_decision']))}
     # Restore only this owned output namespace, never another run or accepted data.
     if persistent.exists():
         restore_outputs(persistent,local,identity)
@@ -95,6 +98,16 @@ def main():
             try:
                 check_output_budget()
                 publish(local,persistent)
+                admission=persistent.parent/'storage-admission.json'
+                if not admission.exists():
+                    roots=list((persistent/'predictions').glob('*'))
+                    count=sum(1 for root in roots for r in root.glob('*.receipt.json') if r.with_name(r.name.replace('.receipt.json','.npz')).is_file())
+                    if count>=79:
+                        used=int(subprocess.check_output(['du','-sx','--block-size=1',str(persistent/'predictions')],text=True,timeout=30).split()[0])
+                        projected=int(used/count*150475*1.2)+512*1024**2
+                        ok=projected<=cfg['persistent_budget_bytes'] and shutil.disk_usage('/home/bfbaseline').free>projected-used+2*1024**3
+                        atomic(admission,{'status':'PASS' if ok else 'FAIL','measured_durable_production_samples':count,'persistent_prediction_allocated_bytes':used,'projected_full_outputs_with_20_percent_margin_and_512MiB_extra':projected,'new_output_budget_bytes':cfg['persistent_budget_bytes'],'conservative_initial_volume_free_bytes':cfg['initial_volume_free_bytes']})
+                        if not ok:raise OSError('Measured corrected-output allocation exceeds existing storage; no expansion')
                 try:
                     gpu=subprocess.check_output(['nvidia-smi','--query-gpu=utilization.gpu,memory.used,memory.total','--format=csv,noheader,nounits'],timeout=10,text=True).strip()
                 except Exception as error:gpu=type(error).__name__

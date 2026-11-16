@@ -28,12 +28,17 @@ def summarize(observations, grant, balance):
             values = [float(x.strip()) for x in row['nvidia_smi'].split(',')]
             util.append(values[0]);vram.append(values[1])
         except (ValueError, KeyError): pass
+    observations_in_window=[o for o in observations if o['epoch']>=first and o.get('persistent_output_allocated_bytes') is not None]
+    writing=None
+    if len(observations_in_window)>=2:
+        a,b=observations_in_window[0],observations_in_window[-1]
+        writing={'durable_samples_per_second':(b['prediction_commits']-a['prediction_commits'])/(b['epoch']-a['epoch']),'allocated_bytes_per_second':(b['persistent_output_allocated_bytes']-a['persistent_output_allocated_bytes'])/(b['epoch']-a['epoch'])}
     cash_remaining = forecast_hours * (rate + .015) + .30
     top_up = math.ceil(max(0, cash_remaining * 1.2 + 2 - balance['balance_usd']))
     return {'status':'TEN_MINUTE_PRODUCTION_MEASUREMENT','epoch':last['epoch'],
             'pod_id':grant['pod_id'],'fresh_forward_frames':n,
             'observed_interval_seconds':end-first,'frames_per_second':fps,
-            'committed_samples':committed,'remaining_samples':remaining,
+            'durable_output_writing_throughput':writing,'durable_readback':last.get('persisted-readback.json'),'committed_samples':committed,'remaining_samples':remaining,
             'gpu_hourly_usd':rate,'account_hourly_usd':balance['account_hourly_usd'],
             'gpu_utilization_mean_percent':sum(util)/len(util) if util else None,
             'gpu_memory_peak_MiB':max(vram) if vram else None,

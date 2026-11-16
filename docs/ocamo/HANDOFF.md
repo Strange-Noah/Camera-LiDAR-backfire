@@ -443,3 +443,34 @@ cross-path gate: adapt that pairing and resource/storage estimate before declari
 readiness. No new broad study, threshold tuning or automatic GPU acquisition.
 Existing cumulative$27 authorization is preserved; user's latest instruction
 requires authorized future execution of the revised plan.
+
+
+## User decision: corrected-only formal execution —2026-11-17
+
+This section supersedes the earlier requirement to produce B64zero references
+and closes Zero-replay diagnosis. User explicitly accepts proceeding with the
+quantified inference-path limitation, not a numerical gate PASS. Keep strict
+identity FAIL and prior quantitative decision unchanged. Execute only B64OCaMo
+Corrected25×6019, frozenCPU25×150 calibration, historical Spatial/Clean/LiDAR
+references. No new Zero inference, CARLA, training or unrelated ablations.
+
+Controller now requires corrected-only-decision.json plus explicit bound grant;
+removed Zero-pilot gate/invocation under this decision. Scientific inference,
+optimizer and model are unchanged. First79+ durable **production** samples drive
+actual persistent-allocation projection with20% margin+512MiB extra;1GiB free
+floor and prediction/output budgets still enforced. No separate pilot workload.
+First10min actual inference measured before unattended admission; receipt/hash
+readback and measured storage admission required. On budget/reserve/failure or
+completion, persist then delete only ownedGPU, retain originalvolume.
+
+Current verified balance$9.392286; reserve$2, trigger$2.10. PriorGPU estimate
+$0.104715 is carried forward; cumulative max$27 incl container reserve, remaining
+GPUcompute$26.595285 after$0.30 disk reserve. Max<=.89/hourSecureEU-RO-1 compatible
+24GB+; original network volume only. Existing30s inventory remains to original
+deadline. Cumulative runtime not reset. Funding top-ups never raise authorization.
+
+Reports must state currentB64 vs historical inference-path limitation and caution
+against attributing small mAP/NDS changes solely to OCaMo. Acquisition and live
+measurements are recorded privately under recoveredroot/reports/
+ocamo-online-spatial-2026-11-17/acquisition. GPU live success not yet claimed here.
+GitHub read-only; all previous evidence/results retained.

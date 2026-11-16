@@ -94,7 +94,8 @@ def deploy(attempt,cfg):
     actual=json.loads(ssh(state,'/opt/venvs/bevfusion/bin/python -B -c '+shlex.quote(script),timeout=20));assert actual==expected
     bound=json.loads((attempt/'bound-grant.json').read_text());guard=json.loads((attempt/'guard-armed.json').read_text())
     formal=json.loads(Path(cfg['formal_config']).read_text());post=json.loads(Path(cfg['cpu_final']).read_text())
-    formal['pilot_zero_gate']='/home/bfbaseline/results/online-spatial/pilot-'+state['id']+'/evaluation-zero/zero-prediction-gate.json'
+    assert formal['execution_mode']=='corrected-only-historical-reference'
+    assert bound.get('corrected_only_explicit_authorization') is True
     space=json.loads(post['post-calibration-space.json']);formal['initial_volume_free_bytes']=space['conservative_free_bytes'];formal['persistent_budget_bytes']=space['conservative_free_bytes']-formal['minimum_free_bytes']
     assert formal['persistent_budget_bytes']>=5*1024**3,'Full output estimate lacks required headroom'
     documents={formal['authorization']:bound,formal['guard_receipt']:guard,'/workspace/results/ocamo/2026-11-17-online-spatial-formal/activated-formal-config.json':formal}
@@ -105,24 +106,14 @@ from ocamo.online_spatial.publish_pilot import main as publish_pilot
 root=Path('/workspace/results/ocamo/2026-11-17-online-spatial-formal')
 env=dict(os.environ,PYTHONPATH='/opt/management:/opt/bevfusion',OCAMO_EXECUTION_ID=__OWNED_POD_ID__)
 try:
- with (root/'pilot.log').open('ab',buffering=0) as log:subprocess.run(['/opt/venvs/bevfusion/bin/python','-B','/opt/management/run_gpu_pilot.py'],env=env,stdout=log,stderr=log,check=True)
  config_path=root/'activated-formal-config.json';configuration=json.loads(config_path.read_text())
- predictions=Path('/home/bfbaseline/results/online-spatial')/('pilot-'+__OWNED_POD_ID__)/'predictions'
- corrected=[p for p in predictions.glob('*/complete.json') if not json.loads(p.read_text())['identity']['zero_correction_check']];assert len(corrected)==1
- completion=json.loads(corrected[0].read_text());samples=len(completion['tokens']);assert samples==79
- durable_root=Path('/workspace/results/ocamo/2026-11-16-online-spatial/e2e/published')/corrected[0].parent.relative_to(Path('/home/bfbaseline/results/online-spatial'))
- assert (durable_root/'complete.json').is_file()
- # Measure the persistent filesystem, whose allocation can differ from home.
- pilot_used=int(subprocess.check_output(['du','-sx','--block-size=1',str(durable_root)],text=True).split()[0])
- projected=int(pilot_used/samples*150475*1.2)+512*1024**2
  volume_used=int(subprocess.check_output(['du','-sx','--block-size=1','/workspace'],text=True).split()[0]);free=150000000000-volume_used
  configuration['initial_volume_free_bytes']=free;configuration['persistent_budget_bytes']=free-configuration['minimum_free_bytes']
- storage={'pilot_samples':samples,'pilot_corrected_allocated_bytes':pilot_used,'projected_full_outputs_with_20_percent_margin_and_512MiB_extra':projected,'conservative_volume_free_bytes':free,'new_output_budget_bytes':configuration['persistent_budget_bytes'],'ephemeral_free_bytes':shutil.disk_usage('/home/bfbaseline').free}
- atomic(root/'storage-admission.json',storage)
- assert projected<=configuration['persistent_budget_bytes'],'Measured output projection exceeds existing volume headroom'
- assert storage['ephemeral_free_bytes']>projected+2*1024**3,'Insufficient temporary container space'
  configuration['prediction_budget_bytes']=configuration['persistent_budget_bytes']-512*1024**2
+ assert configuration['prediction_budget_bytes']>=4*1024**3,'Existing volume lacks conservative corrected-output headroom'
+ assert shutil.disk_usage('/home/bfbaseline').free>configuration['persistent_budget_bytes']+2*1024**3
  atomic(config_path,configuration)
+ atomic(root/'storage-preflight.json',{'conservative_volume_free_bytes':free,'new_output_budget_bytes':configuration['persistent_budget_bytes'],'prediction_budget_bytes':configuration['prediction_budget_bytes'],'mode':'corrected-only; measured admission after first79 durable production samples'})
  with (root/('production-'+__OWNED_POD_ID__+'.log')).open('ab',buffering=0) as log:subprocess.run(['/opt/venvs/bevfusion/bin/python','-B','-m','ocamo.online_spatial.ops.production','--config',str(root/'activated-formal-config.json')],env=env,stdout=log,stderr=log,check=True)
 except BaseException as error:
  status='PAUSED_RESOURCE_RESERVE' if getattr(error,'returncode',None)==75 else 'FAILED'
@@ -133,7 +124,7 @@ except BaseException as error:
 from pathlib import Path
 data=json.load(sys.stdin)
 for name,value in data['documents'].items():
- p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(value,indent=2)+'\n')
+ p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(value,indent=2)+chr(10))
 root=Path('/workspace/results/ocamo/2026-11-17-online-spatial-formal');script=root/'run-chain.py';script.write_text(data['chain'])
 env=dict(os.environ,PYTHONPATH='/opt/management:/opt/bevfusion')
 log=(root/'chain.log').open('ab',buffering=0)
@@ -183,7 +174,7 @@ print(json.dumps(out))
         if 'termination-request.json' in observation:return
         first=observation['first_formal_inference_epoch']
         watchdog=json.loads((attempt/'guard-heartbeat.json').read_text());os.kill(watchdog['pid'],0)
-        if first and observation['epoch']-first>=600 and observation.get('prediction_commits',0)>1 and observation['epoch']-observation['last_prediction_epoch']<120 and time.time()-watchdog['epoch']<120 and observation.get('persisted-readback.json',{}).get('status')=='PASS' and observation.get('progress.json',{}).get('status')=='RUNNING':
+        if first and observation['epoch']-first>=600 and observation.get('prediction_commits',0)>1 and observation['epoch']-observation['last_prediction_epoch']<120 and time.time()-watchdog['epoch']<120 and observation.get('persisted-readback.json',{}).get('status')=='PASS' and observation.get('progress.json',{}).get('status')=='RUNNING' and observation.get('storage_admission',{}).get('status')=='PASS':
             from ocamo.online_spatial.ops.supervision_report import write
             write(attempt)
             atomic(attempt/'unattended-admission.json',{'status':'SUPERVISION_COMPLETE','pod_id':state['id'],'seconds_since_first_formal_forward':observation['epoch']-first,'guard_receipt':str(attempt/'guard-armed.json'),'at':time.time()});return
