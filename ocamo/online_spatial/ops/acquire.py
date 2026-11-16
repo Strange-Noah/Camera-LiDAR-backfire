@@ -98,7 +98,10 @@ try:
  predictions=Path('/home/bfbaseline/results/online-spatial')/('pilot-'+__OWNED_POD_ID__)/'predictions'
  corrected=[p for p in predictions.glob('*/complete.json') if not json.loads(p.read_text())['identity']['zero_correction_check']];assert len(corrected)==1
  completion=json.loads(corrected[0].read_text());samples=len(completion['tokens']);assert samples==79
- pilot_used=sum(max(p.stat().st_blocks*512,((p.stat().st_size+4095)//4096)*4096) for p in corrected[0].parent.rglob('*') if p.is_file())
+ durable_root=Path('/workspace/results/ocamo/2026-11-16-online-spatial/e2e/published')/corrected[0].parent.relative_to(Path('/home/bfbaseline/results/online-spatial'))
+ assert (durable_root/'complete.json').is_file()
+ # Measure the persistent filesystem, whose allocation can differ from home.
+ pilot_used=int(subprocess.check_output(['du','-sx','--block-size=1',str(durable_root)],text=True).split()[0])
  projected=int(pilot_used/samples*150475*1.2)+512*1024**2
  volume_used=int(subprocess.check_output(['du','-sx','--block-size=1','/workspace'],text=True).split()[0]);free=150000000000-volume_used
  configuration['initial_volume_free_bytes']=free;configuration['persistent_budget_bytes']=free-configuration['minimum_free_bytes']

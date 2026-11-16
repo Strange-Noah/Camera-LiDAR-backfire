@@ -256,3 +256,12 @@ are historical. Actual full CPU admission is pending; GPU budget is still pendin
 Use live full-cpu/CPU_STATUS.md under recovered reports for completion/shutdown.
 New current GPU source/bridge is staged locally with hashes, not executed. Original
 B64 performance passed while numerical identity failed; new GPU gates are mandatory.
+
+
+## CPU complete —2026-11-17
+
+Latest FORMAL_READINESS.md supersedes earlier running/preprocessing-incomplete
+notes: all3750 chunks /150475 states /902850 camera observations admitted PASS;
+CPU stopped and account-confirmed EXITED; metadata retrieved. Complete trajectory
+files remain on the original volume. GPU$27 formal approval and real GPU gates
+remain pending. No corrected detector metrics or figures have been generated.

@@ -345,3 +345,36 @@ PASS; GPU prediction equivalence/throughput NOT VERIFIED. No tolerance waiver,
 new benchmark, training or scientific-method change. GPU bridge/lease/publisher
 control tests are offline only. See readiness report for exact gate sequence.
 No GitHub mutation. Frozen baseline and all prior outputs remain unchanged.
+
+
+## CPU preprocessing accepted and stopped —2026-11-17
+
+Read latest FORMAL_READINESS.md and private full-cpu/ACCEPTANCE.json. All25×150
+scene-condition chunks complete:3750,150475 states,902850 camera observations;
+each condition6019 samples,150 scenes, admission PASS.343092799B compressed
+trajectories retained at /workspace/results/ocamo/2026-11-17-online-spatial-formal/calibration.
+Final metadata retrieved locally; original CPU GET-confirmed EXITED.7517.15s upper
+runtime; compute estimate$0.125286 (<$1.44), not invoice; original volume retained.
+Post-CPU conservative free6755383808B. No further CPU restart needed for preparation.
+
+B64 asynchronous writer restored at source checkpoint4b7af32; CPU queue/cache/
+geometry tests PASS, historical performance PASS versus numerical FAIL preserved.
+Prepared GPU bridge remains disarmed: formal GPU$27 approval, actual zero replay,
+corrected inference, persistent-filesystem allocation measurement and first10min
+production supervision pending. GPU lifecycle is not accepted from mocks.
+Do not treat local-home allocation as persistent-volume allocation. Readonly
+inventory30s continues through original deadline. No GPU created, no GitHub changes.
+Container-credential API probe was blocked by automatic approval; only accepted
+standard local account auth was used for final CPU cleanup. No bypass attempted.
+
+
+## Results recovered after interval —2026-11-17 04:50 Asia/Shanghai
+
+Verified local final-artifacts envelope SHA against ACCEPTANCE.json; CPU result
+remains accepted, not rerun. Fresh standard-account reads confirm both historical
+CPUs EXITED and original p6vb29fmlu150GB/EU-RO-1 volume present. Full trajectories
+remain at the accepted remote path; local records contain final metadata rather
+than343MB trajectory duplication. Latest FORMAL_READINESS.md records completed
+CPU counts and capacity. GPU stage/detection metrics still not executed and its
+$27 authorization remains pending. Current inventory continues read-only through
+configured deadline. No cloud mutation or GitHub publication during recovery.

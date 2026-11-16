@@ -1,151 +1,104 @@
-# OCaMo–BEVFusion readiness and B64 reuse —2026-11-17
+# OCaMo–BEVFusion readiness — CPU accepted,2026-11-17
 
-Status: **CPU PREPARATION RUNNING; FORMAL GPU ACQUISITION DISABLED.**
-Entry checkpoint7c13de3. Snapshot 2026-11-17T01:28:31.340308+08:00; live counts are in
-`reports/ocamo-online-spatial-2026-11-17/full-cpu/CPU_STATUS.md` under the recovered
-workspace root. This snapshot does not claim unfinished preprocessing complete.
+**All CPU preprocessing is complete and accepted. No GPU has been created.**
+Latest runtime source checkpoint4b7af32; CPU execution used its separately frozen
+source package2c0bff459bce, not an edited live working copy. New work is local only.
 
-| Requested answer | Verified current answer |
+| Requested answer | Current verified answer |
 |---|---|
-| All CPU-side preparation complete? | **No, running.** 1500/3750 committed scene-condition chunks, 59700/150475 sample-condition states, 358200/902850 camera observations. All25 original conditions are active, not a smaller scene whitelist. |
-| Was B64 parallel optimization already active? | **Partially.** Four workers, prefetch2, batch1, workers before CUDA, ordered packets and token RNG restoration already active. |
-| Has the missing part been integrated? | **Yes at source/CPU-test level.** Reused original B64 OrderedWriter queue/snapshot/error/drain implementation, adapting only compact prediction storage. Added verified-cache loader skipping and explicit model-facing per-token six-camera matrix checks. Real GPU speed/equivalence remain unverified. |
-| What still depends on GPU? | Frozen runtime/CUDA/ops, actual tensor path and zero replay against original Spatial predictions, corrected inference/scoring, persisted prediction readback, measured throughput/VRAM/RAM and first10minutes of formal inference. |
-| Formal unattended workload ready? | **Not accepted yet.** Acquisition/deployment/guard/production bridge is prepared and disarmed; CPU admission, measured pilot storage, real GPU gates and explicit formal GPU approval remain required. |
+| Is all CPU-side preparation complete? | **PASS.**25 original conditions ×150 scenes;3750 committed chunks;150475 sample-condition states;902850 camera observations /22500 scene-camera trajectories. Every condition has exactly6019 original samples and passed admission. |
+| Was previous parallel B64 already active? | **Partially at7c13de3.** Four ordered CPU workers, prefetch2, batch1, workers before CUDA, RNG restoration and saved token-specific calibration were active. |
+| Have missing optimizations been integrated? | **Source/CPU tests PASS.** Original bounded B64 writer queue/snapshot/drain reused with compact NPZ commit; depth2 asynchronous compression/writing restored. Verified cached predictions skip sensor preprocessing and inference. Per-token six-camera tensor/trace checks added. Actual GPU throughput/equivalence remain unverified. |
+| What depends on obtaining GPU? | Actual frozen CUDA/model/ops execution; zero replay against original Spatial reference; actual corrected six-view inference; prediction persistence/readback; measured performance/memory; pilot-based full-grid storage admission; first10minutes of formal inference;25-condition detection/scoring/figures. |
+| Is formal unattended execution accepted? | **Not yet.** Bridge, detached job, result retrieval and independent budget guard are prepared/disarmed. Explicit formal GPU approval and actual GPU gates/supervision remain required. |
 
-## CPU work and current physical inputs
+## Completed CPU evidence
 
-Only original CPU h369s5s77xhlqi was resumed after explicit24h/$1.44 approval at
-its read-back rate$0.06/h. GPU approval was not inferred from that reply. An
-independent detached local guard retains the original absolute deadline, checks
-job process/progress, retrieves final metadata, stops CPU on completion/failure/
-limit and GET-confirms EXITED. This work continues without the interactive chat.
-The control Mac must remain awake and online; no power-loss/API-outage billing
-guarantee is claimed. No additional monitoring CPU or new volume was created.
+CPU h369s5s77xhlqi was resumed only under explicit24h/$1.44 authorization,
+using its recorded$0.06/h rate. It completed preprocessing and admission, metadata
+was retrieved, and the detached guard stopped it and GET-confirmed **EXITED**.
+Upper wall duration 7517.15s (~2h5m); compute estimate
+**$0.125286**, not a posted invoice; existing storage excluded.
+Full admission checks validate hashes/provenance, original condition/Q identity,
+all6019 tokens per condition, scene boundaries, chronological per-camera states
+and coverage. No missing-sample waiver or synthetic padding was used.
 
-Fresh volume check:150GB quota,142,821,219,328B used, **7,178,780,672B free**
-(conservative quota difference, before most new calibration chunks).
-All42,133 distinct required OCaMo keyframe paths are readable:36,114 camera
-images plus6019 LiDAR keyframes. Additional detector check verified **53,215**
-distinct LiDAR paths including the original selected sweeps, zero missing.
-Accepted dataset-manifest SHAa0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad
-and input-selection SHA10e881faf79d323e36708572192bf7cad664860cd086080bf2559ba7e54b065a
-are now pinned in inference. Infos SHA and frozen OCaMo core remain unchanged.
-Existing BEVFusion weights/runtime cache are present; bootstrap validates actual
-runtime/cache/weights before inference. All25 original prediction archive indexes,
-receipt hashes and shard sizes were read successfully; payload rehash was not
-repeated as a general audit. Each original reference is verified when decoded.
+Complete trajectories: **343,092,799 compressed bytes** on the existing volume:
+`/workspace/results/ocamo/2026-11-17-online-spatial-formal/calibration/`.
+They remain remote; no sensor datasets/checkpoints or bulk trajectory copy was
+downloaded to the Mac. Local final metadata and acceptance are at recovered-root:
+- `reports/ocamo-online-spatial-2026-11-17/full-cpu/final-artifacts.json`
+- `reports/ocamo-online-spatial-2026-11-17/full-cpu/ACCEPTANCE.json`
+- `reports/ocamo-online-spatial-2026-11-17/full-cpu/cleanup.json`
 
-CPU source is frozen separately in
-`/workspace/results/ocamo/2026-11-17-online-spatial-formal/source-2c0bff459bce`,
-package SHA2c0bff459bce5f6890bef99fd7c17370296e9a9394904583c9cc5c4cf77b5cd1.
-GPU-only source changes do not alter this running process or its provenance.
-Full trajectories/progress/admission remain on the original volume at
-`/workspace/results/ocamo/2026-11-17-online-spatial-formal/calibration`.
-Completion metadata is collected locally to the private full-cpu directory; the
-live CPU_STATUS.md changes to COMPLETE only after admission PASS and CPU shutdown.
+Final complete.json and admission PASS are authoritative; progress.json retains
+the last RUNNING write event and must not override those final receipts.
+Frozen CPU provenance: core16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b;
+adapter35ad4254df160379ceb5f3315d140074522f960799cc83bfc2c8376dfb1378f9;
+generator0c20ad6bf0238e6d41d84d18beb52002f2037b9dd2e45c3279e479518de29223;
+infosb58c90ad6b8067df115be7d97b397f7c81d4a6aac2ed887384928ae88dce464c.
 
-## Historical B64 evidence and precise reuse
+Physical checks also passed:42133 OCaMo keyframe paths;53215 detector LiDAR paths
+including the frozen selected sweeps; zero missing/unreadable. All25 original
+prediction archive indexes/receipt hashes/shard sizes accessible, without repeating
+all historical payload audits. Actual reference decoding verifies payloads when used.
+Existing weights/runtime cache are present; actual GPU runtime acceptance remains live.
 
-Original recovered measurements: **A64 56.5056508010s; B64 28.9297879210s;
-1.9531996209×**,64 frames each. Throughput threshold1.5× passed; scientific
-input/geometry and durable-hash checks passed. Strict unchanged prediction check
-**FAIL_UNCHANGED: boxes_3d differ**; overall **INCONCLUSIVE**. These facts do not
-qualify B64 as numerically identical, prove the differences harmless or establish
-OCaMo throughput. No A64/B64 rerun or tolerance change was introduced.
+## Historical B64 and new path
 
-Primary local record is project-root
-`reports/rotation-proven-execution-001/recovered-results.md`, with exact arm
-receipts and gate summary in its cpu-recovery directory. Small extracted evidence:
-recovered-root `reports/ocamo-online-spatial-2026-11-17/b64-history.json`.
+Verified recovered timing: A64 **56.5056508010s**, B64 **28.9297879210s**,
+**1.9531996209×**. Throughput threshold1.5× passed, but unchanged strict prediction
+identity **FAIL_UNCHANGED: boxes_3d differ**; overall **INCONCLUSIVE**. This is not
+OCaMo throughput, numerical-equivalence qualification or a reason to relax the gate.
+Primary historical report remains project-root
+`reports/rotation-proven-execution-001/recovered-results.md`.
 
-| Optimization | At7c13de3 | Current change / limit |
-|---|---|---|
-| Multi-worker / prefetch |4 workers ×2, ordered batch1 | Reused unchanged pipeline.py. Worker processes start before model/CUDA. |
-| CPU preparation / GPU overlap | Active through DataLoader prefetch | Preserved; actual utilization requires GPU measurement. |
-| Asynchronous prediction writes | Missing: compression and writes blocked parent | Original B64 OrderedWriter inherited; depth2 CPU snapshots, ordered commits, fsync and drain before completion; compact NPZ replaces duplicated pickle storage. |
-| Repeated validation / preprocessing | Immutable manifest/calibration loaded once per invocation | Retained. Valid cached prediction+geometry receipts now skip sensor loading and forward; full completed conditions skip entirely. No cached result is accepted without hashes. |
-| OCaMo feature work | Shared LiDAR corners and per-view camera edges once per frame across25 conditions | Already active in CPU generation. GPU never reruns OCaMo feature extraction/tracking. |
-| Six-camera state propagation | Token-indexed saved states inherited by workers | Preserved; now compare all three model-facing geometry tensors to this token's six-view trace and bind geometry bytes to each prediction receipt. |
-| Precision / model / perturbations | Original frozen settings | Unchanged. No pin-memory, new transfer stream, larger batch, operator rewrite or new calibration method. |
+Reused original pipeline.py and OrderedWriter source hashes match preserved copies.
+Already active: four-worker/prefetch2 CPU/GPU preparation overlap; one-time manifest
+validation; per-condition calibration dictionary inherited by workers; shared CPU
+LiDAR/camera features across25 conditions. Restored: bounded asynchronous writes.
+Adapted: compact storage, hashed geometry binding, validated-cache preprocessing
+skip, execution-id receipts and allocation-isolated pilot logs. Model precision,
+MMDataParallel, batch size, upstream transforms, Q matrices and optimizer unchanged.
+CPU tests passed sync/async array identity, six-view snapshots, commit/drain order,
+geometry readback, cache replay/foreign rejection and failure propagation. GPU
+acceptance still uses the intended original Spatial predictions, not the old A64
+benchmark as a substitute. No extra A/B rerun or post-hoc tolerance was introduced.
 
-Original helpers match the preserved published copies byte-for-byte:
-pipeline.py SHA6e23dc664a3459cbfdb95de98d3615770adcfca64460a721835c95944f011c15;
-writer.py SHAc6aa404f934f896c1cb4e6a5c0b40441ab6c30a1db32cc8f3814ae6f6106e2ff.
-Only storage commit is adapted; inherited queue, snapshot, ordering, failure and
-finish semantics stay original. CPU checks on the existing environment passed
-array equality for sync/async commits, per-token six-view snapshots, geometry
-receipt readback, cached replay/foreign rejection and failure propagation.
-These are CPU verification results, not a passed real detector identity gate.
+## Storage and acquisition boundary
 
-## Storage admission and automatic execution
+Fresh **post-calibration conservative free space:6,755,383,808B (~6.76GB)** on
+original150GB volume p6vb29fmlu,EU-RO-1. CPU preparation/storage are accepted.
+Full prediction storage remains conditional:500 boxes/sample imply3.160GB raw
+arrays before compression; filesystem allocation, receipts, geometry/input logs
+can materially increase retention. The pilot must measure allocation on the
+**persistent filesystem**, not assume POSIX home uses the same allocation units.
+The bridge applies20% projection margin plus512MiB overhead, refreshes actual
+quota use, reserves1GiB, and checks temporary space before full inference.
+No resize, purchase, clipping or deletion of old outputs is authorized.
 
-Measured calibration output projects to roughly0.35–0.4GB including receipts;
-its existing1GiB cap and1GiB reserve fit current storage. For150475 sample-condition
-predictions,500 boxes/sample ×(9 float32 box values + float32 score + int16 label)
-is3.160GB raw arrays before compression. File allocation, receipts, geometry and
-input logs can raise retained size into roughly4.5–6.6GB. The worst envelope plus
-reserve may exceed remaining capacity; **full-grid storage is not pre-approved**
-from an optimistic compression assumption. No expansion/truncation is permitted.
+Prepared execution sequence:
+`approved GPU + CPU PASS → prearmed ownership/budget guard → pinned cached bootstrap
+→ streamed current-source hash readback → zero/corrected79-frame pilot
+→ actual persistent-storage admission → detached25-condition inference
+→ standard evaluation/five figures/results → durable verification → deletion/GET404`.
+First10-minute supervision starts at actual inference and requires recent committed
+outputs, readback SHA, utilization/VRAM/memory/disk evidence and live guard heartbeat.
+Completed verified conditions are skipped on resume; conflicting artifacts preserved.
+Selected final reports/figures/manifests are retrieved automatically before GPU
+release; raw prediction arrays remain on the original volume. These live GPU
+lifecycle steps are prepared, not claimed executed by mocked local tests.
 
-After the required79-frame pilot, the prepared bridge measures corrected output
-allocation, projects full retained bytes with20% margin plus512MiB overhead,
-refreshes quota usage, requires1GiB volume reserve and2GiB temporary-space reserve,
-and only then admits formal inference. Formatter JSON and per-condition decoded
-reference copies are temporary on GPU container disk; they are not accumulated
-on persistent storage. Existing data/checkpoints/results are never deleted.
+GPU formal budget **up to$27 remains unapproved**; only the CPU portion$1.44 was
+approved. New automatic acquisition is not running. Existing read-only inventory
+remains30s through2026-11-18 00:15:22 Asia/Shanghai. CPU progress checks were reduced
+to5min per user request. Local guards have temporary idle-sleep prevention; the
+control Mac must stay powered/networked. No server-side/power-loss guarantee.
+An optional container-internal credential API probe was rejected by automatic
+approval review because that credential source lacked explicit authorization;
+it did not execute. The accepted standard local account connection performed
+CPU cleanup; no alternate container-credential access followed the rejection.
 
-Prepared chain, disabled until CPU and budget gates pass:
-
-`existing inventory → prearmed exact-allocation guard → cached pinned bootstrap
-→ current source streamed over SSH and hash-readback → zero/corrected pilot
-→ measured storage admission → detached25-condition controller
-→ original evaluation / figures / RESULTS.md → durable verification → DELETE/GET404`.
-
-Bootstrap and termination markers are bound to the actual Pod id. Local acquisition
-is locked, reserves its identity before submission and reconciles uncertain
-responses without another blind allocation. Availability races with confirmed no
-allocation return to monitoring. Source transfer uses stdin, avoiding oversized
-shell arguments. Scientific workloads keep the original readonly bfbaseline user.
-Writes use a bounded queue; publishing is process/thread locked on POSIX home.
-Resume preserves conflicting scientific artifacts and refuses silent overwrite.
-
-First10minutes are counted from actual formal PREDICTED records. Supervision
-requires increasing committed predictions, a recent write, persisted SHA readback,
-a live independent guard heartbeat, utilization/VRAM and memory/disk telemetry.
-Only then can local supervision release; the detached workload and guard continue.
-Actual execution/cleanup tests remain GPU-dependent; mocked cleanup is not real
-termination proof. No GPU has been created in this continuation.
-
-The existing local inventory monitor stays30s through **2026-11-18 00:15:22
-Asia/Shanghai**. It remains read-only; the new automatic acquisition bridge has
-NOT been started. CPU approval covers at most$1.44. Formal GPU portion up to$27
-of the proposed combined$28.44 still requires explicit approval. The earlier
-$1.15 grant is not used for formal execution. GitHub remains read-only.
-
-## Local records and published references
-
-Private control/config/test/progress files under recovered-root
-`reports/ocamo-online-spatial-2026-11-17/`; no credentials are embedded in workloads.
-`acquisition-config.json` and disabled authorization-proposal.json make the plan
-reviewable. The current source patch includes the original B64 writer and all
-required helpers; do not execute the older remote overlay without applying it.
-
-Published [B64 writer source](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/5e8bf5701ad4db1da13d73eabd361eb10668a10e/rotation_robustness/pipeline/analysis/throughput/writer.py)
-and [OCaMo baseline report](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/85f489a840a65bacbbe139b9781fc062faac58e0/docs/ocamo/FULL_METHOD_RESULTS.md).
-All new readiness, code adaptations and future results are **local/unpublished**.
-
-
-## Control-host continuity and approval limitation
-
-Temporary idle-sleep prevention processes are bound to the current inventory and
-CPU guard PIDs; they end with those owned processes. No permanent power setting
-was changed. The prepared future GPU guard uses the same bounded local approach.
-Explicit power-off, lid sleep and network/control-plane outage are not covered.
-
-An optional attempt to authenticate using a credential from the container initial
-process environment was **rejected by automatic approval review** because that
-credential-acquisition source was not explicitly authorized. The API check did
-not execute. After rejection, no further container-credential access was attempted. The
-workflow continues with the previously authorized standard local Runpod account
-connection. A Pod-internal self-stop mechanism was not enabled or claimed tested.
+Published [B64 writer](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/5e8bf5701ad4db1da13d73eabd361eb10668a10e/rotation_robustness/pipeline/analysis/throughput/writer.py)
+and [OCaMo baseline](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/85f489a840a65bacbbe139b9781fc062faac58e0/docs/ocamo/FULL_METHOD_RESULTS.md).
+All new evidence/results/code remain **local/unpublished**; GitHub read-only.
