@@ -184,6 +184,8 @@ print(json.dumps(out))
         first=observation['first_formal_inference_epoch']
         watchdog=json.loads((attempt/'guard-heartbeat.json').read_text());os.kill(watchdog['pid'],0)
         if first and observation['epoch']-first>=600 and observation.get('prediction_commits',0)>1 and observation['epoch']-observation['last_prediction_epoch']<120 and time.time()-watchdog['epoch']<120 and observation.get('persisted-readback.json',{}).get('status')=='PASS' and observation.get('progress.json',{}).get('status')=='RUNNING':
+            from ocamo.online_spatial.ops.supervision_report import write
+            write(attempt)
             atomic(attempt/'unattended-admission.json',{'status':'SUPERVISION_COMPLETE','pod_id':state['id'],'seconds_since_first_formal_forward':observation['epoch']-first,'guard_receipt':str(attempt/'guard-armed.json'),'at':time.time()});return
         time.sleep(30)
 

@@ -102,3 +102,22 @@ CPU cleanup; no alternate container-credential access followed the rejection.
 Published [B64 writer](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/5e8bf5701ad4db1da13d73eabd361eb10668a10e/rotation_robustness/pipeline/analysis/throughput/writer.py)
 and [OCaMo baseline](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/85f489a840a65bacbbe139b9781fc062faac58e0/docs/ocamo/FULL_METHOD_RESULTS.md).
 All new evidence/results/code remain **local/unpublished**; GitHub read-only.
+
+
+## Authorized GPU acquisition and initial startup failure —2026-11-17
+
+The user approved cumulative30h/$27 and an initial~$10 balance. Account cash
+was read as$9.5300; reserve$2 with a$2.10 graceful-pause trigger. Top-ups never
+reset the authorization. First owned RTX4090 o4py5hsfr6srkh ($0.89/h, EU-RO-1,
+original volume) bootstrapped and launched the detached pilot, but failed before
+any formal prediction. The independent guard preserved the volume and confirmed
+Pod deletion by GET404. Estimated GPU compute upper bound$0.038812 (156.99s),
+not an invoice. This is NOT a passed two-scene check or production measurement.
+
+Concrete remote exception detail remains on persistent chain/pilot logs. The
+next authorized allocation first retrieves those logs and waits for a targeted
+repair before launching inference. Cumulative spend ledger carries the initial
+attempt forward. Error-log retrieval has been added to automatic cleanup;
+staged JSON newline handling was corrected independently. No scientific method,
+reference predictions, numerical gate or frozen OCaMo configuration changed.
+GitHub remains read-only.
