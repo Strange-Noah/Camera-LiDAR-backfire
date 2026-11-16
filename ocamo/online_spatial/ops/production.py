@@ -136,7 +136,8 @@ def main():
                     readback=packed_readback(persistent)
                     if readback:atomic(local/'persisted-readback.json',dict(readback,epoch=time.time()))
             except Exception as error:
-                atomic(local/'publisher-error.json',{'error_type':type(error).__name__,'at':time.time()})
+                import traceback
+                atomic(local/'publisher-error.json',{'error_type':type(error).__name__,'error':str(error),'traceback':traceback.format_exc(),'at':time.time()})
                 for child in list(active):
                     if child.poll() is None:os.killpg(child.pid,signal.SIGTERM)
                 return

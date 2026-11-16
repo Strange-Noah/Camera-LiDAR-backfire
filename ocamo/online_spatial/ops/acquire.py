@@ -79,7 +79,7 @@ def deploy(attempt,cfg):
         except Exception:time.sleep(15)
     else:raise TimeoutError('GPU bootstrap did not become ready')
     if cfg.get('recover_failure_before_launch'):
-        diagnostic="from pathlib import Path;import json;r=Path('/workspace/results/ocamo/2026-11-17-online-spatial-formal');print(json.dumps({n:(r/n).read_text()[-60000:] for n in ['chain.log','pilot.log'] if (r/n).exists()}))"
+        diagnostic="from pathlib import Path;import json;r=Path('/workspace/results/ocamo/2026-11-17-online-spatial-formal');names=['chain.log','outputs/publisher-error.json','storage-admission-packed-v1.json'];names += [p.name for p in r.glob('production-*.log')];print(json.dumps({n:(r/n).read_text()[-60000:] for n in names if (r/n).exists()}))"
         atomic(attempt/'previous-failure-logs.json',json.loads(ssh(state,'python3 -c '+shlex.quote(diagnostic),timeout=20)))
         end=time.time()+900
         while not (attempt/'RECOVERY_RELEASE').exists():
