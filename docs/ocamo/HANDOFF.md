@@ -410,3 +410,36 @@ read-only inventory continues to its deadline. Original $27 cumulative cap and
 $2 balance reserve remain recorded. No GitHub changes or scientific output
 overwrite. Completed CPU trajectories remain accepted. Shortened bound deadline
 one second fixes floating-point cost-boundary arming, with offline check PASS.
+
+
+## Saved zero-replay quantitative decision —2026-11-17
+
+Latest focused comparison supersedes the unknown-magnitude GPU failure note.
+All79 saved frames analyzed, no inference rerun. Geometry/sample PASS:474 camera
+states,1422 effective matrices exactly equal to frozen original,79 tokens at
+original positions0..78, GT hashes/camera order/zero theta/Q all unchanged.
+Strict identity remains FAIL(78/79 frames).15,798 predictions per side;15,718
+matched(99.494%);80 unmatched each;2859 assigned pairs reordered.19 frames change
+all-score class histogram;3 frames cross diagnostic score0.1,1330→1331 retained.
+Matched retained XY median1.313mm/P9510.788mm; confidence P950.003662 vs historical
+0.005127. Typical differences broadly comparable, but retained non-cone yaw
+P950.895°/max22.185° vs historical0.422°/3.693°. One retained bus per arm unmatched;
+nearest candidate yaw42.048° despite5.769mm center proximity. History covers
+only22/64 nonrandom sigma2 frames, not a statistical variability bound.
+Separate quantitative decision FAIL for blanket harmless-path acceptance; no
+wrong geometry found, no causal B64 defect or mAP impact asserted.
+
+Private exact report under recovered root:
+reports/ocamo-online-spatial-2026-11-17/zero-quantitative/REPORT.md, plus CSV/JSON
+arrays, matching records, receipt/hash provenance and acceptance.json.
+Authorized CPU15min/$0.015 stopped/GET EXITED after313.01s; compute upper$0.005217
+(not invoice). No GPU or training; original data/results unchanged; GitHub read-only.
+
+Next formal protocol must use same B64 entrypoint/config/model/input/Q/sample/seed
+for BOTH zero and corrected predictions, primary paired metrics against B64zero.
+Original Spatial remains separate historical reference, not interchangeable
+denominator. Current production.py still uses original accepted metrics and old
+cross-path gate: adapt that pairing and resource/storage estimate before declaring
+readiness. No new broad study, threshold tuning or automatic GPU acquisition.
+Existing cumulative$27 authorization is preserved; user's latest instruction
+requires authorized future execution of the revised plan.
