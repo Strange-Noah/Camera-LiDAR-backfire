@@ -199,6 +199,7 @@ def watch_locked(config):
         if cleaned.get('status')=='DELETED_GET404' and cleaned.get('reason') in ['LOW_FUNDS','BALANCE_STALE']:
             atomic(root/('previous-allocation-'+prior.name+'.json'),previous);(root/'allocation-owned.json').unlink()
         else:raise ValueError('Existing allocation must be reconciled; no duplicate creation')
+    last_candidate_epoch=None
     while time.time()<grant['monitoring_deadline_epoch'] and not (root/'STOP').exists():
         heartbeat=json.loads(Path(cfg['inventory_heartbeat']).read_text())
         if time.time()>=heartbeat['deadline_epoch']:raise SystemExit('Configured inventory deadline reached')
@@ -208,7 +209,8 @@ def watch_locked(config):
         assert json.loads(Path(cfg['detector_readiness']).read_text())['status']=='PASS'
         reference=json.loads(Path(cfg['reference_readiness']).read_text());assert reference['status']=='PASS_METADATA_ONLY' and reference['conditions']==25
         if json.loads(final['post-calibration-space.json'])['conservative_free_bytes']<6*1024**3:raise OSError('Insufficient verified storage for acquisition')
-        if not heartbeat.get('candidates'):time.sleep(30);continue
+        if not heartbeat.get('candidates') or heartbeat['epoch']==last_candidate_epoch:time.sleep(1);continue
+        last_candidate_epoch=heartbeat['epoch']
         ledger=json.loads(Path(grant['spend_ledger_path']).read_text()) if Path(grant['spend_ledger_path']).exists() else {'entries':[]}
         remaining=remaining_authorization(grant,ledger)
         if remaining['gpu_compute_remaining_usd']<=0 or remaining['runtime_remaining_seconds']<900:raise SystemExit('Original total authorization exhausted; top-ups do not reset it')
