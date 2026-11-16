@@ -1,0 +1,4806 @@
+{
+  "validation": [
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "f12122cd411842f6a27ae796a3d5ca00",
+      "label": 0
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "91a96cc450924702b01760c11f3a934e",
+      "label": 0
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "b9e5ca054ac749e18671c7bf5dce6183",
+      "label": 0
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "d93972f13f274136b9df7013534cbc3f",
+      "label": 0
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "06b04f6927b8407eb7527091aa41d189",
+      "label": 1
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "9556e0b1831e451d99c6066390ec03f5",
+      "label": 0
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "7b2dc926b30346bd878b56e60be5fec6",
+      "label": 0
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "3cd60b19d4dc469eae9e60984a4424a5",
+      "label": 1
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "42fbd5881bd7405ba7598151465935ca",
+      "label": 0
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "9846d4d763b14e21a470c4cf2ec4ffe7",
+      "label": 1
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "c1d65634030b4150a45f2517ebc687dc",
+      "label": 0
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "7566c814fed1488b9b180ec353c26736",
+      "label": 1
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "0a8e0a9ccab04a768253837e2492df02",
+      "label": 1
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "d091ebe350c8415983530dc1820bc042",
+      "label": 0
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "d68b6caab6ab471da0d0040d911b799e",
+      "label": 1
+    },
+    {
+      "scene": "04219bfdc9004ba2af16d3079ecc4353",
+      "camera_token": "999e5b693f83403999b74184afd08a90",
+      "label": 0
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "012d61d81e6046c0aaf2daea21158b81",
+      "label": 1
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "6ed8ad37193343769902a83e80109356",
+      "label": 0
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "b64a3a12eece4f058da713382e826044",
+      "label": 1
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "94a1e309ae7648ec8e4fd3684dffb9ca",
+      "label": 0
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "08cd2b42d3d349df919452f57ccbb1a1",
+      "label": 0
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "d2d0cb72670a4ec5a498d3d0ebe913ee",
+      "label": 0
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "6b68e9ca923247569580df334b758364",
+      "label": 1
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "c335a17055ae45b39195f703e7b814d2",
+      "label": 0
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "b9bc3d787cc2494aaf587e6f63268cd0",
+      "label": 0
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "dcbb667ba402401f8e99a3721410ab84",
+      "label": 0
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "05ffe427bcf94e16b81b50b9c876de5a",
+      "label": 0
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "3cee34a55a5042b0981c4fcfa52a0947",
+      "label": 0
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "13df1b7972984a579dae1f8d73f93747",
+      "label": 1
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "8cabae277a904e7f818748ed78b17671",
+      "label": 1
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "5e51751df65e45a68d28c8471fe45ed6",
+      "label": 0
+    },
+    {
+      "scene": "0e7ede02718341558414865d5c604745",
+      "camera_token": "97ba31414b0f4ba9846ff9a205e6c230",
+      "label": 1
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "3bcccc050d8b41368b440979b82963f6",
+      "label": 0
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "404d0ee2cc594a58b01743cb4f897908",
+      "label": 0
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "b6d29b467fc744eda3fb6eee0b04f6a9",
+      "label": 0
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "ea7319acc19e46e6a7143478f47c2946",
+      "label": 0
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "9417e97c72e14844bbb7f3e8c18cd6cb",
+      "label": 0
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "d2c64f8cf70b419ba6e89b6051c76c67",
+      "label": 0
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "60160df424744afdb9911daec7ceb4af",
+      "label": 1
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "90df5e0a8e604991b47796096d8e0278",
+      "label": 1
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "3e3d034c3b2c458cab86c773cf339eab",
+      "label": 1
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "89eb88abbca44389ad0dbc19741fce8a",
+      "label": 1
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "ea21e86a24d54f32a7192df46ed39840",
+      "label": 0
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "ae49803e17f54b66a866f99237d993bc",
+      "label": 0
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "7eab6fbe7d89417d996cff49d94d8f83",
+      "label": 1
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "aebdf9024d324feab043267dcc4d3963",
+      "label": 1
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "4dcece8100a94788a5886a476b513da0",
+      "label": 0
+    },
+    {
+      "scene": "19d97841d6f64eba9f6eb9b6e8c257dc",
+      "camera_token": "b0d22ae59cff4a40b3aca132b062a6ae",
+      "label": 0
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "e8f50fe30cad43a4b47dfe6adbc1e6d2",
+      "label": 1
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "9c62917d82bb4edd9985970980628acc",
+      "label": 1
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "62002d515b474f6a8b3005c27def42f1",
+      "label": 1
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "0af9b82e82cb491688116382070969a9",
+      "label": 1
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "c1c0c10b0a194dadbbe6a6fb68e70bf2",
+      "label": 1
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "13a4e84b527d4792afcccc7e17a9f1c7",
+      "label": 0
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "619d3bc265ea4e6684155156e4176988",
+      "label": 1
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "a87a76fe681144c1ae4d8b73c685aba8",
+      "label": 0
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "79737f0c2c1348d28524ad1baaf588d6",
+      "label": 0
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "3255a19723ea41ef8f125bb32bf0c437",
+      "label": 0
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "f8cd5d24c8cc4afab91fb2a1ce663417",
+      "label": 0
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "b82f7728715b4d47b02c8eb987d0a566",
+      "label": 0
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "6fd174092eed4dce85b262ade8e8ec53",
+      "label": 0
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "aaa7fe6970af4275aee1891997a93475",
+      "label": 0
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "773dad4fed62446b8f45a5a5dbdd1e75",
+      "label": 1
+    },
+    {
+      "scene": "223096a415cc45bf8ecd4c3a42251fd7",
+      "camera_token": "c928f3be36ff41d3b9126429def5cb13",
+      "label": 1
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "b04ad7e3c86d47fc98dba25595b2327e",
+      "label": 1
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "f921ab741862402aa867b4cd7ceb3d40",
+      "label": 0
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "bf4b00d2af9344c3b3f444206f75cf14",
+      "label": 0
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "b4f9181a80034d22972433e4d1dd9f9e",
+      "label": 1
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "c33b84588ead4a609f195d2c4fb56801",
+      "label": 0
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "35480f511677406fa35386f153291792",
+      "label": 0
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "19f4244aa37b42a49a005b8ea6d53953",
+      "label": 0
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "3cd43f6baa4e444999eef6cb1c89416a",
+      "label": 1
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "deb67484315f4ba8b56ea8f03ef3d444",
+      "label": 1
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "d507acb08ec94f00b54bd650bb4b1c52",
+      "label": 1
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "eeed80879b3d4580804a0da6bf9c84e2",
+      "label": 0
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "fc4cba53bd2c4923b17da19b2e6e44fa",
+      "label": 1
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "9b6ce88572b947b3b8e141c8bfe96f5b",
+      "label": 0
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "452cb8aa72de4124907764018407b8d8",
+      "label": 1
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "029dc949763249ddbeb3f756cb7b259f",
+      "label": 1
+    },
+    {
+      "scene": "2fc3753772e241f2ab2cd16a784cc680",
+      "camera_token": "9d8d518a34ff462d8d6a8fb665d5edd4",
+      "label": 0
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "f74ceed063184933a3f5c2bbf68d75ee",
+      "label": 1
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "bc2a84236b66467281bdf184a3e42e6c",
+      "label": 0
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "07e6398b071c483d9de96e5f516e12b2",
+      "label": 1
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "14eda570b2494123a5629a3fae359a19",
+      "label": 0
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "84c0ad2602594476861b537790328bb5",
+      "label": 0
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "7fb78a919f3044ee936180825688a78a",
+      "label": 0
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "405a6cc295214104866d36e592275b85",
+      "label": 0
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "bc6b1bf327194a668515a9f661a012bc",
+      "label": 0
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "4d778f3345e14ad48fb6570b3ad42cf8",
+      "label": 0
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "dad77cd4a4e744218302078a302a5ffc",
+      "label": 0
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "59e282f862af429f83341b4abda134a0",
+      "label": 0
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "d092588adf6c4bfb9eb25afd340cc34b",
+      "label": 0
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "329da501ef13453c8a7afdab9f6c127c",
+      "label": 1
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "f08e3c81b7b64097a3b8b122af7860f0",
+      "label": 1
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "d03787beb89e4b5c97363c818d099e1d",
+      "label": 0
+    },
+    {
+      "scene": "3363f396bb43405fbdd17d65dc123d4e",
+      "camera_token": "182b95ce4dd44bc587c0029cb36ada53",
+      "label": 0
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "658bd3b1b0f34d9dbff53af7b00d7133",
+      "label": 0
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "21e0e98362324946bed308586d64674c",
+      "label": 0
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "38f547e531fa407eb3e39b7ef8c9fc22",
+      "label": 0
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "af4d82d2376e44c1bafadc7ceac83dbe",
+      "label": 0
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "4ae028b20a8a419cb4d894b554d9ac0a",
+      "label": 1
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "719db9cd0bf74b7cb1489aa173356040",
+      "label": 0
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "ed1975d9e0144056b2b8ca785dae3690",
+      "label": 0
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "53459a4554244ad7bf53f0d9727de8e9",
+      "label": 0
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "8aa2b15a15d342ec887c6e066c45f76a",
+      "label": 1
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "8cec49f9627c4337b001f86d7cf2001c",
+      "label": 0
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "3e6327c9eb864181b98435f1b085f226",
+      "label": 0
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "97111c9cf2404a0d948d6b793d1f2dba",
+      "label": 0
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "946fee7fb73840edb980120c4cb009dc",
+      "label": 1
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "f61bf451e14648bca7b239296afa466d",
+      "label": 0
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "351889f64383433bb7a30d0385598753",
+      "label": 1
+    },
+    {
+      "scene": "3ada261efee347cba2e7557794f1aec8",
+      "camera_token": "1fbb97b5c3a04d31adcfaad3f01f49f5",
+      "label": 1
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "0b6c52f53cf247c1a4580d812ae7a036",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "5c060db9fe524854a09b2dcda99f9951",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "1b296283f2af4b70883e89ecc6625b52",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "d86c58cd351643a8a4fb15681bdd94c8",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "18b00fc313884e04a6bd52ca9b6e156a",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "526bdeb30841410094f63823651cbf0c",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "909fbe10f62d4ed8831c817aa594cf6a",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "62cc5f7191074f0582c0453adcaa18b9",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "016844a9ce8c48e081491717f26bd71d",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "6fad073e318f46f68b91d9e605f3347c",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "b7d5b378306f4d1cbdf65d35a9224064",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "a0a70f7955444e6eaae6bae27a6d406b",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "50785d91d60840f991fa46b6cbfa77ed",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "6c98b19b897f41b7acae626585348300",
+      "label": 0
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "8bb0afc5ccef4fb09f33609667e13160",
+      "label": 1
+    },
+    {
+      "scene": "40209c4e465d4b4e8341ebd52be0d842",
+      "camera_token": "ea684bd2da224b9384065aedadb04238",
+      "label": 0
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "1b4148d44c39424995ce050591fec0a8",
+      "label": 1
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "37b62b1e8093495e926e802cf75ebefd",
+      "label": 1
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "d60a1cbcd180474cbfabe8c2d7ae5e85",
+      "label": 1
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "793745fcafcb415d8f5e4fcad5580110",
+      "label": 1
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "60795816025c4efab833838102c4e56e",
+      "label": 1
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "163abaeef76244839245f40b3a9897f4",
+      "label": 1
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "8e26ec63009547d9884a5d2d88566a48",
+      "label": 1
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "488e8b58452947d08b4a15af49c0b72b",
+      "label": 0
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "3c5d8c54e3f5412c9d1d6b65ab6d2099",
+      "label": 0
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "dc9dd94531ab47ea9730620119e5e6e9",
+      "label": 1
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "9a0099d5ce7a41acae0ad056378ccabb",
+      "label": 1
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "7086bd8fc8f042b4ae313d39c2139225",
+      "label": 0
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "9a674b2f910442ada73613bc75616459",
+      "label": 0
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "eadba84162ca4b2d9e8271c31e03be37",
+      "label": 1
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "4aaafbe961b047e4869795d3a8745d57",
+      "label": 0
+    },
+    {
+      "scene": "4efbf4c0b77f467385fc2e19da45c989",
+      "camera_token": "8e048d8f37744a8b92bdb89f57771665",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "80ef909067ef46399c3a169ca6a830a9",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "cb71ee0c31324c27aaceaf0e025c7cad",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "f3c755d58ea14e458921b37641a4e306",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "4bc541714e2247979732771ad4da21b0",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "b1e8b995283e4995babc082e311e5052",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "bcc58192f25a4077965d9ec174f3bf2c",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "750b3c14a3654ba4b6656df9f4819cfc",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "91275d18d779433ab63b67f52f3a7de7",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "1cc045a523924c5c81e2b812fa9f18d6",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "f7784157b6804e1bb4a4ec93bb91094a",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "72430573f41c42da9c43394238dbe88c",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "658b9526e501487ba30db63bf6844bfe",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "0e167f8fd51f495fba7a48ce1581a2a3",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "710431e456184bf5a164b85878bdf23b",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "b1bf92905d62408492277c755490ce7b",
+      "label": 0
+    },
+    {
+      "scene": "55b3a17359014f398b6bbd90e94a8e1b",
+      "camera_token": "b5ffead182f8489c8f99681b22ad2106",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "47738a09f0814e3193779d58b5c2964e",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "c6e4c771ade24057a2645ee185882de4",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "67a96b09f18941bf97e0d266803ceb95",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "5143861ba88d44ec83c9084782789942",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "ad8be7a58e5246d48951b5c985c8f574",
+      "label": 1
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "06975487bcf8460480a0df8063c00766",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "4b3d4a541fab4d3885a2da877509f432",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "036598b770c740389bf988ec967ba899",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "99edb5d9f1874802b389f356abaacb6a",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "3485145990ac4f5e8303b221ffb62eab",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "975596940e304220b0bf5f40abc14f7b",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "48a92ea51c7646afbb9a9aee19e1af36",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "bc5a89493eae44dfad8de39c48fbb730",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "5a5a47984d9c45d58938a9f5234209ac",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "d5a60c5536284d958373ba5808c4cd35",
+      "label": 0
+    },
+    {
+      "scene": "6498fce2f38645fc9bf9d4464b159230",
+      "camera_token": "3167720019c5481d941e244cfca8a670",
+      "label": 0
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "46c79ef59fcc4888833baff9b85cedb4",
+      "label": 0
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "9a30b0cc63374fcc832acd469f661099",
+      "label": 0
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "1853777e69b44ed09d6a895bb61a0bc4",
+      "label": 0
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "c16c54de0c5e46cfa45933cbef80e0f8",
+      "label": 0
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "c0752a2ab0fb41c5a213fb6f825558ff",
+      "label": 0
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "8823867bd1574a7689849df0cc288b5f",
+      "label": 1
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "0271ad649c9f471f8c6d1b896b515123",
+      "label": 1
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "585077a2397342d5af123cb7a5418f81",
+      "label": 0
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "4e6b98c42a674232aa8d83320c1efede",
+      "label": 0
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "93199da5625e40adb43ea8839a8be01e",
+      "label": 0
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "05febe7165584fcf8b89d11e971999a0",
+      "label": 1
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "eb40f20c25154ef4b1cfbf14cd64cbd9",
+      "label": 1
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "6d70c371e232451c91c15bf9294fb575",
+      "label": 0
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "3379ce28001e493992b1c8d3655109db",
+      "label": 0
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "09a62819ca9a4349acfa913e5c9d3e95",
+      "label": 1
+    },
+    {
+      "scene": "68e79a88244f447f993a72da444b29ba",
+      "camera_token": "8485d964d1da4f63bd0667a04d18e347",
+      "label": 0
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "95a6d6872f9d4d19b7ac55a80943c611",
+      "label": 1
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "03bcdd9ceeb5403880dbea94d82fd645",
+      "label": 0
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "9ac08955983e41ea8f4bf16b49bfa79c",
+      "label": 0
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "435543e1321b411ea5c930633e0883d9",
+      "label": 0
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "c7f783fe8173446383bfbbb7a783517f",
+      "label": 0
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "3fb6c2eacb2e4361bb5d5aa092c4ff8f",
+      "label": 0
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "f8ec648a57f24d988bd07305abf8b77f",
+      "label": 1
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "29cfc6babdba4e7ebad782f6d551033f",
+      "label": 1
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "defde01fa5594f18b24be8fe68e6f2c4",
+      "label": 1
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "be0d41d37aac4b3c9771e1bafe72ff41",
+      "label": 1
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "706bc4ecedb1483485dd25b2cdb79b1e",
+      "label": 1
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "b379e0c083e349d9b3eda2b1f817535d",
+      "label": 0
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "549a0000f3a545239b5c6142fab2d9f2",
+      "label": 0
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "358ec472650f42d4b6c27686ee2e0d39",
+      "label": 0
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "0839e821f0794b05a0f0dc6cce034265",
+      "label": 0
+    },
+    {
+      "scene": "6f83169d067343658251f72e1dd17dbc",
+      "camera_token": "bd0ce9c48550446fa13676c7703a70c1",
+      "label": 0
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "57e4c2e5f651455fa6fb0dc7abdd6f55",
+      "label": 1
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "dadf7a0b428e4efa85e6bf59fbfc2f58",
+      "label": 1
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "aa27cbc4e4ad4beea7ee04d3e72b07f3",
+      "label": 0
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "f34f8978613f4593bfe03209ed998b1b",
+      "label": 1
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "da20f78a5ebf4567a6637e6902be59e9",
+      "label": 1
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "f87a1a50714b4fd0b022c1e331b4cca3",
+      "label": 1
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "43fe16d5eea540ef8832077daa257f55",
+      "label": 0
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "e8c1d138a39e49da8b26c0a85d0288d5",
+      "label": 1
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "e6fd9d8db25149cfa0bc9a68ba840d57",
+      "label": 1
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "fd96aff63cc84e44b69cf463f86eb1cd",
+      "label": 0
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "3475866257424870b3b4d321da6bcb84",
+      "label": 0
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "485a87a22f17499ca0a02c47985390be",
+      "label": 0
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "d25357125a41435e951e96ad10b54f15",
+      "label": 0
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "3eb85077a0cf41f6ac48b8331ff5e6e0",
+      "label": 0
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "0b7ebcb502574f5fac5466fd4705f712",
+      "label": 0
+    },
+    {
+      "scene": "76ceedbcc6a54b158eba9945a160a7bc",
+      "camera_token": "74301ecc1adb4d1abcd6d3c6192e8071",
+      "label": 1
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "79bffc7916364e4d9edae97df0485133",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "9ab514705b6c47ebb5b22b25fc80eee2",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "b094af4248a143dabb4ef4c13c666acb",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "9953996793ec479389422554093a80a4",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "e1a342a457634a52b31e92366d471139",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "25633c42a5fb4c308105112caa2b56a0",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "31115f65f7534139bffcad4651092701",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "50d8404f7f6547fb9524caad2c52910b",
+      "label": 1
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "2637577fc2f54ce8bfc315eb2d09167c",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "4b84a69be0c2410f8f66bf240d9fd349",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "5c74e18d458044f194578b7d32c913dc",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "2ee9ba58a0814d019ecb335f1506cb61",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "a681de1b97f443aeb5f59968550acfa0",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "f9e746b63680469a928d2b3abcf4c440",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "415af5460ae74fb7855d7cd1132926f6",
+      "label": 0
+    },
+    {
+      "scene": "82cabcf15a1a48aca6bbf082f8710e39",
+      "camera_token": "2f6db3eb09054b93989dc5860f8c5434",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "8d4dd217f5de4468bfe95bd88f1c87da",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "718966c0c122496fac3a16f0bbbadc0d",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "5022279a0ea84786ada896449752c147",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "c9cf8cbbacfd46d08de416faafd5e8e6",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "264764f21e73447ebfbc51aa2d3c52c3",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "6013e3292189491197714ed25e172afe",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "cbe31e16b778486386ed264edeb6f8ef",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "45a074e77c46440eb4cd3ef45460a057",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "81f529086abe466887b4c9c135e80d85",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "93eebef0767a425c96d327a15f659b33",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "36f50a76557f4e46bf2604eb949e1c3f",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "915c92b5f9664a36b17868b9f34cfd1b",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "31c3ed83947a432baaf4ccbb0178cec8",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "ad81b13525354b0c8dfa076bfc3c4fe0",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "30c9131b5a5e42ba98e16020fcc86b34",
+      "label": 0
+    },
+    {
+      "scene": "85889db3628342a482c5c0255e5347e9",
+      "camera_token": "a194548290dc40f6bca2f6bd61c5a327",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "2927ffef5fa44cf9862a06003070a75d",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "8d2746c571af4dbf973500ef98042d04",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "cfc5c795abf94387b7b02d8eee9e344a",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "3c13e5e81ea6470ab665fde4b83ff4cb",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "753bda4b7a5a4a0fa6aeafc43c99bfcf",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "d9a687152a7d4ebb92daabb36c311888",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "36d87d1569214ccd805e3184d2c49897",
+      "label": 1
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "972d6a6f272a45bba1895e4e21a767ed",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "9aca7438c0dc49598868098c9086df47",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "1622fdd7bf09493bac8cdf5d3e1ae5fb",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "a3c9129c2ee74089af16ce20a51b2c58",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "adff43ab03c84b89998329eaa9de599a",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "d22f5429a56f4f90b3db5f3326948269",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "caeb6f4ac5464185ac2f5ea2a066663b",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "670dee75b74241a98f9b7f0256dc6238",
+      "label": 0
+    },
+    {
+      "scene": "9088db17416043e5880a53178bfa461c",
+      "camera_token": "164758d554004485a82b146b58715723",
+      "label": 0
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "f39e26e0dbf34d488ac7b738c9c7ea6c",
+      "label": 1
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "70f20ea09ed046b99c8ee6d2c943b519",
+      "label": 1
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "aeda82974c654c5b9f88ce50bc60a450",
+      "label": 1
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "e64610e8aada4c5eaa4709492c1d96ee",
+      "label": 0
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "52956bd59c2140b9ab7e37b93cd774b9",
+      "label": 0
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "c77996d4bb3443cf962f519b15d6db70",
+      "label": 0
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "6b24fd20f7a5406fa81c3f140e5e0a20",
+      "label": 0
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "172fb9dffe9641438c6b4b039ecddc96",
+      "label": 0
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "fe1b98761f8042b2b96b32dc69cc69a7",
+      "label": 1
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "a26e869e6118432c9cc0e7a011d91ece",
+      "label": 0
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "bb2e2c3e8f344637aed322a6ef764380",
+      "label": 0
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "61be69e730e84b668b5b44e396bef4aa",
+      "label": 0
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "14aff5ee3ffe42559d9c3e6dbf75a827",
+      "label": 0
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "67898ca6cbdb42fb8737ddf180c4ab5f",
+      "label": 1
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "2e71201eac064561956d04ea5fdba11d",
+      "label": 0
+    },
+    {
+      "scene": "952cb0bcd89b4ca4b904cdcbbf595523",
+      "camera_token": "d55f9339b9124b4fbeb51d8ec4774f5e",
+      "label": 1
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "ca4e0e73e1d846aeb9c1aaaa285c031c",
+      "label": 1
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "7e8244f311c8483c85de36a499407caa",
+      "label": 0
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "68093be3bc204f4a8cce379d223b9223",
+      "label": 0
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "d737e36c471540d59a9391a0fc045d97",
+      "label": 1
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "ef6758b5aadc47abafc4040a9d040708",
+      "label": 0
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "746c0863fa2a4e7d9844e68bf1737568",
+      "label": 0
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "1a23e5749a474b5ba73b0bcfe5a32c28",
+      "label": 0
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "ac3417114ee3482291659a6ed8f48b5c",
+      "label": 0
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "203c052416b7454b9f0559005dda848d",
+      "label": 0
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "9b57c12ef7374d488662c207df67d6b2",
+      "label": 0
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "2a70a7503d2549cfaaa4fc698aed9d4d",
+      "label": 1
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "a12b1c69692343289b2e7eae513fb0b3",
+      "label": 0
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "f241a3e4e6a64ab880eaf3c788dd9caa",
+      "label": 0
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "eae85db693da4ed4a80a511736b6d239",
+      "label": 0
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "96df0daa9a7c480788b369364aaf0f5a",
+      "label": 0
+    },
+    {
+      "scene": "9d1307e95c524ca4a51e03087bd57c29",
+      "camera_token": "019d477c6cee448f9e6b7c48da7785b0",
+      "label": 0
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "bb08e31974cf4bb686315bb8c35eb499",
+      "label": 1
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "d8bd1b1ad53c4780a7addcb20f4321ce",
+      "label": 1
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "2c4b1f0968874a3cad973f0ffa42b1bf",
+      "label": 1
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "74e9e39ed8b04d2cbbe353abb92022a3",
+      "label": 1
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "d023fa0443db43b8b9f7ec5f7b1a5095",
+      "label": 0
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "ab55c46d49cc40e085793a4d007088e5",
+      "label": 0
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "09c6bdb6820047429775639444f50ed9",
+      "label": 0
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "0978563fdce04a3c99facc4100707476",
+      "label": 0
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "57406267f3f14f6fbcf36323e370c81a",
+      "label": 1
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "85fbda8684ac48b2bc5dde124fadf1ec",
+      "label": 1
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "13b0eb9b274a4ea9ae2dc7fa412d61f8",
+      "label": 1
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "9ff4dbbcfaa444a0a28f4f16a6edc6a4",
+      "label": 1
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "77d01fa570d34de698db7ccd4f8184d3",
+      "label": 1
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "b918c8d9d2234c17b67b8d20ce91c64f",
+      "label": 0
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "2c0ca1927e5c4046b913838499463e9b",
+      "label": 1
+    },
+    {
+      "scene": "a499ee875da34e2b9655afb999edb8a9",
+      "camera_token": "2d4ab0700b5a4d588a5e6538b6895451",
+      "label": 1
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "a1692a4c1ba846c8809db4604d82a922",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "d281085de0904cc0bf2c162ee79e7ae0",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "55cfc4871551455e8463ae1fb2c6f283",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "97bc3ea89f244b998621be427088d474",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "0db875a73a9e4c2d9997ecd03e4d29a1",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "f13a3583014e452b91e38d678a07428a",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "395858e0d7fa4e20b2368aead3faefa8",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "41926183940c4a6da6ca66801fec47e2",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "f38967b5e6654ae7a6e0dfe194b442f5",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "237bf6c5a8d7432f9c77c51a2947ddde",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "0dd86dbbd6b2458ca162cc9ade6b16be",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "9be3ab89a77144e9883059fb580dfb5c",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "c9535cad79284da382bd10004172aeb9",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "6fb0631d4e4f409f95f1dc755df2190f",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "993c0027fb604cf5bccd1519818d6cb3",
+      "label": 0
+    },
+    {
+      "scene": "afbc2583cc324938b2e8931d42c83e6b",
+      "camera_token": "38faa13c7d4147b3b398f005692b19b8",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "c60ae72220ad4d2e8c4148a918359cdb",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "a09a7da2aa1e48359a8b1cfffe728ebc",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "4cdc3fb4c2134ca7986b9517bd73e91e",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "f823ebe8a08a4f4dbd486845a02a9f59",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "8728f729884d4d36a15374615f30f024",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "c654a0e5e200454384380d8e662494ad",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "5951e6a70e9145969ae54f1f262029ec",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "6a6e9f3278ac44c9ab7f0cfc343449cb",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "70615d6125c046f1991c2bd64636a893",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "e82a9fc2cb9045de8f7a08115e3a79ca",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "7aa4d007a9cf42ed9a76b8332b3f5069",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "2f7d0211ca4d4d64869feefb93285edd",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "419c89571df14040844fd7d4e5bccb71",
+      "label": 1
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "30ae73166a264271839d3f4425940b3d",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "c77008e087e44eebb85ffb9da07250c3",
+      "label": 0
+    },
+    {
+      "scene": "b789de07180846cc972118ee6d1fb027",
+      "camera_token": "61a561f474f2408f8e03137df883d433",
+      "label": 0
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "99b5da76a1994c82ab976f4c4bb63f43",
+      "label": 0
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "2fb9cacd636442d097ba936e840a7bbe",
+      "label": 0
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "884b764f85484f3c9883a9457d1f6f84",
+      "label": 0
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "f452333fb113423485c5eca9c03e2f70",
+      "label": 0
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "c8b7c3a96c444e459e820b82ed1fe4ea",
+      "label": 0
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "1e2e28ee11974a4fbc37ccc4d686920e",
+      "label": 1
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "bdc0084093e043dd9ad5d94614315bd0",
+      "label": 1
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "b3f2ef5f6e484d56bbfa539bc5fa6ec3",
+      "label": 0
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "82b4ac2f7a644fb5a3848caa75ca7b41",
+      "label": 1
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "c2ba10bc073548ae922c3513ae40a067",
+      "label": 1
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "6caf4163535b40518ee968780aada772",
+      "label": 1
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "0326d3fc5550422b8cde0829689659fa",
+      "label": 1
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "57d75eff6d894f928fe6b9d71227d16f",
+      "label": 0
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "a92d42c156904bd4802fd07551b33814",
+      "label": 1
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "ccab46d7dc6f405bac535fc7f9fe48e9",
+      "label": 0
+    },
+    {
+      "scene": "c164a8e8e8b8489f964f711f472789be",
+      "camera_token": "8e19ea5577324e408df27cb51361ccea",
+      "label": 0
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "accb4279536244e1a8c148ca5eebc62c",
+      "label": 1
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "61f54af865304b2facd346e6cbe6f03f",
+      "label": 0
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "5e073a27c2894ad791cfe99b0f10d275",
+      "label": 1
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "b3897babb3d244a29195a52d7401fa7d",
+      "label": 0
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "95949106089e4683b5e4b4fffe6c68c5",
+      "label": 0
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "d15e37ef157c4f6c960f53d457a7934b",
+      "label": 1
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "ce1694cb80184721a3a9d92ce159e162",
+      "label": 1
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "1da71cc7344443f68fcd150a27954657",
+      "label": 1
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "7a9f4156d9d645068cbdbac329476e6b",
+      "label": 0
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "e5cbecbcd7674a328f00b6126f899984",
+      "label": 0
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "41ca550c74794909901060c1763499fe",
+      "label": 1
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "a377e9267e6f4c279343f7ce59632ca1",
+      "label": 1
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "f2c5f57a78ea4eccb7dfeacad909fcb1",
+      "label": 0
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "0a29cbce6ed347a398c3369345d002fb",
+      "label": 0
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "b578b8a4cdd44f0499ccaefcdacdf2fe",
+      "label": 0
+    },
+    {
+      "scene": "c65c4acf86954f8cbd53a3541a3bfa3a",
+      "camera_token": "1ea122cf56c74554ba117a8a179dad26",
+      "label": 0
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "e3d495d4ac534d54b321f50006683844",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "d0d9ef23e3934ea09d55afdc24db9827",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "ddbc1befa70f4b49a0824f63a920676b",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "c311678f400e471d84e785652dd87a7a",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "81b6368f6af9417684cefeb6661a14e7",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "ad609ca688444331b3218f664d644473",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "e0bc3ff06fe348fdb56039c640be0ac3",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "357a06d0a5a44506b161c072c7247807",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "06c1523315b14aa7a0dfa4afacafb9e6",
+      "label": 0
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "addcad764798404b8141c9d40b413e73",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "4bc3a28622964e9f9ab28a68614189f1",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "6bd85a6773944798ae0be117d40d4fdc",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "5979f20786b745c5b05c21d8badc2ed8",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "174d78fa966f42f9a9732ff84de02418",
+      "label": 1
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "de48c26fdae74181bf94ee9cd7d5f61f",
+      "label": 0
+    },
+    {
+      "scene": "cc8c0bf57f984915a77078b10eb33198",
+      "camera_token": "bf8c213cfaad4861907cd2677dc2dbcd",
+      "label": 1
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "d1afa8daba8347df9e2c2dd71349bd6e",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "ec1d16caa3a2453ba9295ba903d7348a",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "5f91b9afee56402ea44ac653e8089714",
+      "label": 1
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "6b7c28bbe54146699d66bfec520ca84f",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "8fc2510669cc46bab3e51c7e9ae9d1c3",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "04b32a67ca6f405d9eba12c1438f26b7",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "20519c05a3a34d9ca3ff75be3b6745ed",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "c50b6641bcb64ad8bfc6cd5032d7c5c1",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "bd4b2a085b0544eaaf8253e73c7ad6da",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "3b1c8b868ef64b79bf41a7bdb047eedf",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "c67ba5d256a042b9bbfa1f5dda134de3",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "7cda6ff1a02c4363ac714510128ae235",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "b0f426d4ea5a41df8a05462117c7eac2",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "bab52deaa0f840de8b364abcefc6fcdf",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "2caeea2dd4d74995878a837e5126b79d",
+      "label": 0
+    },
+    {
+      "scene": "d3b86ca0a17840109e9e049b3dd40037",
+      "camera_token": "497eae3d1a154a7dba962de333f379d4",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "629da0cec6e84c159fed48f7c3ccafac",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "91bb1897f021417c9006dd8c0604340c",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "cd7cd1aa05d04862a0b8c346f291167e",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "4533b16ea9124957960f9ccd5eeb2429",
+      "label": 1
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "be6fb7ba760d4c94834582f6ad761252",
+      "label": 1
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "6b624130797744aaa0d2103ee47080d0",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "a05d0c1ad7d541d9a6f7c4e963555fb0",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "4e4858e6e8cf442aa77238755f7a4d4a",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "75eda5e473a64573a978b923da722bc4",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "5142afdaddc24595b44a210fc39b52ab",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "dd508289c957487b969d55c879df3781",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "f567ac89901f4f81b4f65fed6aa1f93c",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "e39d8498f61e4053b47b41fb297d66ea",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "adf5fff3a1634f1a9b472495f3a54fd3",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "552b0ec30c78436e8ea464cff1c604a3",
+      "label": 0
+    },
+    {
+      "scene": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+      "camera_token": "243364c317fa40cca58f8ed708a0bf88",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "b7454695ded7454c8cd3d0c246efc606",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "f820144f16b649e18c62ab5469ca1216",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "657b6cda1f4548bdb6a2a265d1bacf0e",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "7770093d4a844d1d83cf2a0fc7bbf0a1",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "b3f8af73762a4988a3ae7b293ff1e816",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "58eb0e0bbaaf450292347f79ea7b1378",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "72d2b4dff5ca495dadf71d64c303797b",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "c69ff4805c354dc1bff32f7dfd2a33bd",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "514d37a295ee4a9cbe296fb7aefd4e19",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "1637e65174ea4f4b82db7aea751b5ed4",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "f85e33c4d7e3426ea76fe169ce27871c",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "53b45ab16f9544d1a4ee217c9af15b29",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "ccd9212e86bc4fa59f7e13bd076c4c40",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "d0116ebaf74c4b7581f2be2d0619ae4d",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "5e41497058494c1bb2a6c68b0893d9ef",
+      "label": 0
+    },
+    {
+      "scene": "e6f1a7e6218a4737bfedc6af90926b3e",
+      "camera_token": "d947fc3f5f4f4e32bc2251e33b659b5c",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "c2668f6dc21e4c8f9c06d23f356718fc",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "ba1c5a16da504abcbf66dc982a043804",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "f199c3adc7a343d986c511891e25c1fa",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "92aabd23d285495d8aeb6a14828810aa",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "ccc9cd2013c04a7aa70a1738d895e8fb",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "eb01c6ff529e4d3c8c92a43e455aa305",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "1be52679a0844c4dae9b4c5b07ec8a30",
+      "label": 1
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "2141eaef74804418a3ca33797fcaad99",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "5312f013759847a4bf8527258462084d",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "60409dff55f6434d86ee5442f50f91b4",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "04c83d93365a47789f56a34b7e28cbf3",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "2de216ead10a4b10ba17158be3786e3e",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "fbddf9c575a3484ba4a4bcae3a44ce6d",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "034ad6e8564e4b4bb3b706e0a9af0cf5",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "94480f87ae804cb58ccd4e3555271e8b",
+      "label": 0
+    },
+    {
+      "scene": "ed242d80ccb34b139aaf9ab89859332e",
+      "camera_token": "c8ca55a7e02d497ab484919dc308c8d5",
+      "label": 0
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "266336d8585d404aa397202ed8d2745d",
+      "label": 0
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "ce821b9a90df435b9f96a88f6ab7e22e",
+      "label": 0
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "590aa4e3e8c342039c3ac3a3d29cf4f8",
+      "label": 1
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "30305f2c40a64451b3cbb9d9e07f63a6",
+      "label": 1
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "7e9a3c42c4d9466b868db7ede5bc90cd",
+      "label": 0
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "5e46133d15824385a47353fa76458513",
+      "label": 0
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "864b25105c2b4599b29829ac4a5d6ac6",
+      "label": 0
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "a36d8217f0134d199ae10e8c32d87035",
+      "label": 1
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "2a8d524465664fc4ad88d2cb9a817bd0",
+      "label": 0
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "661934c847014ab5b015cabf009b370a",
+      "label": 0
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "72422522a3a44ab2bbeeeb6e14455f43",
+      "label": 0
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "91bfe4c36a914bf6beeb0a8abdef2395",
+      "label": 0
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "38ceee7d4c8b4b9893bd72dc02a692b2",
+      "label": 0
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "7409891045b34fcd8055189ddebe9952",
+      "label": 1
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "144143f1704141b8bb1548d39aa467d4",
+      "label": 1
+    },
+    {
+      "scene": "f5b29a1e09d04355adcd60ab72de006b",
+      "camera_token": "d1d5919d0ac64bb98eca0d007997b86a",
+      "label": 0
+    }
+  ],
+  "test": [
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "6f309fc04832455381604123e37dd198",
+      "label": 0
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "6e04b0c59aa7418cb1495133ee4ac189",
+      "label": 0
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "3e5e7b2d84a2498cb79f3598493edcc8",
+      "label": 0
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "1a2663450ea047c2bbda1203a8ae8ef0",
+      "label": 1
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "6c684c536bc94fdabcb051ffefe60a04",
+      "label": 0
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "c292141d696b48ceb4868f3e40f08fb3",
+      "label": 0
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "eb2aa8d7718841f987ccaccb3ae2aa2a",
+      "label": 0
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "7852bec23c774407ba4d0493f16c343f",
+      "label": 0
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "f8df0d5a00ce44679c57c2f487ce1c9e",
+      "label": 0
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "f413fc19680749e99469e0bd4c0dcb0e",
+      "label": 0
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "2b378342029d4cb9bedbaeaa780f3d42",
+      "label": 1
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "54862023883e46f08d4785ccb3605808",
+      "label": 1
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "5eef6ae480594c0ba7c11b04d31d7fcc",
+      "label": 1
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "b5697847faf34d1ca751dbee637bbbba",
+      "label": 1
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "7696e8a046ce408aa4564f53a44c06d0",
+      "label": 0
+    },
+    {
+      "scene": "07aed9dae37340a997535ad99138e243",
+      "camera_token": "8a3d1303b6a5431aac24d81e87caad50",
+      "label": 1
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "98f0d5047e9241bfaf69f0ab367ea116",
+      "label": 1
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "c2b21f714061416ba6a969cfd1de7a96",
+      "label": 1
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "d51e5bef454d49168755510e029b6f91",
+      "label": 1
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "f62f851454c34939aadcb4338c23911a",
+      "label": 1
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "2d646911166a480e94e14199bfc438e1",
+      "label": 0
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "251e7a6c434f4dba9167173f856388ce",
+      "label": 1
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "cedcb293faa64e9a928cccbe389a0f26",
+      "label": 0
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "9394ba8fc2764018a29b257739a85ab8",
+      "label": 0
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "37c68973920e4e36b8eeb5354de6da7c",
+      "label": 0
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "fbaac1381cee46878d12075e6b5c3e36",
+      "label": 0
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "659393c601ec4ef6982a15710fe549a4",
+      "label": 1
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "31c4486a4d61413c8ac5ec47249ad46c",
+      "label": 0
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "e0b828a2a1bf4bdbaaaeb7822e7891dc",
+      "label": 1
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "ad002beaa50d4c209fb4f979a8764a3b",
+      "label": 0
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "cea0ab9ec8924ae5bfbf56ae0a6585c7",
+      "label": 0
+    },
+    {
+      "scene": "112ca771e318478a88cfa692f61ffcac",
+      "camera_token": "f2bb7f86b1334616a4b800e6548468b0",
+      "label": 0
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "c114933a6c5642f597c34341e17af64a",
+      "label": 0
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "168d295ea3ed4ee7abc9c22ce6b8f02d",
+      "label": 1
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "9ff678ca305c4387a0c6d0287e990b39",
+      "label": 1
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "93accc762daa4f50aa339aaa472efcee",
+      "label": 1
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "23f52c91a88d4e58a6ad8530ffc8fc23",
+      "label": 0
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "a2f7c0a037734526b93b367f2dffa4f5",
+      "label": 1
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "b45838e8656c42bc870a0dc9979292c6",
+      "label": 1
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "21a453e14b3c453f87112269cd497146",
+      "label": 0
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "ee49996144d74ce9aff5644322332180",
+      "label": 1
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "27b2aecc7f98455aacd969cbd158d4c2",
+      "label": 0
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "42c68e41cfcb420a8ef7734447094a12",
+      "label": 0
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "d2d30e8226cd45ecbfa76ebaddf1880c",
+      "label": 0
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "f57f525b22db4af2a2cadc7a98ac4a70",
+      "label": 1
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "51a6e5becbb14b1daaf4f8193d37677f",
+      "label": 1
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "59b94e2201dc4ed196ceff237f102c44",
+      "label": 1
+    },
+    {
+      "scene": "1aa633b683174280b243e0a9a7ad9171",
+      "camera_token": "769239d63a88478485ad023a9e4d3db2",
+      "label": 0
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "c1f23ad273a145688abe7ee906a828e0",
+      "label": 1
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "e2e7be4cfe5c48899f3d7e6856310ba7",
+      "label": 1
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "7b9d8360a4b8420fa7660948eb5dbb06",
+      "label": 1
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "6745db27cd8a46e1af3a651a8b3f3609",
+      "label": 1
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "1e5159ffb822498aade7a6b50d869d7e",
+      "label": 1
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "5faff3521c2145b68c550e14261043f1",
+      "label": 0
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "eea109bbf2bd4d85a799fc875d54e453",
+      "label": 1
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "a7bdf9380ea24564a608018acbb9a34e",
+      "label": 0
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "bf53630f2c854593bcb690d2e6b56e29",
+      "label": 0
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "cdb5dc1494824ce6873d9992003a0704",
+      "label": 0
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "3fba060214de495eb56ef5218a27b455",
+      "label": 0
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "c6b8f0e8fe664787858df3309d96f02f",
+      "label": 0
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "00f474d5cc0d4271b9d09fe04483d26d",
+      "label": 0
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "1af65bf2a11e49ddaec28cb3dc2e66cd",
+      "label": 0
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "d6defb43047c48d7afa65284a0faf44a",
+      "label": 0
+    },
+    {
+      "scene": "2ca15f59d656489a8b1a0be4d9bead4e",
+      "camera_token": "d5ee050bd0364192850c7742fe0b78cf",
+      "label": 0
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "1180915d9b57488c94500f5a17892f5a",
+      "label": 1
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "cd1eb259908848b5a40f755c1ffbc264",
+      "label": 0
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "82649d2f6eae4716b6cd5e54b703f4c6",
+      "label": 1
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "4e8a851f57274347a4de8b089c90a648",
+      "label": 1
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "39d31fe7f2ee42fa89cad868a4efaf79",
+      "label": 0
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "8107b130ae0f4d249fbe534c84a7654e",
+      "label": 0
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "918125af8d194c91a303387b54ade637",
+      "label": 1
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "ddf6c35755824850b33ec4e38dbf0f4a",
+      "label": 0
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "460589d8ae1f434cb84d9a623e600e14",
+      "label": 1
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "997098448f094178a594a44b66d9a076",
+      "label": 1
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "8ec30c5bc7614e50b3ac44a4768d3871",
+      "label": 1
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "ae43035125524ae683a418793f56409f",
+      "label": 0
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "ac00a20b30034ca9ad20f11b0807c1e2",
+      "label": 0
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "d44d0b66851a41cf9fdabc3ee5a03459",
+      "label": 1
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "766d254ee58b4e00956dd79f4f9b5de0",
+      "label": 0
+    },
+    {
+      "scene": "3045ed93c2534ec2a5cabea89b186bd9",
+      "camera_token": "cf7bed709431494d85af3baaa47f4d2a",
+      "label": 0
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "9b51c82707a64dee87e556c38a4359d8",
+      "label": 1
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "60bef3f9a09a4a49824eb5bff8a4bb5f",
+      "label": 1
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "9a8c1a11ebbd4828891083683cfd39a4",
+      "label": 1
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "522779cd4e514a23a141bf6e0c94896b",
+      "label": 0
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "954391dec9ac4cebbf99b85c66e090cf",
+      "label": 1
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "8019741e6967482aa728ee8e78ab9be0",
+      "label": 0
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "ebbcf58615da4858981eae18320d5e57",
+      "label": 0
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "7e4284a10ca04893b75e4854d1ed5d31",
+      "label": 0
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "be310602c541406a8fff1b06328c417b",
+      "label": 0
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "527d1783ca2e47b58fa42786f25a0190",
+      "label": 0
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "21c7de16724746cb8a99b22f40118c2c",
+      "label": 0
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "f020fbe7978741319a965bf22d362888",
+      "label": 1
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "abae643c70b9408c8829fb346237fb6f",
+      "label": 1
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "0708bb07ccbb4b57a2acc5a1579b12e8",
+      "label": 0
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "5b1c2fa902b94f9ab2f7527663a0ddc2",
+      "label": 1
+    },
+    {
+      "scene": "36f27b26ef4c423c9b79ac984dc33bae",
+      "camera_token": "541dee2dd4964689990cc4fc86e1d38c",
+      "label": 1
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "155b360cb7d6468688ff7f59782e325d",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "9a76cd2ba8134ff2bee4de727c251bf7",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "17a47066167a45319e37fcacb565046a",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "7e2ccb95a53341ffac537a30d8deee3a",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "a0e9fb7759fc4580ac7eb0ead7cf0852",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "077709d8eae743bd895f918849b3fc0b",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "df461cdce7244dd094ebe0e3dedbb616",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "f6b03175ac9d42c78448ca43fd09a446",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "1c25f0c1649b48579752745d053c2b70",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "bb83e7288e5f4f738bd58d70f261a35b",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "c9ab43a991ff4acaae12bb779260cdda",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "75736a8af08c494e9faa8799160adea6",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "12ffae785a854710b6cc86c23aeb8eb3",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "163d6d71873c4ad1a9263a0e3f66c3df",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "463ff1116cc448bfb474eb4f4eeb37e7",
+      "label": 0
+    },
+    {
+      "scene": "3b2ee26cb8484f77895bc336663df502",
+      "camera_token": "23e691248c4f4307a5484ba1994980a2",
+      "label": 0
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "bd8edc7862984fd597f5931ca0ee20c0",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "76f58c43b338469c903b6fdeb8473e57",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "0df982aa50374ffcb33dae258e8ec734",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "afaf74005dd94c36b7b9d1dab0d11088",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "62a32e9fb6b44315843f5af878722e3a",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "5d3eecba2fbf449a83354acc44272271",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "40c0df9ba4c54b6983de25067213a58f",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "cacac43fc74946bc9c25b3e0e7683489",
+      "label": 0
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "9090a5834909485aa4de023d53099594",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "761d79a470cf4a879fa8a9ad5400eb30",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "ba09b2a8ce4145808cb12afafd2badf6",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "59ff1265577c4ae085fbe8cc13a04d56",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "4c3e4e380378456291a9363d07a09f39",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "0bfa2a37728a4dc68754784ed272c953",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "175042d1bbe143baa09a77eda8741aa8",
+      "label": 1
+    },
+    {
+      "scene": "41fde20fedcd4d22ab26811688612870",
+      "camera_token": "b61e57e314914141a82f6a87c46a734c",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "3b6a5ac535ed48118e2da955cfb7a2dd",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "a9b1ec60449b491dbedd914473140ef2",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "b8e38de55e144f3d86453a83dda3fb7d",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "3eb949fba62b496b98bd0d45f2d4ef94",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "a36fdf951f8548f6b4ba762ddfdbbab5",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "24d3b35f3f3b48228191c635fe4a6891",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "5cc5b75a811248f28d871b81a7a84431",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "5823482d86ad49f29cd8231b23ad5d52",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "fdcbe798e08d4165975da2d6cf9fcfe8",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "d87b3017c367431698eb35083894ed3a",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "64fd19f5a98d410184af72aad9ec34dc",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "8cc6610fa67f4be1ba12e615f27212ad",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "e8bea1bef98548318139ff184aa81cca",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "c21bc7052e3f4963836cab8ee0a2b5be",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "02151868ba524288b7a26b3ec44fa37a",
+      "label": 0
+    },
+    {
+      "scene": "50ff554b3ecb4d208849d042b7643715",
+      "camera_token": "0ef6a01575d247138127e679e7cc9bf8",
+      "label": 0
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "e43110b6d0a94544b685befd26744294",
+      "label": 0
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "1324b76c96614c93a7b57cc13ce4e3d7",
+      "label": 0
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "a6f3cc8e642641e9b5847cb3c3fd61a8",
+      "label": 0
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "51fddfb216aa4e72b35db1e6884a51db",
+      "label": 0
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "3bad8a086fce45c09ca00859c68af3d2",
+      "label": 0
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "8087a5220b024be5af304d036104966a",
+      "label": 0
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "8526e79c25044f79b9bfff28ba66314b",
+      "label": 1
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "74fc2ed2dda8463f90bf312a8b963f57",
+      "label": 1
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "21032b9ef8154277a2db269ed8fe38f3",
+      "label": 0
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "bfdf3e9578dd44c7bf30cf2ad8f3833a",
+      "label": 0
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "6c416cae15b34d95b8517adbcba97550",
+      "label": 0
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "22c1107390bc4ce6a20842e6ae31d67d",
+      "label": 1
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "502fa4bf1040449d922016869a6a154f",
+      "label": 1
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "443cf4461ff3428aa05f1a6809010abf",
+      "label": 0
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "891b71087de749808fa8f48b8bd3a51e",
+      "label": 0
+    },
+    {
+      "scene": "57dc3221a3d845b5ab17ff0f98ce336f",
+      "camera_token": "3a174d207b984724aa5ac7a830ee2c49",
+      "label": 0
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "f4035ea3782e40bd944ea3f22d4cfe1b",
+      "label": 0
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "f92ff56a97f0450ea2c8c35c68fdb810",
+      "label": 1
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "abb827bdaf5845d4a14b7005df498466",
+      "label": 1
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "45e493fad0f548fc8cf8e272f90e1465",
+      "label": 0
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "7c64b02f68aa463d9c335966a91e3ea7",
+      "label": 0
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "16baa50b722646bf8b0b98fc2dac4814",
+      "label": 0
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "7ad2a5d359fc4fb7bdd826a7dc032437",
+      "label": 0
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "38eaeda9f08342ba9ae1a84a06d1592b",
+      "label": 0
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "f613f3156558400f95274c558c5332cf",
+      "label": 0
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "d8c3666828194217a2412b28cc4690b9",
+      "label": 0
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "85460552056e41f594d957f2fbf2a45a",
+      "label": 0
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "f89f066f7b77469da4b33d4920bd3a3f",
+      "label": 1
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "c2d83d9bb90342619a1b546010f274a7",
+      "label": 1
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "6d696aa878404c2fbcb7c66e3735f152",
+      "label": 0
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "959e34a8720141718db7437ea513dcb0",
+      "label": 0
+    },
+    {
+      "scene": "64bfc5edd71147858ce7446892d7f864",
+      "camera_token": "3f1ee98840614ee683fa2bb748d50ac5",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "542e968fa6a94bef86b6301f4ba71d3d",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "6134ad5cbc6a4b79b3850b6c5989daa4",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "a0ce062353204dea88f32215b4549f44",
+      "label": 0
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "155b60f719b1453ab76018dfe2ac29b6",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "1ee4c052d0f649198dc00ca4301cb475",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "7ccaf7efac1842dda9e3d65b8f2c83fa",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "00cd1e7809404b9196c6d9afcb4b501b",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "132fbd708efc48868ff317756157359e",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "35e4244609db4de697965400007a092a",
+      "label": 0
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "6a866d6bac5a46cd8606117367375548",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "da6817a0e4bb480ebadc3155a97e4dd4",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "090f1e869ab94733b00391c82116edab",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "6f3b442beadc4e0aa877ab7572924fb1",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "d95918b03e034f558b861c4c754721e3",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "1460c9cbaa3746549d53dd6de69bfdf0",
+      "label": 1
+    },
+    {
+      "scene": "696a45dbd11346b794fdce43fa0a1770",
+      "camera_token": "2b09a16d26ef4c4cad1d6a7d6843ce9c",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "d8d124dad0d048309c336f1f8d08c433",
+      "label": 1
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "4818a25bb9234db8be244b5dffe143d2",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "5c0adc4f69f84ad2abb114983b3b1154",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "02405d68484042a9ac5d7228a4642312",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "95fb5d7a55ad47ecbd95dafc342b157b",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "fed7cdd76dee421bbf80771a3b71106a",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "400feb8e0cc14575b5b941493568aa3b",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "f24101cb990a4f17a3e3a248cd15e07a",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "5ab05395d011454186f84acd01ca0a91",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "2ba842210fc3411385bbeb70390b9a0e",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "3a691b93ac9c4165906b853978db030a",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "6b4bacdcb6a64fa9b9bcf4cb0493168c",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "a45ee4af284d4699b25aa38133d786e9",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "7a23d81097ea4a67bec60221913854d0",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "e78b565bd9c64d3089d7edb02fee39f9",
+      "label": 0
+    },
+    {
+      "scene": "7052d21b95fc4bae8761b8d9524f3e42",
+      "camera_token": "cc5209a9573f4832866050faab0af51f",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "f2b277443fcc4a73b59ca00d07ad638a",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "4d9b5b7599cb4ccb9d8cf2875fabd043",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "4d87622cfbd241da8698d8df75efd2a2",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "8ea07cb034c347ae898570c2cfe59a50",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "631484f3ff81497283f082b982484666",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "aaf26c31da0b4bdb93c313ea2aeaaa44",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "fa92769a0c134fc39bd893225e9b87e2",
+      "label": 1
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "a32b98c85b3f47cda558fa876d92b049",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "0906ed0add904fa9b0445de10242d9d1",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "2eb8b94a62214290bb9ea02b633a5e1f",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "1413ab1829f54056b83a7f87818dca96",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "95b077e281c14600b06985f9507278e7",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "dfe569bf73ff49e8a466758ae87c9ec7",
+      "label": 1
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "dfc99a9acd634d74bca8b649db9cd22c",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "23118233f2a245fd82de1772c07c47bf",
+      "label": 0
+    },
+    {
+      "scene": "7bd098ac88cb4221addd19202a7ea5de",
+      "camera_token": "55d28a7694c442529924a47298825246",
+      "label": 0
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "cd3e69ba3563444792d99fdcf3f6a9a6",
+      "label": 1
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "9d520ad9fbc34458a19b3d3d047d29e5",
+      "label": 0
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "d864a63fb7134d6cb3ae401004eec710",
+      "label": 0
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "fbc7489769ca45f8a80bfcf60abd7647",
+      "label": 1
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "244d5e9c1f634224b31d48095d57d4b3",
+      "label": 1
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "ecae40cb2e2a4e4f8834a3893b2490d9",
+      "label": 1
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "b2b9c1c1ebad4c40a06e499b2d41fd9f",
+      "label": 0
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "a63656dd849149b4b0dbb46589e0fd09",
+      "label": 1
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "e15e66fd9e3948cdb7e39bfb13aab86e",
+      "label": 0
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "72e4dfc545c7483896bb52ef3335b121",
+      "label": 0
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "6ab5f4de2e0a49afa7e41ea6a29c9bda",
+      "label": 0
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "d1fa97f0048042cf853833ccf5220277",
+      "label": 0
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "0afb23b1dafb4273b0fd665225c354bb",
+      "label": 0
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "75c4bbce3efc4b77b103d7ac80d85005",
+      "label": 0
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "988ce193c84045f2ae6ef87505e33443",
+      "label": 0
+    },
+    {
+      "scene": "8377abf77f464a9cb62eacf63f383422",
+      "camera_token": "2a0ca237149b4a6ea14badd602cc002f",
+      "label": 0
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "36152f84d62543d39735fae2e4529d12",
+      "label": 1
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "2754853ab7ce4b0c89c5081625af1ee2",
+      "label": 1
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "81df1728216848129e38b018f3ccfac7",
+      "label": 0
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "5a589f8d8510482ea9be7b98e080bd71",
+      "label": 0
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "7e0b82ee7fab498e8afd10da3f20a287",
+      "label": 0
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "b93a3904c5564d4fa78eb3ae32465cc9",
+      "label": 1
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "0d9a6733bd694f1e8860658d83f9a9a3",
+      "label": 0
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "474b156da78940f29bcd1c729543b771",
+      "label": 0
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "f0245353c5444a3ea37845b1b3663bc1",
+      "label": 0
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "be8decdd9f474d52a993fe3a6b9ab99c",
+      "label": 0
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "12df3de6ee674697bec5920ba7f7426c",
+      "label": 1
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "eee5ac9c33364a05a9225ed4ff82f3ee",
+      "label": 0
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "96cfa136abc944e188bc517d8e6cad4b",
+      "label": 0
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "194b98fff22c431f99f1696f31dd985c",
+      "label": 1
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "2b85d2f5c525419cbe98a8c1c731d439",
+      "label": 1
+    },
+    {
+      "scene": "8e3364691ee94c698458e0913a29af78",
+      "camera_token": "964d23058f1c4aa0bd5c298c77214b3b",
+      "label": 0
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "e20b7a505dfb442e965f9c6802d4bacb",
+      "label": 0
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "d5b0863184b045299cac8040bdcd8ae7",
+      "label": 0
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "5b5ce16760024d52b8409c52e495d564",
+      "label": 0
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "74834fa29f3b4281ae602fe556c5ebdf",
+      "label": 1
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "2e7255db310f4299a123039a391eaa90",
+      "label": 0
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "fe938bb294124ce9aea6be1b27642403",
+      "label": 1
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "c799009c502340908689e827dc966652",
+      "label": 0
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "7dc47fca31674a96b10626c093839439",
+      "label": 0
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "a8b6268bf6b14a3983e13444296bc158",
+      "label": 0
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "50273097fb464a94a62a9122168f6269",
+      "label": 1
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "b71c103df9064812ab00367eca7d58a2",
+      "label": 1
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "80e43ce8d6024c289c67bc261d789d6d",
+      "label": 0
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "914204349b9e489899c27916401baec0",
+      "label": 0
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "a96778fb8bee401d977ba85266ec4b57",
+      "label": 0
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "ef746b0d75dd43f49270476ca412b868",
+      "label": 0
+    },
+    {
+      "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+      "camera_token": "0faa5241f67f44a4b32db4260ba24e63",
+      "label": 1
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "625cf386c561468fbe2c8f75425e3388",
+      "label": 0
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "02a4a3f993aa4ca78f4c94f1bfa5d909",
+      "label": 1
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "4fa6885d2688488ebf907328a15f79d7",
+      "label": 0
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "44c8c64bcc144a479ba21c6bcc288d5a",
+      "label": 1
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "d84e75684ce749bcb55311e522a60b9b",
+      "label": 1
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "0f620160885f45c4b5fbadd68b05d20b",
+      "label": 0
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "617eb6e72a024ac69ca3b6b30e96d57f",
+      "label": 1
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "eb60776a811f4dd494737187d8d6447a",
+      "label": 0
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "cf85025aee3949febe7a99c49731831f",
+      "label": 1
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "482777fb8c384c98a0009daa7805174a",
+      "label": 0
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "4988d9d80a3047f298f147c07cf4eba1",
+      "label": 1
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "c2d46e3263a44fe6845b69dceed02408",
+      "label": 0
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "87715ffa797548c5b6fcf06187db272d",
+      "label": 1
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "1292c2a4ba704b6ab216f08fec81c45c",
+      "label": 1
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "bcc7d2f966e04a4dbbf080374ba59654",
+      "label": 0
+    },
+    {
+      "scene": "955ff42a1990442d868cdfc0c01583d4",
+      "camera_token": "2efca7cceada47138cef7ceb525a9f34",
+      "label": 0
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "6e5a897e9dfd401cb6246f407cc65b00",
+      "label": 0
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "06418106df23404687f5262d08ff30e6",
+      "label": 1
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "d325c395825945d0b13a73e633378eac",
+      "label": 1
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "ea84f8707e004c7683f85e7f2fc19d68",
+      "label": 0
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "74abbc65ea4f4a619f4fe52e500d2de2",
+      "label": 1
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "09db9d4d7d9c41f4bb13feac162af59d",
+      "label": 1
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "85125148736d45ec9cf7d11a585b71e2",
+      "label": 1
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "71f99fac9c7d4f7bbdcb2ecfc8e37941",
+      "label": 1
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "6a44c1d9d1d64be6858ce3f854d5cf0e",
+      "label": 0
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "879fdcb5fe2c4eaebb449e5d3e263ac3",
+      "label": 1
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "9087b9e5991041bdb721a4d21ccaeed8",
+      "label": 1
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "a7b7b775636c457280b698d364a4f408",
+      "label": 0
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "005542b189aa4fc3b419e0db79e7a981",
+      "label": 1
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "cba4c44aa7784bbe9bc289bb9ff967d2",
+      "label": 0
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "477aff67ad6d406692c2fb8b82b47781",
+      "label": 0
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera_token": "d3141e390c2342c986c5bb776881edff",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "390987171598463da2ddb5958f139685",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "34bea78c1bac4b67b333365c77155853",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "6c79834d5a024fff88b6d666f7659bc5",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "7e05ba48caa841329c7419b43e04b040",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "67e757ef12844854a0ec2e0464cb38b5",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "e7feb7c71e364dca9dfa1d4975d317b8",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "ff5d13fa29964c96ac1bdfe2f967466e",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "1bd19990f6a24894ad02fd022e052290",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "b59655380ebd44daa450f19e415a6649",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "44cf9b804c2641a99d439ff56584af8c",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "2e610a493c284688b45fb52e34e4bab8",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "727e8f514f474ad9a94663cb5486b497",
+      "label": 1
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "e1b637be7c484c1581906f9ea0f2f82f",
+      "label": 1
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "775a55f52ff44805948f590526269891",
+      "label": 0
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "43ea38fb600a4f5abe11f3e65f0fb0ca",
+      "label": 1
+    },
+    {
+      "scene": "a7d073bc435b4356a0a9a5ebfb61f229",
+      "camera_token": "b9f1ca230e6b442fa9b933626925ad9f",
+      "label": 0
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "13f36037a01c4528bfc790b8aea66af6",
+      "label": 1
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "15e129a96de84a1b862760700b20a451",
+      "label": 0
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "5f906e61fbf64309bc6f554dc7cc58a3",
+      "label": 1
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "060d299682a44ccdaa829b477f48ef3a",
+      "label": 1
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "0f130d4698394926821c0f0d769a5918",
+      "label": 0
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "ec057c4a6d2f4632a2a5f9f82776dec2",
+      "label": 0
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "147ac56dd90f411faf4cf76cd9133c78",
+      "label": 0
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "fa1568f16b504a5692d8defc0c0c508c",
+      "label": 1
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "8997e8cc50a541f9bab2e0fdee4691ed",
+      "label": 1
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "2abfd059d8fe4c6aa00232d6fd782a09",
+      "label": 0
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "da4b15ab80de4e77b210f54a7c78e14d",
+      "label": 0
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "cec72554266d46bda8e1742fbf04c0c0",
+      "label": 1
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "a3b03e0c8464468b91aa0407c40678d3",
+      "label": 1
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "48ca6fea87834836aedd15c7f7edf1f0",
+      "label": 0
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "30b9db61fead46ae89cae080ef73cc3b",
+      "label": 1
+    },
+    {
+      "scene": "afd73f70ff7d46d6b772d341c08e31a5",
+      "camera_token": "7f6fd3beb3384ecb9df8aac3f17f1048",
+      "label": 0
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "3a47bf2682af438c817f9b43ac9da95d",
+      "label": 0
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "84ef520c27284fedb209680706559330",
+      "label": 0
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "ada9a75c0ce74403a8400bda17ede320",
+      "label": 1
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "12bd6c09dd6a41709672ac05f97cce02",
+      "label": 1
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "8392da9c11f44d019e5cb80950477aee",
+      "label": 0
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "f0fff4bbfcf7479fb94c3712c5a78cb8",
+      "label": 0
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "6230cf1ebe864380a1f57acffc5ffefa",
+      "label": 1
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "632ac2de9fac4635a79ef68d7def9889",
+      "label": 1
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "dff1305dcb42415d90a9e6b65a5b2422",
+      "label": 0
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "ddc59f2579eb4f4a8e4fd8bb8c8b5d57",
+      "label": 0
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "103c487320484e09a2a4ba9c12b7d73d",
+      "label": 1
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "95dd741876fe49e2be12e2c1c8521c85",
+      "label": 0
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "eab5e99a74da4fba91d53b888aebac36",
+      "label": 0
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "a3f3407d6d9e482b9bf97d362613d060",
+      "label": 0
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "f42aedcd0dca4057936fd8d016b1d9ff",
+      "label": 1
+    },
+    {
+      "scene": "b94fbf78579f4ff5ab5dbd897d5e3199",
+      "camera_token": "cff9feffebdd425591f952204b3c8571",
+      "label": 0
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "1c771ca93bd14e5cb652d0fe44c882ea",
+      "label": 0
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "8adbe1d09a20486a94cfdfcd11fa9dad",
+      "label": 0
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "8990ab0de63f48499f11b9bef5872972",
+      "label": 0
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "91adf6ba0560474890cd836156dee801",
+      "label": 1
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "803de238249f4ec2a98d564d5fc67a8d",
+      "label": 1
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "b556e28e4f244ab1ba887c1e045d2e1e",
+      "label": 1
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "a64b76f1362c4b2a88f7266ae9d6d191",
+      "label": 0
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "91370e5263c84eb1b387fa613bf68d7c",
+      "label": 1
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "36d49fac735d4d3da25fbf6d866b0e45",
+      "label": 1
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "d87e51f25c0b40e1ad33288f76e226c6",
+      "label": 0
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "8a9d16ddffaa486d931bb35221fdf3c5",
+      "label": 1
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "5de52347965a49c0a69e727a12fcc1c3",
+      "label": 0
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "aa29cf4b2bf6428d9847edd8b8fc4246",
+      "label": 1
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "c99ad3d46f4546029e2afae49b3d9310",
+      "label": 1
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "91b700504c7c413eb8c702b4767dcbca",
+      "label": 0
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera_token": "be6e93567d1d46529d16ab45afb0c17d",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "e7997d8f04c64abcad35971489c139dc",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "646a1d569c19488eb90f3bc6b2d5f1f2",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "72a4eedd55b846d1a99234517c7fea79",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "d9797e84023c4a608711bf987ec8714a",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "d8e9fc70a29c4f118d16e3b8109a392e",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "7f012d70b2de474e845c8012f77bcc9e",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "cb78d8238fdd4cce905551351c2ad93c",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "f6cdade0144d4fdeb64d71114fa782b0",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "9c2767229f3442cb9bd128a826cd4325",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "4bff0eb968fc4f459b29bdbc3f0aedfa",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "c25b8e16b9ea441bbd883c5c6c793493",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "4bba344e4d6a4dcfa569055e7be7919b",
+      "label": 0
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "65d2bd1fcce24e3a95377d6fc3a941cf",
+      "label": 0
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "bfbb53e00fd347a29fa743b511d64d64",
+      "label": 0
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "ec46e02b7ed84b6896b540a8cee32395",
+      "label": 1
+    },
+    {
+      "scene": "c92fdd793fbb4401b12782a9b8d4a499",
+      "camera_token": "70145cd5c3e74f309ddf364b5b478603",
+      "label": 1
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "9ffaa7fdd1a14c7ebc66617eb42e6338",
+      "label": 1
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "92ef280b14ef41899bc007e3c6a55a82",
+      "label": 1
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "39aef267d3d7412282673845fff7fef5",
+      "label": 1
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "d69082d4cbec4404b61b2f007243b10a",
+      "label": 0
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "817632949e0d41d29aca7e511f9b45c4",
+      "label": 0
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "cae33858e058484f9e3445187d1e8cbd",
+      "label": 0
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "d1a8e9f63f8b4e57bf42be0f00a069c2",
+      "label": 0
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "d193990f5d7a4bd3a332b07c04eb4d93",
+      "label": 0
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "28eee44189de430e97038e386e6473bc",
+      "label": 0
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "3da267b448f44c89967a62b5ebe18fcb",
+      "label": 0
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "5ccdf864b4fc4aea83e49f7037c93f15",
+      "label": 0
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "85a3548ede1943509b894cc47ffe1bf6",
+      "label": 0
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "73d954b683e74862acab351c88b3c998",
+      "label": 0
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "37fe58dcd84f425f924944ba6a125840",
+      "label": 0
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "1ff9624b7add4d379b3e2de6cc4c5ffd",
+      "label": 0
+    },
+    {
+      "scene": "d01e7279da2649ef896dc42f6b9ee7ab",
+      "camera_token": "750e441ff2214678a3cd5de4f6644540",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "b1a591394b4841d28a41ad42d49afc0f",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "798dc85059774573ba2574b83ee76ec5",
+      "label": 1
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "0df2713c637a41d4a2626e2ec446051f",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "f9f12bc633324931a8cc0fadc508bcc5",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "2c495883b53e47b6b39656c137ef1e03",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "16f66cb330c44e4c991fbd0b135d4307",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "1750b824da614d94805de715799c4015",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "6afebf72b5aa494c836598b5313d46dd",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "725debe0f92f4ee1bf907b987d14a06b",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "ba02fe4c98d744cf894c92be3dddbf5d",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "330db0094fb64d8e81d342614a22fcbe",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "cedc28ed9d6245c0a2cf4ee92b001867",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "e247d4ed7a3d406994741be682f59bbe",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "2cb39a3b9f044175b50f9a8c555e1ebd",
+      "label": 0
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "67b4b216dc0644e2a2cc024982c9d5cb",
+      "label": 1
+    },
+    {
+      "scene": "d7bacba9119840f78f3c804134ceece0",
+      "camera_token": "3547054bcf9b49808ec6e4d5c0972908",
+      "label": 1
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "bf8b0fd50c954b978558a1158375266b",
+      "label": 1
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "f7fd1212a0c540cb9d57f55285aa41f3",
+      "label": 1
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "fe70792e0df5470194cfb19e04e16bd0",
+      "label": 1
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "b547d39dccea4abcacd918908039a215",
+      "label": 1
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "149d591bb51e427fb4c8b48461907369",
+      "label": 1
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "719eb47e86b840fd832c0f6d0e4fa272",
+      "label": 1
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "46cc700e7f7f4443ad6ea43967128245",
+      "label": 0
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "45ed3ffdf79f4ccb8a57442126d3e2d5",
+      "label": 1
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "c3ccef31d93f4b57acff877980c237f2",
+      "label": 0
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "0f2ccfea8e9242b9abc0ccc813009655",
+      "label": 0
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "689581434e2d4ef9b67275a5b2b05e59",
+      "label": 1
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "3a005cc02b744846a7755c9c96073abe",
+      "label": 0
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "fb0472fc1faf4497ad997cd07beec396",
+      "label": 0
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "67f93c23fa714c1497415c17df74f1a4",
+      "label": 1
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "dbd85b3604be4158ae135065fd177f23",
+      "label": 1
+    },
+    {
+      "scene": "e005041f659c47e194cd5b18ea6fc346",
+      "camera_token": "b32fa880c5294d148be382222f0daf59",
+      "label": 1
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "b8fba7d78cf547b996c431dec1f5ee26",
+      "label": 1
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "6db5cabec0054eab9583bf86c7040f67",
+      "label": 1
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "8ebc55d9dc8b41f68a1c4accb42f8685",
+      "label": 1
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "0e9e50a5b85c46ebbff208d7c03cab8e",
+      "label": 1
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "250018ac46314ca4873919f3cde82a8c",
+      "label": 1
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "5c7f821f2a0144fb8021b81c93b5e750",
+      "label": 1
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "2828296381bd45b1aa73275d6d9b9274",
+      "label": 1
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "34ee79985d5e4fdebf282a6a3271c71f",
+      "label": 0
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "7092214a72e5418c8d04044f134f7ef7",
+      "label": 0
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "04832318df174501af19deddce9ff1f4",
+      "label": 1
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "f297792b3dba400cb1e22da4f3caa508",
+      "label": 0
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "f8ec0c36ed3c4503a01b0f9a1e9ab37a",
+      "label": 0
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "ce7ee9c148654327a05cfead3f4e201f",
+      "label": 0
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "6b6d4578a22c4bd792d2892ce9a6d849",
+      "label": 1
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "82c01779fc5b450284e9659b48b387b7",
+      "label": 1
+    },
+    {
+      "scene": "e7ef871f77f44331aefdebc24ec034b7",
+      "camera_token": "fb931fe2ea1442b18e6db80d1c76316b",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "599650a7aadb42a892b8764e283b1185",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "90dddfcb440e46edb4e6ff0a80cde280",
+      "label": 1
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "aea4301c635d41128d9cdce920e041c7",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "95e25ddf46394986945f5c00fa85c41b",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "435b56eaaabc4edb8b690b21a3d8b6ad",
+      "label": 1
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "77fc4bad64024dc287b6bf4cd200b5f3",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "ae6bbe18edaf4fcfbb879c8742c52d27",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "cc089c011d6d4262bf1b5f8f73182a47",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "8facef97e750479c8033b7ad19a40d5b",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "e0a4f3a3126d42f9843300e7ed058619",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "4a3ff45b37f04d53b932cf24af6fa4b9",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "b67f76b7339845bd824b83087c6bc3b5",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "f2d1cc9b582f4d6e8dc88ca8076202ef",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "8d6bb331de2047b3a7337926afc0a5fb",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "d75b3ea2833f4363946b673ed7737267",
+      "label": 0
+    },
+    {
+      "scene": "ee48ee50025e40b4ae27dbdf84d92825",
+      "camera_token": "beeae628db2f47738dae02bb40a8f501",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "99a1daec3269413c86edd4b2a1977fce",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "d6dc6191e7b84d209346d3377f9fb0e5",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "15935f24507f47afb8734debace64ee1",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "7269a15a69f54f4da3bc06920faf07d5",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "34790adebbaf493bb743e41095525acf",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "efa10dd65ead4f55b58822d65b4542c2",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "c0ff1f04fb734ea486be03b98671daf8",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "5a3cb3d33b4541d8a71552233a5f3e30",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "c5a454ef3d724840a0e53e775606aae5",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "a8f20ac89560434298b4bc66440972d1",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "475fc319eb50488b9fe2a15393fd31fd",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "8aac15a5c0c144b79c1d6084b667af9d",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "3266124c254341fcabbbc0c0c3240c75",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "7e1771e237804477acb54897e7b65612",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "f8f21ee66a944cdc8c6ea43640edb958",
+      "label": 0
+    },
+    {
+      "scene": "f97bf749746c4c3a8ad9f1c11eab6444",
+      "camera_token": "384283ba8ed04e1483cd3c7e7b5db132",
+      "label": 0
+    }
+  ]
+}

@@ -182,3 +182,30 @@ are docs/ocamo/unified/executed. GitHub publication remains unauthorized.
 After funding, original CPU completed within758.68 seconds and was GET-confirmed
 EXITED. Estimated compute upper$0.01265 excluding storage. Full documentation,
 models, figures, sensor manifests and current local source preserve this milestone.
+
+
+## Final Preselection investigation closed — 2026-11-16
+
+See [final results](FINAL_PRESELECTION.md). Started from local bf1d3c2.
+Current mounted data under the unchanged pipeline supply exactly3,609 unique
+training frames/90 scenes; target10,000 shortfall6,391. No additional eligible
+frames/scenes exist in the three metadata-bearing roots checked. Validation/test
+480+480 and six online scenes stayed frozen and scene-disjoint. Reused the exact
+maximum-valid checkpoint (SHA256 b3b056dbf24c012d1aa0c22458f45a4379c0f003c81805bb86527ed59bd99301),
+then immediately executed12 paired40-frame On/Off trajectories. No redundant
+training, CARLA/noise reruns, downloads, new dependencies or cloud resources.
+
+Classification equals the previous3,609 model on identical populations: validation
+BA70.50%, test BA59.67% (clean features). Final-group Off/On mean errors
+0.559031°/0.543035°, both5/6 improved. Development0.476650°/0.548309°,
+4/6 versus2/6 improved, On two zero-update trajectories. Combined Off/On mean
+0.517841°/0.545672°, improved9/12 versus7/12. No consistent On advantage;
+no inference about unavailable10k training. Keep primary baseline Preselection Off.
+
+Frozen model/config/manifests, classification, paired histories/CSV, comparison
+figure and essential verification: docs/ocamo/final_preselection/. Raw remote:
+/workspace/results/ocamo/2026-11-16-final-preselection/executed.
+Authorized original CPU90min/$0.09 completed, explicitly stopped and independently
+confirmed EXITED; upper estimate$0.00553 excluding storage. Original volume retained.
+Local-only results; no GitHub mutation. Preselection investigation is closed.
+Stop here; do not train further or start new ablations/robustness experiments.

@@ -1,0 +1,77 @@
+{
+  "frames": 40,
+  "development": [
+    "01452fbfbf4543af8acdfd3e8a1ee806",
+    "01e4fcbe6e49483293ce45727152b36e",
+    "034dee1695304630b0692da8c1f153fc"
+  ],
+  "final": [
+    "265f002f02d447ad9074813292eef75e",
+    "26a6b03c8e2f4e6692f174a7074e54ff",
+    "2abb3f3517c64446a5768df5665da49d"
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "sigmas_degrees_per_axis": [
+    0.5,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "residual_bands_degrees": [
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "camera": "CAM_FRONT",
+  "carla_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "geometry": "corrupted C2L R=clean R @ Exp(omega); C2L translation fixed",
+  "ratio": "final/initial; lower is better",
+  "historical_exposure": "Both nuScenes groups appeared in prior work; no new untouched-test claim"
+}

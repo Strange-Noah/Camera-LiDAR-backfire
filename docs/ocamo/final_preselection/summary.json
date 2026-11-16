@@ -1,0 +1,86 @@
+{
+  "development": {
+    "off": {
+      "trajectories": 6,
+      "mean_initial_degrees": 0.575350867261689,
+      "mean_final_degrees": 0.4766503249468674,
+      "median_final_degrees": 0.39117437380420633,
+      "improved": 4,
+      "accepted": 240,
+      "updates": 180,
+      "zero_updates": 0,
+      "mean_final_initial_ratio": 0.9424910255961083,
+      "median_final_initial_ratio": 0.6990118762524562,
+      "mean_relative_recovery": 0.0575089744038918
+    },
+    "on": {
+      "trajectories": 6,
+      "mean_initial_degrees": 0.575350867261689,
+      "mean_final_degrees": 0.5483091567288956,
+      "median_final_degrees": 0.5217564419534226,
+      "improved": 2,
+      "accepted": 168,
+      "updates": 108,
+      "zero_updates": 2,
+      "mean_final_initial_ratio": 1.0658969620739465,
+      "median_final_initial_ratio": 1.0000000000000002,
+      "mean_relative_recovery": -0.0658969620739464
+    }
+  },
+  "final": {
+    "off": {
+      "trajectories": 6,
+      "mean_initial_degrees": 0.8097866285519627,
+      "mean_final_degrees": 0.5590308648322622,
+      "median_final_degrees": 0.5764943759602399,
+      "improved": 5,
+      "accepted": 240,
+      "updates": 180,
+      "zero_updates": 0,
+      "mean_final_initial_ratio": 0.8324213063082194,
+      "median_final_initial_ratio": 0.7994786755116338,
+      "mean_relative_recovery": 0.1675786936917806
+    },
+    "on": {
+      "trajectories": 6,
+      "mean_initial_degrees": 0.8097866285519627,
+      "mean_final_degrees": 0.543034965180854,
+      "median_final_degrees": 0.5570663053025664,
+      "improved": 5,
+      "accepted": 209,
+      "updates": 149,
+      "zero_updates": 0,
+      "mean_final_initial_ratio": 0.8091828263536686,
+      "median_final_initial_ratio": 0.7696862231032733,
+      "mean_relative_recovery": 0.1908171736463313
+    }
+  },
+  "all": {
+    "off": {
+      "trajectories": 12,
+      "mean_initial_degrees": 0.6925687479068259,
+      "mean_final_degrees": 0.5178405948895647,
+      "median_final_degrees": 0.5502840667455873,
+      "improved": 9,
+      "accepted": 480,
+      "updates": 360,
+      "zero_updates": 0,
+      "mean_final_initial_ratio": 0.8874561659521637,
+      "median_final_initial_ratio": 0.7580334856155199,
+      "mean_relative_recovery": 0.11254383404783623
+    },
+    "on": {
+      "trajectories": 12,
+      "mean_initial_degrees": 0.6925687479068259,
+      "mean_final_degrees": 0.5456720609548746,
+      "median_final_degrees": 0.5570663053025664,
+      "improved": 7,
+      "accepted": 377,
+      "updates": 257,
+      "zero_updates": 2,
+      "mean_final_initial_ratio": 0.9375398942138076,
+      "median_final_initial_ratio": 0.9213651566227468,
+      "mean_relative_recovery": 0.06246010578619245
+    }
+  }
+}

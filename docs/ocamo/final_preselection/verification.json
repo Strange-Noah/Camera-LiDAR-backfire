@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "Requested maximum-eligible-data fallback and frozen On/Off execution; not a 10000-frame claim",
+  "training_frames": 3609,
+  "training_scenes": 90,
+  "unique_camera_files": 3609,
+  "unique_lidar_files": 3609,
+  "scene_disjoint": true,
+  "paired_trajectories": 12,
+  "observations_per_arm_per_trajectory": 40,
+  "same_evaluation_population_and_metrics": true,
+  "previous_final_classification_identical": true,
+  "model_identical_to_accepted_3609": true,
+  "prior_benchmark_max_absolute_difference": 0.0,
+  "accepted_update_counts_match_prior": true,
+  "figure_visually_checked": true,
+  "training_closed": true,
+  "publication": "LOCAL_ONLY; no GitHub mutation"
+}
