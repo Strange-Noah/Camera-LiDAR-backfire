@@ -1,0 +1,134 @@
+{
+  "original_manifest_checks": [
+    {
+      "name": "sigma1_seed0",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma1-seed0.json"
+    },
+    {
+      "name": "sigma1_seed1",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma1-seed1.json"
+    },
+    {
+      "name": "sigma1_seed2",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma1-seed2.json"
+    },
+    {
+      "name": "sigma1_seed3",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma1-seed3.json"
+    },
+    {
+      "name": "sigma1_seed4",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma1-seed4.json"
+    },
+    {
+      "name": "sigma2_seed0",
+      "status": "UNAVAILABLE_OR_MISMATCH",
+      "error": "[Errno 2] No such file or directory: '/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma2-seed0.json'"
+    },
+    {
+      "name": "sigma2_seed1",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma2-seed1.json"
+    },
+    {
+      "name": "sigma2_seed2",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma2-seed2.json"
+    },
+    {
+      "name": "sigma2_seed3",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma2-seed3.json"
+    },
+    {
+      "name": "sigma2_seed4",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma2-seed4.json"
+    },
+    {
+      "name": "sigma3_seed0",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma3-seed0.json"
+    },
+    {
+      "name": "sigma3_seed1",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma3-seed1.json"
+    },
+    {
+      "name": "sigma3_seed2",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma3-seed2.json"
+    },
+    {
+      "name": "sigma3_seed3",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma3-seed3.json"
+    },
+    {
+      "name": "sigma3_seed4",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma3-seed4.json"
+    },
+    {
+      "name": "sigma4_seed0",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma4-seed0.json"
+    },
+    {
+      "name": "sigma4_seed1",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma4-seed1.json"
+    },
+    {
+      "name": "sigma4_seed2",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma4-seed2.json"
+    },
+    {
+      "name": "sigma4_seed3",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma4-seed3.json"
+    },
+    {
+      "name": "sigma4_seed4",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma4-seed4.json"
+    },
+    {
+      "name": "sigma5_seed0",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma5-seed0.json"
+    },
+    {
+      "name": "sigma5_seed1",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma5-seed1.json"
+    },
+    {
+      "name": "sigma5_seed2",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma5-seed2.json"
+    },
+    {
+      "name": "sigma5_seed3",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma5-seed3.json"
+    },
+    {
+      "name": "sigma5_seed4",
+      "status": "PASS",
+      "file": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma5-seed4.json"
+    }
+  ],
+  "infos_sha256": "b58c90ad6b8067df115be7d97b397f7c81d4a6aac2ed887384928ae88dce464c",
+  "volume_used_bytes": 142666713600,
+  "free_quota_bytes_conservative": 7333286400,
+  "runtime_cache": true,
+  "fusion_checkpoint": true
+}

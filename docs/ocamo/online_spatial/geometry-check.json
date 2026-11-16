@@ -1,0 +1,11 @@
+{
+  "geometry": "PASS",
+  "zero_correction_byte_identity": "PASS",
+  "inverse_only_test_recovers_clean": "PASS",
+  "six_view_independence": "PASS",
+  "intermediate_right_composition": "PASS",
+  "translation_preserved": "PASS",
+  "tracker_scene_reset": "PASS",
+  "real_predictions": "NOT_EXECUTED; requires authorized GPU",
+  "real_six_camera_features": "NOT_EXECUTED; requires sensor access"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "CALIBRATION_COMPLETE",
+  "conditions": 1,
+  "scenes": 2,
+  "bytes": 182611,
+  "gpu_inference": "NOT_EXECUTED"
+}

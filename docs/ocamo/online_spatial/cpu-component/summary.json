@@ -1,0 +1,97 @@
+{
+  "scope": "CPU calibration component only; no BEVFusion inference",
+  "scenes": 2,
+  "samples": 79,
+  "camera_observations": 474,
+  "trajectories": [
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera": "CAM_FRONT",
+      "initial_error": 1.7020236640330528,
+      "final_error": 1.4145604842016775,
+      "updates": 30
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera": "CAM_FRONT_RIGHT",
+      "initial_error": 0.9436912511291699,
+      "final_error": 0.28367109207748764,
+      "updates": 30
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera": "CAM_FRONT_LEFT",
+      "initial_error": 1.5040922009844915,
+      "final_error": 0.5391289323445199,
+      "updates": 30
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera": "CAM_BACK",
+      "initial_error": 2.2289133504681993,
+      "final_error": 0.5372947227056255,
+      "updates": 30
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera": "CAM_BACK_LEFT",
+      "initial_error": 1.2044871009934413,
+      "final_error": 0.0721263399209033,
+      "updates": 30
+    },
+    {
+      "scene": "9f1f69646d644e35be4fe0122a8b91ef",
+      "camera": "CAM_BACK_RIGHT",
+      "initial_error": 2.3724589860977026,
+      "final_error": 2.3523507989913726,
+      "updates": 30
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera": "CAM_FRONT",
+      "initial_error": 1.7020236640330528,
+      "final_error": 0.6630762081368503,
+      "updates": 29
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera": "CAM_FRONT_RIGHT",
+      "initial_error": 0.9436912511291699,
+      "final_error": 0.17662490407772558,
+      "updates": 29
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera": "CAM_FRONT_LEFT",
+      "initial_error": 1.5040922009844915,
+      "final_error": 0.45056819316556795,
+      "updates": 29
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera": "CAM_BACK",
+      "initial_error": 2.2289133504681993,
+      "final_error": 0.4067215295278449,
+      "updates": 29
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera": "CAM_BACK_LEFT",
+      "initial_error": 1.2044871009934413,
+      "final_error": 1.2253898398368153,
+      "updates": 29
+    },
+    {
+      "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+      "camera": "CAM_BACK_RIGHT",
+      "initial_error": 2.3724589860977026,
+      "final_error": 2.9352998472640786,
+      "updates": 29
+    }
+  ],
+  "statuses": {
+    "BURN_IN": 120,
+    "UPDATED": 354
+  },
+  "zero_update_trajectories": 0
+}

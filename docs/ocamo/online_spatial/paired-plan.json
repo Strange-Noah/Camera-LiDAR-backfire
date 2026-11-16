@@ -1,0 +1,614 @@
+{
+  "protocol": "same-observation-post-update",
+  "preselection": "OFF",
+  "samples_per_condition": 6019,
+  "conditions": [
+    {
+      "name": "sigma1_seed0",
+      "condition_id": "ad05c6af5adc0d0a82e0c7ecb6726ff2fca3fb5c045015930735407b56f50188",
+      "manifest_sha256": "78bf1b1e76f45f59cb0f785718ce2bc86a5666362e9f64822d7d65a4d539e69b",
+      "sigma": 1,
+      "seed": 0,
+      "raw_prediction_sha256": "5c775881c6008a82d13044d39ffbaf831ab1473de2a6e135b8f31e068e2267e4",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma1-seed0.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma1-seed0.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/ad05c6af5adc0d0a82e0c7ecb6726ff2fca3fb5c045015930735407b56f50188/ad05c6af5adc0d0a82e0c7ecb6726ff2fca3fb5c045015930735407b56f50188",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma1_seed1",
+      "condition_id": "adb47e0e7ce15b6dd8065618f208db05557cb9e7c13a8abca3960b65b9c08bc4",
+      "manifest_sha256": "66985e2565ec729c8d4f63c4e947e99a56eb3cdfb8ee74d7eb3910013a448a9d",
+      "sigma": 1,
+      "seed": 1,
+      "raw_prediction_sha256": "1ada509ea3856a03a9fb31af783706af6918dee1803c1c2d964bacb6a12f57b6",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma1-seed1.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma1-seed1.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/adb47e0e7ce15b6dd8065618f208db05557cb9e7c13a8abca3960b65b9c08bc4/adb47e0e7ce15b6dd8065618f208db05557cb9e7c13a8abca3960b65b9c08bc4",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma1_seed2",
+      "condition_id": "48713331fc1986d4b32b829fad6533e2bb775636f30fa17c2874eda51216a646",
+      "manifest_sha256": "ce768f1d2623e1c9ad08d7bd7cac619a24d60e54fbe71e53e64218f62b762c4d",
+      "sigma": 1,
+      "seed": 2,
+      "raw_prediction_sha256": "040951d682e952c3ea5361323960d64363d6a2a4b428742bb83e67ff604069c6",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma1-seed2.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma1-seed2.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/48713331fc1986d4b32b829fad6533e2bb775636f30fa17c2874eda51216a646/48713331fc1986d4b32b829fad6533e2bb775636f30fa17c2874eda51216a646",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma1_seed3",
+      "condition_id": "76f310e18b86c91a704bb918fb39fbdce4db602ad5ea3042cbe85efaffb7f0a8",
+      "manifest_sha256": "7e3f84cfcaf2d3b04d81057298dbe6499f870f7c985cf714a727993af396e07e",
+      "sigma": 1,
+      "seed": 3,
+      "raw_prediction_sha256": "8c1429b6f20f30631dfc0fdbf9289297b6ba52ca3fd82a74cad97d0f6ae3e6b4",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma1-seed3.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma1-seed3.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/76f310e18b86c91a704bb918fb39fbdce4db602ad5ea3042cbe85efaffb7f0a8/76f310e18b86c91a704bb918fb39fbdce4db602ad5ea3042cbe85efaffb7f0a8",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma1_seed4",
+      "condition_id": "a79be41782613c32c236c5593aebd01c33560800d0d2da4100e1c56bdfc14abb",
+      "manifest_sha256": "93f6d237c1da8eda3c2deab551d1144ad63e9f4e2f12cb485325265124e6f71f",
+      "sigma": 1,
+      "seed": 4,
+      "raw_prediction_sha256": "a30c6c7f66208965737bf27e8cd9a0f5eeb4425baff90049cf7d7a182e9655ee",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma1-seed4.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma1-seed4.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/a79be41782613c32c236c5593aebd01c33560800d0d2da4100e1c56bdfc14abb/a79be41782613c32c236c5593aebd01c33560800d0d2da4100e1c56bdfc14abb",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma2_seed0",
+      "condition_id": "0b37ca1c32798cecf4d3bbb7b781106aae75070aa2cbcac648eaa0bc4b52bbe8",
+      "manifest_sha256": "5f45e23e9674c04c3f4fd7be7a94f7ba6f7348dd1d66975d9f9017ddab289c81",
+      "sigma": 2,
+      "seed": 0,
+      "raw_prediction_sha256": "cf8ad39af7cdb539933e4878f41161b47078bcc1fdad1d3ac7735880544a810d",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma2-seed0.json",
+      "original_manifest": null,
+      "original_prediction_source": "/workspace/results/b-batch-validation-v1/xvndi42eqb5741/experiment/0b37ca1c32798cecf4d3bbb7b781106aae75070aa2cbcac648eaa0bc4b52bbe8",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma2_seed1",
+      "condition_id": "ddf28262e1937820cb461b042ce479981cd71a1ceb4fe8c45be0de8312717fc9",
+      "manifest_sha256": "b7d5ee71cb52fbe2bd90f72b4560b076c9bc685e3febcf7bdc87dd2d244ec76c",
+      "sigma": 2,
+      "seed": 1,
+      "raw_prediction_sha256": "b7b800ca56d60afb981e3ad51faaabcd84ef65261561b39033e794f992e328ef",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma2-seed1.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma2-seed1.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/ddf28262e1937820cb461b042ce479981cd71a1ceb4fe8c45be0de8312717fc9/ddf28262e1937820cb461b042ce479981cd71a1ceb4fe8c45be0de8312717fc9",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma2_seed2",
+      "condition_id": "c616f188cd396a117ee40333ad1b5fd25c6e609f9e2d591e990750ff6e5f1e94",
+      "manifest_sha256": "de4c71d5b6e60d6eecda499e66750b91226814f8eb713f5688beede84bb7a492",
+      "sigma": 2,
+      "seed": 2,
+      "raw_prediction_sha256": "5f2b7c847ceb0bb6d43cfee0380958944a2186e787ec1cfdb32c2741992460d0",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma2-seed2.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma2-seed2.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/c616f188cd396a117ee40333ad1b5fd25c6e609f9e2d591e990750ff6e5f1e94/c616f188cd396a117ee40333ad1b5fd25c6e609f9e2d591e990750ff6e5f1e94",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma2_seed3",
+      "condition_id": "3eb72f546a12dd52b28fb9d37b104dd8a25079531168a66da8d88f66d93100c4",
+      "manifest_sha256": "0f15e32ba838d92ad49a53db6cb3de8601f9b971772204dd68162eb67f87b133",
+      "sigma": 2,
+      "seed": 3,
+      "raw_prediction_sha256": "6532cadf436763c1089324a780b44c100cdfbd9167653712f69aebc7682f8c1c",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma2-seed3.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma2-seed3.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/3eb72f546a12dd52b28fb9d37b104dd8a25079531168a66da8d88f66d93100c4/3eb72f546a12dd52b28fb9d37b104dd8a25079531168a66da8d88f66d93100c4",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma2_seed4",
+      "condition_id": "53bfd7d309df83d4c38ea8bc3f859a93c6ed6b9e690e189d31fc9335f84bc029",
+      "manifest_sha256": "493e53a312588257c84ba8f6c06773f85511206fd3f9c8a94579367370caac9a",
+      "sigma": 2,
+      "seed": 4,
+      "raw_prediction_sha256": "f37bfc0d783819f7116309d57e3df42803f53c2569e8b42c9c49f0038796a48f",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma2-seed4.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma2-seed4.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/53bfd7d309df83d4c38ea8bc3f859a93c6ed6b9e690e189d31fc9335f84bc029/53bfd7d309df83d4c38ea8bc3f859a93c6ed6b9e690e189d31fc9335f84bc029",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma3_seed0",
+      "condition_id": "8d0a1c777e8f2b292daa7ef135b4ea4afb9cac97f46de268c38ddd8ee7580f8c",
+      "manifest_sha256": "15bb362685888ef6c15ae292f3cd0d0c3742d446dfb95cc01dafe75492f0b62c",
+      "sigma": 3,
+      "seed": 0,
+      "raw_prediction_sha256": "d1076c6b281ab93c6a746fd689df187a4617e9ed08d132d45c30a727f44c6148",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma3-seed0.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma3-seed0.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/8d0a1c777e8f2b292daa7ef135b4ea4afb9cac97f46de268c38ddd8ee7580f8c/8d0a1c777e8f2b292daa7ef135b4ea4afb9cac97f46de268c38ddd8ee7580f8c",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma3_seed1",
+      "condition_id": "1a490555ec050515e537eed60a2d1398eed6d428da652ceada4cc55c2fa9da7d",
+      "manifest_sha256": "8efc06e4f9668d1034d455f76d5600dfd167bf2b89fcef47478ce7eb508ed74f",
+      "sigma": 3,
+      "seed": 1,
+      "raw_prediction_sha256": "60ff643da58a82fef48539498c8214d317bb3b418aaba8e508c9c994eec54a43",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma3-seed1.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma3-seed1.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/1a490555ec050515e537eed60a2d1398eed6d428da652ceada4cc55c2fa9da7d/1a490555ec050515e537eed60a2d1398eed6d428da652ceada4cc55c2fa9da7d",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma3_seed2",
+      "condition_id": "40b12b54b6654975e7a8073e91749833fa487ae21c1def4aa54a87c8ed556a9d",
+      "manifest_sha256": "6b057d2482ffba42b89c6417358e8067af359582b6e9e2c55522b9bd03e5540f",
+      "sigma": 3,
+      "seed": 2,
+      "raw_prediction_sha256": "b21864795c47e01859d2f527f15415d05d5b11652e940cadbfb1b02de2d403cd",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma3-seed2.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma3-seed2.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/40b12b54b6654975e7a8073e91749833fa487ae21c1def4aa54a87c8ed556a9d/40b12b54b6654975e7a8073e91749833fa487ae21c1def4aa54a87c8ed556a9d",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma3_seed3",
+      "condition_id": "c656759d9f15a324b761ee06e669cb3c4d652e156326f26018da4e5fe03d0b74",
+      "manifest_sha256": "7888bd87d754649c0cded2ec66d1254d62712e1886ed45cf9e92433241dcd48d",
+      "sigma": 3,
+      "seed": 3,
+      "raw_prediction_sha256": "1ba36b0a0eaa31119c132e969248729e25353b967b27c374d4d68b2e1c3e89ec",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma3-seed3.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma3-seed3.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/c656759d9f15a324b761ee06e669cb3c4d652e156326f26018da4e5fe03d0b74/c656759d9f15a324b761ee06e669cb3c4d652e156326f26018da4e5fe03d0b74",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma3_seed4",
+      "condition_id": "d04d915fc60146224bbcb4d4a79fcef16fb514c382982221da6ff556a39c6f97",
+      "manifest_sha256": "aedddbe5f9f5a258282874b2393602ad79d24dcc4a41ff372115c1c5aef9b165",
+      "sigma": 3,
+      "seed": 4,
+      "raw_prediction_sha256": "49be4dc9ad495a0100b96f09f938dacb6fc210b6ec629d33edaaa73c6b6ec643",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma3-seed4.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma3-seed4.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/d04d915fc60146224bbcb4d4a79fcef16fb514c382982221da6ff556a39c6f97/d04d915fc60146224bbcb4d4a79fcef16fb514c382982221da6ff556a39c6f97",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma4_seed0",
+      "condition_id": "15a5b7aee2d11f004b010b8367f716b9d18281a034c4b31cadee925bb2cd2009",
+      "manifest_sha256": "cc4319a6f327639d88a5fdba23cf84a14f5f151a8fd2a686f27db452fc26210d",
+      "sigma": 4,
+      "seed": 0,
+      "raw_prediction_sha256": "1d0c53b218e39130e3efa690746217fb6ea9635b0a281943e579bab1ac8f5057",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma4-seed0.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma4-seed0.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/15a5b7aee2d11f004b010b8367f716b9d18281a034c4b31cadee925bb2cd2009/15a5b7aee2d11f004b010b8367f716b9d18281a034c4b31cadee925bb2cd2009",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma4_seed1",
+      "condition_id": "d65fbc693764c588542fd9ba67ea06e1283dc271ba7edbfbf93ebc1521594398",
+      "manifest_sha256": "649033b8daffc1e582e41683e4b99007722ee36f8513f16e2616468c29e5fdad",
+      "sigma": 4,
+      "seed": 1,
+      "raw_prediction_sha256": "3231f80ff486bb4a24772ac85833d4df0618419a98e5a52d86fceb907a8a74d5",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma4-seed1.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma4-seed1.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/d65fbc693764c588542fd9ba67ea06e1283dc271ba7edbfbf93ebc1521594398/d65fbc693764c588542fd9ba67ea06e1283dc271ba7edbfbf93ebc1521594398",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma4_seed2",
+      "condition_id": "e6fff60b53a2703bde9a23bec7606072e8aa9c64f3f034c8f529a79bfa8d66fd",
+      "manifest_sha256": "8626d29c1e43074bc62d01c4df43820e183b6920ba922ac297f149c2d3bfd585",
+      "sigma": 4,
+      "seed": 2,
+      "raw_prediction_sha256": "a1c2a9b96b5ac78c8cab1501831e715943c77a454e5c29009c212129314696ff",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma4-seed2.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma4-seed2.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/e6fff60b53a2703bde9a23bec7606072e8aa9c64f3f034c8f529a79bfa8d66fd/e6fff60b53a2703bde9a23bec7606072e8aa9c64f3f034c8f529a79bfa8d66fd",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma4_seed3",
+      "condition_id": "c48ef77d383f9451890fc248eb45c0b892027ca29a70eb35e4cb1fa055303725",
+      "manifest_sha256": "fa69181ec3995bd861d97c6600faa670cea711225921e908743cf994252f855d",
+      "sigma": 4,
+      "seed": 3,
+      "raw_prediction_sha256": "749b52bc284bf3bea38a1d44468b3396672b9298ff2cf3f43f7e4b27656f1e18",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma4-seed3.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma4-seed3.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/c48ef77d383f9451890fc248eb45c0b892027ca29a70eb35e4cb1fa055303725/c48ef77d383f9451890fc248eb45c0b892027ca29a70eb35e4cb1fa055303725",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma4_seed4",
+      "condition_id": "0bcdbdf048ed601a01ba6c9bd3ca8b0b8448d8e53b7ee17c86dbacb44af47451",
+      "manifest_sha256": "887c083892e1de778376ce806929cb086ba982f0bd18f8dec588859e8232f34b",
+      "sigma": 4,
+      "seed": 4,
+      "raw_prediction_sha256": "36f155e00205033822c7f1c527a7619594e91859c8e39489742f479f92c5903c",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma4-seed4.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma4-seed4.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/0bcdbdf048ed601a01ba6c9bd3ca8b0b8448d8e53b7ee17c86dbacb44af47451/0bcdbdf048ed601a01ba6c9bd3ca8b0b8448d8e53b7ee17c86dbacb44af47451",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma5_seed0",
+      "condition_id": "e47946659c701b16f128ea9bfe3755e6491b09bbd4ca60852fd214874d8676e1",
+      "manifest_sha256": "0d49d309da5e0d334c93017d16c6dc0afc722cb5f158e92f4be9486030f5ea5b",
+      "sigma": 5,
+      "seed": 0,
+      "raw_prediction_sha256": "b1efbf9f087952d825423daee8b2db64f7be62b38081d5fd996f6ae922b2df7b",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma5-seed0.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma5-seed0.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/e47946659c701b16f128ea9bfe3755e6491b09bbd4ca60852fd214874d8676e1/e47946659c701b16f128ea9bfe3755e6491b09bbd4ca60852fd214874d8676e1",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma5_seed1",
+      "condition_id": "34e93899b4ef0de005c79777e3cab955cc6995be34593524a45e836fe7eb3d9a",
+      "manifest_sha256": "adbf6a337905f69ae395f816cc34b420b0055d8fe2a9c76f5f959cbc01350f6d",
+      "sigma": 5,
+      "seed": 1,
+      "raw_prediction_sha256": "6376eccce2f39fed63aae2b67128f32e686aaba8e45aca567cd7d7e8e107b769",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma5-seed1.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma5-seed1.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/34e93899b4ef0de005c79777e3cab955cc6995be34593524a45e836fe7eb3d9a/34e93899b4ef0de005c79777e3cab955cc6995be34593524a45e836fe7eb3d9a",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma5_seed2",
+      "condition_id": "37a3ec89603aa3c5b97bd511b79a9cb1e8a0732e5f64c6400fe8b8b20f4c2453",
+      "manifest_sha256": "80da84ce89b2790ef7cfa67032cc8ae2f8534fed8d62cf60da7412edf70c82ac",
+      "sigma": 5,
+      "seed": 2,
+      "raw_prediction_sha256": "ea1efe574f6c6cdc43c67d153002babd74d7014045cb8f949b4d87689571c3cd",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma5-seed2.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma5-seed2.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/37a3ec89603aa3c5b97bd511b79a9cb1e8a0732e5f64c6400fe8b8b20f4c2453/37a3ec89603aa3c5b97bd511b79a9cb1e8a0732e5f64c6400fe8b8b20f4c2453",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma5_seed3",
+      "condition_id": "7c41da047c33a3ca0c301ce986228059cbab7a787402b70a9c18e4a0bd082102",
+      "manifest_sha256": "594eed050a9d5b75cc728e2ceb04eff7c8c6dddfe46202e13ae0624746571b25",
+      "sigma": 5,
+      "seed": 3,
+      "raw_prediction_sha256": "9c9add519215a48d9e285296ab8c31513b9e10f297b7c3d8bddcad5323d50ba6",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma5-seed3.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma5-seed3.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/7c41da047c33a3ca0c301ce986228059cbab7a787402b70a9c18e4a0bd082102/7c41da047c33a3ca0c301ce986228059cbab7a787402b70a9c18e4a0bd082102",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    },
+    {
+      "name": "sigma5_seed4",
+      "condition_id": "8b508861161d3c4bdff8bb2ef1f3d794a0c66019d6709abc7fb4c541d5abef6c",
+      "manifest_sha256": "e1f7ff6ee3f1720121ec582b9cdb5c1080ce25149be8c4430863db580bb39835",
+      "sigma": 5,
+      "seed": 4,
+      "raw_prediction_sha256": "b4e37558c37f87e49a428516755db240dc09a0612facf37b77a7b1ead1e2fe20",
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "manifest_filename": "sigma5-seed4.json",
+      "original_manifest": "/workspace/experiments/rotation-grid26-v1/preparation-rpv4td4d65pcbr/manifests/sigma5-seed4.json",
+      "original_prediction_source": "/workspace/results/rotation-grid26-v1/bj9fi8j0zwm4mq/experiment/8b508861161d3c4bdff8bb2ef1f3d794a0c66019d6709abc7fb4c541d5abef6c/8b508861161d3c4bdff8bb2ef1f3d794a0c66019d6709abc7fb4c541d5abef6c",
+      "corrected_predictions": null,
+      "status": "PREPARED_NOT_EXECUTED"
+    }
+  ],
+  "references": [
+    {
+      "accepted_metric_hashes": {
+        "metrics_details.json": "9de87d454016199f46339be661222939dca70d763480457ee849743ce7339ebc",
+        "metrics_summary.json": "23e6bf0fe5cf7d585431985f83ef1c13c04e27f7c89178232f3de0caffaeda84"
+      },
+      "cached_metrics_root": "/workspace/results/b-clean-pair-evaluation/i3hzwafye6zwll/evaluation/clean1/official",
+      "completeness": "VERIFIED",
+      "condition_id": "0763239e430171279d650a2c397cafd5e476c5a10123ee11c628a1b36479a0f9",
+      "evaluation_config_sha256": "d855ab56c1914375d3b8c9a2cc1d2776bcb78d4e4108dfcb1c76272c0f1e7c58",
+      "handoff": "/workspace/results/b-clean-pair-v1/njbqyy7l4tao6k/experiment/clean1/payload/throughput-v1/25495f558827a757778efd9a14d91c986144c4f5c81da6d1f08835a761b7efd6/rotation-v1/0763239e430171279d650a2c397cafd5e476c5a10123ee11c628a1b36479a0f9",
+      "kind": "clean",
+      "manifest_sha256": "51895decdb7d8507bdf257f9fdf472d158da0f596e7a0060f595ce8af62b22a6",
+      "metrics": {
+        "NDS": 0.7138651597138342,
+        "mAP": 0.6854740118368031
+      },
+      "metrics_reused": true,
+      "name": "clean_fusion",
+      "raw_prediction_sha256": "5ffdba6ea13f6b217fa47833a8f7022fdb60de100b9cb31a6fc80bc5cac5251d",
+      "reuse": true,
+      "samples": 6019,
+      "scientific_identity": {
+        "checkpoint_sha256": "ee0a389213922343508db40dff0ec04767b36d8f512da34b093939c37aaf2122",
+        "config_sha256": "401cea203aa39ea1e89fa2655a63f2a7c00a92edd324a97e239f18fab829dece",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "input_protocol_sha256": "e01378d519e46870f431fb9829a7ec1f25970b4874f14bfd0213f9121aa87636",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "source_sha256": "5d6b8a921327ac45fc32d0d1420b7b5b45cc2e0b5788eb1e7d491267c36c541c"
+      },
+      "seed": null,
+      "sigma": 0,
+      "source": "/workspace/results/b-clean-pair-v1/njbqyy7l4tao6k/experiment/clean1",
+      "unique_tokens": 6019,
+      "evaluation_status": "COMPLETE"
+    },
+    {
+      "accepted_metric_hashes": {
+        "metrics_details.json": "a2bd6b9d9044d9e5394a3327141a3f1242b5c13aa8bf0f4c4aa1f37bac68dbb5",
+        "metrics_summary.json": "98a74c2b9287d2b03fc16129d4fa864c44e2738e3c24f54c4e55b9670d82affe"
+      },
+      "accepted_prediction_sha256": "0d9b754c262af8e1a5fd990b3f19f78494a2cedec4604efee8455f0c207e3413",
+      "cached_metrics_root": "/workspace/results/validation-baseline-preparation/baseline-lidar/evaluation",
+      "completeness": "VERIFIED",
+      "evaluation_config_sha256": "d855ab56c1914375d3b8c9a2cc1d2776bcb78d4e4108dfcb1c76272c0f1e7c58",
+      "handoff": null,
+      "kind": "lidar",
+      "metrics": {
+        "NDS": 0.6925096836986329,
+        "mAP": 0.646646663512196
+      },
+      "metrics_reused": true,
+      "name": "lidar_only",
+      "raw_prediction_sha256": "0d9b754c262af8e1a5fd990b3f19f78494a2cedec4604efee8455f0c207e3413",
+      "raw_predictions": "/workspace/results/validation-baseline-preparation/baseline-lidar/raw-predictions.pkl",
+      "reuse": true,
+      "sample_tokens": "/workspace/results/validation-baseline-preparation/baseline-lidar/sample-tokens.json",
+      "samples": 6019,
+      "scientific_identity": {
+        "checkpoint_sha256": "7f3f1f83754752ea2091543d010a87109d724dc48512a6258c31ef6545619a0e",
+        "config_sha256": "dbaf8a1ae0a5c37b52bbb7e90e480ed60ab4dc6d46c67c21f6c1f93ee8ec2387",
+        "dataset_sha256": "a0e22d8997c745a24d6b1491106926c98dcb96e1344e67e2ad1b91e03198b8ad",
+        "runtime_sha256": "5d803136dbf26b68baedaf307e55ef55e9956feec590b7b8e940caf78684a3e7",
+        "upstream_commit": "db75150717a9462cb60241e36ba28d65f6908607",
+        "input_protocol": {
+          "base_seed": 0,
+          "workers_per_gpu": 4,
+          "ranks": 1,
+          "seed_algorithm": "uint32 little-endian first four SHA256 bytes of clean-val-v1:0:<sample_token>",
+          "sweep_selection": "Unmodified upstream loader: all available if <=9, otherwise np.random.choice(n,9,replace=False)",
+          "upstream_source_modified": false,
+          "difference_from_readme": "Token-local RNG streams replace eight-rank/worker-dependent RNG streams; sampling distribution and transforms unchanged"
+        }
+      },
+      "seed": null,
+      "sigma": null,
+      "source": "/workspace/results/validation-baseline-preparation/baseline-lidar",
+      "tokens_sha256": "71e415dc09f429e87c777c93125c26569e0f394e3d8cb93a3ab5c853f5ead0a3",
+      "unique_tokens": 6019,
+      "evaluation_status": "COMPLETE"
+    }
+  ]
+}

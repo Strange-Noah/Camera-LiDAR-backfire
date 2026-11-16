@@ -1,0 +1,11 @@
+{
+  "condition_id": "ad05c6af5adc0d0a82e0c7ecb6726ff2fca3fb5c045015930735407b56f50188",
+  "scene": "c3ab8ee2c1a54068a72d7eb4cf22e43d",
+  "sha256": "78e8dcb016e40d9892ec714647ee1cf9012e4ccc089df9f6b47f5a2eabf58d3d",
+  "bytes": 90306,
+  "provenance": {
+    "core_sha256": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b",
+    "adapter_sha256": "23213d70329961ae24ffcf229a7d2450d2fcfd5ad930f9009c36a72959ccd9dd",
+    "infos_sha256": "b58c90ad6b8067df115be7d97b397f7c81d4a6aac2ed887384928ae88dce464c"
+  }
+}

@@ -270,3 +270,33 @@ Original CPU authorized30min/$0.03, stopped and GET-confirmedEXITED; estimated
 upper compute$0.00719 excluding existing storage. Original volume retained.
 Models and all prior scientific outputs intact. Local only; no GitHub mutation.
 Stop after this sweep; no training, additional grid tuning or new ablations.
+
+## Six-camera per-frame online Spatial integration — in progress
+
+Newest user instruction replaces scene-final correction proposal. Read
+ONLINE_SPATIAL.md. Work is on existing noah/ocamo-experiments, fast-forwarded to
+38764c3; frozen baseline unchanged. Core adapter, exact-manifest admission,
+six independent frozen trackers, chronological state/checkpoint generator and
+BEVFusion dataset geometry wrapper implemented. Focused synthetic geometry/state
+check PASS. GPU prediction equivalence and real six-view processing NOT EXECUTED.
+Prepared25-condition paired plan; corrected predictions null.23 original manifests
+local; sigma2_seed0/seed2 need restore, never substitute64-frame fixtures.
+GPU runner, standard subset evaluator and figures not complete. No paid action.
+Existing CPU EXITED$0.06/h; current RTX4090 secure quote$0.89/h, EU-RO-1 LOW.
+Inference estimate8–24h/$7.12–21.36 plus setup/scoring; CPU full rate unmeasured.
+Request bounded existing CPU30min/$0.03 for manifest/data/runtime/space access and
+fixed first-two-scene calibration component. Full GPU execution separately gated.
+Do not infer any calibration/detection recovery result before actual execution.
+
+CPU component subsequently completed under30min/$0.03 authorization:79 samples,
+474 camera observations,354 updates,10/12 camera trajectories improved,2 worsened,
+no zero updates. Only calibration, not detector results. Original CPU stopped,
+GET EXITED, estimate$0.00887. Runtime cache/weights present, free quota7.333GB.
+All25 original manifest identities now verified; missing sigma2_seed0 restored
+from exact full local original into new admitted folder (originals untouched).
+First schema KeyError cam_intrinsic fixed to original camera_intrinsics; records
+retained. Real CPU evidence and actual source snapshot in online_spatial/cpu-component/.
+GPU inference and official full/subset evaluation adapters now prepared; syntax
+only, no real GPU/prediction pass. Latest ONLINE_SPATIAL.md supersedes its earlier
+remaining-work paragraphs. Must confirm cached reference prediction availability
+before GPU creation. Full25 grid and five figures still pending paid authorization.
