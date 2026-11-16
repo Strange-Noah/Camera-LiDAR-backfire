@@ -1,0 +1,100 @@
+{
+  "models": {
+    "old_3609": [
+      {
+        "setting": "reference",
+        "validation_quantile": 0.4,
+        "threshold": -0.9470189507224769,
+        "validation_acceptance_rate": 0.6
+      },
+      {
+        "setting": "q30",
+        "validation_quantile": 0.3,
+        "threshold": -1.3355988513104884,
+        "validation_acceptance_rate": 0.7
+      },
+      {
+        "setting": "q20",
+        "validation_quantile": 0.2,
+        "threshold": -1.72647254987387,
+        "validation_acceptance_rate": 0.8
+      },
+      {
+        "setting": "q10",
+        "validation_quantile": 0.1,
+        "threshold": -2.2806815221299113,
+        "validation_acceptance_rate": 0.9
+      },
+      {
+        "setting": "q05",
+        "validation_quantile": 0.05,
+        "threshold": -2.5723074982179037,
+        "validation_acceptance_rate": 0.95
+      },
+      {
+        "setting": "q01",
+        "validation_quantile": 0.01,
+        "threshold": -327.97113564648186,
+        "validation_acceptance_rate": 0.9895833333333334
+      },
+      {
+        "setting": "accept_all",
+        "validation_quantile": null,
+        "threshold": null,
+        "validation_acceptance_rate": 1.0
+      }
+    ],
+    "new_10000": [
+      {
+        "setting": "reference",
+        "validation_quantile": 0.4,
+        "threshold": -0.5729059213735047,
+        "validation_acceptance_rate": 0.6001564945226917
+      },
+      {
+        "setting": "q30",
+        "validation_quantile": 0.3,
+        "threshold": -0.764820324586329,
+        "validation_acceptance_rate": 0.6995305164319249
+      },
+      {
+        "setting": "q20",
+        "validation_quantile": 0.2,
+        "threshold": -1.0318752362477426,
+        "validation_acceptance_rate": 0.7996870109546166
+      },
+      {
+        "setting": "q10",
+        "validation_quantile": 0.1,
+        "threshold": -1.651199465214795,
+        "validation_acceptance_rate": 0.8998435054773083
+      },
+      {
+        "setting": "q05",
+        "validation_quantile": 0.05,
+        "threshold": -2.2094651607270657,
+        "validation_acceptance_rate": 0.9499217527386542
+      },
+      {
+        "setting": "q01",
+        "validation_quantile": 0.01,
+        "threshold": -2.8848344840489313,
+        "validation_acceptance_rate": 0.9898278560250391
+      },
+      {
+        "setting": "accept_all",
+        "validation_quantile": null,
+        "threshold": null,
+        "validation_acceptance_rate": 1.0
+      }
+    ]
+  },
+  "model_sha256": {
+    "old_3609": "b3b056dbf24c012d1aa0c22458f45a4379c0f003c81805bb86527ed59bd99301",
+    "new_10000": "26bbdc9b6b12d6abd20364aac5afc8f7faf716983e5994aa356848019a722c25"
+  },
+  "score_rule": "score >= threshold",
+  "accept_all_numeric": "negative infinity in memory; null in JSON",
+  "grid_source": "respective frozen validation clean-score populations only",
+  "validation_scores_sha256": "68b6b6e6eaa59b545fab92ef64476ff4ea332387b180bfd9fb51d1ec43b9bce5"
+}

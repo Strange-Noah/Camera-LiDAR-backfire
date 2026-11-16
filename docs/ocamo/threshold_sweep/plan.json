@@ -1,0 +1,47 @@
+{
+  "status": "EXECUTED_CPU_STOPPED",
+  "source_base_commit": "6a0157821e98af6920b2b4a05c00e09c2dd30930",
+  "score_direction": "accept iff score >= threshold; lower threshold more permissive",
+  "reference_thresholds": {
+    "old_3609": -0.9470189507224769,
+    "new_10000": -0.5729059213735047
+  },
+  "settings": [
+    "reference",
+    "q30",
+    "q20",
+    "q10",
+    "q05",
+    "q01",
+    "accept_all"
+  ],
+  "quantiles": [
+    null,
+    0.3,
+    0.2,
+    0.1,
+    0.05,
+    0.01,
+    null
+  ],
+  "validation_populations": {
+    "old_3609": "original480 frozen validation observations",
+    "new_10000": "enlarged1278 frozen validation observations"
+  },
+  "grid_rule": "Compute and freeze all numerical thresholds from validation scores before any sweep trajectory; no online score/error derived threshold",
+  "frozen_model_hashes": {
+    "old_3609": "b3b056dbf24c012d1aa0c22458f45a4379c0f003c81805bb86527ed59bd99301",
+    "new_10000": "26bbdc9b6b12d6abd20364aac5afc8f7faf716983e5994aa356848019a722c25"
+  },
+  "benchmark": "same12 paired40-frame trajectories; sigma0.5 per axis; seeds0/1; frozen core/objective/optimizer",
+  "memoization": "Prepare each scene only once; cache unchanged feature and classifier-score function outputs for repeated threshold settings",
+  "improvement_definition": "Existing classify_final: valid update and final error below initial by more than1e-8 degree; no practical/statistical significance claim",
+  "compute_request": {
+    "original_pod": "h369s5s77xhlqi",
+    "hourly_usd": 0.06,
+    "max_minutes": 30,
+    "max_usd": 0.03,
+    "authorization": "GRANTED in chat: original CPU30min/$0.03"
+  },
+  "numerical_grid_sha256": "a6357784d80f75e4d0c8ed27dbfb56b80965f281391e09c1dafed66ae3d07805"
+}

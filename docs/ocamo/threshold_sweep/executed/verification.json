@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "frozen_model_sha256": {
+    "old_3609": "b3b056dbf24c012d1aa0c22458f45a4379c0f003c81805bb86527ed59bd99301",
+    "new_10000": "26bbdc9b6b12d6abd20364aac5afc8f7faf716983e5994aa356848019a722c25"
+  },
+  "original_thresholds_and_accept_all_max_history_difference": 0.0,
+  "grid_frozen_before_online": true,
+  "image_lidar_preparations": 240,
+  "cache": {
+    "feature_computations": 480,
+    "feature_cache_hits": 6720,
+    "score_computations": 950,
+    "score_cache_hits": 6730
+  },
+  "nominal_trajectories": 168,
+  "actual_trajectory_executions": 168,
+  "improvement_definition": "Existing classify_final, tolerance1e-8degree and valid updates",
+  "core_pipeline_changed": false,
+  "new_training": false,
+  "publication": "LOCAL_ONLY",
+  "local_grid_and_validation_hashes_verified": true,
+  "models_unchanged_locally": true,
+  "figure_visually_checked": true,
+  "cleanup_status": "EXITED"
+}

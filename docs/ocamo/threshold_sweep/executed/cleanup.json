@@ -1,0 +1,9 @@
+{
+  "status": "EXITED",
+  "seconds_upper": 431.1425087451935,
+  "rate_usd_per_hour": 0.06,
+  "compute_usd_upper": 0.007185708479086558,
+  "authorized_compute_cap_usd": 0.03,
+  "storage_excluded": true,
+  "original_volume_preserved": "p6vb29fmlu"
+}

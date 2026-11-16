@@ -243,3 +243,30 @@ Estimated upper compute$0.05137 excluding existing storage.
 Original150GB volume retained. Results local/unpublished; no GitHub mutation.
 Requested acquisition/training/evaluation complete. Stop; no further training or
 ablations. Keep model checkpoints and Off baseline frozen for subsequent decisions.
+
+
+## Acceptance-threshold sweep completed —2026-11-16
+
+Read [threshold sweep](THRESHOLD_SWEEP.md). Base6a01578. Both frozen models,
+Gaussian objective, dynamic support and optimizer unchanged. Seven settings/model
+were frozen from respective validation scores before online execution: original,
+q30/q20/q10/q05/q01, accept-all. Same12x40 trajectories.168 trajectories executed;
+240 image/LiDAR preparations,480 feature computations with memoization. Original
+thresholds and accept-all reproduce all prior per-frame histories exactly.
+
+Relaxing thresholds increases acceptance/updates but recovery is nonmonotonic.
+New q10 at92.50% acceptance gives0.535634° versus old q20 at93.33%0.548936°;
+limited regional new-model benefit, not consistent. Every genuinely selective
+setting has pooled mean error above Off0.517841°. Over-rejection contributes to
+lost updates but is not established as the primary cause. No optimum/independent
+improvement claim; keep primary baseline Preselection Off. Old finite q01 accepts
+all observations, so its equality to Off is not a filtering benefit.
+
+Numeric grid, pooled and split tables, per-trajectory initial/final histories,
+score caches, three plots/combined figure and verification in
+ docs/ocamo/threshold_sweep/executed/. Raw remote
+/workspace/results/ocamo/2026-11-16-threshold-sweep/executed.
+Original CPU authorized30min/$0.03, stopped and GET-confirmedEXITED; estimated
+upper compute$0.00719 excluding existing storage. Original volume retained.
+Models and all prior scientific outputs intact. Local only; no GitHub mutation.
+Stop after this sweep; no training, additional grid tuning or new ablations.
