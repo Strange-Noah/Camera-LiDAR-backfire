@@ -96,6 +96,22 @@ def main():
     for ax,key,title in zip(axes,['mean_final','improved_fraction','mean_updates'],['Mean final residual (°)','Improved trajectory fraction','Mean valid updates']):
         ax.bar(labels,[r[key] for r in camera_rows]);ax.tick_params(axis='x',rotation=70);ax.set_title(title)
     fig.tight_layout();fig.savefig(a.output/'figure5-camera-recovery.png',dpi=180);plt.close(fig)
+    report=['# Six-camera online Spatial recovery — completed paired grid','',
+        'Timing: observe t → update six independent trackers → detect t. Preselection Off.',
+        'Population: 25 paired conditions, 6,019 original samples each; 22,500 scene-camera trajectories, including worsening and zero-update cases.',
+        f"Positive recovery: {sum(r['delta_mAP']>0 for r in detection)}/25 conditions for mAP; {sum(r['delta_NDS']>0 for r in detection)}/25 for NDS.",
+        f"All-condition mean changes: {100*np.mean([r['delta_mAP'] for r in detection]):.4f} mAP percentage points; {100*np.mean([r['delta_NDS'] for r in detection]):.4f} NDS percentage points.",
+        f"Calibration final mean/median: {np.mean([r['final'] for r in finals]):.6f}° / {np.median([r['final'] for r in finals]):.6f}°. Improved {sum(r['improved'] for r in finals)}/22500; worsened {sum(r['worsened'] for r in finals)}/22500; zero updates {sum(r['updates']==0 for r in finals)}/22500.",'',
+        '| Sigma (°) | ΔmAP mean ± seed SD (pp) | ΔNDS mean ± seed SD (pp) | Mean calibration reduction (°) |',
+        '|---|---:|---:|---:|']
+    for r in aggregate:
+        endpoints=[t for t in finals if t['sigma']==r['sigma']]
+        report.append(f"| {r['sigma']} | {100*r['delta_mAP_mean']:.4f} ± {100*r['delta_mAP_sd']:.4f} | {100*r['delta_NDS_mean']:.4f} ± {100*r['delta_NDS_sd']:.4f} | {np.mean([t['initial']-t['final'] for t in endpoints]):.6f} |")
+    report+=['','Calibration and detection are distinct outcomes; the paired table permits comparison without asserting causation. Visibility is descriptive, not proof of a mechanism.',
+        'Early = first10 chronological observations per scene; late = remaining observations. Exact sample and filtered-GT populations are in period-detection.csv. Per-view and frame-index behavior are in camera-by-sigma.csv and calibration-curves.csv.',
+        'Five-seed variability is sample SD, not a confidence interval. Relative recovery is omitted for clean-minus-perturbed loss <=0.0001; raw differences remain reported.',
+        'Figures1–5 and CSV files in this directory are the underlying completed numerical record. Source/manifest identities, commands, prediction receipts and resource records accompany the production job. Local/unpublished unless separately authorized.']
+    (a.output/'RESULTS.md').write_text('\n'.join(report)+'\n')
     (a.output/'analysis-complete.json').write_text(json.dumps({'status':'COMPLETE','conditions':25,'camera_trajectories':22500,'variability':'Sample SD across five paired seeds, not frame replicates','eta_min_positive_loss':1e-4,'subsets':'first10 observations per scene vs all remaining observations; sample/GT populations in CSV'},indent=2)+'\n')
 
 if __name__=='__main__':main()

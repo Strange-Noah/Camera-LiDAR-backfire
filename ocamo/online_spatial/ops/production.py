@@ -1,0 +1,174 @@
+"""Detached root controller. Requires explicit formal authorization and cost guard.
+
+Scientific children keep the original readonly user and unchanged algorithms.
+An infrastructure controller supplies authorization+guard before invocation and
+terminates the owned GPU on this controller's completion marker or deadline.
+"""
+import argparse,csv,gzip,hashlib,importlib.util,json,os,shutil,signal,subprocess,threading,time,uuid
+from pathlib import Path
+from ocamo.online_spatial.publish_pilot import main as publish
+
+
+def sha(p):
+    h=hashlib.sha256()
+    with Path(p).open('rb') as f:
+        for b in iter(lambda:f.read(1024*1024),b''):h.update(b)
+    return h.hexdigest()
+
+def atomic(p,body):
+    p.parent.mkdir(parents=True,exist_ok=True);part=p.with_suffix('.part')
+    with part.open('w') as f:json.dump(body,f,indent=2);f.write('\n');f.flush();os.fsync(f.fileno())
+    part.replace(p)
+
+def checked_authorization(grant,guard,now):
+    assert grant['enabled'] is True and grant['scope']=='online-spatial-formal-25'
+    assert grant['region']=='EU-RO-1' and grant['volume_id']=='p6vb29fmlu'
+    assert 0<grant['actual_hourly_usd']<=grant['max_hourly_usd']
+    assert guard['pod_id']==grant['pod_id'] and guard['status']=='ARMED'
+    assert guard['deadline_epoch']<=grant['deadline_epoch']
+    assert now<guard['deadline_epoch'] and grant['deadline_epoch']-grant['started_epoch']<=grant['max_runtime_seconds']
+    assert (grant['deadline_epoch']-grant['started_epoch'])/3600*grant['actual_hourly_usd']+grant['container_cost_reserve_usd']<=grant['max_compute_usd']
+    return min(grant['deadline_epoch'],guard['deadline_epoch'])
+
+def decode_reference(row,index,archive_path,dest):
+    # Use original bounded-shards reader, retain only seven original handoff files.
+    source=Path(row['original_prediction_source']);publication=next(r['publication'] for r in index['conditions'] if r['name']==row['name'])
+    spec=importlib.util.spec_from_file_location('original_archive',archive_path);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+    assert sha(source/'index.json')==publication['index_sha256'] and sha(source/'receipt.json')==publication['receipt_sha256']
+    archive=m.read_index(source);assert archive['archive_id']==publication['archive_id'] and archive['condition_id']==row['condition_id']
+    raw=next(r for r in archive['files'] if r['path'].endswith('/raw_predictions.pkl'));prefix=raw['path'].rsplit('/',1)[0]
+    dest.mkdir(parents=True,exist_ok=True)
+    for name in ['manifest.json','sample_tokens.json','raw_predictions.pkl','input_trace.jsonl','geometry_trace.jsonl','execution_report.json','completion.json']:
+        entry=next(r for r in archive['files'] if r['path']==prefix+'/'+name);target=dest/name
+        if target.exists():assert sha(target)==entry['sha256'];continue
+        part=target.with_suffix('.part')
+        with part.open('wb') as out:
+            for chunk in entry['chunks']:
+                with (source/chunk['shard']).open('rb') as f:f.seek(chunk['offset']);payload=f.read(chunk['bytes'])
+                assert len(payload)==chunk['bytes'] and hashlib.sha256(payload).hexdigest()==chunk['sha256'];out.write(payload)
+        assert sha(part)==entry['sha256'];part.replace(target)
+    assert sha(dest/'raw_predictions.pkl')==row['raw_prediction_sha256']
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--config',type=Path,required=True);a=parser.parse_args();cfg=json.loads(a.config.read_text())
+    assert os.geteuid()==0
+    grant=json.loads(Path(cfg['authorization']).read_text());guard=json.loads(Path(cfg['guard_receipt']).read_text());deadline=checked_authorization(grant,guard,time.time())
+    plan=json.loads(Path(cfg['pairs']).read_text());assert len(plan['conditions'])==25
+    calibration_receipt=json.loads(Path(cfg['calibration_admission']).read_text());assert calibration_receipt['status']=='PASS' and len(calibration_receipt['conditions'])==25
+    assert json.loads(Path(cfg['pilot_zero_gate']).read_text())['status']=='PASS'
+    local=Path(cfg['local_output']).resolve();persistent=Path(cfg['persistent_output']).resolve()
+    assert str(local).startswith('/home/bfbaseline/results/') and str(persistent).startswith('/workspace/results/ocamo/')
+    assert 0<cfg['persistent_budget_bytes']<=cfg['initial_volume_free_bytes']-cfg['minimum_free_bytes']
+    identity={'job_id':cfg['job_id'],'inference_sha256':sha(Path(__file__).parents[1]/'infer.py'),'pairs_sha256':sha(Path(cfg['pairs'])),'calibration_admission_sha256':sha(Path(cfg['calibration_admission']))}
+    # Restore only this owned output namespace, never another run or accepted data.
+    if persistent.exists():
+        assert json.loads((persistent/'owner.json').read_text())==identity
+        shutil.copytree(persistent,local,dirs_exist_ok=True)
+    local.mkdir(parents=True,exist_ok=True);atomic(local/'owner.json',identity)
+    for p in [local,*local.rglob('*')]:os.chown(p,20002,20002)
+    status={'job_id':cfg['job_id'],'status':'RUNNING','completed':[],'started_epoch':time.time()};stop=threading.Event();active=[]
+    def check_output_budget():
+        used=0
+        for p in local.rglob('*'):
+            if not p.is_file() or any(part.startswith('formatted') and part!='formatted-receipt.json' for part in p.relative_to(local).parts):continue
+            size=p.stat();used+=max(size.st_blocks*512,((size.st_size+4095)//4096)*4096)
+        if used>cfg['persistent_budget_bytes']:raise OSError('New output budget exhausted; preserve results without expanding storage')
+    def mirror():
+        while not stop.wait(60):
+            try:
+                check_output_budget()
+                publish(local,persistent)
+                try:
+                    gpu=subprocess.check_output(['nvidia-smi','--query-gpu=utilization.gpu,memory.used,memory.total','--format=csv,noheader,nounits'],timeout=10,text=True).strip()
+                except Exception as error:gpu=type(error).__name__
+                telemetry={'epoch':time.time(),'gpu_utilization_and_vram':gpu,'volume_free_bytes':shutil.disk_usage('/workspace').free,'host_memory':Path('/proc/meminfo').read_text().splitlines()[:5],'completed_conditions':list(status['completed']),'condition':status.get('condition')}
+                with (local/'telemetry.jsonl').open('a') as f:f.write(json.dumps(telemetry)+'\n')
+                if not (local/'persisted-readback.json').exists():
+                    for receipt in (persistent/'predictions').glob('*/*.receipt.json'):
+                        r=json.loads(receipt.read_text());prediction=receipt.with_name(r['token']+'.npz')
+                        if prediction.exists() and sha(prediction)==r['sha256']:
+                            atomic(local/'persisted-readback.json',{'status':'PASS','token':r['token'],'sha256':r['sha256'],'epoch':time.time()});break
+            except Exception as error:
+                atomic(local/'publisher-error.json',{'error_type':type(error).__name__,'at':time.time()})
+                for child in list(active):
+                    if child.poll() is None:os.killpg(child.pid,signal.SIGTERM)
+                return
+    def progress():atomic(local/'progress.json',status);publish(local,persistent)
+    def run(module,args,cpu=False):
+        if deadline-time.time()<60:raise TimeoutError('Authorized runtime exhausted')
+        if shutil.disk_usage('/workspace').free<cfg['minimum_free_bytes']:raise OSError('Persistent filesystem free-space floor')
+        env=['env','-u','RUNPOD_API_KEY','PROJECT_OUTPUT_MODE=local','PROJECT_CUDA_SANDBOX=1','PYTHONPATH=/opt/management:/opt/bevfusion','OMP_NUM_THREADS=2','MKL_NUM_THREADS=2','OPENBLAS_NUM_THREADS=1','MPLBACKEND=Agg']
+        if cpu:env+=['CUDA_VISIBLE_DEVICES=']
+        cmd=['runuser','-u','bfbaseline','--',*env,'/usr/bin/python3','/opt/management/scripts/run_readonly_experiment.py','--','/opt/venvs/bevfusion/bin/python','-B','-m',module,*map(str,args)]
+        child=subprocess.Popen(cmd,start_new_session=True);active[:]=[child]
+        try:
+            child.wait(timeout=max(1,deadline-time.time()-45))
+            if child.returncode:raise subprocess.CalledProcessError(child.returncode,cmd[:5])
+        except BaseException:
+            if child.poll() is None:
+                os.killpg(child.pid,signal.SIGTERM)
+                try:child.wait(timeout=15)
+                except subprocess.TimeoutExpired:os.killpg(child.pid,signal.SIGKILL);child.wait(timeout=10)
+            raise
+        finally:active.clear()
+    def receipt_eval(output,args):
+        receipt=output/'evaluation-receipt.json'
+        if receipt.exists():
+            saved=json.loads(receipt.read_text());assert saved['arguments']==list(map(str,args))
+            assert all(sha(output/name)==digest for name,digest in saved['files'].items());return
+        if output.exists():output.rename(output.with_name(output.name+'.incomplete-'+uuid.uuid4().hex))
+        run('ocamo.online_spatial.evaluate',args,True)
+        atomic(receipt,{'arguments':list(map(str,args)),'files':{str(p.relative_to(output)):sha(p) for p in output.rglob('*.json')}})
+    worker=threading.Thread(target=mirror,daemon=True);worker.start()
+    index=json.loads(Path(cfg['original_index']).read_text());completed=[]
+    with Path(cfg['accepted_metrics_csv']).open() as f:accepted_metrics={r['name']:r for r in csv.DictReader(f)}
+    try:
+        for row in plan['conditions']:
+            name=row['name'];saved_condition=local/'evaluation'/name/'condition-complete.json'
+            if saved_condition.exists():
+                saved=json.loads(saved_condition.read_text());assert saved['entry']['original_condition_id']==row['condition_id']
+                assert all(sha(local/p)==digest for p,digest in saved['files'].items())
+                completed.append(saved['entry']);status['completed'].append(name);status.update(condition=name,stage='VERIFIED_RESUME_SKIP');progress();continue
+            status.update(condition=name,stage='INFERENCE');progress()
+            run('ocamo.online_spatial.infer',['--pairs',cfg['pairs'],'--manifest',str(Path(cfg['manifests'])/row['manifest_filename']),'--config',cfg['resolved_config'],'--checkpoint',cfg['checkpoint'],'--calibration',cfg['calibration'],'--expected-inputs',cfg['expected_inputs'],'--output',str(local/'predictions'),'--output-budget-bytes',cfg['prediction_budget_bytes'],'--condition',name,'--execute-gpu'])
+            matched=[p for p in (local/'predictions').glob('*/complete.json') if json.loads(p.read_text())['original_condition_id']==row['condition_id'] and not json.loads(p.read_text())['identity']['zero_correction_check']]
+            assert len(matched)==1;completion=matched[0];predictions=completion.parent;body=json.loads(completion.read_text());assert len(body['tokens'])==6019 and len(set(body['tokens']))==6019
+            condition_dir=local/'evaluation'/name;common=['--infos',cfg['infos'],'--dataroot',cfg['dataroot']]
+            output=condition_dir/'full';receipt_eval(output,['--predictions',predictions,*common,'--output',output])
+            entry={'name':name,'sigma':row['sigma'],'seed':row['seed'],'original_condition_id':row['condition_id'],'corrected_completion':str(completion),'corrected_metrics':str(output/'official/metrics_summary.json')}
+            original=accepted_metrics[name];assert original['condition_id']==row['condition_id'] and int(original['samples'])==6019
+            original_metrics=condition_dir/'accepted-original.json';atomic(original_metrics,{'mAP':float(original['mAP_percent'])/100,'NDS':float(original['NDS_percent'])/100,'accepted_official_summary_sha256':original['official_summary_sha256']});entry['perturbed_metrics']=str(original_metrics)
+            # Keep only this new scratch extraction; archived originals never change.
+            scratch=Path(cfg['reference_scratch'])/name;decode_reference(row,index,cfg['archive_module'],scratch)
+            early=[];late=[]
+            for chunk in sorted((Path(cfg['calibration'])/name).glob('*.json.gz')):
+                records=json.loads(gzip.decompress(chunk.read_bytes()))['records'];early.extend(r['sample_token'] for r in records[:10]);late.extend(r['sample_token'] for r in records[10:])
+            for period,selected in [('early',early),('late',late)]:
+                token_file=condition_dir/(period+'-tokens.json');atomic(token_file,selected)
+                for kind in ['corrected','perturbed']:
+                    output=condition_dir/(period+'-'+kind)
+                    args=['--predictions',predictions] if kind=='corrected' else ['--cached-reference',scratch,'--condition-id',row['condition_id']]
+                    receipt_eval(output,[*args,*common,'--subset-tokens',token_file,'--output',output]);entry[period+'_'+kind+'_metrics']=str(output/'subset-metrics.json')
+            files=[p for p in predictions.rglob('*') if p.is_file()]+[p for p in condition_dir.rglob('*.json') if p.name!='condition-complete.json']
+            atomic(saved_condition,{'entry':entry,'files':{str(p.relative_to(local)):sha(p) for p in files}})
+            completed.append(entry);status['completed'].append(name);status.update(stage='CONDITION_DURABLE',samples=6019);progress()
+            # Scratch is disposable copied bytes on ephemeral container disk only.
+            assert str(scratch.resolve()).startswith('/home/bfbaseline/results/')
+            shutil.rmtree(scratch)
+        references={r['name']:r['metrics'] for r in plan['references']}
+        complete_index={'conditions':completed,'clean':references['clean_fusion'],'lidar':references['lidar_only']}
+        # Reference names are validated from the actual plan; do not infer aliases.
+        atomic(local/'completed-index.json',complete_index)
+        run('ocamo.online_spatial.analyze',['--completed-index',local/'completed-index.json','--calibration',cfg['calibration'],'--output',local/'figures'],True)
+        status.update(status='COMPLETE',stage='FINAL_PERSISTENCE');progress()
+        for p in local.rglob('*'):
+            if p.is_file():assert sha(p)==sha(persistent/p.relative_to(local))
+        atomic(persistent/'termination-request.json',{'status':'COMPLETE','pod_id':grant['pod_id'],'at':time.time()})
+    except BaseException as error:
+        status.update(status='FAILED',error_type=type(error).__name__,error=str(error));progress()
+        atomic(persistent/'termination-request.json',{'status':'FAILED','pod_id':grant['pod_id'],'at':time.time()});raise
+    finally:
+        stop.set();worker.join(timeout=30);publish(local,persistent)
+
+if __name__=='__main__':main()

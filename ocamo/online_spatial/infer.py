@@ -49,7 +49,7 @@ def main():
             for s in states[token].values():s['theta']=[0.,0.,0.];s.pop('corrected_camera2lidar',None)
     tokens=[t for t in body['subset']['sample_tokens'] if t in states]
     assert len(tokens)==len(states)
-    identity={'original_condition_id':row['condition_id'],'calibration_chunks':fingerprints,'protocol':'same-observation-post-update','zero_correction_check':a.zero_correction,'adapter_sha256':digest(Path(__file__).with_name('integration.py'))}
+    identity={'original_condition_id':row['condition_id'],'calibration_chunks':fingerprints,'protocol':'same-observation-post-update','zero_correction_check':a.zero_correction,'adapter_sha256':digest(Path(__file__).with_name('integration.py')),'inference_sha256':digest(Path(__file__))}
     cid=hashlib.sha256(json.dumps(identity,sort_keys=True).encode()).hexdigest();out=a.output/cid;out.mkdir(parents=True,exist_ok=True)
     cfg=Config.fromfile(str(a.config));dataset=build_dataset(cfg.data.test);by={i['token']:i for i in dataset.data_infos};dataset.data_infos=[by[t] for t in tokens]
     if hasattr(dataset,'flag'):dataset.flag=np.zeros(len(tokens),dtype=np.uint8)
@@ -82,7 +82,10 @@ def main():
             target=out/(token+'.npz');receipt=out/(token+'.receipt.json')
             if receipt.exists():
                 old=json.loads(receipt.read_text());assert old['recovery_id']==cid and digest(target)==old['sha256'];continue
-            if target.exists():raise ValueError('Incomplete prediction requires recovery: '+str(target))
+            # Preserve an interrupted, uncommitted write as evidence. Only files
+            # in this exact new recovery identity can be quarantined and rerun.
+            for pending in [target,target.with_suffix('.part')]:
+                if pending.exists():pending.rename(pending.with_name(pending.name+'.uncommitted-'+uuid.uuid4().hex))
             with torch.no_grad():result=model(return_loss=False,rescale=True,**collate([data],samples_per_gpu=1))[0]
             assert array_hash(data['points'])==expected[token]['points_sha256']
             with (out/'geometry.jsonl').open('a') as evidence_log:evidence_log.write(json.dumps({'recovery_id':cid,**packet['geometry']})+'\n')

@@ -300,3 +300,23 @@ reports/ocamo-online-spatial-2026-11-16/e2e. Remote staged overlay is older: app
 pending-code-update.json and verify hashes before launching the pilot. Original
 CPU receipts remain frozen; future full calibration uses a new source-versioned
 namespace. No GitHub publication authorized; all new integration work unpublished.
+
+
+## Formal preparation —2026-11-17
+
+Read online_spatial/FORMAL_READINESS.md. Existing99cd713 is the entry checkpoint.
+New operational sources prepare readonly detached inventory, calibration admission,
+formal job resume/persistence/telemetry, cached-original subset scoring, scientific
+summary and independent lease guard. Syntax and bounded-authorization/filter tests
+passed; no formal runtime PASS. Existing two-scene zero gate remains unexecuted.
+Full CPU trajectories and live storage access remain incomplete. All CPUs EXITED;
+no new resource started/created. Existing small grant does not authorize full25.
+
+Local detached monitor30s/24h is RUNNING, acquisition disabled. Private state:
+recovered-root reports/ocamo-online-spatial-2026-11-17/inventory. STOP file or
+SIGTERM stops it; Mac must remain awake/online. Formal grant proposal is disabled
+at reports/ocamo-online-spatial-2026-11-17/authorization-proposal.json. Proposed
+originalCPU24h/$1.44 plus GPU30h/$27 = combined$28.44 excluding existing storage;
+48h acquisition window. Do not enable without explicit user approval. Preserve
+all old outputs; no GitHub publication. Operational bridge to auto-acquire/deploy
+still needs connection/verification under a valid grant and CPU-ready receipt.

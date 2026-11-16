@@ -19,7 +19,8 @@ def load_raw(root,tokens):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    for k in ['predictions','infos','dataroot','output']:p.add_argument('--'+k,type=Path,required=True)
+    for k in ['infos','dataroot','output']:p.add_argument('--'+k,type=Path,required=True)
+    p.add_argument('--predictions',type=Path);p.add_argument('--cached-reference',type=Path);p.add_argument('--condition-id')
     p.add_argument('--keep-formatted',action='store_true');p.add_argument('--subset-tokens',type=Path);p.add_argument('--zero-reference',type=Path)
     a=p.parse_args()
     from importlib.metadata import version
@@ -29,9 +30,18 @@ def main():
     from environment.bevfusion.experiments.subset_evaluation import format_subset,official_subset
     from environment.bevfusion.experiments.handoff import load_predictions
     from environment.bevfusion.experiments.pair_validation import validate_zero_predictions
-    completion=json.loads((a.predictions/'complete.json').read_text());tokens=completion['tokens']
-    if a.subset_tokens:tokens=json.loads(a.subset_tokens.read_text());assert set(tokens)<=set(completion['tokens'])
-    raw=load_raw(a.predictions,tokens);a.output.mkdir(parents=True,exist_ok=False)
+    if a.cached_reference:
+        assert a.predictions is None and a.subset_tokens and a.condition_id and not a.zero_reference
+        manifest,reference=load_predictions(a.cached_reference,a.condition_id)
+        lookup=dict(zip(manifest['condition']['subset']['sample_tokens'],reference))
+        tokens=json.loads(a.subset_tokens.read_text());assert set(tokens)<=set(lookup)
+        raw=[lookup[t] for t in tokens]
+    else:
+        assert a.predictions
+        completion=json.loads((a.predictions/'complete.json').read_text());tokens=completion['tokens']
+        if a.subset_tokens:tokens=json.loads(a.subset_tokens.read_text());assert set(tokens)<=set(completion['tokens'])
+        raw=load_raw(a.predictions,tokens)
+    a.output.mkdir(parents=True,exist_ok=False)
     if a.zero_reference:
         assert completion['identity']['zero_correction_check']
         manifest,reference=load_predictions(a.zero_reference,completion['original_condition_id'])

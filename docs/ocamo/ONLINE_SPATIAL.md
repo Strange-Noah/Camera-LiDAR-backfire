@@ -1,8 +1,9 @@
 # Six-camera per-frame OCaMo → BEVFusion integration
 
-Status: IMPLEMENTATION IN PROGRESS; no paid resource started. This instruction
-replaces the previous scene-final correction proposal. No detection recovery
-results, real-view support pass, or end-to-end inference pass are claimed.
+Status: NOT GPU-READY. Read online_spatial/FORMAL_READINESS.md for the current
+2026-11-17 boundary. CPU component ran previously; no GPU was created. No
+detection recovery or end-to-end inference pass is claimed. Historical sections
+below preserve prior decisions; the newest readiness record is authoritative.
 
 Branch noah/ocamo-experiments was intentionally fast-forwarded from95c3fa4 to
 verified38764c3 before isolated new code. Frozen baseline branch unchanged.
@@ -98,8 +99,9 @@ python -m ocamo.online_spatial.generate \
   --output-budget-bytes 1073741824 --condition sigma1_seed0 --scene-limit 2
 ```
 
-Full grid omits the last two selection options ONLY after the required end-to-end
-GPU check succeeds and execution budget is authorized. Full corrected predictions,
+Per the2026-11-17 instruction, full CPU preprocessing may omit the last two
+selection options after its own bounded CPU authorization, before GPU acquisition.
+Full detector inference still requires the zero gate and formal execution grant. Full corrected predictions,
 metrics/figures remain pending. GitHub read-only; new work unpublished.
 
 ## Verified CPU component and current execution boundary
@@ -234,3 +236,13 @@ or results. No placeholder curves were created. Full CPU grid, GPU equivalence,
 corrected predictions, official metrics and scientific conclusions remain pending.
 All new work is local/unpublished. Published baseline remains
 https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/85f489a840a65bacbbe139b9781fc062faac58e0/docs/ocamo/FULL_METHOD_RESULTS.md.
+
+
+## Formal execution readiness —2026-11-17
+
+See [component readiness](online_spatial/FORMAL_READINESS.md). Read-only durable
+30s inventory monitoring is active for24h; acquisition is disabled. Full CPU
+trajectories, live storage proof, GPU zero gate and formal end-to-end controller
+acceptance remain pending. Formal grant proposal is separate from the existing
+$1.15 two-scene grant; no full-grid spending is inferred. Source/configuration
+entrypoints are prepared, not represented as runtime PASS.
