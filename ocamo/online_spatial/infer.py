@@ -18,8 +18,10 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for key in ['pairs','manifest','config','checkpoint','calibration','expected-inputs','output']:p.add_argument('--'+key,type=Path,required=True)
     p.add_argument('--output-budget-bytes',type=int,required=True);p.add_argument('--condition',required=True);p.add_argument('--execution-id',required=True);p.add_argument('--zero-correction',action='store_true');p.add_argument('--execute-gpu',action='store_true')
+    p.add_argument('--stop-file',type=Path,default=Path('/home/bfbaseline/results/ocamo-resource-stop'))
     a=p.parse_args()
     if not a.execute_gpu or os.geteuid()==0 or os.environ.get('PROJECT_DATASET_WRITE_GUARD')!='landlock':raise RuntimeError('Explicit GPU execution and original readonly workload wrapper required')
+    if a.stop_file.exists():raise SystemExit(75)
     row=next(r for r in json.loads(a.pairs.read_text())['conditions'] if r['name']==a.condition)
     original=read_original(a.manifest,row['manifest_sha256'],row['condition_id']);body=original['condition']
     assert digest(a.config)==body['config_sha256'] and digest(a.checkpoint)==body['checkpoint_sha256']
@@ -96,6 +98,11 @@ def main():
         writer=CompactWriter(out,cid,row['condition_id'],tokens,used,a.output_budget_bytes,depth=2,execution={'pod_id':a.execution_id,'gpu':torch.cuda.get_device_name(0),'torch':torch.__version__,'mmcv':mmcv.__version__})
         loop_started=time.perf_counter();fresh_index=0
         for index,token in enumerate(tokens):
+            if a.stop_file.exists():
+                writer.finish()
+                from environment.bevfusion.experiments.experiment_manifest import atomic_json
+                atomic_json(out/'paused.json',{'status':'PAUSED_RESOURCE_RESERVE','recovery_id':cid,'next_index':index,'epoch':time.time(),'receipt_cache_preserved':True})
+                raise SystemExit(75)
             if token in cached:
                 writer.submit(index,token,None,reused=True);continue
             tick=time.perf_counter();packet=next(iterator);loader_wait=time.perf_counter()-tick

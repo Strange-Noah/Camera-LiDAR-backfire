@@ -9,6 +9,7 @@ from pathlib import Path
 from ocamo.online_spatial.ops.lease_guard import api
 from ocamo.online_spatial.ops.production import atomic
 from ocamo.online_spatial.ops.inventory import candidates
+from ocamo.online_spatial.ops.funding import read_balance,remaining_authorization
 
 
 def rows(value):
@@ -52,9 +53,13 @@ def pending_guard(attempt,config):
                 except urllib.error.HTTPError as error:
                     if error.code==404:atomic(attempt/'cleanup.json',{'status':'DELETED_GET404','reason':'allocation violates limits or cancelled','pod_id':pod['id']});return
                 raise RuntimeError('Rejected allocation deletion not confirmed')
-            bound=dict(g,pod_id=pod['id'],actual_hourly_usd=pod['cost'],started_epoch=s['started_epoch'])
-            maximum_by_cost=(g['max_compute_usd']-g['container_cost_reserve_usd'])/pod['cost']*3600
-            bound['deadline_epoch']=s['started_epoch']+min(g['max_runtime_seconds'],maximum_by_cost)
+            ledger=json.loads(Path(g['spend_ledger_path']).read_text()) if g.get('spend_ledger_path') and Path(g['spend_ledger_path']).exists() else {'entries':[]}
+            remaining=remaining_authorization(g,ledger)
+            bound=dict(g,pod_id=pod['id'],actual_hourly_usd=pod['cost'],started_epoch=s['started_epoch'],funding_initial_snapshot=s.get('funding_initial_snapshot'))
+            bound['authorization_total_cap_usd']=g['max_compute_usd'];bound['spent_before_usd_upper']=remaining['spent_gpu_compute_usd_upper']
+            bound['max_compute_usd']=g['max_compute_usd']-remaining['spent_gpu_compute_usd_upper'];bound['max_runtime_seconds']=remaining['runtime_remaining_seconds']
+            maximum_by_cost=remaining['gpu_compute_remaining_usd']/pod['cost']*3600
+            bound['deadline_epoch']=s['started_epoch']+min(bound['max_runtime_seconds'],maximum_by_cost)
             atomic(attempt/'bound-grant.json',bound);atomic(attempt/'creation-receipt.json',{'id':pod['id'],'name':s['name'],'created_by':'online-spatial-formal-acquisition'})
             state['id']=pod['id'];atomic(attempt/'attempt.json',state)
             os.execv(sys.executable,[sys.executable,'-B','-m','ocamo.online_spatial.ops.lease_guard','--authorization',str(attempt/'bound-grant.json'),'--creation-receipt',str(attempt/'creation-receipt.json'),'--state-dir',str(attempt),'--persistent-output',cfg['persistent_output'],'--local-output',cfg['local_output']])
@@ -113,7 +118,8 @@ try:
  atomic(config_path,configuration)
  with (root/('production-'+__OWNED_POD_ID__+'.log')).open('ab',buffering=0) as log:subprocess.run(['/opt/venvs/bevfusion/bin/python','-B','-m','ocamo.online_spatial.ops.production','--config',str(root/'activated-formal-config.json')],env=env,stdout=log,stderr=log,check=True)
 except BaseException as error:
- publish_pilot();atomic(root/'outputs/termination-request.json',{'status':'FAILED','pod_id':__OWNED_POD_ID__,'error_type':type(error).__name__});raise
+ status='PAUSED_RESOURCE_RESERVE' if getattr(error,'returncode',None)==75 else 'FAILED'
+ publish_pilot();atomic(root/'outputs/termination-request.json',{'status':status,'pod_id':__OWNED_POD_ID__,'error_type':type(error).__name__});raise
 """
     chain=chain.replace('__OWNED_POD_ID__',repr(state['id']));compile(chain,'remote-chain','exec')
     staging="""import sys,json,os,subprocess
@@ -168,7 +174,12 @@ print(json.dumps(out))
 def watch_locked(config):
     cfg=json.loads(config.read_text());grant=json.loads(Path(cfg['authorization']).read_text());validate_grant(grant,time.time())
     root=Path(cfg['state_dir']);root.mkdir(parents=True,exist_ok=True)
-    if (root/'allocation-owned.json').exists():raise ValueError('An allocation already belongs to this grant; reconcile it, never create another')
+    if (root/'allocation-owned.json').exists():
+        previous=json.loads((root/'allocation-owned.json').read_text());prior=Path(previous['attempt'])
+        cleaned=json.loads((prior/'cleanup.json').read_text()) if (prior/'cleanup.json').exists() else {}
+        if cleaned.get('status')=='DELETED_GET404' and cleaned.get('reason') in ['LOW_FUNDS','BALANCE_STALE']:
+            atomic(root/('previous-allocation-'+prior.name+'.json'),previous);(root/'allocation-owned.json').unlink()
+        else:raise ValueError('Existing allocation must be reconciled; no duplicate creation')
     while time.time()<grant['monitoring_deadline_epoch'] and not (root/'STOP').exists():
         heartbeat=json.loads(Path(cfg['inventory_heartbeat']).read_text())
         if time.time()>=heartbeat['deadline_epoch']:raise SystemExit('Configured inventory deadline reached')
@@ -179,13 +190,18 @@ def watch_locked(config):
         reference=json.loads(Path(cfg['reference_readiness']).read_text());assert reference['status']=='PASS_METADATA_ONLY' and reference['conditions']==25
         if json.loads(final['post-calibration-space.json'])['conservative_free_bytes']<6*1024**3:raise OSError('Insufficient verified storage for acquisition')
         if not heartbeat.get('candidates'):time.sleep(30);continue
+        ledger=json.loads(Path(grant['spend_ledger_path']).read_text()) if Path(grant['spend_ledger_path']).exists() else {'entries':[]}
+        remaining=remaining_authorization(grant,ledger)
+        if remaining['gpu_compute_remaining_usd']<=0 or remaining['runtime_remaining_seconds']<900:raise SystemExit('Original total authorization exhausted; top-ups do not reset it')
+        funding=read_balance();atomic(root/'balance-preallocation.json',funding)
+        if funding['balance_usd']<grant['funding_policy']['minimum_start_balance_usd']:time.sleep(60);continue
         catalog=api('GET','catalog/gpus?include=AVAILABILITY&product=POD')['gpus']
         eligible=[g for g in candidates(catalog,ceiling=grant['max_hourly_usd']) if g['id']==grant['preferred_gpu'] or g['id'] in grant['alternatives']]
         if not eligible:time.sleep(30);continue
         chosen=eligible[0];gpu=next(g for g in catalog if g['id']==chosen['id'])
         if not gpu.get('minRam') or not gpu.get('minVcpuCount'):time.sleep(30);continue
         volume=api('GET','network-volumes/'+grant['volume_id']);assert volume['dataCenter']==grant['region'] and volume['size']==150
-        attempt=root/uuid.uuid4().hex;attempt.mkdir();state={'name':'ocamo-formal-'+attempt.name[:10],'id':None,'started_epoch':time.time()};atomic(attempt/'attempt.json',state)
+        attempt=root/uuid.uuid4().hex;attempt.mkdir();state={'name':'ocamo-formal-'+attempt.name[:10],'id':None,'started_epoch':time.time(),'funding_initial_snapshot':funding};atomic(attempt/'attempt.json',state)
         atomic(root/'allocation-owned.json',{'attempt':str(attempt),'name':state['name'],'phase':'SUBMISSION_PENDING'})
         log=(attempt/'guard.log').open('a');guard_process=subprocess.Popen([sys.executable,'-B','-m',__name__ if __name__!='__main__' else 'ocamo.online_spatial.ops.acquire','--config',str(config),'--pending-guard',str(attempt)],stdin=subprocess.DEVNULL,stdout=log,stderr=log,start_new_session=True)
         if Path('/usr/bin/caffeinate').is_file():

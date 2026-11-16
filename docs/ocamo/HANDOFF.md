@@ -378,3 +378,17 @@ than343MB trajectory duplication. Latest FORMAL_READINESS.md records completed
 CPU counts and capacity. GPU stage/detection metrics still not executed and its
 $27 authorization remains pending. Current inventory continues read-only through
 configured deadline. No cloud mutation or GitHub publication during recovery.
+
+
+## GPU authorized with live-balance reserve —2026-11-17
+
+User explicitly authorized one-at-a-time compatible Secure EU-RO-1 GPU,>=24GB,
+<=$0.89/h, cumulative30h /$27 incl30GB container, original volume retained.
+Current funds initially verified$9.5300287542, baseline account burn$0.015/h.
+Top-up promised after10min real formal inference; it never resets the$27 cap.
+Reserve$2, pause trigger$2.10, balance poll60s, stale-read limit600s. Source guard
+requests a frame-boundary queue drain, persists partial progress and deletes owned
+GPU on reserve/limit/failure/completion. Cumulative spend/runtime ledger is carried
+across a funded resume; accepted predictions remain reusable by receipts.
+Budget/ledger policy unit checks PASS; live GPU run not yet claimed. Only standard
+local account credentials are used; no container-credential probing. GitHub read-only.

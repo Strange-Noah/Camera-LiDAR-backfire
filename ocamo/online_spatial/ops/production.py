@@ -8,6 +8,7 @@ import argparse,csv,gzip,hashlib,importlib.util,json,os,shutil,signal,subprocess
 from pathlib import Path
 from ocamo.online_spatial.publish_pilot import main as publish,retained
 
+class ResourcePause(RuntimeError):pass
 
 def sha(p):
     h=hashlib.sha256()
@@ -111,6 +112,7 @@ def main():
                 return
     def progress():atomic(local/'progress.json',status);publish(local,persistent)
     def run(module,args,cpu=False):
+        if Path('/home/bfbaseline/results/ocamo-resource-stop').exists():raise ResourcePause('Resource reserve requested pause')
         if deadline-time.time()<60:raise TimeoutError('Authorized runtime exhausted')
         if shutil.disk_usage('/workspace').free<cfg['minimum_free_bytes']:raise OSError('Persistent filesystem free-space floor')
         env=['env','-u','RUNPOD_API_KEY','PROJECT_OUTPUT_MODE=local','PROJECT_CUDA_SANDBOX=1','PYTHONPATH=/opt/management:/opt/bevfusion','OMP_NUM_THREADS=2','MKL_NUM_THREADS=2','OPENBLAS_NUM_THREADS=1','MPLBACKEND=Agg']
@@ -119,6 +121,7 @@ def main():
         invoked=time.time();child=subprocess.Popen(cmd,start_new_session=True);active[:]=[child]
         try:
             child.wait(timeout=max(1,deadline-time.time()-45))
+            if child.returncode==75:raise ResourcePause('Receipt-preserving inference pause')
             if child.returncode:raise subprocess.CalledProcessError(child.returncode,cmd[:5])
         except BaseException:
             if child.poll() is None:
@@ -188,10 +191,15 @@ def main():
         for p in local.rglob('*'):
             if retained(p,local):assert sha(p)==sha(persistent/p.relative_to(local))
         atomic(persistent/'termination-request.json',{'status':'COMPLETE','pod_id':grant['pod_id'],'at':time.time()})
+    except ResourcePause as error:
+        status.update(status='PAUSED_RESOURCE_RESERVE',error=str(error));progress()
+        atomic(persistent/'termination-request.json',{'status':'PAUSED_RESOURCE_RESERVE','pod_id':grant['pod_id'],'at':time.time()});raise
     except BaseException as error:
         status.update(status='FAILED',error_type=type(error).__name__,error=str(error));progress()
         atomic(persistent/'termination-request.json',{'status':'FAILED','pod_id':grant['pod_id'],'at':time.time()});raise
     finally:
         stop.set();worker.join(timeout=30);publish(local,persistent)
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+    try:main()
+    except ResourcePause:raise SystemExit(75)

@@ -7,6 +7,7 @@ is passed to scientific processes.
 import argparse,base64,hashlib,json,os,shlex,subprocess,time,tomllib,urllib.request,urllib.error
 from pathlib import Path
 from ocamo.online_spatial.ops.production import atomic,checked_authorization
+from ocamo.online_spatial.ops.funding import read_balance,reserve_decision,record_spend
 
 def api(method,path,data=None):
     key=tomllib.loads((Path.home()/'.runpod/config.toml').read_text())['apikey']
@@ -52,9 +53,35 @@ def main():
     receipt={'status':'ARMED','pod_id':pod_id,'pid':os.getpid(),'deadline_epoch':g['deadline_epoch']-180,'mechanism':'independent local process; awake/online control host required'}
     deadline=checked_authorization(g,receipt,time.time());atomic(a.state_dir/'guard-armed.json',receipt)
     marker=str(Path(a.persistent_output)/'termination-request.json')
+    policy=g.get('funding_policy');funds=g.get('funding_initial_snapshot');last_balance_poll=0;stop_reason='COMPLETION_OR_RUNTIME_LIMIT'
     while time.time()<deadline:
         if (a.state_dir/'STOP').exists():break
         try:
+            if policy:
+                if time.time()-last_balance_poll>=policy['poll_seconds']:
+                    last_balance_poll=time.time()
+                    try:
+                        fresh=read_balance()
+                        if funds and fresh['balance_usd']>funds['balance_usd']+.01:
+                            with (a.state_dir/'funding-events.jsonl').open('a') as log:log.write(json.dumps({'event':'BALANCE_INCREASE_OBSERVED','old_balance':funds['balance_usd'],'new_balance':fresh['balance_usd'],'epoch':fresh['epoch']})+'\n')
+                        funds=fresh;atomic(a.state_dir/'balance-latest.json',funds)
+                    except Exception as error:atomic(a.state_dir/'balance-read-error.json',{'type':type(error).__name__,'epoch':time.time()})
+                decision=reserve_decision(funds,time.time(),g['actual_hourly_usd']+policy['baseline_hourly_usd']+.01,policy)
+                atomic(a.state_dir/'funding-guard.json',decision)
+                if decision['reason']!='OK':
+                    stop_reason=decision['reason'];atomic(a.state_dir/'funding-stop.json',dict(decision,epoch=time.time()))
+                    code="from pathlib import Path;p=Path('/home/bfbaseline/results/ocamo-resource-stop');p.parent.mkdir(parents=True,exist_ok=True);p.write_text('RESOURCE_RESERVE')"
+                    try:api('POST','pods/'+pod_id+'/exec',{'command':['python3','-c',code],'timeoutSeconds':5})
+                    except Exception:pass
+                    grace_end=min(deadline,time.time()+90)
+                    while time.time()<grace_end:
+                        code='from pathlib import Path;import json;p=Path('+repr(marker)+');d=json.loads(p.read_text()) if p.exists() else {};print("DRAINED" if d.get("pod_id")=='+repr(pod_id)+' else "WAIT")'
+                        try:
+                            result=api('POST','pods/'+pod_id+'/exec',{'command':['python3','-c',code],'timeoutSeconds':5})
+                            if result.get('stdout','').strip()=='DRAINED':break
+                        except Exception:pass
+                        time.sleep(5)
+                    break
             pod=api('GET','pods/'+pod_id)
             atomic(a.state_dir/'guard-heartbeat.json',{'pod_id':pod_id,'pid':os.getpid(),'epoch':time.time(),'deadline_epoch':deadline})
             if pod['status']=='EXITED':break
@@ -62,7 +89,8 @@ def main():
             result=api('POST','pods/'+pod_id+'/exec',{'command':['/opt/venvs/bevfusion/bin/python','-B','-c',code],'timeoutSeconds':5})
             if result.get('stdout','').strip()=='TERMINATION_REQUESTED':break
         except urllib.error.HTTPError as error:
-            if error.code==404:atomic(a.state_dir/'cleanup.json',{'status':'DELETED_GET404','pod_id':pod_id});return
+            if error.code==404:
+                record_spend(g,time.time(),stop_reason);atomic(a.state_dir/'cleanup.json',{'status':'DELETED_GET404','pod_id':pod_id});return
             # Bootstrap may not yet have Python/exec ready. Deadline still runs.
         except Exception as error:atomic(a.state_dir/'last-read-error.json',{'type':type(error).__name__,'at':time.time()})
         time.sleep(min(30,max(0,deadline-time.time())))
@@ -70,7 +98,7 @@ def main():
         try:
             pod=api('GET','pods/'+pod_id);assert pod['name']==created['name']
             try:
-                code='from pathlib import Path; from ocamo.online_spatial.publish_pilot import main; main(Path('+repr(a.local_output)+'),Path('+repr(a.persistent_output)+'))'
+                code='from pathlib import Path; from ocamo.online_spatial.publish_pilot import main; main();main(Path('+repr(a.local_output)+'),Path('+repr(a.persistent_output)+'))'
                 api('POST','pods/'+pod_id+'/exec',{'command':['env','PYTHONPATH=/opt/management:/opt/bevfusion','/opt/venvs/bevfusion/bin/python','-B','-c',code],'timeoutSeconds':15})
             except Exception:pass
             if attempt==0:
@@ -82,9 +110,10 @@ def main():
             try:api('GET','pods/'+pod_id)
             except urllib.error.HTTPError as error:
                 if error.code!=404:raise
-                atomic(a.state_dir/'cleanup.json',{'status':'DELETED_GET404','pod_id':pod_id,'at':time.time(),'original_volume_preserved':g['volume_id']});return
+                record_spend(g,time.time(),stop_reason);atomic(a.state_dir/'cleanup.json',{'status':'DELETED_GET404','pod_id':pod_id,'at':time.time(),'reason':stop_reason,'original_volume_preserved':g['volume_id']});return
         except urllib.error.HTTPError as error:
-            if error.code==404:atomic(a.state_dir/'cleanup.json',{'status':'DELETED_GET404','pod_id':pod_id});return
+            if error.code==404:
+                record_spend(g,time.time(),stop_reason);atomic(a.state_dir/'cleanup.json',{'status':'DELETED_GET404','pod_id':pod_id,'reason':stop_reason});return
         except Exception as error:atomic(a.state_dir/'cleanup-error.json',{'type':type(error).__name__,'attempt':attempt,'at':time.time()})
         time.sleep(10)
     raise SystemExit('GPU deletion NOT CONFIRMED; control-host intervention required')
