@@ -209,3 +209,37 @@ Authorized original CPU90min/$0.09 completed, explicitly stopped and independent
 confirmed EXITED; upper estimate$0.00553 excluding storage. Original volume retained.
 Local-only results; no GitHub mutation. Preselection investigation is closed.
 Stop here; do not train further or start new ablations/robustness experiments.
+
+
+## 200-scene extension completed —2026-11-16
+
+New user request superseded prior closure for this single extension. Base9379e94.
+Read [acquisition and final results](SCENE_EXPANSION_200.md). Preallocated200 unused
+official-training scenes160/20/20, zero overlap with all old populations; actual
+scene names confirmed. Acquired8,027 CAM_FRONT/LIDAR_TOP keyframe pairs (16,054
+files), streamed44.873GB compressed, retained6.731GB payload; no tgz retention,
+existing data deletion, duplicate copies, new resources or storage expansion.
+Dataset /workspace/datasets/nuscenes-ocamo-200; original full metadata reused.
+
+Exactly one unchanged42-D/100-round LogitBoost checkpoint:10,000 unique frames,
+250 scenes (3,609+6,391);36 additional acquired training frames not fitted.
+Validation1,278/50 scenes, test1,282/50, originals480+480 unchanged. Allocation
+seed0; deterministic learner has no random seed; benchmark seeds0/1. Model SHA256
+26bbdc9b6b12d6abd20364aac5afc8f7faf716983e5994aa356848019a722c25.
+Frozen manifests/config/model/classification/paired results/source hashes/figure:
+docs/ocamo/scene_expansion_200/executed/. Acquisition and scene identities in
+scene_expansion_200/acquisition/. Full raw labels/results remain remotely under
+/workspace/results/ocamo/2026-11-16-scene-expansion-200.
+
+Matched40-frame Off/old-On/new-On executed on both frozen online populations.
+Combined mean final errors 0.517841°/0.545672°/0.579349°;
+improved 9/12 / 7/12 / 6/12. Old-Off/On and original classifier metrics reproduced.
+No CARLA/support/noise reruns or method changes. All prior frozen results intact. New enlarged-test clean BA61.34% versus59.70%
+old; original-test BA62.98% versus59.67%. Online recovery worsens despite
+classification gains; keep Preselection Off as primary frozen calibration baseline.
+
+OriginalCPU authorized3h/$0.18, stopped and GET-confirmedEXITED.
+Estimated upper compute$0.05137 excluding existing storage.
+Original150GB volume retained. Results local/unpublished; no GitHub mutation.
+Requested acquisition/training/evaluation complete. Stop; no further training or
+ablations. Keep model checkpoints and Off baseline frozen for subsequent decisions.

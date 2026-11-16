@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "training_frames": 10000,
+  "training_scenes": 250,
+  "scene_disjoint": true,
+  "original_frozen_populations_unchanged": true,
+  "all200_new_scenes_in_preallocated_roles": true,
+  "paired_trajectories": 12,
+  "arms": 3,
+  "frames_per_trajectory": 40,
+  "old_off_reproduction_max_absolute_difference": 0.0,
+  "original_model_unchanged": true,
+  "model_frozen_before_online": true,
+  "publication": "LOCAL_ONLY",
+  "local_artifact_hashes_verified": true,
+  "training_camera_lidar_tokens_unique": true,
+  "original_classifier_metrics_reproduced": true,
+  "acquisition_manifest_reconciled": true,
+  "all200_official_training_scene_names_verified": true,
+  "figure_visually_checked": true,
+  "cleanup_status": "EXITED"
+}

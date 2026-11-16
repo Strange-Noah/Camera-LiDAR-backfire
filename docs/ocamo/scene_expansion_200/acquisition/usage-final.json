@@ -1,0 +1,9 @@
+{
+  "stage": "all requested experiments complete",
+  "measured_epoch": 1794824447.9476082,
+  "quota_bytes_conservative": 150000000000,
+  "volume_used_bytes": 142652698112,
+  "dataset_allocated_bytes": 6747351552,
+  "run_allocated_bytes": 43998720,
+  "free_quota_bytes_conservative": 7347301888
+}

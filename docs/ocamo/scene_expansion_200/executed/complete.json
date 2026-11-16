@@ -1,0 +1,6 @@
+{
+  "status": "EXECUTED",
+  "training_frames": 10000,
+  "paired_trajectories": 12,
+  "preselection_investigation_closed": true
+}

@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "files": 20,
+  "sha256": {
+    "acquire_200.py": "1212bcb1f6cb69eb61bfdf5fb2230500923ae2c6d372baef83bf1334e7272d76",
+    "checkpoint_files.py": "17ac48620a3b21e83c5d88a6540fc3cf11421ed488d92a24032faa72b71fa5e2",
+    "core.py": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b",
+    "data.py": "b1056eb6e78ed08c5611754f0d089894fc21ded93158fc63b6b97ccca2f416d0",
+    "expanded_preselection.py": "8a8b57e4589c9d85bf5ca69b29b8c9acb3f9d59e2c5be769cae61a4f4bf04b79",
+    "final_preselection.py": "fe1d20e1c17d74f93f367567afbffaeab304787b3a59c19f8d27864cbdc9f05c",
+    "plot.py": "4aceb9461c03cfe5381da6242e4d1782e42312c4f3bf00be943483e6d789d2a6",
+    "plot_learning_curve.py": "866a56112390468d8d7878ddf67efc3bd7c2242af3403142d356e61f0784f18f",
+    "plot_unified.py": "ee36a32d8e269d4e4664b0f7d63a4d5af16cb366cd5fc0db842010f55a5ceed4",
+    "preselection.py": "c49c53e0b49333855a8a63e247c560fdba56cd71c3b7af004468023b7af72a7d",
+    "preselection_study.py": "1128c59a1ed377666d30a6e013d490b2b2da20b7fa1c895f93d7f8ba04892585",
+    "run.py": "b16a134b2bf359232e2227497ce5485f671ff7219e8becaf300bba1fac48e765",
+    "scale_checkpoints.py": "9c91d8e7757490225f48488454ddb74da709c1f762dc8fe014d8719f6c079d76",
+    "short_benchmark.py": "d696b2a431374fed5cd588ee9143e20beb1bee299108cf0deef639a3c13786ae",
+    "study_summary.py": "7d91a411af54d8a79519e7ef213feacffeef380b823b0a9cfb825451fdc132ef",
+    "support_ablation.py": "11ef8ac2a0f229f376b698f8d58ae21cfd19e3e7981e2a3f246cfacb8e1ccaeb",
+    "test_method.py": "1471e30433593d86eaf71165017fd4686fc466fcb54fa3675bfa5bf879f228e9",
+    "train_200.py": "becd8617ab33ea43d4adcc5a2dc399cc9161821132504568bdaa4b502e308d1c",
+    "unified_run.py": "414df7def2566e6d166aef1e4ca5846b5e7e34e666f560d5dbdde94c03b3ea50",
+    "verify_runtime.py": "29305336231ecaf96d21aa72114edcc0b44781dfb1d67ba733a749580f7eaae4"
+  }
+}

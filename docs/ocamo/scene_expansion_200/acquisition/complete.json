@@ -1,0 +1,102 @@
+{
+  "initial_used_bytes": 135861343744,
+  "quota_bytes": 150000000000,
+  "safety_reserve_bytes": 5368709120,
+  "output_reserve_bytes": 1073741824,
+  "buffer_reserve_bytes": 67108864,
+  "retained_bytes": 6731423701,
+  "inflight_bytes": 0,
+  "peak_incremental_payload_bytes": 6731423701,
+  "compressed_archive_disk_bytes": 0,
+  "reused_files": 0,
+  "reused_bytes": 0,
+  "status": "ACQUIRED",
+  "selected_scenes": 200,
+  "requested_sensor_files": 16054,
+  "archives": [
+    {
+      "archive": "v1.0-trainval01_keyframes.tgz",
+      "attempt": 1,
+      "compressed_bytes_read": 4529954279,
+      "matched_files": 1426,
+      "seconds": 62.51810336112976,
+      "whole_archive_checksum_claim": false
+    },
+    {
+      "archive": "v1.0-trainval02_keyframes.tgz",
+      "attempt": 1,
+      "compressed_bytes_read": 4272745444,
+      "matched_files": 2046,
+      "seconds": 261.5527651309967,
+      "whole_archive_checksum_claim": false
+    },
+    {
+      "archive": "v1.0-trainval03_keyframes.tgz",
+      "attempt": 1,
+      "compressed_bytes_read": 4249901872,
+      "matched_files": 1276,
+      "seconds": 250.17695498466492,
+      "whole_archive_checksum_claim": false
+    },
+    {
+      "archive": "v1.0-trainval05_keyframes.tgz",
+      "attempt": 1,
+      "compressed_bytes_read": 3957488692,
+      "matched_files": 2028,
+      "seconds": 74.03882598876953,
+      "whole_archive_checksum_claim": false
+    },
+    {
+      "archive": "v1.0-trainval06_keyframes.tgz",
+      "attempt": 1,
+      "compressed_bytes_read": 3856821591,
+      "matched_files": 1464,
+      "seconds": 57.26593470573425,
+      "whole_archive_checksum_claim": false
+    },
+    {
+      "archive": "v1.0-trainval04_keyframes.tgz",
+      "attempt": 1,
+      "compressed_bytes_read": 4562843980,
+      "matched_files": 2250,
+      "seconds": 280.44460225105286,
+      "whole_archive_checksum_claim": false
+    },
+    {
+      "archive": "v1.0-trainval07_keyframes.tgz",
+      "attempt": 1,
+      "compressed_bytes_read": 4177675764,
+      "matched_files": 1780,
+      "seconds": 245.31233644485474,
+      "whole_archive_checksum_claim": false
+    },
+    {
+      "archive": "v1.0-trainval08_keyframes.tgz",
+      "attempt": 1,
+      "compressed_bytes_read": 4282633755,
+      "matched_files": 1766,
+      "seconds": 276.5953996181488,
+      "whole_archive_checksum_claim": false
+    },
+    {
+      "archive": "v1.0-trainval09_keyframes.tgz",
+      "attempt": 1,
+      "compressed_bytes_read": 4814177310,
+      "matched_files": 972,
+      "seconds": 300.3302044868469,
+      "whole_archive_checksum_claim": false
+    },
+    {
+      "archive": "v1.0-trainval10_keyframes.tgz",
+      "attempt": 1,
+      "compressed_bytes_read": 6168772608,
+      "matched_files": 1046,
+      "seconds": 364.23003578186035,
+      "whole_archive_checksum_claim": false
+    }
+  ],
+  "compressed_bytes_read": 44873015295,
+  "missing_files": 0,
+  "dataset_root": "/workspace/datasets/nuscenes-ocamo-200",
+  "allocation_sha256": "f8b48a8052116b662eb294d5df4f7c95bb7f600f585c4baa6f09e18cc875e3ec"
+}

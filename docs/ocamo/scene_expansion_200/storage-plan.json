@@ -1,0 +1,93 @@
+{
+  "status": "EXECUTED_AND_CPU_STOPPED",
+  "volume_id": "p6vb29fmlu",
+  "current_quota_GB": 150,
+  "current_free_bytes": null,
+  "free_space_limitation": "Both attached Pods EXITED; no accessible filesystem or configured volume S3 credentials",
+  "official_keyframe_archives": [
+    {
+      "name": "v1.0-trainval01_keyframes.tgz",
+      "compressed_bytes": 4529954279,
+      "head_status": 200
+    },
+    {
+      "name": "v1.0-trainval02_keyframes.tgz",
+      "compressed_bytes": 4272745444,
+      "head_status": 200
+    },
+    {
+      "name": "v1.0-trainval03_keyframes.tgz",
+      "compressed_bytes": 4249901872,
+      "head_status": 200
+    },
+    {
+      "name": "v1.0-trainval04_keyframes.tgz",
+      "compressed_bytes": 4562843980,
+      "head_status": 200
+    },
+    {
+      "name": "v1.0-trainval05_keyframes.tgz",
+      "compressed_bytes": 3957488692,
+      "head_status": 200
+    },
+    {
+      "name": "v1.0-trainval06_keyframes.tgz",
+      "compressed_bytes": 3856821591,
+      "head_status": 200
+    },
+    {
+      "name": "v1.0-trainval07_keyframes.tgz",
+      "compressed_bytes": 4177675764,
+      "head_status": 200
+    },
+    {
+      "name": "v1.0-trainval08_keyframes.tgz",
+      "compressed_bytes": 4282633755,
+      "head_status": 200
+    },
+    {
+      "name": "v1.0-trainval09_keyframes.tgz",
+      "compressed_bytes": 4814177310,
+      "head_status": 200
+    },
+    {
+      "name": "v1.0-trainval10_keyframes.tgz",
+      "compressed_bytes": 6198448085,
+      "head_status": 200
+    }
+  ],
+  "compressed_download_upper_bytes": 44902690772,
+  "actual_required_archive_subset": "Unknown until matching selected members; ten-archive conservative upper bound, stop each stream when requested files fulfilled",
+  "selected_keyframes": 8027,
+  "requested_sensor_files": 16054,
+  "retained_expected_bytes": 6756674442,
+  "retained_estimate_basis": "Empirical mean CAM_FRONT+LIDAR_TOP keyframe member sizes from6019 official-val frames; estimate, not a measured selected-member total",
+  "archive_disk_bytes": 0,
+  "temporary_policy": "Sequential tar/gzip streaming; retain requested members only; atomic per-file part, bounded buffers; no compressed archive retained",
+  "temporary_buffer_reserve_bytes": 67108864,
+  "scratch_output_reserve_bytes": 1073741824,
+  "safety_free_reserve_bytes": 5368709120,
+  "estimated_incremental_peak_bytes": 7897525130,
+  "capacity_rule": "Before downloading measure current quota usage and free space; require retained estimate plus scratch/buffers plus5GiB safety. Enforce actual member byte budget during extraction; stop rather than resize/delete existing data.",
+  "duplicate_rule": "Reconcile requested relative paths against all existing roots before acquisition; reuse valid existing files. Selected scenes exclude all recorded prior scene populations.",
+  "cpu_existing_id": "h369s5s77xhlqi",
+  "cpu_hourly_usd": 0.06,
+  "proposed_max_hours": 3,
+  "proposed_compute_cap_usd": 0.18,
+  "authorization": "User explicitly authorized originalCPU3hours/$0.18; no new resources or storage upgrades",
+  "network_fee_source": "https://github.com/runpod/docs/blob/main/accounts-billing/billing.mdx",
+  "network_fees": "Runpod documentation states no data transfer fees; CPU execution and existing storage remain billed",
+  "metadata_only_checks": {
+    "no_old_scene_overlap": true,
+    "all200_official_training_split": true,
+    "all_selected_keyframes_have_both_metadata_records": true,
+    "all_time_gaps_within60000us": true
+  },
+  "official_archive_base_url": "https://d36yt3mvayqw5m.cloudfront.net/public/v1.0/",
+  "initial_used_bytes": 135861343744,
+  "initial_conservative_free_bytes": 14138656256,
+  "actual_retained_payload_bytes": 6731423701,
+  "actual_compressed_bytes_read": 44873015295,
+  "actual_dataset_allocated_bytes": 6747351552,
+  "cleanup_status": "EXITED"
+}
