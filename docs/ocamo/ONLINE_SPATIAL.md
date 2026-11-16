@@ -150,7 +150,7 @@ python -m ocamo.online_spatial.infer \
   --checkpoint /workspace/checkpoints/bevfusion/bevfusion-det.pth \
   --calibration /workspace/results/ocamo/2026-11-16-online-spatial/cpu-component \
   --expected-inputs /workspace/results/validation-baseline-preparation/validation-full-preflight-fusion/input-selection.jsonl \
-  --condition sigma1_seed0 --output /workspace/results/ocamo-online-spatial/predictions \
+  --condition sigma1_seed0 --output /home/bfbaseline/results/online-spatial/predictions \
   --output-budget-bytes 3758096384 --execute-gpu
 ```
 
@@ -158,8 +158,9 @@ Run the zero-correction check in a separate identity namespace by adding
 --zero-correction. `evaluate.py --zero-reference ORIGINAL_PERTURBED_HANDOFF`
 uses unchanged validate_zero_predictions (atol1e-4,rtol1e-5; exact labels).
 No relaxed tolerance is introduced. A failure blocks the full grid.
-Original prediction handoff/archive availability still needs confirmation before
-GPU allocation; no reference inference is automatically rerun if unavailable.
+Original sigma1_seed0 prediction handoff was subsequently recovered and hash-verified
+from the accepted archive; see current execution status below. No reference
+inference was rerun.
 
 `evaluate.py` reconstructs original raw box types from compact arrays and calls
 existing format_subset. Full6019 uses standard NuScenesEval; requested subsets
@@ -182,3 +183,54 @@ subsets are identical for corrected and cached original predictions.
 These GPU/evaluation entrypoints have syntax checks only; their real runtime and
 prediction gates are NOT VERIFIED yet. Full CPU grid, corrected GPU predictions,
 official metrics, five figures and final recovery conclusions remain pending.
+
+
+## Current execution status — 2026-11-16
+
+**BLOCKED BY REGIONAL GPU STOCK; no detector/scoring PASS is claimed.**
+Read-only live catalog on the latest continuation lists no RTX4090 in EU-RO-1.
+Both existing CPUs h369s5s77xhlqi and fc6ypwq4yajvmj are GET-confirmed EXITED.
+No new GPU allocation request was submitted; no GPU exists to delete. Original
+volume p6vb29fmlu and accepted outputs are intact. Do not switch regions, migrate
+storage or substitute incompatible Blackwell hardware under the existing grant.
+
+User authorized only sigma1_seed0 / the two completed calibration scenes:
+existing 16GB CPU up to45min/$0.15 plus one EU-RO-1 Secure RTX4090 up to1h/$1.00,
+combined$1.15 excluding existing storage. Full25 grid is NOT authorized.
+The 16GB CPU container never became ready; it was stopped without running a
+workload. This session upper runtime514.365s at$0.16/h (~$0.02286).
+Original2vCPU was used under its separate prior30min/$0.03 grant to recover
+reference predictions: cumulative1391.616s at$0.06/h (~$0.02319), stopped. These
+are elapsed-time cost estimates, not invoiced billing. No resource is running.
+
+Accepted sigma1_seed0 archive452d2464ffb214f41dcb1a7f837501e535141e165b80043820762288c8808f2f
+was read and verified in place; seven handoff members retained in the new
+/workspace/results/ocamo/2026-11-16-online-spatial/e2e/original-reference.
+Four verified shards total252,950,226B; extracted required members138,584,408B.
+Raw prediction SHA2565c775881c6008a82d13044d39ffbaf831ab1473de2a6e135b8f31e068e2267e4.
+No scientific source archive, existing sensor files or predictions were changed.
+
+GPU pilot supervisor is prepared privately. It first runs79 zero-correction
+predictions, strict frozen comparison and exact cached-reference subset scoring;
+only a PASS permits79 corrected predictions and matching subset scoring. CPU
+scoring may use CUDA-masked CPU processes on this same authorized GPU machine,
+within its one-hour cap, instead of restarting the unhealthy existing CPU.
+Scientific workloads use the original non-root readonly wrapper. A root publisher
+copies only new pilot outputs to persistent storage; an independent bounded guard
+stops and deletes only the newly created GPU, retaining the original network volume.
+
+**Resume detail:** the already-staged remote runtime-overlay.tar predates the
+latest inference/evaluation/publisher fixes. After bootstrap, apply the prepared
+private e2e/pending-code-update.json via Pod exec and compare returned hashes to
+pending-code-sha256.json BEFORE running /opt/management/run_gpu_pilot.py. Do not
+execute the stale overlay alone. CPU-component source snapshots and frozen receipts
+are preserved. GPU trace-only adapter additions do not rewrite CPU provenance.
+For a future full CPU grid use a new versioned output namespace with its current
+source digest rather than overwriting the two-scene receipts.
+
+analyze.py prepares all five requested figures and numerical tables, but refuses
+an incomplete grid. It has syntax verification only; it has NOT produced figures
+or results. No placeholder curves were created. Full CPU grid, GPU equivalence,
+corrected predictions, official metrics and scientific conclusions remain pending.
+All new work is local/unpublished. Published baseline remains
+https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/85f489a840a65bacbbe139b9781fc062faac58e0/docs/ocamo/FULL_METHOD_RESULTS.md.

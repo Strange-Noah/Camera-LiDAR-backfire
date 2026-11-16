@@ -56,7 +56,7 @@ def main():
         conditions.append((row,manifest['condition']))
     if not conditions:raise ValueError('No selected original condition')
     subset=conditions[0][1]['subset'];tokens=subset['sample_tokens'];scenes=subset['scene_tokens']
-    assert all(b['subset']==subset for _,b in conditions)
+    assert all(b['subset']['sample_tokens']==tokens and b['subset']['scene_tokens']==scenes for _,b in conditions)
     with a.infos.open('rb') as f:source=pickle.load(f)
     infos=source['infos'] if isinstance(source,dict) else source
     by_token={r['token']:r for r in infos};assert set(tokens)<=set(by_token)

@@ -271,32 +271,32 @@ upper compute$0.00719 excluding existing storage. Original volume retained.
 Models and all prior scientific outputs intact. Local only; no GitHub mutation.
 Stop after this sweep; no training, additional grid tuning or new ablations.
 
-## Six-camera per-frame online Spatial integration — in progress
+## Six-camera per-frame online Spatial integration — 2026-11-16
 
-Newest user instruction replaces scene-final correction proposal. Read
-ONLINE_SPATIAL.md. Work is on existing noah/ocamo-experiments, fast-forwarded to
-38764c3; frozen baseline unchanged. Core adapter, exact-manifest admission,
-six independent frozen trackers, chronological state/checkpoint generator and
-BEVFusion dataset geometry wrapper implemented. Focused synthetic geometry/state
-check PASS. GPU prediction equivalence and real six-view processing NOT EXECUTED.
-Prepared25-condition paired plan; corrected predictions null.23 original manifests
-local; sigma2_seed0/seed2 need restore, never substitute64-frame fixtures.
-GPU runner, standard subset evaluator and figures not complete. No paid action.
-Existing CPU EXITED$0.06/h; current RTX4090 secure quote$0.89/h, EU-RO-1 LOW.
-Inference estimate8–24h/$7.12–21.36 plus setup/scoring; CPU full rate unmeasured.
-Request bounded existing CPU30min/$0.03 for manifest/data/runtime/space access and
-fixed first-two-scene calibration component. Full GPU execution separately gated.
-Do not infer any calibration/detection recovery result before actual execution.
+Read ONLINE_SPATIAL.md; it is the current execution record. User's sequential
+six-camera protocol supersedes scene-final correction. Baseline38764c3 unchanged;
+work on existing noah/ocamo-experiments. Exact25 original manifests verified.
+Six independent trackers and same-observation geometry adapter implemented.
+Focused synthetic geometry PASS; actual CPU two-scene component completed:
+79 samples,474 camera observations,354 updates,10/12 improved,2 worsened,
+no zero-update trajectories. This does not establish detector recovery.
 
-CPU component subsequently completed under30min/$0.03 authorization:79 samples,
-474 camera observations,354 updates,10/12 camera trajectories improved,2 worsened,
-no zero updates. Only calibration, not detector results. Original CPU stopped,
-GET EXITED, estimate$0.00887. Runtime cache/weights present, free quota7.333GB.
-All25 original manifest identities now verified; missing sigma2_seed0 restored
-from exact full local original into new admitted folder (originals untouched).
-First schema KeyError cam_intrinsic fixed to original camera_intrinsics; records
-retained. Real CPU evidence and actual source snapshot in online_spatial/cpu-component/.
-GPU inference and official full/subset evaluation adapters now prepared; syntax
-only, no real GPU/prediction pass. Latest ONLINE_SPATIAL.md supersedes its earlier
-remaining-work paragraphs. Must confirm cached reference prediction availability
-before GPU creation. Full25 grid and five figures still pending paid authorization.
+Original sigma1_seed0 prediction archive verified/read, required seven handoff
+members recovered into the new remote e2e/original-reference directory.
+GPU inference, strict zero gate, standard subset/full scoring and five-figure
+analysis entrypoints prepared; syntax checks only. Detection/evaluation NOT RUN.
+Full25 grid and its five figures remain unexecuted and NOT paid-authorized.
+
+Latest live stock has no RTX4090 at original-volume EU-RO-1; no GPU POST was
+submitted. Both existing CPUs GET-confirmed EXITED. 16GB CPU container failed to
+become ready and stopped; original CPU used remainder of prior grant to recover
+reference. Approx cumulative original CPU$0.02319/30min cap, new16GB$0.02286/45min
+cap, no GPU charge; estimates exclude existing storage. Small pilot authorization
+remains limited to two scenes/sigma1_seed0 and total$1.15, not the full grid.
+Do not silently switch GPU/region or create storage.
+
+Private supervisor, guard, bootstrap and latest code patch under recovered-root
+reports/ocamo-online-spatial-2026-11-16/e2e. Remote staged overlay is older: apply
+pending-code-update.json and verify hashes before launching the pilot. Original
+CPU receipts remain frozen; future full calibration uses a new source-versioned
+namespace. No GitHub publication authorized; all new integration work unpublished.

@@ -69,6 +69,8 @@ def main():
         torch.manual_seed(0);cfg.model.pretrained=None;cfg.model.train_cfg=None
         if cfg.model.encoders.get('camera'):cfg.model.encoders.camera.backbone.init_cfg=None
         model=build_model(cfg.model,test_cfg=cfg.get('test_cfg'));raw=torch.load(str(a.checkpoint),map_location='cpu');state=raw.get('state_dict',raw)
+        classes=raw.get('meta',{}).get('CLASSES')
+        if classes is not None and list(classes)!=list(dataset.CLASSES):raise ValueError('Checkpoint class identity mismatch')
         model.load_state_dict({k[7:] if k.startswith('module.') else k:v for k,v in state.items()},strict=True);model.CLASSES=dataset.CLASSES;del raw,state
         torch.cuda.set_device(0);torch.backends.cudnn.benchmark=True
         torch.distributed.init_process_group('gloo',init_method='file://'+temporary.name+'/init',rank=0,world_size=1)
@@ -82,6 +84,8 @@ def main():
                 old=json.loads(receipt.read_text());assert old['recovery_id']==cid and digest(target)==old['sha256'];continue
             if target.exists():raise ValueError('Incomplete prediction requires recovery: '+str(target))
             with torch.no_grad():result=model(return_loss=False,rescale=True,**collate([data],samples_per_gpu=1))[0]
+            assert array_hash(data['points'])==expected[token]['points_sha256']
+            with (out/'geometry.jsonl').open('a') as evidence_log:evidence_log.write(json.dumps({'recovery_id':cid,**packet['geometry']})+'\n')
             boxes=result['boxes_3d'].tensor.detach().cpu().numpy();scores=result['scores_3d'].detach().cpu().numpy();labels=result['labels_3d'].detach().cpu().numpy()
             assert np.isfinite(boxes).all() and np.isfinite(scores).all() and len(boxes)==len(scores)==len(labels) and ((labels>=0)&(labels<10)).all()
             part=target.with_suffix('.part')

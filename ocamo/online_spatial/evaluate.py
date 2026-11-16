@@ -36,7 +36,9 @@ def main():
         assert completion['identity']['zero_correction_check']
         manifest,reference=load_predictions(a.zero_reference,completion['original_condition_id'])
         lookup=dict(zip(manifest['condition']['subset']['sample_tokens'],reference))
-        gate=validate_zero_predictions([lookup[t] for t in tokens],raw)
+        try:gate=validate_zero_predictions([lookup[t] for t in tokens],raw)
+        except ValueError as error:
+            (a.output/'zero-prediction-gate.json').write_text(json.dumps({'status':'FAIL','error':str(error)},indent=2)+'\n');raise
         (a.output/'zero-prediction-gate.json').write_text(json.dumps(gate,indent=2)+'\n')
     with a.infos.open('rb') as f:infos=pickle.load(f)['infos']
     filename=format_subset(raw,tokens,infos,'fusion',a.output/'formatted')
@@ -53,6 +55,12 @@ def main():
         add_center_dist(nusc,gt);filter_eval_boxes(nusc,gt,config_factory('detection_cvpr_2019').class_range,verbose=False)
         result['gt_boxes_after_official_filtering']=sum(len(gt[t]) for t in tokens)
         result['sample_count']=len(tokens)
+        if a.zero_reference:
+            original_file=format_subset([lookup[t] for t in tokens],tokens,infos,'fusion',a.output/'formatted-original')
+            reference_metrics=official_subset(nusc,json.loads(Path(original_file).read_text())['results'],tokens)
+            reference_metrics['sample_count']=len(tokens);reference_metrics['gt_boxes_after_official_filtering']=result['gt_boxes_after_official_filtering']
+            (a.output/'original-subset-metrics.json').write_text(json.dumps(reference_metrics,indent=2)+'\n')
+            if not a.keep_formatted:Path(original_file).unlink()
         (a.output/'subset-metrics.json').write_text(json.dumps(result,indent=2)+'\n')
     else:
         from nuscenes.eval.detection.evaluate import NuScenesEval
