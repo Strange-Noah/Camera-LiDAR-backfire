@@ -179,6 +179,26 @@ def main():
     index=json.loads(Path(cfg['original_index']).read_text());completed=[]
     with Path(cfg['accepted_metrics_csv']).open() as f:accepted_metrics={r['name']:r for r in csv.DictReader(f)}
     try:
+        if cfg.get('prioritize_inference_only'):
+            status['completed']=[r['name'] for r in plan['conditions'] if (local/'evaluation'/r['name']/'condition-complete.json').exists()]
+            prediction_index=[]
+            for row in plan['conditions']:
+                name=row['name'];status.update(condition=name,stage='PRIORITY_GPU_INFERENCE');progress()
+                ready=[p for p in (local/'predictions').glob('*/complete.json') if json.loads(p.read_text())['original_condition_id']==row['condition_id'] and not json.loads(p.read_text())['identity']['zero_correction_check']]
+                if not ready:
+                    run('ocamo.online_spatial.infer',['--pairs',cfg['pairs'],'--manifest',str(Path(cfg['manifests'])/row['manifest_filename']),'--config',cfg['resolved_config'],'--checkpoint',cfg['checkpoint'],'--calibration',cfg['calibration'],'--expected-inputs',cfg['expected_inputs'],'--output',str(local/'predictions'),'--output-budget-bytes',cfg['prediction_budget_bytes'],'--condition',name,'--execution-id',grant['pod_id'],'--execute-gpu'])
+                    ready=[p for p in (local/'predictions').glob('*/complete.json') if json.loads(p.read_text())['original_condition_id']==row['condition_id'] and not json.loads(p.read_text())['identity']['zero_correction_check']]
+                assert len(ready)==1
+                completion=json.loads(ready[0].read_text());assert len(completion['tokens'])==len(set(completion['tokens']))==6019
+                progress()
+                from ocamo.online_spatial.packed_persistence import durable_tokens
+                assert durable_tokens(persistent/'predictions'/ready[0].parent.name)==set(completion['tokens'])
+                prediction_index.append({'name':name,'condition_id':row['condition_id'],'completion':str(ready[0].relative_to(local)),'completion_sha256':sha(ready[0]),'samples':6019})
+                status['predictions_completed']=[r['name'] for r in prediction_index]
+            atomic(local/'predictions-complete-index.json',{'status':'PREDICTIONS_COMPLETE','conditions':prediction_index,'samples':150475,'evaluation':'Existing completed metrics preserved; remaining evaluation deferred to CPU'})
+            status.update(status='PREDICTIONS_COMPLETE_EVALUATION_DEFERRED',stage='FINAL_PREDICTION_PERSISTENCE');progress()
+            atomic(persistent/'termination-request.json',{'status':'PREDICTIONS_COMPLETE_EVALUATION_DEFERRED','pod_id':grant['pod_id'],'at':time.time()})
+            return
         for row in plan['conditions']:
             name=row['name'];saved_condition=local/'evaluation'/name/'condition-complete.json'
             if saved_condition.exists():
