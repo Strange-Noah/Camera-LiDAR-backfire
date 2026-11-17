@@ -183,8 +183,17 @@ def main():
             status['completed']=[r['name'] for r in plan['conditions'] if (local/'evaluation'/r['name']/'condition-complete.json').exists()]
             prediction_index=[]
             for row in plan['conditions']:
-                name=row['name'];status.update(condition=name,stage='PRIORITY_GPU_INFERENCE');progress()
+                name=row['name']
                 ready=[p for p in (local/'predictions').glob('*/complete.json') if json.loads(p.read_text())['original_condition_id']==row['condition_id'] and not json.loads(p.read_text())['identity']['zero_correction_check']]
+                if ready:
+                    assert len(ready)==1
+                    durable_completion=persistent/ready[0].relative_to(local)
+                    assert durable_completion.exists() and sha(durable_completion)==sha(ready[0])
+                    body=json.loads(ready[0].read_text());assert len(body['tokens'])==len(set(body['tokens']))==6019
+                    prediction_index.append({'name':name,'condition_id':row['condition_id'],'completion':str(ready[0].relative_to(local)),'completion_sha256':sha(ready[0]),'samples':6019})
+                    status['predictions_completed']=[r['name'] for r in prediction_index]
+                    continue
+                status.update(condition=name,stage='PRIORITY_GPU_INFERENCE');progress()
                 if not ready:
                     run('ocamo.online_spatial.infer',['--pairs',cfg['pairs'],'--manifest',str(Path(cfg['manifests'])/row['manifest_filename']),'--config',cfg['resolved_config'],'--checkpoint',cfg['checkpoint'],'--calibration',cfg['calibration'],'--expected-inputs',cfg['expected_inputs'],'--output',str(local/'predictions'),'--output-budget-bytes',cfg['prediction_budget_bytes'],'--condition',name,'--execution-id',grant['pod_id'],'--execute-gpu'])
                     ready=[p for p in (local/'predictions').glob('*/complete.json') if json.loads(p.read_text())['original_condition_id']==row['condition_id'] and not json.loads(p.read_text())['identity']['zero_correction_check']]
