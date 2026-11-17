@@ -357,3 +357,41 @@ partial-8-condition-results.csv under recoveredroot. Current progress/guard
 state belongs to39a698...; old4f26... cleanup is corrected and archived, never
 use its earlier falseDeleted record as proof. Fullgrid still incomplete,8/25
 complete,49,419accepted predictions before resume. No Zero, training or publishing.
+
+
+## Focused operational recovery / GPU inference priority —2026-11-18
+
+Latest check found19/25complete prediction populations(114361),18complete
+full+temporal conditions. Condition19=sigma4_seed3 late-corrected evaluation
+lastlogmtime1794937001, no scientific process alive. Podsystem logs showed
+restarts~every50s; container exited at `groupadd: group bfbaseline already exists`.
+Previous “CPU scoring still progressing” interpretation was not confirmed and is
+superseded. Initial restart trigger remains unverified. PodAlert UI unavailable
+(browser tool twice failed); directAlert wording UNVERIFIED.
+
+Fixed bootstrap idempotence in-place (original backed up), preservingUID/GID20002
+and readonly shell. No Pod restart API or redeploy/newGPU. Existing auto-restart
+picked the fix, SSH recovered. Original controller was already gone; restored
+same checkpointed controller on samePod, verified no scientific child stopped.
+Sourcee803cef adds `prioritize_inference_only` prepass: trust restored/hash-verified
+complete manifests, skip19durable conditions without repeated publication, run
+only missing6, publish/check exact6019token populations per condition. No change
+to frozen inference/calibration/model/evaluation. Original/partial scores kept.
+After25durable predictions, write predictions-complete-index.json, status
+PREDICTIONS_COMPLETE_EVALUATION_DEFERRED, and owned-Pod termination marker; guard
+preserves/retrieves outputs and releasesGPU. Remaining CPU evaluation must use
+prioritize_inference_only=False; existing evaluation receipts skip completed work.
+
+Current first new inference sigma4_seed4 (condition20); rootPID309, sameGPU
+v3cu1prdq41crh/L4,$0.69h. Verified fresh PREDICTED/COMMITTED events from
+1794940088..89, GPU62%,10376MiB. Containerfree23.36GB; persistentfree estimate
+4.40GB (quota-aware initialavailable minus ownedoutputdu, not misleading FUSEdf).
+Remaining pure inference roughly3h, allow3–3.5h with commit/preparation. Last
+balance$10.837, account$0.709h; original$27/30h/$2reserve unchanged.
+No newGPU/CPU started; existing16GBCPUfc6ypwq4yajvmj remainsEXITED, Ubuntu24.04,
+$0.16h. Future CPU stage must preserve frozenfocalBEVFusion runtime compatibility,
+not overlay focalOS libraries ontoUbuntu24. No new data/training/Zero study.
+
+Private current evidence:reports/ocamo-online-spatial-2026-11-17/acquisition/
+39a698238bce4b18ad6b7a263a3b7088/inference-priority-status.json.
+GitHub read-only.
