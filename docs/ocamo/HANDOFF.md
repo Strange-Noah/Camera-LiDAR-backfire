@@ -608,3 +608,23 @@ Latest private evidence under recoveredroot/reports/ocamo-online-spatial-2026-11
 ten-hour-status.json and acquisition/4f26ece50ee74d679b9623da60f61ae6/
 ten-hour-recovery/. GPU acquisition must use corrected source before resuming.
 GitHub remains read-only.
+
+
+## Original grant resume after status-check repairs —2026-11-17 17:12 Shanghai
+
+Actual old failedGPU cleanup complete, rawNV data retained and105files recovered.
+Sourcea84f4ab fixes atomic .pending sync race, false404 deletion, SSH marker
+fallback and spend correction. Focused offline tests PASS; real newPod guard
+readback PASS (Runpod exec). Original full-grid objective remains active; no
+authorization reset or new scientific task. New compatibleL4 v3cu1prdq41crh,
+$0.69/h, originalvolume. GuardPID39323, new attempt39a698238bce4b18ad6b7a263a3b7088.
+Current controllerRUNNING, verifying/skipping recovered complete conditions.
+No duplicate completed-condition inference. Remaining after actual cleanup:
+GPUcompute cap$19.483021, cumulative runtime19.595h; account lastread$17.042490,
+total account$0.709h. Current funds expected adequate for remaining task+$2reserve.
+
+Read reports/ocamo-online-spatial-2026-11-17/TEN_HOUR_STATUS.md and
+partial-8-condition-results.csv under recoveredroot. Current progress/guard
+state belongs to39a698...; old4f26... cleanup is corrected and archived, never
+use its earlier falseDeleted record as proof. Fullgrid still incomplete,8/25
+complete,49,419accepted predictions before resume. No Zero, training or publishing.
