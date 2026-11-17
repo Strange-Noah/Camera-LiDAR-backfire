@@ -16,6 +16,35 @@ def api(method,path,data=None):
     return json.loads(raw) if raw else {}
 
 
+def pod_exec(pod,command,state_dir,timeout=5):
+    """Use the existing SSH connection if the optional exec agent is unavailable."""
+    try:return api('POST','pods/'+pod['id']+'/exec',{'command':command,'timeoutSeconds':timeout})
+    except urllib.error.HTTPError as error:
+        if error.code not in (400,404,405,501,502,503):raise
+    direct=(pod.get('ssh') or {}).get('direct')
+    if not direct:raise RuntimeError('Pod exec agent unavailable and no direct SSH')
+    args=['ssh','-i',str(Path.home()/'.ssh/id_ed25519'),'-o','BatchMode=yes','-o','ConnectTimeout=8','-o','StrictHostKeyChecking=accept-new','-o','UserKnownHostsFile='+str(state_dir/'known_hosts'),'-p',str(direct['port']),direct['username']+'@'+direct['host'],shlex.join(command)]
+    result=subprocess.run(args,capture_output=True,timeout=timeout+15,check=True)
+    return {'stdout':result.stdout.decode(),'stderr':result.stderr.decode(),'exitCode':result.returncode,'transport':'SSH_FALLBACK'}
+
+
+def confirmed_absent(pod_id):
+    """An exec-route404 is not evidence that the billed Pod is gone."""
+    try:
+        api('GET','pods/'+pod_id)
+        return False
+    except urllib.error.HTTPError as error:
+        if error.code!=404:return False
+    try:
+        value=api('GET','pods')
+        if isinstance(value,list):listed=value
+        elif isinstance(value.get('pods'),list):listed=value['pods']
+        elif isinstance(value.get('data'),list):listed=value['data']
+        else:return False
+        return not any(p.get('id')==pod_id for p in listed)
+    except Exception:return False
+
+
 def retrieve_reports(pod,source,destination):
     direct=(pod.get('ssh') or {}).get('direct')
     if not direct:return {'status':'UNVERIFIED','reason':'SSH unavailable; durable outputs remain on volume'}
@@ -74,13 +103,13 @@ def main():
                 if decision['reason']!='OK':
                     stop_reason=decision['reason'];atomic(a.state_dir/'funding-stop.json',dict(decision,epoch=time.time()))
                     code="from pathlib import Path;p=Path('/home/bfbaseline/results/ocamo-resource-stop');p.parent.mkdir(parents=True,exist_ok=True);p.write_text('RESOURCE_RESERVE')"
-                    try:api('POST','pods/'+pod_id+'/exec',{'command':['python3','-c',code],'timeoutSeconds':5})
+                    try:pod_exec(pod,['python3','-c',code],a.state_dir,5)
                     except Exception:pass
                     grace_end=min(deadline,time.time()+90)
                     while time.time()<grace_end:
                         code='from pathlib import Path;import json;p=Path('+repr(marker)+');d=json.loads(p.read_text()) if p.exists() else {};print("DRAINED" if d.get("pod_id")=='+repr(pod_id)+' else "WAIT")'
                         try:
-                            result=api('POST','pods/'+pod_id+'/exec',{'command':['python3','-c',code],'timeoutSeconds':5})
+                            result=pod_exec(pod,['python3','-c',code],a.state_dir,5)
                             if result.get('stdout','').strip()=='DRAINED':break
                         except Exception:pass
                         time.sleep(5)
@@ -89,10 +118,10 @@ def main():
             atomic(a.state_dir/'guard-heartbeat.json',{'pod_id':pod_id,'pid':os.getpid(),'epoch':time.time(),'deadline_epoch':deadline})
             if pod['status']=='EXITED':break
             code='from pathlib import Path; import json; p=Path('+repr(marker)+'); d=json.loads(p.read_text()) if p.exists() else {}; print("TERMINATION_REQUESTED" if d.get("pod_id")=='+repr(pod_id)+' else "CONTINUE")'
-            result=api('POST','pods/'+pod_id+'/exec',{'command':['/opt/venvs/bevfusion/bin/python','-B','-c',code],'timeoutSeconds':5})
+            result=pod_exec(pod,['/opt/venvs/bevfusion/bin/python','-B','-c',code],a.state_dir,5)
             if result.get('stdout','').strip()=='TERMINATION_REQUESTED':break
         except urllib.error.HTTPError as error:
-            if error.code==404:
+            if error.code==404 and confirmed_absent(pod_id):
                 record_spend(g,time.time(),stop_reason);atomic(a.state_dir/'cleanup.json',{'status':'DELETED_GET404','pod_id':pod_id});return
             # Bootstrap may not yet have Python/exec ready. Deadline still runs.
         except Exception as error:atomic(a.state_dir/'last-read-error.json',{'type':type(error).__name__,'at':time.time()})
@@ -102,7 +131,7 @@ def main():
             pod=api('GET','pods/'+pod_id);assert pod['name']==created['name']
             try:
                 code='from pathlib import Path; from ocamo.online_spatial.publish_pilot import main; main();main(Path('+repr(a.local_output)+'),Path('+repr(a.persistent_output)+'))'
-                api('POST','pods/'+pod_id+'/exec',{'command':['env','PYTHONPATH=/opt/management:/opt/bevfusion','/opt/venvs/bevfusion/bin/python','-B','-c',code],'timeoutSeconds':15})
+                pod_exec(pod,['env','PYTHONPATH=/opt/management:/opt/bevfusion','/opt/venvs/bevfusion/bin/python','-B','-c',code],a.state_dir,15)
             except Exception:pass
             if attempt==0:
                 try:retrieval=retrieve_reports(pod,a.persistent_output,a.state_dir/'collected-results')
@@ -112,10 +141,10 @@ def main():
             api('DELETE','pods/'+pod_id)
             try:api('GET','pods/'+pod_id)
             except urllib.error.HTTPError as error:
-                if error.code!=404:raise
+                if error.code!=404 or not confirmed_absent(pod_id):raise
                 record_spend(g,time.time(),stop_reason);atomic(a.state_dir/'cleanup.json',{'status':'DELETED_GET404','pod_id':pod_id,'at':time.time(),'reason':stop_reason,'original_volume_preserved':g['volume_id']});return
         except urllib.error.HTTPError as error:
-            if error.code==404:
+            if error.code==404 and confirmed_absent(pod_id):
                 record_spend(g,time.time(),stop_reason);atomic(a.state_dir/'cleanup.json',{'status':'DELETED_GET404','pod_id':pod_id,'reason':stop_reason});return
         except Exception as error:atomic(a.state_dir/'cleanup-error.json',{'type':type(error).__name__,'attempt':attempt,'at':time.time()})
         time.sleep(10)

@@ -32,7 +32,11 @@ def record_spend(grant,ended,reason):
     with p.with_suffix('.lock').open('a') as lock:
         fcntl.flock(lock,fcntl.LOCK_EX)
         ledger=json.loads(p.read_text()) if p.exists() else {'authorization_max_usd':27.,'entries':[]}
-        if any(row['pod_id']==grant['pod_id'] for row in ledger['entries']):return
+        previous=next((row for row in ledger['entries'] if row['pod_id']==grant['pod_id']),None)
+        if previous and previous['ended_epoch_upper']>=ended:return
+        if previous:
+            ledger.setdefault('superseded_estimate_history',[]).append(previous)
+            ledger['entries']=[row for row in ledger['entries'] if row['pod_id']!=grant['pod_id']]
         seconds=max(0,ended-grant['started_epoch'])
         ledger['entries'].append({'pod_id':grant['pod_id'],'started_epoch':grant['started_epoch'],'ended_epoch_upper':ended,'runtime_seconds_upper':seconds,'gpu_hourly_usd':grant['actual_hourly_usd'],'gpu_compute_usd_upper':seconds*grant['actual_hourly_usd']/3600,'reason':reason,'basis':'request-to-account-404 upper estimate, not posted invoice'})
         temporary=p.with_suffix('.part')

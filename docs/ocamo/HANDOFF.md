@@ -577,3 +577,34 @@ resource or repeated inference. Do not create a duplicate GPU. Inspect current
 progress/guard/cleanup before continuation; the first10min observer has exited.
 GitHub read-only; current live$27/30h cumulative grant, $2reserve and originalvolume
 retain/delete-only-ownedGPU protections remain in force.
+
+
+## Ten-hour status inspection and failure cleanup —2026-11-17
+
+At user status request, API confirmed7rp2pzrpzlagyt stillRUNNING/L4$0.69h,
+balance$17.135193, account$0.709h. Remote job actually FAILED at13:02:45Shanghai
+in sigma2_seed3 after8complete conditions and49,419 durable predictions.
+Publisher attempted to copy an atomic .pending-* file during rename; missing
+file triggered SIGTERM. Not a calibration/Zero finding. Eight full/temporal
+evaluations, complete/partial manifests and logs recovered105files, hashes PASS;
+raw predictions/calibration remain original volume.
+
+Guard had falsely returned around08:00 on a404 without independent Pod absence
+confirmation. This is a guard defect; GPU continued billing after job failed.
+Idle~3.9h, compute estimate~$2.71, not invoice. Under existing failure-cleanup
+authorization, currentGPU now stopped/deleted; GET404 AND account absence
+confirmed. Originalvolume retained; account rate now$0.015h, balance$17.135193
+(posting may lag). Premature cleanup/spend evidence archived; ledger corrected
+to actual cleanup, without resetting27USD/30h cumulative authorization.
+
+Local focused fixes: ignore atomic .pending-* files; do not treat exec404 as
+Pod deletion; require GET+account absence; fallback to existing SSH for marker/
+pause/publish when optional exec-agent unavailable; monotonic spend corrections.
+Offline regression checks PASS. Resume capacity counts existing owned outputs
+once within total output budget. Frozen infer/eval/analysis source unchanged.
+No repeat of accepted8conditions or49,419 committed frames. Continue original
+corrected-only task within remaining cumulative grant; no new study/Zero.
+Latest private evidence under recoveredroot/reports/ocamo-online-spatial-2026-11-17/:
+ten-hour-status.json and acquisition/4f26ece50ee74d679b9623da60f61ae6/
+ten-hour-recovery/. GPU acquisition must use corrected source before resuming.
+GitHub remains read-only.

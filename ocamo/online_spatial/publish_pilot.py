@@ -5,7 +5,7 @@ SOURCE=Path('/home/bfbaseline/results/online-spatial')
 DEST=Path('/workspace/results/ocamo/2026-11-16-online-spatial/e2e/published')
 
 def retained(source,source_root):
-    return source.is_file() and not source.is_symlink() and not source.name.endswith('.part') and source.name!='.publisher.lock' and not any(part.startswith('formatted') and part!='formatted-receipt.json' for part in source.relative_to(source_root).parts)
+    return source.is_file() and not source.is_symlink() and not source.name.endswith('.part') and not source.name.startswith('.pending-') and source.name!='.publisher.lock' and not any(part.startswith('formatted') and part!='formatted-receipt.json' for part in source.relative_to(source_root).parts)
 
 def main(source_root=SOURCE,destination=DEST):
     if not source_root.exists():return

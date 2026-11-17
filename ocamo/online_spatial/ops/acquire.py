@@ -108,12 +108,14 @@ env=dict(os.environ,PYTHONPATH='/opt/management:/opt/bevfusion',OCAMO_EXECUTION_
 try:
  config_path=root/'activated-formal-config.json';configuration=json.loads(config_path.read_text())
  volume_used=int(subprocess.check_output(['du','-sx','--block-size=1','/workspace'],text=True).split()[0]);free=150000000000-volume_used
- configuration['initial_volume_free_bytes']=free;configuration['persistent_budget_bytes']=free-configuration['minimum_free_bytes']
+ owned=Path(configuration['persistent_output']);owned_bytes=int(subprocess.check_output(['du','-sx','--block-size=1',str(owned)],text=True).split()[0]) if owned.exists() else 0
+ configuration['current_volume_free_bytes']=free;configuration['preexisting_owned_output_bytes']=owned_bytes
+ configuration['initial_volume_free_bytes']=free+owned_bytes;configuration['persistent_budget_bytes']=free+owned_bytes-configuration['minimum_free_bytes']
  configuration['prediction_budget_bytes']=configuration['persistent_budget_bytes']-512*1024**2
  assert configuration['prediction_budget_bytes']>=4*1024**3,'Existing volume lacks conservative corrected-output headroom'
  assert shutil.disk_usage('/home/bfbaseline').free>configuration['persistent_budget_bytes']+2*1024**3
  atomic(config_path,configuration)
- atomic(root/'storage-preflight.json',{'conservative_volume_free_bytes':free,'new_output_budget_bytes':configuration['persistent_budget_bytes'],'prediction_budget_bytes':configuration['prediction_budget_bytes'],'mode':'corrected-only; measured admission after first79 durable production samples'})
+ atomic(root/'storage-preflight.json',{'conservative_volume_free_bytes':free,'preexisting_owned_output_bytes':owned_bytes,'total_owned_output_budget_bytes':configuration['persistent_budget_bytes'],'prediction_budget_bytes':configuration['prediction_budget_bytes'],'mode':'corrected-only; measured admission after first79 durable production samples'})
  with (root/('production-'+__OWNED_POD_ID__+'.log')).open('ab',buffering=0) as log:subprocess.run(['/opt/venvs/bevfusion/bin/python','-B','-m','ocamo.online_spatial.ops.production','--config',str(root/'activated-formal-config.json')],env=env,stdout=log,stderr=log,check=True)
 except BaseException as error:
  status='PAUSED_RESOURCE_RESERVE' if getattr(error,'returncode',None)==75 else 'FAILED'
