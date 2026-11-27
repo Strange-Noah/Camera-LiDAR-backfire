@@ -1,0 +1,54 @@
+{
+  "synthetic": {
+    "frames": 12,
+    "uniform_loss_max_difference": 2.842170943040401e-14,
+    "original_tracker_exact_replay": true,
+    "oracle_kernel_calls": 97,
+    "exact_archive_hits": 0,
+    "cache_hits": 101,
+    "logical_frame_calls": 198,
+    "original_updates": 2,
+    "oracle_updates": 2,
+    "prefix_calls": 15,
+    "two_curve_smoke": {
+      "prefix": 12,
+      "budget": 7,
+      "A_degrees": 0.0,
+      "B_degrees": 0.08522418791777432,
+      "C_degrees": 0.08522418791777432,
+      "G_loss": 0.0,
+      "candidate_loss": -207.71604312378562,
+      "reference_loss": -207.71604312378562,
+      "candidate_provenance": "online",
+      "candidate_gt_assisted": false,
+      "reference_provenance": "online",
+      "reference_gt_assisted": false
+    }
+  },
+  "archived_trajectory": {
+    "frames": 40,
+    "uniform_loss_max_difference": 4.547473508864641e-13,
+    "original_tracker_exact_replay": true,
+    "oracle_kernel_calls": 349,
+    "exact_archive_hits": 0,
+    "cache_hits": 871,
+    "logical_frame_calls": 1220,
+    "original_updates": 30,
+    "oracle_updates": 30,
+    "prefix_calls": 43,
+    "two_curve_smoke": {
+      "prefix": 40,
+      "budget": 7,
+      "A_degrees": 0.0,
+      "B_degrees": 0.9132872900224273,
+      "C_degrees": 0.9132872900224273,
+      "G_loss": 0.0,
+      "candidate_loss": -4195.6171789813825,
+      "reference_loss": -4195.6171789813825,
+      "candidate_provenance": "online",
+      "candidate_gt_assisted": false,
+      "reference_provenance": "online",
+      "reference_gt_assisted": false
+    }
+  }
+}
