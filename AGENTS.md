@@ -3,18 +3,18 @@
 ## Startup verification — before filesystem modifications
 
 1. Read this AGENTS.md and all applicable ancestor instructions.
-2. Confirm `/Users/strangenoah/Desktop/AI+X/Visual_Computing/Camera_LiDAR_backfire` exists; resolve its actual canonical path and any symlinks. Never create a substitute because a name differs.
-3. Resolve the working directory and every intended write destination; verify they remain under that canonical root.
+2. Confirm the existing authorized project checkout and resolve its canonical path and any symlinks. Use the local path below only when working on the Mac.
+3. Resolve the working directory and every intended write destination; verify they remain inside the applicable authorized workspace.
 4. Verify the Git repository, remotes, active branch and worktree status. Use the user's personal branch and preserve unrelated work.
 5. Confirm the requested action does not initiate unauthorized GPU spending or production changes.
 6. Stop if workspace identity or permission boundaries cannot be verified.
 
 ## Authorized workspace
 
-The sole authorized local working root is:
+The local recovery and presentation root is:
 `/Users/strangenoah/Desktop/AI+X/Visual_Computing/Camera_LiDAR_backfire`
 
-Keep routine project work, isolated Git worktrees, test outputs, reports and temporary files under this root wherever technically feasible. Do not establish working directories under `~/Documents/ChatGPT` or Google Drive-backed locations. Resolve actual paths and symlinks before writing. Any required access outside the root must be justified and explicitly approved; existing task-specific approval applies only to its stated scope. Recovery copies remaining under Documents are retained evidence, not active workspaces. Do not delete them or change synchronization settings without authorization.
+Use cloud execution for routine project work. Preserve accepted recovery evidence until migration has been verified. Avoid creating workspaces under Documents or Google Drive. Resolve canonical paths before any authorized local write.
 
 These are instruction-level operating rules. They do not change or override actual filesystem permissions. A session may enforce narrower writable boundaries; obtain the required platform permission before writing outside those boundaries. AGENTS.md cannot grant access, reconfigure the app's workspace or enforce a filesystem restriction by itself.
 
@@ -41,3 +41,7 @@ These are instruction-level operating rules. They do not change or override actu
 - Upload appropriate final artifacts and reproducible implementations. Keep raw intermediate work and local recovery evidence separate from deliverable code.
 - Describe deliverables by completed outcomes. Preserve validation issues in the appropriate acceptance records.
 - Maintain GitHub reports and acceptance records; provide direct GitHub links to summary, verification and handoff documents.
+
+## Cloud-only architecture
+
+Follow [the branch's cloud architecture](docs/CLOUD_ARCHITECTURE.md). Use GitHub for source and scientific records, and authorized persistent Runpod storage for large data, models and outputs. Run normal development, validation and experiments in the cloud. Keep only selected final deliverables and human-authored materials on the Mac. Use verified reversible quarantine moves for local cleanup. Continue to honor scientific, permissions and spending boundaries.
