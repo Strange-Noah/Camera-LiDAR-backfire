@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "selected_model_unchanged": "M2-G",
+  "new_trainings": 0,
+  "optimizer_updates_in_diagnostics": 0,
+  "new_paid_cost_usd": 0,
+  "published": false,
+  "verified_best_latest_checkpoints": 18,
+  "verified_tracks": 216,
+  "verified_frames": 8640,
+  "verified_windows": 864,
+  "verified_feature_occurrences": 38946522,
+  "geometry_interpolation_members": 6,
+  "model_conditions": 11,
+  "preserved_train_source_sha256": {
+    "frozen.json": "df3c08761cdd953186254e6c2930a98c2cead09a761fa1bd9cc881ea0a8c6345",
+    "REPORT.md": "6750c3d8573f3defe08e747846dc559f2e2168b8892077d9318be3ca5f1e7320",
+    "results/SELECTION.json": "3d8f7062b7c6d75d46141f643e6b395166bc4505ce225d978cee844749c64834",
+    "results/comparison.csv": "f8329991ebec649c1d2a808f69032556359102393071318e9de82ae7d2a8fd92",
+    "results/online-frames.csv.gz": "27789529581af563fc69ec6bd59941517ebaabe1017f083fc94676201dba7a52",
+    "results/geometry-scene-summary.csv.gz": "7e4da9ec98bef4ab328896eb50ad0bb233d2e4aea779c0dedccba9fe9f342daf",
+    "ACCEPTANCE.json": "c872b8e0d9a5faa49b946cee0a840668054166572277529e6ddfa456c387dd57"
+  },
+  "oracle_source_sha256": {
+    "frozen.json": "802036cb10080f8398a4046db8f52d211835bb7596f03ca39dfebc04c9c1687d",
+    "directions.json": "aaffc05d655b2a477706de3bb35527fac80e200cccc1c5ca107a3b1f4e494e86",
+    "ACCEPTANCE.json": "2c5065e089467de26307ded7b82c2b85753a1e302474db6e1a0cd15652333f00"
+  },
+  "max_checkpoint_validation_objective_replay_error": 4.027874700440748e-10,
+  "all_physical_and_sensitivity_mass_partitions_verified": 2100,
+  "online_reference_matched_per_model_frames": 5280
+}

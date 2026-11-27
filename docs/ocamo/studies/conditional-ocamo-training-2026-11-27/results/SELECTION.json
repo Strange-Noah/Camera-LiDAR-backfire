@@ -1,0 +1,88 @@
+{
+  "rule": "minimum check-pointed construction-only validation geometry",
+  "recommended": "M2-G",
+  "selected_before_heldout": true,
+  "checkpoints": {
+    "M0-W": {
+      "model": "M0-W",
+      "epochs": 9,
+      "best_epoch": 4,
+      "validation_geometry": 0.17697993984236207,
+      "seconds": 129.74780637404183,
+      "status": "PASS",
+      "best_sha256": "d0a97b6050d2aa1d84a9366e5c31ad155b7df49a580b5c997a1d2d5d99710665"
+    },
+    "M0-G": {
+      "model": "M0-G",
+      "epochs": 30,
+      "best_epoch": 29,
+      "validation_geometry": -0.0034227240389713906,
+      "seconds": 400.94315325591015,
+      "status": "PASS",
+      "best_sha256": "a786b68dbb777cb04e81122a5445fb7e6cfb16ee3c58b0f5cf9809b107df1418"
+    },
+    "M0-H": {
+      "model": "M0-H",
+      "epochs": 29,
+      "best_epoch": 24,
+      "validation_geometry": 0.03283916705042287,
+      "seconds": 390.3743277460453,
+      "status": "PASS",
+      "best_sha256": "e9c326dd5771df123df0c037dd28994a6c356b989134eb218cb474f54e20f8d7"
+    },
+    "M1-W": {
+      "model": "M1-W",
+      "epochs": 19,
+      "best_epoch": 14,
+      "validation_geometry": 0.16402171250741107,
+      "seconds": 328.5917167918524,
+      "status": "PASS",
+      "best_sha256": "733d4a09c753e1991e6c6194b26fa7a2c1a8956409f8c471fd447d5d1e361cf9"
+    },
+    "M1-G": {
+      "model": "M1-G",
+      "epochs": 16,
+      "best_epoch": 11,
+      "validation_geometry": -0.006306738774214628,
+      "seconds": 271.9899190850556,
+      "status": "PASS",
+      "best_sha256": "51ba09721b865035574e34fcb4df979e0ec2927c6e8435342c11774fe8baca55"
+    },
+    "M1-H": {
+      "model": "M1-H",
+      "epochs": 7,
+      "best_epoch": 2,
+      "validation_geometry": 0.023654559459920677,
+      "seconds": 119.65341554000042,
+      "status": "PASS",
+      "best_sha256": "ec53d81cfc0afaa0f5869f03d7ef1666311c6c99772831fc3109e4b22f7f75f6"
+    },
+    "M2-W": {
+      "model": "M2-W",
+      "epochs": 17,
+      "best_epoch": 12,
+      "validation_geometry": 0.16575597745470116,
+      "seconds": 283.0985213739332,
+      "status": "PASS",
+      "best_sha256": "621e08a41922cf0d887fc8954f0ff5b9abbe6612efa9f8f0e717ae1a91ce4006"
+    },
+    "M2-G": {
+      "model": "M2-G",
+      "epochs": 26,
+      "best_epoch": 21,
+      "validation_geometry": -0.01146428610851876,
+      "seconds": 403.0755263302126,
+      "status": "PASS",
+      "best_sha256": "d2c3a73deef0a15b992fac9a3aa6668efff188c6ea5828169ef21d09d9f0623a"
+    },
+    "M2-H": {
+      "model": "M2-H",
+      "epochs": 7,
+      "best_epoch": 2,
+      "validation_geometry": 0.020029956339057072,
+      "seconds": 140.15358191699488,
+      "status": "PASS",
+      "best_sha256": "25772113c86dbac16d0baa6fe847fe09b7ae2f83d2de7824dd9211898d845686"
+    }
+  }
+}

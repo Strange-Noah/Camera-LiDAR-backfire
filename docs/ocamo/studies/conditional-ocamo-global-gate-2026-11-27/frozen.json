@@ -1,0 +1,279 @@
+{
+  "study_date": "2026-11-27",
+  "selection": {
+    "rule": "First 12 distinct independent scenes by ascending SHA-256 of salt:scene; cycle the six declared cameras",
+    "salt": "ocamo-global-gate-v1",
+    "source_cohort": "independent",
+    "cases": [
+      {
+        "id": "G01",
+        "scene": "e036014a715945aa965f4ec24e8639c9",
+        "camera": "CAM_FRONT",
+        "condition": "sigma5_seed0",
+        "ceiling_record": "../ocamo-ceiling-ii-reference-audit-2026-11-24/priority/retrieved/observations/nuScenes/sigma5_seed0/e036014a715945aa965f4ec24e8639c9/CAM_FRONT/40.json.gz"
+      },
+      {
+        "id": "G02",
+        "scene": "0ac05652a4c44374998be876ba5cd6fd",
+        "camera": "CAM_FRONT_LEFT",
+        "condition": "sigma5_seed0",
+        "ceiling_record": "../ocamo-ceiling-ii-reference-audit-2026-11-24/priority/retrieved/observations/nuScenes/sigma5_seed0/0ac05652a4c44374998be876ba5cd6fd/CAM_FRONT_LEFT/40.json.gz"
+      },
+      {
+        "id": "G03",
+        "scene": "4bb9626f13184da7a67ba1b241c19558",
+        "camera": "CAM_FRONT_RIGHT",
+        "condition": "sigma1_seed1",
+        "ceiling_record": "../ocamo-ceiling-ii-reference-audit-2026-11-24/priority/retrieved/observations/nuScenes/sigma1_seed1/4bb9626f13184da7a67ba1b241c19558/CAM_FRONT_RIGHT/40.json.gz"
+      },
+      {
+        "id": "G04",
+        "scene": "91c071bcc1ad4fa1b555399e1cfbab79",
+        "camera": "CAM_BACK",
+        "condition": "sigma3_seed0",
+        "ceiling_record": "../ocamo-ceiling-ii-reference-audit-2026-11-24/priority/retrieved/observations/nuScenes/sigma3_seed0/91c071bcc1ad4fa1b555399e1cfbab79/CAM_BACK/40.json.gz"
+      },
+      {
+        "id": "G05",
+        "scene": "0dae482684ce4cd69a7258f55bc98d73",
+        "camera": "CAM_BACK_LEFT",
+        "condition": "sigma1_seed0",
+        "ceiling_record": "../ocamo-ceiling-ii-reference-audit-2026-11-24/priority/retrieved/observations/nuScenes/sigma1_seed0/0dae482684ce4cd69a7258f55bc98d73/CAM_BACK_LEFT/40.json.gz"
+      },
+      {
+        "id": "G06",
+        "scene": "aacd6706a091407fb1b0e5343d27da7e",
+        "camera": "CAM_BACK_RIGHT",
+        "condition": "sigma3_seed1",
+        "ceiling_record": "../ocamo-ceiling-ii-reference-audit-2026-11-24/priority/retrieved/observations/nuScenes/sigma3_seed1/aacd6706a091407fb1b0e5343d27da7e/CAM_BACK_RIGHT/40.json.gz"
+      },
+      {
+        "id": "G07",
+        "scene": "ec7b7459461e4da1a236ba23e22377c9",
+        "camera": "CAM_FRONT",
+        "condition": "sigma1_seed0",
+        "ceiling_record": "../ocamo-ceiling-ii-reference-audit-2026-11-24/priority/retrieved/observations/nuScenes/sigma1_seed0/ec7b7459461e4da1a236ba23e22377c9/CAM_FRONT/40.json.gz"
+      },
+      {
+        "id": "G08",
+        "scene": "905cfed4f0fc46679e8df8890cca4141",
+        "camera": "CAM_FRONT_LEFT",
+        "condition": "sigma3_seed0",
+        "ceiling_record": "../ocamo-ceiling-ii-reference-audit-2026-11-24/priority/retrieved/observations/nuScenes/sigma3_seed0/905cfed4f0fc46679e8df8890cca4141/CAM_FRONT_LEFT/40.json.gz"
+      },
+      {
+        "id": "G09",
+        "scene": "d29527ec841045d18d04a933e7a0afd2",
+        "camera": "CAM_FRONT_RIGHT",
+        "condition": "sigma5_seed1",
+        "ceiling_record": "../ocamo-ceiling-ii-reference-audit-2026-11-24/priority/retrieved/observations/nuScenes/sigma5_seed1/d29527ec841045d18d04a933e7a0afd2/CAM_FRONT_RIGHT/40.json.gz"
+      },
+      {
+        "id": "G10",
+        "scene": "848ac962547c4508b8f3b0fcc8d53270",
+        "camera": "CAM_BACK",
+        "condition": "sigma3_seed1",
+        "ceiling_record": "../ocamo-ceiling-ii-reference-audit-2026-11-24/priority/retrieved/observations/nuScenes/sigma3_seed1/848ac962547c4508b8f3b0fcc8d53270/CAM_BACK/40.json.gz"
+      },
+      {
+        "id": "G11",
+        "scene": "931c5c57011944459bba3825ab8777a9",
+        "camera": "CAM_BACK_LEFT",
+        "condition": "sigma1_seed1",
+        "ceiling_record": "../ocamo-ceiling-ii-reference-audit-2026-11-24/priority/retrieved/observations/nuScenes/sigma1_seed1/931c5c57011944459bba3825ab8777a9/CAM_BACK_LEFT/40.json.gz"
+      },
+      {
+        "id": "G12",
+        "scene": "41fde20fedcd4d22ab26811688612870",
+        "camera": "CAM_BACK_RIGHT",
+        "condition": "sigma3_seed0",
+        "ceiling_record": "../ocamo-ceiling-ii-reference-audit-2026-11-24/priority/retrieved/observations/nuScenes/sigma3_seed0/41fde20fedcd4d22ab26811688612870/CAM_BACK_RIGHT/40.json.gz"
+      }
+    ]
+  },
+  "weights": {
+    "method": "numerical",
+    "delta_deg": 0.01,
+    "npz_row": 6,
+    "fixed_across_poses": true
+  },
+  "observations": 40,
+  "domain": {
+    "native_rotvec_component_deg": [
+      -18,
+      18
+    ],
+    "nuScenes": "Q @ Exp(native); physical GT-centered radians",
+    "gt_neighborhood_geodesic_deg": 1.0
+  },
+  "broad": {
+    "native_component_grid_deg": 15,
+    "nonzero_lattice_points": 26,
+    "grid": [
+      [
+        -15,
+        -15,
+        -15
+      ],
+      [
+        -15,
+        -15,
+        0
+      ],
+      [
+        -15,
+        -15,
+        15
+      ],
+      [
+        -15,
+        0,
+        -15
+      ],
+      [
+        -15,
+        0,
+        0
+      ],
+      [
+        -15,
+        0,
+        15
+      ],
+      [
+        -15,
+        15,
+        -15
+      ],
+      [
+        -15,
+        15,
+        0
+      ],
+      [
+        -15,
+        15,
+        15
+      ],
+      [
+        0,
+        -15,
+        -15
+      ],
+      [
+        0,
+        -15,
+        0
+      ],
+      [
+        0,
+        -15,
+        15
+      ],
+      [
+        0,
+        0,
+        -15
+      ],
+      [
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        15,
+        -15
+      ],
+      [
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        15,
+        15
+      ],
+      [
+        15,
+        -15,
+        -15
+      ],
+      [
+        15,
+        -15,
+        0
+      ],
+      [
+        15,
+        -15,
+        15
+      ],
+      [
+        15,
+        0,
+        -15
+      ],
+      [
+        15,
+        0,
+        0
+      ],
+      [
+        15,
+        0,
+        15
+      ],
+      [
+        15,
+        15,
+        -15
+      ],
+      [
+        15,
+        15,
+        0
+      ],
+      [
+        15,
+        15,
+        15
+      ]
+    ]
+  },
+  "search": {
+    "starts": [
+      "GT",
+      "best archived near-GT nonzero candidate",
+      "injected",
+      "archived Ceiling wrong candidate",
+      "three lowest-loss broad grid seeds separated by >=6\u00b0 from other distant starts"
+    ],
+    "maximum_starts": 7,
+    "poll_degrees": [
+      1,
+      0.25,
+      0.05
+    ],
+    "passes_per_scale": 3,
+    "terminal_certificate_degree": 0.05,
+    "hard_cap_new_pose_requests_per_trajectory": 460,
+    "max_certificate_probes_per_start": 6,
+    "certificate": "No improving feasible right-composed axis-poll move at 0.05 degrees, accounting for all physically permitted native-box moves."
+  },
+  "gate": {
+    "rank_at_most": 3,
+    "required_tracks": 9,
+    "min_distinct_certified_basins": 3,
+    "min_distant_certified_basins": 2,
+    "basin_cluster_geodesic_deg": 0.25,
+    "loss_tie_relative_to_gt": 1e-09
+  },
+  "normalization": {
+    "source": "Development-only complete oracle trajectories, preexisting +/- 0.1 degree archive",
+    "formula": "median across tracks of p95 absolute 40-frame loss differences from GT in original loss units",
+    "floor": 1e-08
+  },
+  "local_validation_absolute_loss": 2e-08
+}

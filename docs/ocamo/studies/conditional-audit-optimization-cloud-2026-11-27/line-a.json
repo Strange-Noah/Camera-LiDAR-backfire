@@ -1,0 +1,2172 @@
+{
+  "trajectories": [
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK"
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK"
+    }
+  ],
+  "context": {
+    "projection_gradcheck": true,
+    "direct_recovery_weight": [
+      3.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "context_score_change_std": 0.3684171140193939,
+    "after_projection_change_rms": 0.11793284939190307,
+    "saturated_control_gradient_norm": 0.0,
+    "saturated_control_weights": [
+      4.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "reverse_controls": [
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "case": "uniform",
+      "loss": {
+        "frozen": 0.13039830304508349,
+        "oracle_response": 0.11984931173064932,
+        "negative_margin": 0.004133414303724172,
+        "mean_margin": 0.04355790275252214,
+        "tail_margin": 0.05365224378573566,
+        "tail_with_strength_floor": 0.05764924956526393
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.46953125,
+          "weakest": -2091.5690982496717,
+          "positive_mean": 316.25451615834174
+        },
+        "cumulative": {
+          "wrong": 0.5,
+          "weakest": -1807.540097755452,
+          "positive_mean": 53.21867103681343
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.8490327481889465,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "case": "m2g",
+      "loss": {
+        "frozen": -0.003896303040817531,
+        "oracle_response": 0.07462094224972095,
+        "negative_margin": 0.0033612391381346437,
+        "mean_margin": 0.029835969679213002,
+        "tail_margin": 0.0379900921700961,
+        "tail_with_strength_floor": 0.04118043782257835
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.450390625,
+          "weakest": -331.343420089229,
+          "positive_mean": 276.4085871971044
+        },
+        "cumulative": {
+          "wrong": 0.3515625,
+          "weakest": -46.65330250579389,
+          "positive_mean": 80.63978589323757
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.8883681002796778,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "case": "oracle",
+      "loss": {
+        "frozen": -0.20732770310785373,
+        "oracle_response": 0.0,
+        "negative_margin": 8.293678949940159e-30,
+        "mean_margin": -0.29684057481472814,
+        "tail_margin": -0.2655203901955707,
+        "tail_with_strength_floor": -0.2655203901955707
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.03828125,
+          "weakest": 1787.3547333777856,
+          "positive_mean": 3742.2807897759
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 2070.3081280764704,
+          "positive_mean": 3748.5270131374436
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.7260597087030557,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "case": "zero_favouring",
+      "loss": {
+        "frozen": 0.0,
+        "oracle_response": 0.07721639850329293,
+        "negative_margin": 0.0,
+        "mean_margin": 6.646435708423124e-178,
+        "tail_margin": 0.0,
+        "tail_with_strength_floor": 0.0004567282381713262
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.1083984375,
+          "weakest": -6.252259649217342,
+          "positive_mean": 0.0
+        },
+        "cumulative": {
+          "wrong": 0.1953125,
+          "weakest": -5.610221500773538,
+          "positive_mean": 0.0
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.9999999999999999,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "case": "weak_favouring",
+      "loss": {
+        "frozen": 0.006485040828044998,
+        "oracle_response": 0.08120302758181053,
+        "negative_margin": 0.003925006196071574,
+        "mean_margin": 0.055562365637685095,
+        "tail_margin": 0.059573418706763276,
+        "tail_with_strength_floor": 0.06505948659413677
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.60859375,
+          "weakest": -68.17221539469793,
+          "positive_mean": 786.9354821797651
+        },
+        "cumulative": {
+          "wrong": 0.609375,
+          "weakest": -22.24055831101692,
+          "positive_mean": 752.4464850157062
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.8194075255835314,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "case": "oracle_attenuated",
+      "loss": {
+        "frozen": -0.1143792124760564,
+        "oracle_response": 0.01930409962582323,
+        "negative_margin": 2.0734197374850397e-30,
+        "mean_margin": -0.14842028740736407,
+        "tail_margin": -0.1407560466849628,
+        "tail_with_strength_floor": -0.1407560466849628
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.0380859375,
+          "weakest": 893.309248647263,
+          "positive_mean": 1870.0546792190491
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 1034.9560545610007,
+          "positive_mean": 1873.1707139658574
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.8630298543515279,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "case": "axis_concentration",
+      "loss": {
+        "frozen": -0.10914774698187965,
+        "oracle_response": 0.12664855179011913,
+        "negative_margin": 0.005086156202201387,
+        "mean_margin": -0.06225438152065378,
+        "tail_margin": -0.016707674756487476,
+        "tail_with_strength_floor": -0.01640974026112945
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.2232421875,
+          "weakest": 1497.4140748765246,
+          "positive_mean": 3804.736883113465
+        },
+        "cumulative": {
+          "wrong": 0.1484375,
+          "weakest": 1775.6102121686986,
+          "positive_mean": 3763.087277970152
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.7635765321780825,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "case": "bias_concentration",
+      "loss": {
+        "frozen": 0.8769918822290457,
+        "oracle_response": 0.6011778671391904,
+        "negative_margin": 0.3043018078405515,
+        "mean_margin": 0.6831996524319739,
+        "tail_margin": 1.20017590404591,
+        "tail_with_strength_floor": 1.3687183763025161
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.4884765625,
+          "weakest": -7519.3791832386605,
+          "positive_mean": 580.8274074205602
+        },
+        "cumulative": {
+          "wrong": 0.5078125,
+          "weakest": -7087.093720200073,
+          "positive_mean": 103.08462613500843
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.7920546940795555,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "case": "construction_equivalent",
+      "loss": {
+        "frozen": -0.20732770310785373,
+        "oracle_response": 0.0,
+        "negative_margin": 8.293678949940159e-30,
+        "mean_margin": -0.29684057481472814,
+        "tail_margin": -0.2655203901955707,
+        "tail_with_strength_floor": -0.2655203901955707
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.03828125,
+          "weakest": 1787.3547333777856,
+          "positive_mean": 3742.2807897759
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 2070.3081280764704,
+          "positive_mean": 3748.5270131374436
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.7260597087030557,
+      "construction_equivalent_total_weight_change": 8.000000000000004
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "case": "uniform",
+      "loss": {
+        "frozen": -0.016744476487356566,
+        "oracle_response": 0.05468077102739863,
+        "negative_margin": 0.0026496087419079746,
+        "mean_margin": 0.020584302154885853,
+        "tail_margin": 0.030095667768945036,
+        "tail_with_strength_floor": 0.03387822676822331
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.3578125,
+          "weakest": -196.72049814955,
+          "positive_mean": 382.5400722622485
+        },
+        "cumulative": {
+          "wrong": 0.328125,
+          "weakest": 70.94896145183019,
+          "positive_mean": 231.83930393572766
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.867253960452191,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "case": "m2g",
+      "loss": {
+        "frozen": -0.012519554454982847,
+        "oracle_response": 0.05497288395172731,
+        "negative_margin": 0.00904466608326361,
+        "mean_margin": 0.05760464722249843,
+        "tail_margin": 0.08260004019993245,
+        "tail_with_strength_floor": 0.09162122900099018
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.3919921875,
+          "weakest": -320.858895671935,
+          "positive_mean": 448.49112544140615
+        },
+        "cumulative": {
+          "wrong": 0.3515625,
+          "weakest": 58.80453955545802,
+          "positive_mean": 230.24112602504016
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.8794867659325378,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "case": "oracle",
+      "loss": {
+        "frozen": -0.18347770657189433,
+        "oracle_response": 0.0,
+        "negative_margin": 7.609384619715263e-32,
+        "mean_margin": -0.2736482776576916,
+        "tail_margin": -0.23911516043364656,
+        "tail_with_strength_floor": -0.23911516043364656
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.0509765625,
+          "weakest": 1372.4610229841296,
+          "positive_mean": 3103.2820725317756
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 1594.8257841655907,
+          "positive_mean": 3105.409439371585
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.7764422784320892,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "case": "zero_favouring",
+      "loss": {
+        "frozen": 0.0,
+        "oracle_response": 0.06456509179236544,
+        "negative_margin": 0.0,
+        "mean_margin": 2.784020152376204e-173,
+        "tail_margin": 0.0,
+        "tail_with_strength_floor": 0.0016000080826327544
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.0751953125,
+          "weakest": -3.591346558408167,
+          "positive_mean": 0.0
+        },
+        "cumulative": {
+          "wrong": 0.1875,
+          "weakest": -3.1814815213416194,
+          "positive_mean": 0.0
+        }
+      },
+      "zero_coefficient_weight_fraction": 1.0000000000000002,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "case": "weak_favouring",
+      "loss": {
+        "frozen": 0.004874610945153736,
+        "oracle_response": 0.06859101293945435,
+        "negative_margin": 0.0037922846850771963,
+        "mean_margin": 0.052531633184302456,
+        "tail_margin": 0.05674308654175096,
+        "tail_with_strength_floor": 0.0648964267498399
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.6236328125,
+          "weakest": -111.4857932442269,
+          "positive_mean": 511.4444212868383
+        },
+        "cumulative": {
+          "wrong": 0.6171875,
+          "weakest": -71.61413857239282,
+          "positive_mean": 497.6689447212802
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.7826813717833359,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "case": "oracle_attenuated",
+      "loss": {
+        "frozen": -0.10190129810754561,
+        "oracle_response": 0.01614127294809136,
+        "negative_margin": 1.9023461549288157e-32,
+        "mean_margin": -0.1368241388288458,
+        "tail_margin": -0.12783700989028055,
+        "tail_with_strength_floor": -0.12783700989028055
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.05,
+          "weakest": 686.1664595538149,
+          "positive_mean": 1551.1745050766833
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 797.4128920827953,
+          "positive_mean": 1552.238904427526
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.8882211392160485,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "case": "axis_concentration",
+      "loss": {
+        "frozen": -0.14856561099515053,
+        "oracle_response": 0.010579850370341285,
+        "negative_margin": 0.003736547460391481,
+        "mean_margin": -0.09359534366974906,
+        "tail_margin": -0.045946666582788974,
+        "tail_with_strength_floor": -0.04562870599602623
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.2091796875,
+          "weakest": 1209.1737727143857,
+          "positive_mean": 2895.784294883635
+        },
+        "cumulative": {
+          "wrong": 0.1640625,
+          "weakest": 1383.8644249996821,
+          "positive_mean": 2878.27580715452
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.8042842353560201,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "case": "bias_concentration",
+      "loss": {
+        "frozen": 0.06697435852003032,
+        "oracle_response": 0.07745441878813161,
+        "negative_margin": 0.2393516576104542,
+        "mean_margin": 0.5563007852192478,
+        "tail_margin": 1.034237509417483,
+        "tail_with_strength_floor": 1.1658295903886429
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.4337890625,
+          "weakest": -320.83081185044034,
+          "positive_mean": 902.9268680398188
+        },
+        "cumulative": {
+          "wrong": 0.4140625,
+          "weakest": 174.68372393879608,
+          "positive_mean": 580.6730815246178
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.8212615173472687,
+      "construction_equivalent_total_weight_change": null
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "case": "construction_equivalent",
+      "loss": {
+        "frozen": -0.18347770657189433,
+        "oracle_response": 0.0,
+        "negative_margin": 7.609384619715263e-32,
+        "mean_margin": -0.2736482776576916,
+        "tail_margin": -0.23911516043364656,
+        "tail_with_strength_floor": -0.23911516043364656
+      },
+      "geometry": {
+        "frame": {
+          "wrong": 0.0509765625,
+          "weakest": 1372.4610229841296,
+          "positive_mean": 3103.2820725317756
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 1594.8257841655907,
+          "positive_mean": 3105.409439371585
+        }
+      },
+      "zero_coefficient_weight_fraction": 0.7764422784320892,
+      "construction_equivalent_total_weight_change": 8.000000000000004
+    }
+  ],
+  "direct": [
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "frozen",
+      "start": "uniform",
+      "raw": {
+        "frozen": -0.008013875895268857,
+        "oracle_response": 0.08089657652422809,
+        "negative_margin": 0.003623378465111327,
+        "mean_margin": 0.03905682142663813,
+        "tail_margin": 0.048337189582749365,
+        "tail_with_strength_floor": 0.051866017091664426
+      },
+      "initial": 0.13039830304508349,
+      "curve": [
+        0.13039830304508349,
+        0.09127884787007363,
+        0.05694741171122208,
+        0.02713969575429937,
+        0.004449927133539304,
+        -0.005751710265747686,
+        -0.006329018657272326,
+        -0.006503950872943165,
+        -0.006677236442520384,
+        -0.0068489610394574536,
+        -0.007019207803048082,
+        -0.007188052758742824,
+        -0.007355565739314538,
+        -0.007521831075515797,
+        -0.007686983736633481,
+        -0.007850981856579968
+      ],
+      "final_update_rms": 0.0001673949626419931,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.4546875,
+          "weakest": -347.9174858098374,
+          "positive_mean": 367.86727454183256
+        },
+        "cumulative": {
+          "wrong": 0.4375,
+          "weakest": -17.784191023334056,
+          "positive_mean": 119.09787280181217
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "frozen",
+      "start": "m2g",
+      "raw": {
+        "frozen": -0.0075224857306131244,
+        "oracle_response": 0.07517639570276041,
+        "negative_margin": 0.003259494768897669,
+        "mean_margin": 0.02796225811031797,
+        "tail_margin": 0.036147716527513286,
+        "tail_with_strength_floor": 0.0391495281451123
+      },
+      "initial": -0.003896303040817531,
+      "curve": [
+        -0.003896303040817531,
+        -0.004717899935378487,
+        -0.005045164191306365,
+        -0.005311765781745172,
+        -0.005546965234165046,
+        -0.0057616595094442885,
+        -0.005961219542824326,
+        -0.0061488151433371245,
+        -0.0063265551056176286,
+        -0.006495961236665154,
+        -0.006658196817987485,
+        -0.006814183651621128,
+        -0.0069646650113239315,
+        -0.007110255840947414,
+        -0.007251473213309236,
+        -0.0073887585641045465
+      ],
+      "final_update_rms": 0.0001500798289663738,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.440625,
+          "weakest": -309.8980974162569,
+          "positive_mean": 302.8951827181853
+        },
+        "cumulative": {
+          "wrong": 0.34375,
+          "weakest": -34.679952857229495,
+          "positive_mean": 110.97048149611271
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "frozen",
+      "start": "oracle",
+      "raw": {
+        "frozen": -0.2113025119500177,
+        "oracle_response": 0.0041068964487875614,
+        "negative_margin": 7.306832984118225e-06,
+        "mean_margin": -0.2971651500371272,
+        "tail_margin": -0.2659280681118801,
+        "tail_with_strength_floor": -0.2659280681118801
+      },
+      "initial": -0.20732770310785373,
+      "curve": [
+        -0.20732770310785373,
+        -0.20857224207308286,
+        -0.20893736909564437,
+        -0.2092353295904459,
+        -0.2094918707611383,
+        -0.20971914593511687,
+        -0.20992397453914513,
+        -0.21011069685904765,
+        -0.21028232723343698,
+        -0.21044109100757377,
+        -0.21058870528720514,
+        -0.2107265400538667,
+        -0.2108557162784318,
+        -0.2109771673113903,
+        -0.21109168289634547,
+        -0.21119993739372714
+      ],
+      "final_update_rms": 9.547785956087045e-05,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.0375,
+          "weakest": 1812.4415553048398,
+          "positive_mean": 3777.6075834324593
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 2095.4563930401523,
+          "positive_mean": 3784.0353666104966
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "oracle_response",
+      "start": "uniform",
+      "raw": {
+        "frozen": -0.007316228452032579,
+        "oracle_response": 0.07163172442042902,
+        "negative_margin": 0.003519061982875455,
+        "mean_margin": 0.03814265637866608,
+        "tail_margin": 0.04740281887628295,
+        "tail_with_strength_floor": 0.050829842367543746
+      },
+      "initial": 0.11984931173064932,
+      "curve": [
+        0.11984931173064932,
+        0.10187398973502082,
+        0.08915048154677212,
+        0.0810892188952473,
+        0.07680309870145005,
+        0.07476182351690441,
+        0.07394919911543651,
+        0.07339621449921963,
+        0.07301064715048873,
+        0.07273271215272553,
+        0.0725164142282356,
+        0.0723363764334514,
+        0.072186828259796,
+        0.07204314772225393,
+        0.07190342137421152,
+        0.07176651885898991
+      ],
+      "final_update_rms": 0.00025855545138406575,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.451171875,
+          "weakest": -336.90820330720373,
+          "positive_mean": 338.23804549300166
+        },
+        "cumulative": {
+          "wrong": 0.4296875,
+          "weakest": -35.15869598324858,
+          "positive_mean": 118.24760193480802
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "oracle_response",
+      "start": "m2g",
+      "raw": {
+        "frozen": -0.007360673314009957,
+        "oracle_response": 0.07241684745890506,
+        "negative_margin": 0.003210944618715558,
+        "mean_margin": 0.027293652508988603,
+        "tail_margin": 0.03548538764232999,
+        "tail_with_strength_floor": 0.03842954729835004
+      },
+      "initial": 0.07462094224972095,
+      "curve": [
+        0.07462094224972095,
+        0.07382623834057622,
+        0.07363489899722608,
+        0.07350735900529252,
+        0.07340243949646864,
+        0.07330942685398625,
+        0.07322251050179633,
+        0.07313870514750984,
+        0.07305652993302299,
+        0.07297526884130864,
+        0.07289458203691732,
+        0.07281429571769732,
+        0.0727343211780471,
+        0.07265461291284186,
+        0.07257514444357956,
+        0.07249589299124774
+      ],
+      "final_update_rms": 0.000193981080806028,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.4380859375,
+          "weakest": -304.454289955574,
+          "positive_mean": 297.8736069291601
+        },
+        "cumulative": {
+          "wrong": 0.328125,
+          "weakest": -31.702720421450596,
+          "positive_mean": 111.80553796212973
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "oracle_response",
+      "start": "oracle",
+      "raw": {
+        "frozen": -0.20732775840850318,
+        "oracle_response": 6.301197070747463e-14,
+        "negative_margin": 1.8252826747136276e-17,
+        "mean_margin": -0.2968405765377749,
+        "tail_margin": -0.265520391820078,
+        "tail_with_strength_floor": -0.265520391820078
+      },
+      "initial": 0.0,
+      "curve": [
+        0.0,
+        1.3149444767898751e-28,
+        6.301197070747463e-14
+      ],
+      "final_update_rms": 5.896028378145857e-09,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.03828125,
+          "weakest": 1787.3556608098486,
+          "positive_mean": 3742.281619575032
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 2070.3090820933526,
+          "positive_mean": 3748.5278655391667
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "negative_margin",
+      "start": "uniform",
+      "raw": {
+        "frozen": 0.0270494935942913,
+        "oracle_response": 0.07805360064166854,
+        "negative_margin": 0.0008944229385377533,
+        "mean_margin": 0.011541476633968305,
+        "tail_margin": 0.01439704523299164,
+        "tail_with_strength_floor": 0.015594549901092878
+      },
+      "initial": 0.004133414303724172,
+      "curve": [
+        0.004133414303724172,
+        0.0037862760935115612,
+        0.003462793863244005,
+        0.00316216465988744,
+        0.0028838946719985867,
+        0.002626886085677587,
+        0.0023900371909415306,
+        0.0021727073535017165,
+        0.0019733231760313595,
+        0.0017909576197482973,
+        0.0016240218388594355,
+        0.0014720855966684735,
+        0.0013346434092626636,
+        0.0012085394952540854,
+        0.001093505715941971,
+        0.0009893107424012219
+      ],
+      "final_update_rms": 0.0009710746929762513,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.430078125,
+          "weakest": -272.5598917951296,
+          "positive_mean": 335.3416138524274
+        },
+        "cumulative": {
+          "wrong": 0.3984375,
+          "weakest": 2.1774310175346807,
+          "positive_mean": 151.67123123328736
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "negative_margin",
+      "start": "m2g",
+      "raw": {
+        "frozen": -0.006642911132224805,
+        "oracle_response": 0.07300699964442642,
+        "negative_margin": 0.0015757888075187674,
+        "mean_margin": 0.01506662792160641,
+        "tail_margin": 0.019209075450562264,
+        "tail_with_strength_floor": 0.02094007105164648
+      },
+      "initial": 0.0033612391381346437,
+      "curve": [
+        0.0033612391381346437,
+        0.00321644484862632,
+        0.0030770283387912866,
+        0.002942811138156849,
+        0.0028135302770359387,
+        0.002688884485975929,
+        0.0025687314181924888,
+        0.0024527766166197026,
+        0.0023408702699891423,
+        0.002232796986414557,
+        0.0021284758627380233,
+        0.002027872921239186,
+        0.0019307960631208723,
+        0.0018371320672570296,
+        0.0017468616737753898,
+        0.0016597790118669153
+      ],
+      "final_update_rms": 0.0007631282696250914,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.4314453125,
+          "weakest": -351.711362061437,
+          "positive_mean": 290.94049905342257
+        },
+        "cumulative": {
+          "wrong": 0.3203125,
+          "weakest": -80.44163519424883,
+          "positive_mean": 97.1015125558697
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "negative_margin",
+      "start": "oracle",
+      "raw": {
+        "frozen": -0.20732770259576627,
+        "oracle_response": 4.911552343733763e-18,
+        "negative_margin": 1.0975970644455838e-19,
+        "mean_margin": -0.2968405748042993,
+        "tail_margin": -0.26552039018881635,
+        "tail_with_strength_floor": -0.26552039018881635
+      },
+      "initial": 8.293678949940159e-30,
+      "curve": [
+        8.293678949940159e-30,
+        1.0975970644455838e-19
+      ],
+      "final_update_rms": 5.000387871740725e-11,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.03828125,
+          "weakest": 1787.3547146475037,
+          "positive_mean": 3742.2807732969823
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 2070.3081087816918,
+          "positive_mean": 3748.5269961668664
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "mean_margin",
+      "start": "uniform",
+      "raw": {
+        "frozen": 0.02491827101020418,
+        "oracle_response": 0.08111243742114815,
+        "negative_margin": 0.0012113715037622972,
+        "mean_margin": 0.009003400810339646,
+        "tail_margin": 0.013085342532633895,
+        "tail_with_strength_floor": 0.01430858255930539
+      },
+      "initial": 0.04355790275252214,
+      "curve": [
+        0.04355790275252214,
+        0.04092385618979142,
+        0.038327724087287324,
+        0.035778866823497575,
+        0.03330450995568373,
+        0.03088033038091527,
+        0.02851207429251833,
+        0.026194916882384168,
+        0.02393375635578076,
+        0.02175888457937132,
+        0.019670198708100273,
+        0.017671301775834175,
+        0.015764239582326058,
+        0.013982952938319209,
+        0.01228020614763642,
+        0.010626756111808905
+      ],
+      "final_update_rms": 0.0009997285795106969,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.4166015625,
+          "weakest": -543.6738873287368,
+          "positive_mean": 365.726007918463
+        },
+        "cumulative": {
+          "wrong": 0.359375,
+          "weakest": -279.756449206025,
+          "positive_mean": 170.69027993260633
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "mean_margin",
+      "start": "m2g",
+      "raw": {
+        "frozen": -0.010308849405558047,
+        "oracle_response": 0.07080107452819139,
+        "negative_margin": 0.0019840153562235992,
+        "mean_margin": 0.012628268109101271,
+        "tail_margin": 0.01805624406417878,
+        "tail_with_strength_floor": 0.01988330516612437
+      },
+      "initial": 0.029835969679213002,
+      "curve": [
+        0.029835969679213002,
+        0.02851637811604767,
+        0.0272098295795659,
+        0.02592877317900221,
+        0.024694392425641774,
+        0.023511864477537944,
+        0.022377276891767207,
+        0.021300075927487103,
+        0.0202647126738657,
+        0.01924071410652036,
+        0.018258075255771937,
+        0.01729099245309803,
+        0.01633208861293366,
+        0.015385157398675613,
+        0.014453523530296521,
+        0.013533681879370821
+      ],
+      "final_update_rms": 0.0007508171874473744,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.411328125,
+          "weakest": -284.7596358013723,
+          "positive_mean": 312.59816355845527
+        },
+        "cumulative": {
+          "wrong": 0.203125,
+          "weakest": -18.568137140479376,
+          "positive_mean": 135.15668520051426
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "mean_margin",
+      "start": "oracle",
+      "raw": {
+        "frozen": -0.2111319781324275,
+        "oracle_response": 0.0015798033716332698,
+        "negative_margin": 2.784858782398373e-06,
+        "mean_margin": -0.29970208030380857,
+        "tail_margin": -0.26818925839403873,
+        "tail_with_strength_floor": -0.26818925839403873
+      },
+      "initial": -0.29684057481472814,
+      "curve": [
+        -0.29684057481472814,
+        -0.29712346357947717,
+        -0.2973553576387899,
+        -0.297554270099644,
+        -0.29775047806625266,
+        -0.29794240957419027,
+        -0.29813113904893435,
+        -0.29831234006253476,
+        -0.2984971050946472,
+        -0.29866774511251226,
+        -0.2988337855338612,
+        -0.2989870594978701,
+        -0.2991371002773129,
+        -0.29927941666919233,
+        -0.2994234376655244,
+        -0.2995642922233236
+      ],
+      "final_update_rms": 0.0003582331337237241,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.04296875,
+          "weakest": 1814.544532370874,
+          "positive_mean": 3795.4894606132248
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 2096.253492821981,
+          "positive_mean": 3802.537968690848
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "tail_margin",
+      "start": "uniform",
+      "raw": {
+        "frozen": 0.024606966759961938,
+        "oracle_response": 0.08106884221927789,
+        "negative_margin": 0.001089906009910187,
+        "mean_margin": 0.009212328229855897,
+        "tail_margin": 0.012743966257304703,
+        "tail_with_strength_floor": 0.013936810416617132
+      },
+      "initial": 0.05365224378573566,
+      "curve": [
+        0.05365224378573566,
+        0.05031691463365983,
+        0.047073642511326445,
+        0.04392829880465368,
+        0.04088513883273602,
+        0.03795299088244225,
+        0.035116827709501176,
+        0.03237755862580855,
+        0.02973374380845675,
+        0.0272042561156443,
+        0.024796241134212388,
+        0.02251801599689352,
+        0.020355639285227642,
+        0.018320228471373833,
+        0.016391424504914646,
+        0.014543756907431747
+      ],
+      "final_update_rms": 0.0009996382124574492,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.4185546875,
+          "weakest": -273.20259664233447,
+          "positive_mean": 359.2183408657149
+        },
+        "cumulative": {
+          "wrong": 0.359375,
+          "weakest": -2.332533164179646,
+          "positive_mean": 172.02225930663735
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "tail_margin",
+      "start": "m2g",
+      "raw": {
+        "frozen": -0.009374712461952785,
+        "oracle_response": 0.07135092072468377,
+        "negative_margin": 0.0018410584829813466,
+        "mean_margin": 0.012842273566781998,
+        "tail_margin": 0.01773090143775445,
+        "tail_with_strength_floor": 0.01951805035041052
+      },
+      "initial": 0.0379900921700961,
+      "curve": [
+        0.0379900921700961,
+        0.0364149652875002,
+        0.03487072496319525,
+        0.03336502109242427,
+        0.031911527279684555,
+        0.0305102941505577,
+        0.029163218059189085,
+        0.027886748692834216,
+        0.026659469345651603,
+        0.025454595531396146,
+        0.024276375160307277,
+        0.023152823139613303,
+        0.02203387277179221,
+        0.020931571893502417,
+        0.019847848478210764,
+        0.01877998858573187
+      ],
+      "final_update_rms": 0.0007513309156620379,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.4154296875,
+          "weakest": -290.02060782492936,
+          "positive_mean": 306.38817814676787
+        },
+        "cumulative": {
+          "wrong": 0.203125,
+          "weakest": -22.22987729953358,
+          "positive_mean": 127.61146133729648
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "tail_margin",
+      "start": "oracle",
+      "raw": {
+        "frozen": -0.211308013463546,
+        "oracle_response": 0.0024837840901693765,
+        "negative_margin": 4.3051289371774194e-06,
+        "mean_margin": -0.29919069546497823,
+        "tail_margin": -0.268428726857745,
+        "tail_with_strength_floor": -0.268428726857745
+      },
+      "initial": -0.2655203901955707,
+      "curve": [
+        -0.2655203901955707,
+        -0.2659138137377045,
+        -0.2662158097014149,
+        -0.26646121646722565,
+        -0.266690180135732,
+        -0.26689312525206615,
+        -0.26703148686415135,
+        -0.2671763174991961,
+        -0.2673314092952525,
+        -0.2674685722440884,
+        -0.2676815400459063,
+        -0.2677406080716325,
+        -0.2679544787342131,
+        -0.26806908602057933,
+        -0.26818890699643383,
+        -0.26829790859789376
+      ],
+      "final_update_rms": 0.0005340758756782326,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.0365234375,
+          "weakest": 1812.8386657958515,
+          "positive_mean": 3790.9505811239555
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 2095.302446849303,
+          "positive_mean": 3797.806521198262
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "tail_with_strength_floor",
+      "start": "uniform",
+      "raw": {
+        "frozen": 0.024892427086684293,
+        "oracle_response": 0.08114161672240831,
+        "negative_margin": 0.0010840056777492153,
+        "mean_margin": 0.00917651146435392,
+        "tail_margin": 0.012713188686527476,
+        "tail_with_strength_floor": 0.013897548534674656
+      },
+      "initial": 0.05764924956526393,
+      "curve": [
+        0.05764924956526393,
+        0.054040753316655726,
+        0.05053832535895618,
+        0.04714839845576541,
+        0.04387534677170162,
+        0.040727408999422496,
+        0.037688351582471274,
+        0.03475963119683056,
+        0.03193583950805411,
+        0.02923833845025631,
+        0.026669610250758147,
+        0.024254967880459284,
+        0.02195890154470191,
+        0.019797898206733538,
+        0.01775508761418869,
+        0.01579746005071108
+      ],
+      "final_update_rms": 0.0009996355523613676,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.4185546875,
+          "weakest": -267.7533032595542,
+          "positive_mean": 359.49866594699307
+        },
+        "cumulative": {
+          "wrong": 0.359375,
+          "weakest": 2.1901363814934625,
+          "positive_mean": 173.947442859252
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "tail_with_strength_floor",
+      "start": "m2g",
+      "raw": {
+        "frozen": -0.009419780936776853,
+        "oracle_response": 0.0713173584712709,
+        "negative_margin": 0.0018269383698105426,
+        "mean_margin": 0.012802988288276439,
+        "tail_margin": 0.017680310958816822,
+        "tail_with_strength_floor": 0.019454303940649762
+      },
+      "initial": 0.04118043782257835,
+      "curve": [
+        0.04118043782257835,
+        0.03948935510678251,
+        0.037832568100626525,
+        0.036217656258440374,
+        0.034659282332174045,
+        0.033155049519101594,
+        0.03171100512037197,
+        0.030332912646574492,
+        0.029015550892071463,
+        0.0277266958067146,
+        0.026463556068560268,
+        0.02524537947979791,
+        0.02404948836159238,
+        0.022872540976499635,
+        0.021717125330376418,
+        0.02057713411359372
+      ],
+      "final_update_rms": 0.000751975085562741,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.4154296875,
+          "weakest": -289.75032213099666,
+          "positive_mean": 306.69705027691
+        },
+        "cumulative": {
+          "wrong": 0.203125,
+          "weakest": -22.083741289625554,
+          "positive_mean": 128.28791416527878
+        }
+      }
+    },
+    {
+      "scene": "16be583c31a2403caa6c158bb55ae616",
+      "camera": "CAM_BACK",
+      "objective": "tail_with_strength_floor",
+      "start": "oracle",
+      "raw": {
+        "frozen": -0.211308013463546,
+        "oracle_response": 0.0024837840901693765,
+        "negative_margin": 4.3051289371774194e-06,
+        "mean_margin": -0.29919069546497823,
+        "tail_margin": -0.268428726857745,
+        "tail_with_strength_floor": -0.268428726857745
+      },
+      "initial": -0.2655203901955707,
+      "curve": [
+        -0.2655203901955707,
+        -0.2659138137377045,
+        -0.2662158097014149,
+        -0.26646121646722565,
+        -0.266690180135732,
+        -0.26689312525206615,
+        -0.26703148686415135,
+        -0.2671763174991961,
+        -0.2673314092952525,
+        -0.2674685722440884,
+        -0.2676815400459063,
+        -0.2677406080716325,
+        -0.2679544787342131,
+        -0.26806908602057933,
+        -0.26818890699643383,
+        -0.26829790859789376
+      ],
+      "final_update_rms": 0.0005340758756782326,
+      "floor": 0.02137120114011672,
+      "geometry": {
+        "frame": {
+          "wrong": 0.0365234375,
+          "weakest": 1812.8386657958515,
+          "positive_mean": 3790.9505811239555
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 2095.302446849303,
+          "positive_mean": 3797.806521198262
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "frozen",
+      "start": "uniform",
+      "raw": {
+        "frozen": -0.02972098427318893,
+        "oracle_response": 0.05194869676551159,
+        "negative_margin": 0.0016265851175636685,
+        "mean_margin": 0.002222966138482733,
+        "tail_margin": 0.009561676934414082,
+        "tail_with_strength_floor": 0.011749824806281076
+      },
+      "initial": -0.016744476487356566,
+      "curve": [
+        -0.016744476487356566,
+        -0.017616476814152987,
+        -0.018476560542550736,
+        -0.01932675922267591,
+        -0.02016836259958439,
+        -0.021002389340205353,
+        -0.02182931919697259,
+        -0.022650054996682,
+        -0.02346513448287328,
+        -0.024275406372023738,
+        -0.02508043247642331,
+        -0.02588085054478336,
+        -0.02667700712875937,
+        -0.027466173975566183,
+        -0.02822998820045143,
+        -0.028976839129778734
+      ],
+      "final_update_rms": 0.0009746257100924251,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.3193359375,
+          "weakest": -27.153971652976185,
+          "positive_mean": 522.5818584442534
+        },
+        "cumulative": {
+          "wrong": 0.28125,
+          "weakest": 169.6290671478569,
+          "positive_mean": 446.8703327640171
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "frozen",
+      "start": "m2g",
+      "raw": {
+        "frozen": -0.022297860652949367,
+        "oracle_response": 0.05299312778393482,
+        "negative_margin": 0.00698899835081661,
+        "mean_margin": 0.04060031069107377,
+        "tail_margin": 0.06163772289697442,
+        "tail_with_strength_floor": 0.06839051978883907
+      },
+      "initial": -0.012519554454982847,
+      "curve": [
+        -0.012519554454982847,
+        -0.01337327360297588,
+        -0.014101069749734029,
+        -0.014778595175363781,
+        -0.015425646891419606,
+        -0.016051651964680343,
+        -0.0166616909898393,
+        -0.01725978508181,
+        -0.017847738269723523,
+        -0.01842771644681612,
+        -0.018999449111005092,
+        -0.019561401493013796,
+        -0.02011696216341149,
+        -0.020667982041487135,
+        -0.0212148069370176,
+        -0.021757995220012337
+      ],
+      "final_update_rms": 0.0008177062831967624,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.3666015625,
+          "weakest": -243.70011354286575,
+          "positive_mean": 573.4525498613999
+        },
+        "cumulative": {
+          "wrong": 0.3359375,
+          "weakest": 113.37940459753999,
+          "positive_mean": 384.88350904857623
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "frozen",
+      "start": "oracle",
+      "raw": {
+        "frozen": -0.1886949389688764,
+        "oracle_response": 0.003809604680510218,
+        "negative_margin": 6.355648167780835e-06,
+        "mean_margin": -0.27562509675218483,
+        "tail_margin": -0.2417829040365373,
+        "tail_with_strength_floor": -0.2417829040365373
+      },
+      "initial": -0.18347770657189433,
+      "curve": [
+        -0.18347770657189433,
+        -0.18421535113394233,
+        -0.18477540892326608,
+        -0.18524386771730275,
+        -0.1856512552665759,
+        -0.1860144713949558,
+        -0.18634340315778053,
+        -0.186638609929085,
+        -0.18691297712928742,
+        -0.18717090198270123,
+        -0.18741546172162782,
+        -0.1876490027159965,
+        -0.18787334274071382,
+        -0.18808990345559456,
+        -0.18829780222459017,
+        -0.18849886577285224
+      ],
+      "final_update_rms": 0.0005377593808515834,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.0458984375,
+          "weakest": 1404.1099265306261,
+          "positive_mean": 3229.9441567826543
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 1622.5634484790094,
+          "positive_mean": 3237.1657163087725
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "oracle_response",
+      "start": "uniform",
+      "raw": {
+        "frozen": -0.02832506057773837,
+        "oracle_response": 0.048843890482200766,
+        "negative_margin": 0.0018220611868679643,
+        "mean_margin": 0.005415655118197493,
+        "tail_margin": 0.013906175204379074,
+        "tail_with_strength_floor": 0.016251970249962906
+      },
+      "initial": 0.05468077102739863,
+      "curve": [
+        0.05468077102739863,
+        0.054282446523406344,
+        0.05389631120886486,
+        0.053515488664202596,
+        0.05313776719843037,
+        0.052762496451702584,
+        0.05238948719058446,
+        0.05201868015079224,
+        0.05165005202045414,
+        0.051283589377562507,
+        0.05091928155647807,
+        0.050557118709306015,
+        0.05019709127842045,
+        0.049848079567501084,
+        0.04950880408342155,
+        0.04917550465485439
+      ],
+      "final_update_rms": 0.0009694201967868669,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.321484375,
+          "weakest": -34.317237381490834,
+          "positive_mean": 488.4048456748428
+        },
+        "cumulative": {
+          "wrong": 0.28125,
+          "weakest": 149.6227295844228,
+          "positive_mean": 408.10547208046023
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "oracle_response",
+      "start": "m2g",
+      "raw": {
+        "frozen": -0.021289356428904227,
+        "oracle_response": 0.05090341094603668,
+        "negative_margin": 0.007551561480703572,
+        "mean_margin": 0.0437473801731095,
+        "tail_margin": 0.06667562574756457,
+        "tail_with_strength_floor": 0.07379338882239792
+      },
+      "initial": 0.05497288395172731,
+      "curve": [
+        0.05497288395172731,
+        0.05463009629207907,
+        0.05434082951136125,
+        0.054075935566452744,
+        0.053820413412042904,
+        0.05356859546217928,
+        0.053318851963936986,
+        0.053070860572378066,
+        0.05282421362288399,
+        0.0525787744243446,
+        0.05233446331250875,
+        0.05209143882621087,
+        0.05185059716062053,
+        0.05161197755989287,
+        0.051374575982452514,
+        0.051138362757513225
+      ],
+      "final_update_rms": 0.000804997098620263,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.3677734375,
+          "weakest": -249.11705005390263,
+          "positive_mean": 542.800982246529
+        },
+        "cumulative": {
+          "wrong": 0.3359375,
+          "weakest": 97.91106531750697,
+          "positive_mean": 356.6086975885707
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "oracle_response",
+      "start": "oracle",
+      "raw": {
+        "frozen": -0.18347770806690988,
+        "oracle_response": 2.761287525235414e-16,
+        "negative_margin": 3.508802253009175e-19,
+        "mean_margin": -0.2736482781720628,
+        "tail_margin": -0.23911516129164717,
+        "tail_with_strength_floor": -0.23911516129164717
+      },
+      "initial": 0.0,
+      "curve": [
+        0.0,
+        7.808335730887877e-30,
+        2.761287525235414e-16
+      ],
+      "final_update_rms": 1.7467949270155836e-09,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.0509765625,
+          "weakest": 1372.461029331076,
+          "positive_mean": 3103.282077978757
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 1594.8257903376702,
+          "positive_mean": 3105.409444700005
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "negative_margin",
+      "start": "uniform",
+      "raw": {
+        "frozen": -0.02061597085363233,
+        "oracle_response": 0.053631268908257985,
+        "negative_margin": 0.0004994964426023206,
+        "mean_margin": -0.00556077149883443,
+        "tail_margin": -0.0026348182291839554,
+        "tail_with_strength_floor": -0.001252854537673537
+      },
+      "initial": 0.0026496087419079746,
+      "curve": [
+        0.0026496087419079746,
+        0.002413853577065782,
+        0.0021947999203129442,
+        0.00199161756036104,
+        0.0018034266905718726,
+        0.001629642698018583,
+        0.0014696527578167233,
+        0.0013290228067235938,
+        0.001205552886387535,
+        0.001091115732671098,
+        0.000985057201103212,
+        0.0008869341545457358,
+        0.0007962496698008909,
+        0.0007125877247563679,
+        0.0006354663115032117,
+        0.0005645464279531637
+      ],
+      "final_update_rms": 0.0009452938286777064,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.315234375,
+          "weakest": -124.40392197838477,
+          "positive_mean": 402.80657407195764
+        },
+        "cumulative": {
+          "wrong": 0.21875,
+          "weakest": 116.7337494548834,
+          "positive_mean": 296.1014714533236
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "negative_margin",
+      "start": "m2g",
+      "raw": {
+        "frozen": -0.01702291327012246,
+        "oracle_response": 0.05361316755565258,
+        "negative_margin": 0.005160102621821591,
+        "mean_margin": 0.03322230918303999,
+        "tail_margin": 0.04864394260814506,
+        "tail_with_strength_floor": 0.05437753250387215
+      },
+      "initial": 0.00904466608326361,
+      "curve": [
+        0.00904466608326361,
+        0.008732187509046162,
+        0.008430007391694604,
+        0.008138538999148402,
+        0.007857155102236717,
+        0.007585303629118606,
+        0.007323470153597424,
+        0.007070676729179188,
+        0.006826896202262194,
+        0.006591492553210893,
+        0.006364181808865527,
+        0.00614480127045134,
+        0.005933138384841778,
+        0.005729221718828767,
+        0.005532674289465383,
+        0.0053430977628122584
+      ],
+      "final_update_rms": 0.0007786807892963299,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.371875,
+          "weakest": -302.39641137618116,
+          "positive_mean": 469.934321636037
+        },
+        "cumulative": {
+          "wrong": 0.3359375,
+          "weakest": 74.68231001747513,
+          "positive_mean": 262.80785209419525
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "negative_margin",
+      "start": "oracle",
+      "raw": {
+        "frozen": -0.18347755499830404,
+        "oracle_response": 1.2558335742628403e-12,
+        "negative_margin": 1.2208574147145573e-13,
+        "mean_margin": -0.2736479566776895,
+        "tail_margin": -0.2391149941154618,
+        "tail_with_strength_floor": -0.2391149941154618
+      },
+      "initial": 7.609384619715263e-32,
+      "curve": [
+        7.609384619715263e-32,
+        5.260085220068435e-26,
+        1.3741329240974798e-18,
+        4.383854202883481e-14,
+        8.395902354555978e-14,
+        6.931530186015406e-14,
+        8.346432508003273e-14,
+        5.625159370955799e-14,
+        1.0079316395229444e-13,
+        7.136093960793845e-14,
+        1.2732294506735337e-13,
+        7.31401602344574e-14,
+        1.251014898005412e-13,
+        7.181417365915819e-14,
+        1.2341104616897689e-13,
+        7.054893302884914e-14
+      ],
+      "final_update_rms": 1.9062329682442026e-06,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.0509765625,
+          "weakest": 1372.459803721519,
+          "positive_mean": 3103.2785827568396
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 1594.8245730060594,
+          "positive_mean": 3105.4059611135435
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "mean_margin",
+      "start": "uniform",
+      "raw": {
+        "frozen": -0.024010917071153392,
+        "oracle_response": 0.05311006610588169,
+        "negative_margin": 0.0007778957591498144,
+        "mean_margin": -0.009727527942146307,
+        "tail_margin": -0.005782928487224953,
+        "tail_with_strength_floor": -0.004397002993588542
+      },
+      "initial": 0.020584302154885853,
+      "curve": [
+        0.020584302154885853,
+        0.018313667494356128,
+        0.016077247825835146,
+        0.01387239615533984,
+        0.011696370670247144,
+        0.009553272554144808,
+        0.0074439614801842,
+        0.005463020783360416,
+        0.0035202384940310324,
+        0.0016000402366265877,
+        -0.00024149051599162488,
+        -0.001964917325974161,
+        -0.0036418353365639967,
+        -0.005212049529061122,
+        -0.006752807284873248,
+        -0.0082702263502609
+      ],
+      "final_update_rms": 0.0009843276232848076,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.3056640625,
+          "weakest": -107.64093789250168,
+          "positive_mean": 437.9684706668198
+        },
+        "cumulative": {
+          "wrong": 0.2265625,
+          "weakest": 135.05388018251386,
+          "positive_mean": 330.92403218681375
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "mean_margin",
+      "start": "m2g",
+      "raw": {
+        "frozen": -0.018666732643838124,
+        "oracle_response": 0.052973777270999764,
+        "negative_margin": 0.005390010689370326,
+        "mean_margin": 0.02991988087942336,
+        "tail_margin": 0.04621255062575909,
+        "tail_with_strength_floor": 0.05181558491323895
+      },
+      "initial": 0.05760464722249843,
+      "curve": [
+        0.05760464722249843,
+        0.05573802761034304,
+        0.053890008595816455,
+        0.05206709183088122,
+        0.05026602524295984,
+        0.04847979580280573,
+        0.04672109209227401,
+        0.044978294939726715,
+        0.0432468185855516,
+        0.04152959997575406,
+        0.03982671617127988,
+        0.03813645658641262,
+        0.03646090686494169,
+        0.03480090431155512,
+        0.033154640816960755,
+        0.031528005774291656
+      ],
+      "final_update_rms": 0.0008413700541418382,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.3619140625,
+          "weakest": -292.0062127616319,
+          "positive_mean": 484.6307286329905
+        },
+        "cumulative": {
+          "wrong": 0.3359375,
+          "weakest": 82.78833829949083,
+          "positive_mean": 280.9848704290962
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "mean_margin",
+      "start": "oracle",
+      "raw": {
+        "frozen": -0.18569427815939432,
+        "oracle_response": 0.0005719618300042384,
+        "negative_margin": 8.967649664464945e-07,
+        "mean_margin": -0.2769823251409331,
+        "tail_margin": -0.2429430729088758,
+        "tail_with_strength_floor": -0.2429430729088758
+      },
+      "initial": -0.2736482776576916,
+      "curve": [
+        -0.2736482776576916,
+        -0.27397559242107195,
+        -0.27429492284315593,
+        -0.27457896211214344,
+        -0.2748285618694264,
+        -0.2750604359182851,
+        -0.2752813106822689,
+        -0.2754836546261694,
+        -0.27567991380061263,
+        -0.2758662478545844,
+        -0.27603198974546517,
+        -0.2762013342490111,
+        -0.27635195770882115,
+        -0.2765120703134407,
+        -0.2766670085294921,
+        -0.2768303842920776
+      ],
+      "final_update_rms": 0.00039237073830295774,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.0521484375,
+          "weakest": 1386.4138348638487,
+          "positive_mean": 3128.9117294195576
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 1603.5219209910015,
+          "positive_mean": 3131.0808110099997
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "tail_margin",
+      "start": "uniform",
+      "raw": {
+        "frozen": -0.02331051191879151,
+        "oracle_response": 0.053374325532541414,
+        "negative_margin": 0.000693277932742482,
+        "mean_margin": -0.009424120046082179,
+        "tail_margin": -0.005888581237681911,
+        "tail_with_strength_floor": -0.004531989922442244
+      },
+      "initial": 0.030095667768945036,
+      "curve": [
+        0.030095667768945036,
+        0.027212885653909558,
+        0.02440665029990687,
+        0.021672447007165245,
+        0.01900613258481768,
+        0.01641146359694457,
+        0.013887797546633374,
+        0.011458440725781624,
+        0.009149538545285635,
+        0.006908388360018414,
+        0.004742457510958184,
+        0.0027152105364041737,
+        0.0008145020559332666,
+        -0.0009284125246555152,
+        -0.0026203714202696453,
+        -0.004270716638360514
+      ],
+      "final_update_rms": 0.000975993486321764,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.30703125,
+          "weakest": -110.987757485375,
+          "positive_mean": 430.5423268349873
+        },
+        "cumulative": {
+          "wrong": 0.2265625,
+          "weakest": 131.34062214522538,
+          "positive_mean": 323.4993190909652
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "tail_margin",
+      "start": "m2g",
+      "raw": {
+        "frozen": -0.018028468160766208,
+        "oracle_response": 0.05331691724264778,
+        "negative_margin": 0.005266501388614201,
+        "mean_margin": 0.030644859353903132,
+        "tail_margin": 0.046356666499485485,
+        "tail_with_strength_floor": 0.051986211707547754
+      },
+      "initial": 0.08260004019993245,
+      "curve": [
+        0.08260004019993245,
+        0.08000801307303575,
+        0.07746076941669983,
+        0.07496423522688721,
+        0.07251446376305168,
+        0.07010828703211422,
+        0.06775262026303773,
+        0.06544335053257264,
+        0.06317144181815064,
+        0.0609377331482024,
+        0.058742110038185164,
+        0.05658429821419579,
+        0.054463886774073315,
+        0.05238167131451173,
+        0.050335424728901054,
+        0.04832611058433378
+      ],
+      "final_update_rms": 0.0008224950762068113,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.36484375,
+          "weakest": -297.0201217154594,
+          "positive_mean": 479.96191133971104
+        },
+        "cumulative": {
+          "wrong": 0.3359375,
+          "weakest": 79.62815333508775,
+          "positive_mean": 274.0076005102789
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "tail_margin",
+      "start": "oracle",
+      "raw": {
+        "frozen": -0.18574468474668615,
+        "oracle_response": 0.0009460244471114119,
+        "negative_margin": 1.4190449344411464e-06,
+        "mean_margin": -0.27677080823244626,
+        "tail_margin": -0.24330474413117256,
+        "tail_with_strength_floor": -0.24330474413117256
+      },
+      "initial": -0.23911516043364656,
+      "curve": [
+        -0.23911516043364656,
+        -0.23967623755998657,
+        -0.2401458753220737,
+        -0.24052435684358803,
+        -0.2408410568270523,
+        -0.24113347899138649,
+        -0.2413833146158474,
+        -0.24163265013405077,
+        -0.24175691270735244,
+        -0.24203843098603384,
+        -0.24216403947358953,
+        -0.24240247449391933,
+        -0.2425021355701812,
+        -0.24276248807926404,
+        -0.24294879647280299,
+        -0.24311971033548224
+      ],
+      "final_update_rms": 0.0005203483737371932,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.0494140625,
+          "weakest": 1387.9355577282295,
+          "positive_mean": 3127.519704773974
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 1604.8941343081556,
+          "positive_mean": 3129.652730804995
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "tail_with_strength_floor",
+      "start": "uniform",
+      "raw": {
+        "frozen": -0.023309574522714947,
+        "oracle_response": 0.05332954508938467,
+        "negative_margin": 0.000684501393619831,
+        "mean_margin": -0.009455343567410278,
+        "tail_margin": -0.0059317430813250905,
+        "tail_with_strength_floor": -0.004586064860755459
+      },
+      "initial": 0.03387822676822331,
+      "curve": [
+        0.03387822676822331,
+        0.03076786880371539,
+        0.02774518333136603,
+        0.024805415077565604,
+        0.021943718066559984,
+        0.019163535141344223,
+        0.016465490474467322,
+        0.013866294428374547,
+        0.011403465034459132,
+        0.009013598025084855,
+        0.006702180730977133,
+        0.004544739020099248,
+        0.002540822932081058,
+        0.0006673570751594693,
+        -0.0011367968033119472,
+        -0.0028728892185364936
+      ],
+      "final_update_rms": 0.0009744962603647859,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.30703125,
+          "weakest": -110.15352170824201,
+          "positive_mean": 430.3555770974149
+        },
+        "cumulative": {
+          "wrong": 0.2265625,
+          "weakest": 131.37707598376903,
+          "positive_mean": 324.0601531175363
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "tail_with_strength_floor",
+      "start": "m2g",
+      "raw": {
+        "frozen": -0.018085919255785635,
+        "oracle_response": 0.053276633364464705,
+        "negative_margin": 0.005256515478344927,
+        "mean_margin": 0.0306225532634809,
+        "tail_margin": 0.04635225670937425,
+        "tail_with_strength_floor": 0.05196673394746491
+      },
+      "initial": 0.09162122900099018,
+      "curve": [
+        0.09162122900099018,
+        0.0887685681557435,
+        0.08596769906818863,
+        0.08322561005237405,
+        0.08053713257054307,
+        0.07789856326056924,
+        0.07531757218239682,
+        0.07278920600163671,
+        0.07030352390417419,
+        0.06786117604805969,
+        0.06546244017317449,
+        0.06310675942068214,
+        0.06079370824000851,
+        0.05852386053523938,
+        0.05629531318986852,
+        0.05410868873073688
+      ],
+      "final_update_rms": 0.0008220082082698795,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.3646484375,
+          "weakest": -296.2884044421517,
+          "positive_mean": 480.21885883179704
+        },
+        "cumulative": {
+          "wrong": 0.3359375,
+          "weakest": 79.8779330469233,
+          "positive_mean": 274.6620823972765
+        }
+      }
+    },
+    {
+      "scene": "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "camera": "CAM_BACK",
+      "objective": "tail_with_strength_floor",
+      "start": "oracle",
+      "raw": {
+        "frozen": -0.18574468474668615,
+        "oracle_response": 0.0009460244471114119,
+        "negative_margin": 1.4190449344411464e-06,
+        "mean_margin": -0.27677080823244626,
+        "tail_margin": -0.24330474413117256,
+        "tail_with_strength_floor": -0.24330474413117256
+      },
+      "initial": -0.23911516043364656,
+      "curve": [
+        -0.23911516043364656,
+        -0.23967623755998657,
+        -0.2401458753220737,
+        -0.24052435684358803,
+        -0.2408410568270523,
+        -0.24113347899138649,
+        -0.2413833146158474,
+        -0.24163265013405077,
+        -0.24175691270735244,
+        -0.24203843098603384,
+        -0.24216403947358953,
+        -0.24240247449391933,
+        -0.2425021355701812,
+        -0.24276248807926404,
+        -0.24294879647280299,
+        -0.24311971033548224
+      ],
+      "final_update_rms": 0.0005203483737371932,
+      "floor": 0.040000101032781836,
+      "geometry": {
+        "frame": {
+          "wrong": 0.0494140625,
+          "weakest": 1387.9355577282295,
+          "positive_mean": 3127.519704773974
+        },
+        "cumulative": {
+          "wrong": 0.0,
+          "weakest": 1604.8941343081556,
+          "positive_mean": 3129.652730804995
+        }
+      }
+    }
+  ]
+}

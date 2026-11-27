@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scientific_results": "reported_no_posthoc_acceptance_threshold",
+  "config_hashes_verified": true,
+  "selected": "M2-G",
+  "validation_tracks": 24,
+  "test_tracks": 108,
+  "train_windows": 336,
+  "validation_windows": 96,
+  "test_windows": 432,
+  "all_checkpoints_verified": 9,
+  "prior_gate_preserved": true,
+  "oracle_preserved": true,
+  "paid_usd": 0,
+  "temporary_pods_created": 0,
+  "published": false,
+  "archive_online_original_status_matches": 5280
+}

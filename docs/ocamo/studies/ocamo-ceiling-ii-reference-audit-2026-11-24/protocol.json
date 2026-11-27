@@ -1,0 +1,29 @@
+{
+  "analysis_version": 1,
+  "rotation_box_degrees": [-18, 18],
+  "loss_tie_relative": 1e-9,
+  "physical_identity_max_radians": 1e-9,
+  "finding_relative_loss_threshold": 0.0001,
+  "off_gt_threshold_deg": 0.25,
+  "scene_bootstrap_seed": 20261124,
+  "scene_bootstrap_draws": 2000,
+  "frame_tie_absolute": 1e-7,
+  "frame_candidate": "best saved off-GT search candidate by cumulative loss; require lower loss than GT, then fix its exact source theta for the scene; use treated final T or CARLA matched 40 and final 200",
+  "new_search_if_accessible": {
+    "priority": ["39 E3 nuScenes t40 failures", "all three CARLA static conditions", "all frozen nuScenes common anchors, then eligible full prefixes"],
+    "physical_parameterization": "GT-centred residual rotation, projected through the original timestamp-specific loss",
+    "axis_offsets_degrees": [-1, -0.5, -0.25, -0.10, -0.05, 0, 0.05, 0.10, 0.25, 0.50, 1],
+    "neighborhood_box_degrees_per_axis": [-1, 1],
+    "neighborhood_starts_degrees": [[0, 0, 0], [0.25, -0.25, 0.25], [-0.25, 0.25, -0.25]],
+    "constrained_eval_cap_per_start": 24,
+    "escaping_eval_cap_per_start": 32,
+    "escaping_bounds": "same frozen condition-specific correction cube; transform these starts to native coordinates before solving",
+    "solver": "original study's bounded Powell",
+    "xtol_rad": 0.0005,
+    "ftol": 0.0001,
+    "frame_stencil_degrees": 0.10,
+    "cap_prefix_loss_calls": 199,
+    "reference_selection": "old reference, prior saved feasible candidates, GT control, new evaluated candidates, ordered solely by identical cumulative loss; preserve all search traces",
+    "mechanism_evidence": "A: validated near-GT local basin and a materially lower-loss separated candidate; B: a significant loss decrease with physical displacement from GT in the away direction, or search beginning at GT converging off GT after loss decrease; C: near-GT candidate significantly beats original reference (state GT-only controls separately); D: less than 1% normalized signed axis loss range; mark ambiguity and targeted numerical resolution separately"
+  }
+}

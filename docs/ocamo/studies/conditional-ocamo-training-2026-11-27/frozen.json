@@ -1,0 +1,99 @@
+{
+  "seed": 20261127,
+  "architectures": [
+    {
+      "architecture": "M0",
+      "gradient_norm": 4.723671689118993,
+      "track_compute_seconds": 0.06112349999602884,
+      "full_frame_project_error": 6.748450687155128e-10,
+      "parameters": 106
+    },
+    {
+      "architecture": "M1",
+      "gradient_norm": 1.3010569349003016,
+      "track_compute_seconds": 0.08942562498850748,
+      "full_frame_project_error": 6.302798283286393e-10,
+      "parameters": 8961
+    },
+    {
+      "architecture": "M2",
+      "gradient_norm": 0.39044784938552385,
+      "track_compute_seconds": 0.10923679097322747,
+      "full_frame_project_error": 4.984030965715647e-10,
+      "parameters": 11041
+    }
+  ],
+  "loss_weights": {
+    "W": 1.0,
+    "G": 0.0,
+    "H": 0.5
+  },
+  "teacher": {
+    "method": "numerical",
+    "delta_deg": 0.01,
+    "row": 6
+  },
+  "construction_radii_deg": [
+    0.01,
+    0.1,
+    0.5
+  ],
+  "construction_signed_directions": 26,
+  "windows": [
+    5,
+    10,
+    20,
+    40
+  ],
+  "frame_cumulative_mix": [
+    0.5,
+    0.5
+  ],
+  "restoring_temperature": 0.1,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "scheduler": null
+  },
+  "max_epochs": 30,
+  "patience": 5,
+  "calibration": {
+    "beta": [
+      4.0,
+      1.0,
+      1.0
+    ],
+    "s_W": 0.1798166743978646,
+    "s_G": 0.08764723024737889
+  },
+  "checkpoint_selection": "minimum 24-track construction-probe validation raw geometry; earliest exact tie; recommended by same criterion",
+  "data_precision": "float32 feature and stored coefficient/teacher values; float64 projection, response sums and losses",
+  "runtime": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "device": "local CPU",
+    "torch": "2.13.0",
+    "paid_cost_usd": 0,
+    "threads_per_worker": 2,
+    "maximum_concurrent_models": 4,
+    "batch": "one 40-observation camera trajectory, complete rows",
+    "queue_limit_hours": 4
+  },
+  "files": {
+    "scene-split.json": "2e4a2418944f4c693fe1b421dc04be35d1932e842b4fd2cbb0128346b7904526",
+    "association.json": "e1ca3cb4fd1b473c8ba3c0569e8a621e34d2f678b522754d85e850084cf6f699",
+    "preprocessing.json": "cfa346f83ca47375a886b2944819b83fa40aa5c573200f5210046c87233a955b",
+    "normalization.json": "44d05901590a2b5acf38967559b17530f5baa8f40b02cb5068b11107ddd0e064",
+    "loss-calibration.json": "21764394248e1b21bf82b280d55ca7e201fc6bec36194021b271e8120d1c7fcc",
+    "numerical-verification.json": "11c3f073aa74d4cb1dd30227b6ab7e5df814c51c1ab9918179a03f340c91a03a",
+    "data.py": "fbab351a115356ad00e913a74b10740e5417d304ace1dbc6bcd5642acaab1788",
+    "model.py": "7766a47f2691deca49c976ef07f78696e4cc5267474b2550e4c211aa930428be",
+    "train.py": "00af16ac7d479efb8c53af510e4869b39a75e0da552565a9615a23b16642d697",
+    "evaluation-protocol.json": "f14f269d5a6ab29a94f5023a5759d4f72f19ed49dc15a8dbffe34dc9a379ef74",
+    "orchestrator.py": "8292a0a4df4d940440f361d8334b6932758f3b40d8d114fb573093d6a015a949",
+    "evaluate.py": "0cf3ac55ceb05f20b1397c36e335956d71deb94a6552849592207f63516f8d12",
+    "evaluation-geometry.json": "25825f8788cb848ba718324f311e232dd8ccdce9892c2891774786ccc6b0d436",
+    "bind_geometry.py": "5c5bb3b593fd759998c6c14a918d6cd5e85ed42552a94b692f8ae251fa4dc5f3"
+  },
+  "oracle_archive_hash": "2c5065e089467de26307ded7b82c2b85753a1e302474db6e1a0cd15652333f00"
+}

@@ -1,0 +1,10 @@
+{
+  "deliverables": "PASS",
+  "scientific_gate": "INCONCLUSIVE_COVERAGE",
+  "local_only": true,
+  "paid_cost_usd": 0,
+  "archive_controls_verified": 480,
+  "readiness": "PASS_WITH_CONSTRUCTION_ONLY_SCALING_FOR_PROBE_HOLDOUT",
+  "previous_oracle_report_and_frozen_config_hashes_verified": true,
+  "frozen_protocol_sha256": "8ce147d53b2f96bb2c46e44e0337547630295d90e419c145735ecffec950bc73"
+}

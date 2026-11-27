@@ -1,0 +1,77 @@
+{
+  "status": "PASS_WITH_CONSTRUCTION_ONLY_SCALING_FOR_PROBE_HOLDOUT",
+  "descriptors": {
+    "intrinsic": [
+      "xyz",
+      "mechanism",
+      "range_m",
+      "azimuth_deg",
+      "elevation_deg",
+      "source_strength",
+      "scan_ring",
+      "scan_support",
+      "scan_az_gaps",
+      "cov_eigenvalues",
+      "cov_principal",
+      "cov_normal",
+      "geometry",
+      "geometry_degenerate",
+      "neighbor_distance",
+      "neighborhood_support"
+    ],
+    "observable_pre_repair": [
+      "pre_visibility",
+      "pre_edge_distance",
+      "pre_edge_count",
+      "pre_edge_direction",
+      "pre_edge_direction_consistency",
+      "pre_border_distance",
+      "pre_uv"
+    ],
+    "missing_policy": "Keep declared validity/missing masks; offline annotations and all math/GT values excluded from inputs."
+  },
+  "verified_frames": 8640,
+  "verified_tracks": 216,
+  "verified_features": 38946522,
+  "chronological": true,
+  "scene_disjoint": true,
+  "token_disjoint": true,
+  "windows_total": 864,
+  "windows_per_length_per_split": 108,
+  "keys": [
+    "split",
+    "scene",
+    "camera",
+    "observation token",
+    "feature_id"
+  ],
+  "oracle_row": 6,
+  "oracle_delta_deg": 0.01,
+  "odd_even": "Derived losslessly from alternating antipodes (D+ minus D-)/2 and (D+ plus D-)/2; raw delta is frozen.",
+  "max_reconstructed_weighted_delta_difference": 1.3877787807814457e-16,
+  "probe_split": {
+    "train_direction_slice": [
+      0,
+      26
+    ],
+    "holdout_direction_slice": [
+      26,
+      58
+    ],
+    "train_radius_degrees": [
+      0.01,
+      0.1,
+      0.5
+    ],
+    "evaluation_only_radii_degrees": [
+      0.005,
+      0.05,
+      0.25,
+      1.0
+    ]
+  },
+  "holdout_rule": "All B and all radii outside construction remain held out, including for strict normalization.",
+  "previous_scales_sha256": "49349c8b9df2cc94c298efd4bb28435da49119a1623e0754e7f38232bfc60f95",
+  "previous_scales_scope": "Development-only but both direction sets. Suitable for held-out scene evaluation; strict probe holdout requires the construction-only extraction.",
+  "leakage_control": "All overlapping prefixes from one scene stay in the same split; use input allowlist and no independent-scene labels for training."
+}

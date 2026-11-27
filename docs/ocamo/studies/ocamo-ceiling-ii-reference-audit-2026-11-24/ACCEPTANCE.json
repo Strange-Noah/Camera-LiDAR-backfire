@@ -1,0 +1,14 @@
+{
+  "archive_candidate_replay": "COMPLETE",
+  "original_prefixes_reused": 36960,
+  "original_budget_rows_reused": 184800,
+  "reference_revisions": 25355,
+  "globally_verified_references": 0,
+  "original_priority_failures_with_lower_loss_candidate": 39,
+  "burn_in_fixed_injection_frame_diagnostics": "COMPLETE",
+  "full_scene_optimized_candidate_frame_diagnostics": "PARTIAL",
+  "new_GT_centered_optimizations": "BLOCKED_BY_ORIGINAL_SENSOR_OR_FEATURE_ACCESS",
+  "new_frame_local_direction_probes": "BLOCKED_BY_ORIGINAL_SENSOR_OR_FEATURE_ACCESS",
+  "incremental_cloud_cost_usd": 0,
+  "published": false
+}
