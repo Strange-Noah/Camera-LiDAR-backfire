@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Online Calibration Improves Alignment but Does Not Fully Restore Fusion Performance</title>
+<desc id="desc">Figure 1 adaptation. Left: mAP means with seed standard deviations. Right: 25 paired mAP differences in percentage points, with five-seed means and zero reference.</desc>
+<rect width="1600" height="900" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="800.000" y="52.000" font-size="33.3" fill="#202C3A" text-anchor="middle" font-weight="bold" >Online Calibration Improves Alignment</text>
+<text x="800.000" y="95.000" font-size="33.3" fill="#202C3A" text-anchor="middle" font-weight="bold" >but Does Not Fully Restore Fusion Performance</text>
+<text x="800.000" y="137.000" font-size="16" fill="#52616F" text-anchor="middle" font-weight="normal" >25 paired conditions  |  5 noise levels × 5 seeds  |  6,019 validation frames per condition  |  Preselection OFF</text>
+<text x="115.000" y="188.000" font-size="22.2" fill="#202C3A" text-anchor="start" font-weight="bold" >A  Detection performance</text>
+<text x="115.000" y="213.000" font-size="14.6" fill="#52616F" text-anchor="start" font-weight="normal" >Five-seed means; error bars show ±1 seed SD</text>
+<text x="890.000" y="188.000" font-size="22.2" fill="#202C3A" text-anchor="start" font-weight="bold" >B  Paired detection recovery</text>
+<text x="890.000" y="213.000" font-size="14.6" fill="#52616F" text-anchor="start" font-weight="normal" >Overall mean: +0.1845 pp  ·  dashed line across all 25 pairs</text>
+<line x1="115.000" y1="516.870" x2="790.000" y2="516.870" stroke="#E5E9ED" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="105.000" y="521.870" font-size="16" fill="#52616F" text-anchor="end" font-weight="normal" >63</text>
+<line x1="115.000" y1="470.611" x2="790.000" y2="470.611" stroke="#E5E9ED" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="105.000" y="475.611" font-size="16" fill="#52616F" text-anchor="end" font-weight="normal" >64</text>
+<line x1="115.000" y1="424.351" x2="790.000" y2="424.351" stroke="#E5E9ED" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="105.000" y="429.351" font-size="16" fill="#52616F" text-anchor="end" font-weight="normal" >65</text>
+<line x1="115.000" y1="378.092" x2="790.000" y2="378.092" stroke="#E5E9ED" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="105.000" y="383.092" font-size="16" fill="#52616F" text-anchor="end" font-weight="normal" >66</text>
+<line x1="115.000" y1="331.832" x2="790.000" y2="331.832" stroke="#E5E9ED" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="105.000" y="336.832" font-size="16" fill="#52616F" text-anchor="end" font-weight="normal" >67</text>
+<line x1="115.000" y1="285.573" x2="790.000" y2="285.573" stroke="#E5E9ED" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="105.000" y="290.573" font-size="16" fill="#52616F" text-anchor="end" font-weight="normal" >68</text>
+<line x1="115.000" y1="239.313" x2="790.000" y2="239.313" stroke="#E5E9ED" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="105.000" y="244.313" font-size="16" fill="#52616F" text-anchor="end" font-weight="normal" >69</text>
+<line x1="890.000" y1="522.384" x2="1525.000" y2="522.384" stroke="#E5E9ED" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="880.000" y="527.384" font-size="16" fill="#52616F" text-anchor="end" font-weight="normal" >0.0</text>
+<line x1="890.000" y1="451.919" x2="1525.000" y2="451.919" stroke="#E5E9ED" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="880.000" y="456.919" font-size="16" fill="#52616F" text-anchor="end" font-weight="normal" >0.1</text>
+<line x1="890.000" y1="381.453" x2="1525.000" y2="381.453" stroke="#E5E9ED" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="880.000" y="386.453" font-size="16" fill="#52616F" text-anchor="end" font-weight="normal" >0.2</text>
+<line x1="890.000" y1="310.988" x2="1525.000" y2="310.988" stroke="#E5E9ED" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="880.000" y="315.988" font-size="16" fill="#52616F" text-anchor="end" font-weight="normal" >0.3</text>
+<line x1="890.000" y1="240.523" x2="1525.000" y2="240.523" stroke="#E5E9ED" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="880.000" y="245.523" font-size="16" fill="#52616F" text-anchor="end" font-weight="normal" >0.4</text>
+<line x1="115.000" y1="260.250" x2="790.000" y2="260.250" stroke="#374151" stroke-width="2.3" stroke-dasharray="16 8" opacity="1"/>
+<line x1="115.000" y1="439.864" x2="790.000" y2="439.864" stroke="#7B8490" stroke-width="2.3" stroke-dasharray="2 7" opacity="1"/>
+<line x1="152.500" y1="320.686" x2="152.500" y2="277.653" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="145.000" y1="320.686" x2="160.000" y2="320.686" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="145.000" y1="277.653" x2="160.000" y2="277.653" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="302.500" y1="402.859" x2="302.500" y2="323.505" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="295.000" y1="402.859" x2="310.000" y2="402.859" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="295.000" y1="323.505" x2="310.000" y2="323.505" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="452.500" y1="455.743" x2="452.500" y2="367.167" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="445.000" y1="455.743" x2="460.000" y2="455.743" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="445.000" y1="367.167" x2="460.000" y2="367.167" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="602.500" y1="498.851" x2="602.500" y2="397.548" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="595.000" y1="498.851" x2="610.000" y2="498.851" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="595.000" y1="397.548" x2="610.000" y2="397.548" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="752.500" y1="529.712" x2="752.500" y2="426.942" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="745.000" y1="529.712" x2="760.000" y2="529.712" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="745.000" y1="426.942" x2="760.000" y2="426.942" stroke="#0072B2" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<polyline points="152.500,299.170 302.500,363.182 452.500,411.455 602.500,448.199 752.500,478.327" fill="none" stroke="#0072B2" stroke-width="2.5"/>
+<circle cx="152.500" cy="299.170" r="5.5" fill="#0072B2" opacity="1"/>
+<circle cx="302.500" cy="363.182" r="5.5" fill="#0072B2" opacity="1"/>
+<circle cx="452.500" cy="411.455" r="5.5" fill="#0072B2" opacity="1"/>
+<circle cx="602.500" cy="448.199" r="5.5" fill="#0072B2" opacity="1"/>
+<circle cx="752.500" cy="478.327" r="5.5" fill="#0072B2" opacity="1"/>
+<line x1="152.500" y1="311.775" x2="152.500" y2="271.367" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="145.000" y1="311.775" x2="160.000" y2="311.775" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="145.000" y1="271.367" x2="160.000" y2="271.367" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="302.500" y1="396.705" x2="302.500" y2="308.185" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="295.000" y1="396.705" x2="310.000" y2="396.705" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="295.000" y1="308.185" x2="310.000" y2="308.185" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="452.500" y1="447.325" x2="452.500" y2="356.266" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="445.000" y1="447.325" x2="460.000" y2="447.325" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="445.000" y1="356.266" x2="460.000" y2="356.266" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="602.500" y1="488.344" x2="602.500" y2="391.850" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="595.000" y1="488.344" x2="610.000" y2="488.344" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="595.000" y1="391.850" x2="610.000" y2="391.850" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="752.500" y1="522.769" x2="752.500" y2="420.711" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="745.000" y1="522.769" x2="760.000" y2="522.769" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<line x1="745.000" y1="420.711" x2="760.000" y2="420.711" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="" opacity="0.75"/>
+<polyline points="152.500,291.571 302.500,352.445 452.500,401.796 602.500,440.097 752.500,471.740" fill="none" stroke="#D55E00" stroke-width="2.5"/>
+<circle cx="152.500" cy="291.571" r="5.5" fill="#D55E00" opacity="1"/>
+<circle cx="302.500" cy="352.445" r="5.5" fill="#D55E00" opacity="1"/>
+<circle cx="452.500" cy="401.796" r="5.5" fill="#D55E00" opacity="1"/>
+<circle cx="602.500" cy="440.097" r="5.5" fill="#D55E00" opacity="1"/>
+<circle cx="752.500" cy="471.740" r="5.5" fill="#D55E00" opacity="1"/>
+<line x1="890.000" y1="522.384" x2="1525.000" y2="522.384" stroke="#586573" stroke-width="2" stroke-dasharray="" opacity="1"/>
+<line x1="890.000" y1="392.348" x2="1525.000" y2="392.348" stroke="#D55E00" stroke-width="1.9" stroke-dasharray="14 7" opacity="0.7"/>
+<circle cx="904.111" cy="408.126" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="914.694" cy="433.203" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="925.278" cy="419.346" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="935.861" cy="348.039" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="946.444" cy="424.461" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1045.222" cy="347.333" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1055.806" cy="268.633" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1066.389" cy="447.327" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1076.972" cy="440.666" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1087.556" cy="290.257" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1186.333" cy="337.344" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1196.917" cy="354.843" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1207.500" cy="442.519" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1218.083" cy="385.858" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1228.667" cy="355.686" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1327.444" cy="386.334" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1338.028" cy="471.428" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1348.611" cy="384.396" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1359.194" cy="339.358" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1369.778" cy="413.274" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1468.556" cy="393.835" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1479.139" cy="453.484" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1489.722" cy="401.358" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1500.306" cy="398.987" r="4.8" fill="#D55E00" opacity="0.62"/>
+<circle cx="1510.889" cy="462.595" r="4.8" fill="#D55E00" opacity="0.62"/>
+<path d="M925.278,400.635 l6,6 l-6,6 l-6,-6 Z" fill="#202C3A"/>
+<path d="M1066.389,352.843 l6,6 l-6,6 l-6,-6 Z" fill="#202C3A"/>
+<path d="M1207.500,369.250 l6,6 l-6,6 l-6,-6 Z" fill="#202C3A"/>
+<path d="M1348.611,392.958 l6,6 l-6,6 l-6,-6 Z" fill="#202C3A"/>
+<path d="M1489.722,416.052 l6,6 l-6,6 l-6,-6 Z" fill="#202C3A"/>
+<text x="152.500" y="565.000" font-size="16" fill="#52616F" text-anchor="middle" font-weight="normal" >1</text>
+<text x="925.278" y="565.000" font-size="16" fill="#52616F" text-anchor="middle" font-weight="normal" >1</text>
+<text x="302.500" y="565.000" font-size="16" fill="#52616F" text-anchor="middle" font-weight="normal" >2</text>
+<text x="1066.389" y="565.000" font-size="16" fill="#52616F" text-anchor="middle" font-weight="normal" >2</text>
+<text x="452.500" y="565.000" font-size="16" fill="#52616F" text-anchor="middle" font-weight="normal" >3</text>
+<text x="1207.500" y="565.000" font-size="16" fill="#52616F" text-anchor="middle" font-weight="normal" >3</text>
+<text x="602.500" y="565.000" font-size="16" fill="#52616F" text-anchor="middle" font-weight="normal" >4</text>
+<text x="1348.611" y="565.000" font-size="16" fill="#52616F" text-anchor="middle" font-weight="normal" >4</text>
+<text x="752.500" y="565.000" font-size="16" fill="#52616F" text-anchor="middle" font-weight="normal" >5</text>
+<text x="1489.722" y="565.000" font-size="16" fill="#52616F" text-anchor="middle" font-weight="normal" >5</text>
+<text x="452.500" y="595.000" font-size="17" fill="#202C3A" text-anchor="middle" font-weight="normal" >Rotational noise σ (° per axis)</text>
+<text x="1207.500" y="595.000" font-size="17" fill="#202C3A" text-anchor="middle" font-weight="normal" >Rotational noise σ (° per axis)</text>
+<text x="64.000" y="388.000" font-size="17" fill="#202C3A" text-anchor="middle" font-weight="normal" transform="rotate(-90 64 388)">mAP (%)</text>
+<text x="842.000" y="388.000" font-size="17" fill="#202C3A" text-anchor="middle" font-weight="normal" transform="rotate(-90 842 388)">ΔmAP: Corrected − Perturbed (pp)</text>
+<line x1="220.000" y1="645.000" x2="240.000" y2="645.000" stroke="#374151" stroke-width="2.3" stroke-dasharray="16 8" opacity="1"/>
+<text x="250.000" y="651.000" font-size="15" fill="#202C3A" text-anchor="start" font-weight="normal" >Clean</text>
+<line x1="470.000" y1="645.000" x2="490.000" y2="645.000" stroke="#7B8490" stroke-width="2.3" stroke-dasharray="2 7" opacity="1"/>
+<text x="500.000" y="651.000" font-size="15" fill="#202C3A" text-anchor="start" font-weight="normal" >LiDAR-only</text>
+<line x1="220.000" y1="675.000" x2="240.000" y2="675.000" stroke="#0072B2" stroke-width="2.3" stroke-dasharray="" opacity="1"/>
+<circle cx="230.000" cy="675.000" r="4" fill="#0072B2" opacity="1"/>
+<text x="250.000" y="681.000" font-size="15" fill="#202C3A" text-anchor="start" font-weight="normal" >Original Perturbed Fusion</text>
+<line x1="470.000" y1="675.000" x2="490.000" y2="675.000" stroke="#D55E00" stroke-width="2.3" stroke-dasharray="" opacity="1"/>
+<circle cx="480.000" cy="675.000" r="4" fill="#D55E00" opacity="1"/>
+<text x="500.000" y="681.000" font-size="15" fill="#202C3A" text-anchor="start" font-weight="normal" >OCaMo-Corrected Fusion</text>
+<circle cx="1090.000" cy="660.000" r="4.8" fill="#D55E00" opacity="0.62"/>
+<text x="1110.000" y="666.000" font-size="15" fill="#202C3A" text-anchor="start" font-weight="normal" >Individual seed</text>
+<path d="M1280.000,654.000 l6,6 l-6,6 l-6,-6 Z" fill="#202C3A"/>
+<text x="1300.000" y="666.000" font-size="15" fill="#202C3A" text-anchor="start" font-weight="normal" >Five-seed mean</text>
+<rect x="48" y="722.25" width="1504" height="94.5" rx="8" fill="#F2F5F7"/>
+<line x1="540.800" y1="739.000" x2="540.800" y2="799.000" stroke="#D8E0E6" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<line x1="1040.000" y1="739.000" x2="1040.000" y2="799.000" stroke="#D8E0E6" stroke-width="1" stroke-dasharray="" opacity="1"/>
+<text x="288.000" y="760.000" font-size="28" fill="#202C3A" text-anchor="middle" font-weight="bold" >76.6%</text>
+<text x="288.000" y="794.000" font-size="14.3" fill="#52616F" text-anchor="middle" font-weight="normal" >of camera trajectories reduced rotational error</text>
+<text x="790.400" y="760.000" font-size="28" fill="#202C3A" text-anchor="middle" font-weight="bold" >+0.1112 pp</text>
+<text x="790.400" y="794.000" font-size="14.3" fill="#52616F" text-anchor="middle" font-weight="normal" >mean NDS difference</text>
+<text x="1299.200" y="760.000" font-size="20" fill="#202C3A" text-anchor="middle" font-weight="bold" >σ = 4° and 5°: below LiDAR-only</text>
+<text x="1299.200" y="794.000" font-size="14.3" fill="#52616F" text-anchor="middle" font-weight="normal" >Corrected five-seed means, for both mAP and NDS</text>
+<text x="48.000" y="846.000" font-size="12.5" fill="#52616F" text-anchor="start" font-weight="normal" >Method: Corrected uses B64; historical references use the original inference path. Strict prediction identity failed despite accepted geometry/sample alignment.</text>
+<text x="48.000" y="868.000" font-size="12.5" fill="#52616F" text-anchor="start" font-weight="normal" >Historical numerical differences limit attribution of small detection gains to calibration. SD denotes seed variability, not a confidence interval. pp = percentage points.</text>
+</g>
+</svg>

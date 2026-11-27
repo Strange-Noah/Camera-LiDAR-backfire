@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE_DERIVED_ANALYSIS",
+  "script_sha256": "d335aceffe0fc431ee87d06e9ccc47edbb9349898f5a057e082492ac5d5da908",
+  "conditions": 25,
+  "camera_trajectories": 22500,
+  "class_pairs": 250,
+  "input_csv_sha256": {
+    "calibration-curves.csv": "5037cd6979cd0211d1ef4f02b0f79b7917954c5037ce0c42fb0db1486cc2724c",
+    "camera-by-sigma.csv": "88a4f2f5eea18d9af33daf13a14b0f52f9e8cc119ec6c68d0e3ed18c2079d8f1",
+    "paired-detection.csv": "3fb3228c5e16c717e71947e12915500bb3b7938e3a752af77d5ebca8c1d36c12",
+    "period-detection.csv": "27867522efc0aea087ca12b8b953214f96a07a17f4f77987ca23a33d6b3f91c9",
+    "camera-recovery.csv": "af4bd300a41b45e6265a2fed606ae26a1062add5ad9933b10b37171af1f4b4ec",
+    "calibration-endpoints.csv": "6c2424b5a5b62c02e78729d57a484743667281fd4d272018998dacd6db65d12c",
+    "five-seed-detection.csv": "b34aa76d316f8b2111d4b8f75745c65fd359476b2d82eef0d8eabb7d1367060f"
+  },
+  "time_aggregation_sha256": "b324ad2c1639c260fd32bff56c11760b546afc56e4ce80366b7a841fa7272fbf",
+  "accepted_per_class_sha256": "4909fe9531cda9f44ae176c57025da76d3a93ccf9778785f9d3967717f8c3678",
+  "new_experiments": false
+}

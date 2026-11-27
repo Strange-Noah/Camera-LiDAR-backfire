@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE",
+  "conditions": 25,
+  "predictions": 150475,
+  "samples_per_condition": 6019,
+  "full_scores": 25,
+  "paired_period_rows": 50,
+  "scene_camera_trajectories": 22500,
+  "per_frame_camera_states": 902850,
+  "core_files_hash_verified": 309,
+  "figures": 5,
+  "visual_review": "PASS: all five PNGs inspected; axes, legends, traces and labels readable, no clipping observed",
+  "gpu_deleted": true,
+  "cpu_deleted": true,
+  "historical_strict_prediction_identity": "FAIL (retained)",
+  "separate_geometry_quantitative_acceptance": "PASS (previously accepted; not repeated)",
+  "distance_stratified_AP": "UNVERIFIED: frozen evaluator does not provide it",
+  "persistent_root": "/workspace/results/ocamo/2026-11-17-online-spatial-formal"
+}

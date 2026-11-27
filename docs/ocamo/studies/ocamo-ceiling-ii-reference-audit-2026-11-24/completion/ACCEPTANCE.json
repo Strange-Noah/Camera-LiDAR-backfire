@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE_FROZEN_T40",
+  "nuScenes": 1296,
+  "CARLA_previous": 6,
+  "searches_completed_in_tranche": 1125,
+  "missing": 0,
+  "original_budget_records": 184800,
+  "frame_audit": "REUSED_NO_NEW_PROBES",
+  "new_references": 114,
+  "material_reference_updates": 74,
+  "resources": {
+    "deleted_pod": "tezp71e4ugd0hf",
+    "volume_gb": 150,
+    "allocation_hours": 0.5625206806262334,
+    "compute_upper_estimate_usd": 0.1800066178003947,
+    "temporary_disk_estimate_usd": 0.0015625574461839817,
+    "compute_cap": 0.32,
+    "temporary_disk_cap": 0.006
+  },
+  "published": false
+}

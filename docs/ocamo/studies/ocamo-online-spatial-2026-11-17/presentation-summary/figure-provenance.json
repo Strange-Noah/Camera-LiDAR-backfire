@@ -1,0 +1,32 @@
+{
+  "adapted_from": "Existing Figure 1 mAP/NDS figure: reuse mAP panel; replace NDS panel with paired differences from its existing detection table",
+  "new_experiments": false,
+  "paid_compute": false,
+  "publishing": false,
+  "seed_count": 5,
+  "condition_count": 25,
+  "overall_delta_mAP_pp": 0.18453960404119216,
+  "overall_delta_NDS_pp": 0.1112358992599858,
+  "panel_A_mAP_percent_limits": [
+    62.5,
+    69.05
+  ],
+  "panel_B_delta_mAP_pp_limits": [
+    -0.025,
+    0.405
+  ],
+  "uncertainty": "Sample SD across five seeds, not confidence intervals",
+  "seed_display_offsets": "Fixed -0.15,-0.075,0,+0.075,+0.15 degrees for visibility only",
+  "sources": {
+    "paired-detection.csv": "3fb3228c5e16c717e71947e12915500bb3b7938e3a752af77d5ebca8c1d36c12",
+    "five-seed-detection.csv": "b34aa76d316f8b2111d4b8f75745c65fd359476b2d82eef0d8eabb7d1367060f"
+  },
+  "formats": "PNG 3840\u00d72160; native vector SVG 1600\u00d7900 (same content/scales; device text metrics may differ).",
+  "renderers": "Existing R ggplot2/patchwork + native Quartz PNG; standard-library SVG companion, no dependencies installed.",
+  "visual_review": "PASS: PNG and complete SVG layout inspected; small gains preserved on pp scale, no clipped labels",
+  "exports_sha256": {
+    "OCaMo_BEVFusion_Spatial_Recovery.png": "a63016213a158d15789cab83aaaef2b75e2ba1169861d3717048d144d3a0db0b",
+    "OCaMo_BEVFusion_Spatial_Recovery.svg.png": "d9b61eb616583ca49d985d2cbdd5e27300c3f83d3aa2d7efd760d65bf7776936",
+    "OCaMo_BEVFusion_Spatial_Recovery.svg": "2dc0e1668bf0b76d9bd16e95d28f31805d3755e0e392e50433292c328c595e42"
+  }
+}

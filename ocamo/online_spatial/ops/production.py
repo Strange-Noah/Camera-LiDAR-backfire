@@ -31,7 +31,8 @@ def checked_authorization(grant,guard,now):
     assert (grant['deadline_epoch']-grant['started_epoch'])/3600*grant['actual_hourly_usd']+grant['container_cost_reserve_usd']<=grant['max_compute_usd']
     return min(grant['deadline_epoch'],guard['deadline_epoch'])
 
-def restore_outputs(persistent,local,identity):
+def restore_outputs(persistent,local,identity,prediction_conditions=None):
+    selected=None if prediction_conditions is None else {p.parent.name for p in (persistent/'predictions').glob('*/complete.json') if json.loads(p.read_text())['original_condition_id'] in prediction_conditions}
     owner=persistent/'owner.json'
     if owner.exists():
         prior=json.loads(owner.read_text())
@@ -43,6 +44,8 @@ def restore_outputs(persistent,local,identity):
     else:assert all(p.name=='termination-request.json' for p in persistent.rglob('*') if p.is_file())
     for source in persistent.rglob('*'):
         if not source.is_file() or source.name in ['termination-request.json','.publisher.lock']:continue
+        relative=source.relative_to(persistent)
+        if selected is not None and len(relative.parts)>2 and relative.parts[0]=='predictions' and relative.parts[1] not in selected and source.name!='complete.json':continue
         if 'bundles' in source.relative_to(persistent).parts:continue
         assert not source.is_symlink()
         target=local/source.relative_to(persistent);target.parent.mkdir(parents=True,exist_ok=True)
@@ -54,7 +57,7 @@ def restore_outputs(persistent,local,identity):
         shutil.copy2(source,target)
     from ocamo.online_spatial.packed_persistence import restore_predictions
     for root in (persistent/'predictions').glob('*'):
-        if root.is_dir():restore_predictions(root,local/'predictions'/root.name)
+        if root.is_dir() and (selected is None or root.name in selected):restore_predictions(root,local/'predictions'/root.name)
 
 
 def decode_reference(row,index,archive_path,dest):
@@ -93,7 +96,8 @@ def main():
     identity={'job_id':cfg['job_id'],'inference_sha256':sha(Path(__file__).parents[1]/'infer.py'),'controller_sha256':sha(Path(__file__)),'evaluation_sha256':sha(Path(__file__).parents[1]/'evaluate.py'),'analysis_sha256':sha(Path(__file__).parents[1]/'analyze.py'),'pairs_sha256':sha(Path(cfg['pairs'])),'calibration_admission_sha256':sha(Path(cfg['calibration_admission'])),'accepted_metrics_sha256':sha(Path(cfg['accepted_metrics_csv'])),'execution_mode':cfg['execution_mode'],'research_decision_sha256':sha(Path(cfg['research_decision'])),'storage_format':'packed-predictions-v1','publisher_sha256':sha(Path(__file__).parents[1]/'publish_pilot.py'),'packed_persistence_sha256':sha(Path(__file__).parents[1]/'packed_persistence.py')}
     # Restore only this owned output namespace, never another run or accepted data.
     if persistent.exists():
-        restore_outputs(persistent,local,identity)
+        pending={r['condition_id'] for r in plan['conditions'] if not (persistent/'evaluation'/r['name']/'condition-complete.json').exists()} if cfg.get('evaluation_only') else None
+        restore_outputs(persistent,local,identity,pending)
     local.mkdir(parents=True,exist_ok=True);atomic(local/'owner.json',identity)
     for profile in (local/'predictions').glob('*/throughput-profile.json'):
         archive=local/'execution-history'/sha(profile)/'throughput-profile.json';archive.parent.mkdir(parents=True,exist_ok=True)
@@ -152,6 +156,8 @@ def main():
         if shutil.disk_usage('/workspace').free<cfg['minimum_free_bytes']:raise OSError('Persistent filesystem free-space floor')
         env=['env','-u','RUNPOD_API_KEY','PROJECT_OUTPUT_MODE=local','PROJECT_CUDA_SANDBOX=1','PYTHONPATH=/opt/management:/opt/bevfusion','OMP_NUM_THREADS=2','MKL_NUM_THREADS=2','OPENBLAS_NUM_THREADS=1','MPLBACKEND=Agg']
         if cpu:env+=['CUDA_VISIBLE_DEVICES=']
+        if module=='ocamo.online_spatial.evaluate' and '--cached-reference' in args and cfg.get('authenticated_saved_reference'):
+            module='ocamo.online_spatial.ops.evaluate_saved_reference'
         cmd=['runuser','-u','bfbaseline','--',*env,'/usr/bin/python3','/opt/management/scripts/run_readonly_experiment.py','--','/opt/venvs/bevfusion/bin/python','-B','-m',module,*map(str,args)]
         invoked=time.time();child=subprocess.Popen(cmd,start_new_session=True);active[:]=[child]
         try:
@@ -212,10 +218,25 @@ def main():
             name=row['name'];saved_condition=local/'evaluation'/name/'condition-complete.json'
             if saved_condition.exists():
                 saved=json.loads(saved_condition.read_text());assert saved['entry']['original_condition_id']==row['condition_id']
-                assert all(sha(local/p)==digest for p,digest in saved['files'].items())
-                completed.append(saved['entry']);status['completed'].append(name);status.update(condition=name,stage='VERIFIED_RESUME_SKIP');progress();continue
-            status.update(condition=name,stage='INFERENCE');progress()
-            run('ocamo.online_spatial.infer',['--pairs',cfg['pairs'],'--manifest',str(Path(cfg['manifests'])/row['manifest_filename']),'--config',cfg['resolved_config'],'--checkpoint',cfg['checkpoint'],'--calibration',cfg['calibration'],'--expected-inputs',cfg['expected_inputs'],'--output',str(local/'predictions'),'--output-budget-bytes',cfg['prediction_budget_bytes'],'--condition',name,'--execution-id',grant['pod_id'],'--execute-gpu'])
+                # Prior raw predictions were already admitted/read back. CPU resume
+                # revalidates accepted score artifacts and completion manifests;
+                # it does not restore every old NPZ just to reuse those scores.
+                checked={p:digest for p,digest in saved['files'].items() if not cfg.get('evaluation_only') or p.startswith('evaluation/') or p.endswith('/complete.json')}
+                assert checked and all(sha(local/p)==digest for p,digest in checked.items())
+                completed.append(saved['entry']);status['completed'].append(name);status.update(condition=name,stage='VERIFIED_RESUME_SKIP')
+                # As in the existing inference-priority prepass, verified immutable
+                # results need no repeated full-tree publication during CPU resume.
+                if cfg.get('evaluation_only'):atomic(local/'progress.json',status)
+                else:progress()
+                continue
+            status.update(condition=name,stage='CPU_EVALUATION' if cfg.get('evaluation_only') else 'INFERENCE');progress()
+            if cfg.get('evaluation_only'):
+                # CPU continuation must never regenerate predictions or alter their completion manifests.
+                ready=[p for p in (local/'predictions').glob('*/complete.json') if json.loads(p.read_text())['original_condition_id']==row['condition_id'] and not json.loads(p.read_text())['identity']['zero_correction_check']]
+                assert len(ready)==1 and len(json.loads(ready[0].read_text())['tokens'])==6019
+                assert sha(ready[0])==sha(persistent/ready[0].relative_to(local))
+            else:
+                run('ocamo.online_spatial.infer',['--pairs',cfg['pairs'],'--manifest',str(Path(cfg['manifests'])/row['manifest_filename']),'--config',cfg['resolved_config'],'--checkpoint',cfg['checkpoint'],'--calibration',cfg['calibration'],'--expected-inputs',cfg['expected_inputs'],'--output',str(local/'predictions'),'--output-budget-bytes',cfg['prediction_budget_bytes'],'--condition',name,'--execution-id',grant['pod_id'],'--execute-gpu'])
             matched=[p for p in (local/'predictions').glob('*/complete.json') if json.loads(p.read_text())['original_condition_id']==row['condition_id'] and not json.loads(p.read_text())['identity']['zero_correction_check']]
             assert len(matched)==1;completion=matched[0];predictions=completion.parent;body=json.loads(completion.read_text());assert len(body['tokens'])==6019 and len(set(body['tokens']))==6019
             condition_dir=local/'evaluation'/name;common=['--infos',cfg['infos'],'--dataroot',cfg['dataroot']]
