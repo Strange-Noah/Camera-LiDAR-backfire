@@ -1,0 +1,166 @@
+{
+  "P0": {
+    "best_epoch": 21,
+    "concurrent_jobs_max": 4,
+    "epochs": 26,
+    "threads_per_job": 2,
+    "updates": 2184,
+    "validation_tracks_per_epoch": 24,
+    "wall_seconds": 403.0755263302126
+  },
+  "cache_bytes": 197557744,
+  "derivative_exact_for_cache": true,
+  "exact_cache_read": {
+    "cpu": 0.06626150999999991,
+    "wall": 0.06625557085499167
+  },
+  "exact_cache_write": {
+    "cpu": 0.06882706999999977,
+    "wall": 0.06882320204749703
+  },
+  "existing_checkpoint_compatibility": {
+    "checkpoint": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/a-learning/formal/A-G0-X0.pt",
+    "checkpoint_was_modified": false,
+    "epoch": 14,
+    "status": "BITWISE_ONE_UPDATE",
+    "train_tracks": 1,
+    "validation_replay": "pending full Validation population and selection check"
+  },
+  "features": 184285,
+  "gpu": {
+    "region": "EU-RO-1",
+    "secure_quotes_usd_hour": {
+      "RTX 2000 Ada": 0.24,
+      "RTX 4090": 0.89
+    },
+    "status": "NOT_RUN",
+    "stock": "LOW"
+  },
+  "historical_compact": {},
+  "input_exact": true,
+  "isolation_status": "additional bounded CPU Pod rejected by automatic resource review",
+  "limitations": [
+    "shared CPU Pod with continuing formal queue",
+    "one real trajectory and one optimizer update",
+    "same Phase II inputs for v1 mathematics; historical cache assessed separately",
+    "P1-P3 isolated complete benchmarks and P4 GPU pending"
+  ],
+  "loss_absolute_difference_v1": 0.0,
+  "model_exact_cache": {
+    "backward": {
+      "cpu": 0.23613997999999992,
+      "wall": 0.23612746968865395
+    },
+    "forward_and_projection": {
+      "cpu": 0.10391965999999986,
+      "wall": 0.10391252674162388
+    },
+    "loss_and_aggregation": {
+      "cpu": 0.1726966790000004,
+      "wall": 0.1726867207325995
+    },
+    "optimizer": {
+      "cpu": 0.0006870100000000434,
+      "wall": 0.0006865039467811584
+    }
+  },
+  "model_rc1": {
+    "backward": {
+      "cpu": 0.23116400999999964,
+      "wall": 0.2311518699862063
+    },
+    "forward_and_projection": {
+      "cpu": 0.09411508999999985,
+      "wall": 0.09410894336178899
+    },
+    "loss_and_aggregation": {
+      "cpu": 0.17158783,
+      "wall": 0.17161155166104436
+    },
+    "optimizer": {
+      "cpu": 0.0007285299999999495,
+      "wall": 0.0007280721329152584
+    }
+  },
+  "model_v1": {
+    "backward": {
+      "cpu": 0.31193973000000064,
+      "wall": 0.3119241250678897
+    },
+    "forward_and_projection": {
+      "cpu": 0.1024486200000001,
+      "wall": 0.10244426317512989
+    },
+    "loss_and_aggregation": {
+      "cpu": 0.10991985000000026,
+      "wall": 0.10991269676014781
+    },
+    "optimizer": {
+      "cpu": 0.001760299999999937,
+      "wall": 0.0017594816163182259
+    }
+  },
+  "optimizer_exact_for_cache": true,
+  "original_archive_load": {
+    "cpu": 1.801819099,
+    "wall": 2.8479384472593665
+  },
+  "peak_rss_kib": 1992828,
+  "standardization": {
+    "cpu": 0.1325590400000003,
+    "wall": 0.13281677896156907
+  },
+  "status": "REAL_MATCHED_KERNEL_SCREEN",
+  "track": "train-scene-01/CAM_FRONT_LEFT",
+  "validation_new": {
+    "cpu": 0.044936879999999846,
+    "wall": 0.04493203805759549
+  },
+  "validation_old": {
+    "cpu": 0.6606175100000007,
+    "wall": 0.6609139870852232
+  },
+  "validation_selection_equal": true,
+  "xnew_cpu": {
+    "cache_bytes": 262426814,
+    "cache_read": {
+      "cpu": 0.06989248999999909,
+      "wall": 0.06988808559253812
+    },
+    "cache_write": {
+      "cpu": 0.06484793000000089,
+      "wall": 0.06484475778415799
+    },
+    "cold_descriptor_and_archive": {
+      "cpu": 5.677020718,
+      "wall": 6.868350437376648
+    },
+    "features": 184285,
+    "peak_rss_kib": 2037012,
+    "rows": {
+      "C": {
+        "bitwise": true,
+        "exact_cached_input_update": {
+          "cpu": 0.6454954399999995,
+          "wall": 0.64824103936553
+        },
+        "uncached_input_update": {
+          "cpu": 0.652872769,
+          "wall": 0.6680457950569689
+        }
+      },
+      "R": {
+        "bitwise": true,
+        "exact_cached_input_update": {
+          "cpu": 0.6410573900000003,
+          "wall": 0.6816670270636678
+        },
+        "uncached_input_update": {
+          "cpu": 1.2432674099999996,
+          "wall": 1.2650186880491674
+        }
+      }
+    },
+    "scope": "single real trajectory, one CPU thread on shared Pod; screening-only single-track Train normalization"
+  }
+}

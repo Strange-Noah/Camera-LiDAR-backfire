@@ -1,0 +1,24 @@
+{
+  "scope": "train scenes and A construction only",
+  "units": [
+    "loss/rad",
+    "loss/rad^2"
+  ],
+  "s_a": [
+    62.17858123779297,
+    54.755340576171875,
+    34.97550964355469
+  ],
+  "s_c": [
+    30608.607421875,
+    15262.619140625,
+    7268.4296875
+  ],
+  "construction_deg": [
+    0.01,
+    0.1,
+    0.5
+  ],
+  "estimator": "P95 absolute per-feature pair coefficients; 128 rows at observations 1,14,27,40 per trajectory",
+  "samples_at_each_radius": 559104
+}

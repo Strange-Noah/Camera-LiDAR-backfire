@@ -1,0 +1,16 @@
+{
+  "status": "PREFLIGHT-PASS",
+  "python": "3.12.3",
+  "checkout": "1c8191b73eedd34561733a2536c5ff2b463bbba8",
+  "dependencies": {
+    "numpy": "2.3.3",
+    "scipy": "1.16.3",
+    "torch": "2.13.0",
+    "matplotlib": "3.10.0",
+    "Py-BOBYQA": "1.5.0",
+    "pandas": "2.3.3"
+  },
+  "candidate_sha256": "3aef9e074aef1faf71a1de01b6a24465a7c9b26d7773c67e436d3019c7448687",
+  "archive_manifest_members": 18442,
+  "supplemental_archive_members": 1113
+}

@@ -1,0 +1,28 @@
+{
+  "analytic_lp_solution": [
+    0.0,
+    2.0
+  ],
+  "lp": {
+    "dual": 0.0,
+    "gamma": 3.0,
+    "gap": 0.0,
+    "primal": 0.0,
+    "seconds": 0.0013084999518468976,
+    "status": "ACCEPTED"
+  },
+  "qp": {
+    "iterations": 5,
+    "objective": 0.12500200002917172,
+    "primal": 0.0,
+    "seconds": 0.005488624912686646,
+    "solver_message": "`gtol` termination condition is satisfied.",
+    "stationarity": 1.0950272535514144e-16,
+    "status": "ACCEPTED"
+  },
+  "r_gradient": [
+    0.30000000000000027,
+    0.9000000000000008
+  ],
+  "status": "SYNTHETIC-PASS"
+}

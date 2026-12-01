@@ -1,0 +1,38 @@
+{
+  "status": "LINE_A_PUBLIC_EVIDENCE_READY_FOR_INDEPENDENT_GITHUB_READBACK",
+  "scientific_closure": "PENDING_RESTRICTED_PAYLOAD_COMPLETENESS",
+  "baseline_commit": "1c8191b73eedd34561733a2536c5ff2b463bbba8",
+  "branch": "noah/ocamo-experiments",
+  "a_test_isolation": "Do not use Line A Test in Line B development, selection, or ranking.",
+  "test_tracks": 108,
+  "validation_tracks_with_accepted_receipts": 24,
+  "train_tracks_per_epoch": 84,
+  "test_frames_per_result": 40,
+  "learned_checkpoints": 31,
+  "training_updates": 78120,
+  "m_certificates": 528,
+  "g0_accepted_start_receipts": 84,
+  "c_plus_total": 10,
+  "c_plus_remaining_gaps": 7,
+  "original_test_seal_verified": true,
+  "original_frozen_weights_verified": 31,
+  "pending_independent_volume_readback": [
+    "G0 trajectories and constituent checkpoint SHA-256",
+    "Validation raw track-level checkpoint inventory"
+  ],
+  "not_evidenced": [
+    "528 M weight vectors",
+    "separate C+ feasible weight file readback",
+    "Train fixed-model rescoring",
+    "XS/XJ/XV-only fit",
+    "phase-II radius-level Test probe arrays in compact archive"
+  ],
+  "not_executed": [
+    "A5",
+    "M-optimal online",
+    "binary M",
+    "Top-K M",
+    "matched random M"
+  ],
+  "line_b_final_archive": "pending Line B completion; A Test is isolated from its selection"
+}

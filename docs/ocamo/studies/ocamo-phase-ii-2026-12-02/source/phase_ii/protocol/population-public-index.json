@@ -1,0 +1,1392 @@
+{
+  "a0_pilot": [
+    {
+      "camera": "CAM_FRONT",
+      "scene": "train-scene-04"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "scene": "train-scene-06"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "scene": "train-scene-05"
+    },
+    {
+      "camera": "CAM_BACK",
+      "scene": "train-scene-12"
+    },
+    {
+      "camera": "CAM_BACK",
+      "scene": "train-scene-09"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "scene": "train-scene-01"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "scene": "train-scene-02"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "scene": "train-scene-13"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "scene": "train-scene-11"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "scene": "train-scene-10"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "scene": "train-scene-03"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "scene": "train-scene-14"
+    }
+  ],
+  "baseline_commit": "1c8191b73eedd34561733a2536c5ff2b463bbba8",
+  "pilot_order": "lexicographically first feasible sequence in ascending SHA-256 of phase-ii-a0-v1:<scene>:<camera>; two per camera, distinct train scenes",
+  "protocol": "1.0",
+  "split": {
+    "test-scene-01": "test",
+    "test-scene-02": "test",
+    "test-scene-03": "test",
+    "test-scene-04": "test",
+    "test-scene-05": "test",
+    "test-scene-06": "test",
+    "test-scene-07": "test",
+    "test-scene-08": "test",
+    "test-scene-09": "test",
+    "test-scene-10": "test",
+    "test-scene-11": "test",
+    "test-scene-12": "test",
+    "test-scene-13": "test",
+    "test-scene-14": "test",
+    "test-scene-15": "test",
+    "test-scene-16": "test",
+    "test-scene-17": "test",
+    "test-scene-18": "test",
+    "train-scene-01": "train",
+    "train-scene-02": "train",
+    "train-scene-03": "train",
+    "train-scene-04": "train",
+    "train-scene-05": "train",
+    "train-scene-06": "train",
+    "train-scene-07": "train",
+    "train-scene-08": "train",
+    "train-scene-09": "train",
+    "train-scene-10": "train",
+    "train-scene-11": "train",
+    "train-scene-12": "train",
+    "train-scene-13": "train",
+    "train-scene-14": "train",
+    "validation-scene-01": "validation",
+    "validation-scene-02": "validation",
+    "validation-scene-03": "validation",
+    "validation-scene-04": "validation"
+  },
+  "tracks": [
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-01"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-01"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-01"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-01"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-01"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-01"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-02"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-02"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-02"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-02"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-02"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-02"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-03"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-03"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-03"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-03"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-03"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-03"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed0",
+      "partition": "train",
+      "scene": "train-scene-01"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed0",
+      "partition": "train",
+      "scene": "train-scene-01"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed0",
+      "partition": "train",
+      "scene": "train-scene-01"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed0",
+      "partition": "train",
+      "scene": "train-scene-01"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed0",
+      "partition": "train",
+      "scene": "train-scene-01"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed0",
+      "partition": "train",
+      "scene": "train-scene-01"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed0",
+      "partition": "validation",
+      "scene": "validation-scene-01"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed0",
+      "partition": "validation",
+      "scene": "validation-scene-01"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed0",
+      "partition": "validation",
+      "scene": "validation-scene-01"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed0",
+      "partition": "validation",
+      "scene": "validation-scene-01"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed0",
+      "partition": "validation",
+      "scene": "validation-scene-01"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed0",
+      "partition": "validation",
+      "scene": "validation-scene-01"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed0",
+      "partition": "validation",
+      "scene": "validation-scene-02"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed0",
+      "partition": "validation",
+      "scene": "validation-scene-02"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed0",
+      "partition": "validation",
+      "scene": "validation-scene-02"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed0",
+      "partition": "validation",
+      "scene": "validation-scene-02"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed0",
+      "partition": "validation",
+      "scene": "validation-scene-02"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed0",
+      "partition": "validation",
+      "scene": "validation-scene-02"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed1",
+      "partition": "train",
+      "scene": "train-scene-02"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed1",
+      "partition": "train",
+      "scene": "train-scene-02"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed1",
+      "partition": "train",
+      "scene": "train-scene-02"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed1",
+      "partition": "train",
+      "scene": "train-scene-02"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed1",
+      "partition": "train",
+      "scene": "train-scene-02"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed1",
+      "partition": "train",
+      "scene": "train-scene-02"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-04"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-04"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-04"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-04"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-04"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-04"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-05"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-05"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-05"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-05"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-05"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-05"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-03"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-03"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-03"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-03"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-03"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-03"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed1",
+      "partition": "train",
+      "scene": "train-scene-04"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed1",
+      "partition": "train",
+      "scene": "train-scene-04"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed1",
+      "partition": "train",
+      "scene": "train-scene-04"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed1",
+      "partition": "train",
+      "scene": "train-scene-04"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed1",
+      "partition": "train",
+      "scene": "train-scene-04"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed1",
+      "partition": "train",
+      "scene": "train-scene-04"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-05"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-05"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-05"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-05"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-05"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-05"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed1",
+      "partition": "train",
+      "scene": "train-scene-06"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed1",
+      "partition": "train",
+      "scene": "train-scene-06"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed1",
+      "partition": "train",
+      "scene": "train-scene-06"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed1",
+      "partition": "train",
+      "scene": "train-scene-06"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed1",
+      "partition": "train",
+      "scene": "train-scene-06"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed1",
+      "partition": "train",
+      "scene": "train-scene-06"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed0",
+      "partition": "train",
+      "scene": "train-scene-07"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed0",
+      "partition": "train",
+      "scene": "train-scene-07"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed0",
+      "partition": "train",
+      "scene": "train-scene-07"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed0",
+      "partition": "train",
+      "scene": "train-scene-07"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed0",
+      "partition": "train",
+      "scene": "train-scene-07"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed0",
+      "partition": "train",
+      "scene": "train-scene-07"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-08"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-08"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-08"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-08"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-08"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-08"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-09"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-09"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-09"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-09"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-09"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-09"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-10"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-10"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-10"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-10"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-10"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed0",
+      "partition": "train",
+      "scene": "train-scene-10"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-06"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-06"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-06"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-06"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-06"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-06"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-07"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-07"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-07"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-07"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-07"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-07"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-08"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-08"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-08"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-08"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-08"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-08"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-09"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-09"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-09"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-09"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-09"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed0",
+      "partition": "test",
+      "scene": "test-scene-09"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-10"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-10"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-10"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-10"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-10"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-10"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-11"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-11"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-11"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-11"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-11"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed1",
+      "partition": "test",
+      "scene": "test-scene-11"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-12"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-12"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-12"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-12"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-12"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed1",
+      "partition": "test",
+      "scene": "test-scene-12"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed0",
+      "partition": "train",
+      "scene": "train-scene-11"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed0",
+      "partition": "train",
+      "scene": "train-scene-11"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed0",
+      "partition": "train",
+      "scene": "train-scene-11"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed0",
+      "partition": "train",
+      "scene": "train-scene-11"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed0",
+      "partition": "train",
+      "scene": "train-scene-11"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed0",
+      "partition": "train",
+      "scene": "train-scene-11"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-13"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-13"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-13"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-13"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-13"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-13"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed1",
+      "partition": "train",
+      "scene": "train-scene-12"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed1",
+      "partition": "train",
+      "scene": "train-scene-12"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed1",
+      "partition": "train",
+      "scene": "train-scene-12"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed1",
+      "partition": "train",
+      "scene": "train-scene-12"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed1",
+      "partition": "train",
+      "scene": "train-scene-12"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed1",
+      "partition": "train",
+      "scene": "train-scene-12"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed1",
+      "partition": "validation",
+      "scene": "validation-scene-03"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed1",
+      "partition": "validation",
+      "scene": "validation-scene-03"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed1",
+      "partition": "validation",
+      "scene": "validation-scene-03"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed1",
+      "partition": "validation",
+      "scene": "validation-scene-03"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed1",
+      "partition": "validation",
+      "scene": "validation-scene-03"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed1",
+      "partition": "validation",
+      "scene": "validation-scene-03"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed0",
+      "partition": "train",
+      "scene": "train-scene-13"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed0",
+      "partition": "train",
+      "scene": "train-scene-13"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed0",
+      "partition": "train",
+      "scene": "train-scene-13"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed0",
+      "partition": "train",
+      "scene": "train-scene-13"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed0",
+      "partition": "train",
+      "scene": "train-scene-13"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed0",
+      "partition": "train",
+      "scene": "train-scene-13"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-14"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-14"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-14"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-14"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-14"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-14"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-15"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-15"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-15"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-15"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-15"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-15"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-16"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-16"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-16"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-16"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-16"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed0",
+      "partition": "test",
+      "scene": "test-scene-16"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-17"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-17"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-17"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-17"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-17"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed1",
+      "partition": "test",
+      "scene": "test-scene-17"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-14"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-14"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-14"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-14"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-14"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed1",
+      "partition": "train",
+      "scene": "train-scene-14"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-18"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-18"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-18"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-18"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-18"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed0",
+      "partition": "test",
+      "scene": "test-scene-18"
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed1",
+      "partition": "validation",
+      "scene": "validation-scene-04"
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed1",
+      "partition": "validation",
+      "scene": "validation-scene-04"
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed1",
+      "partition": "validation",
+      "scene": "validation-scene-04"
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed1",
+      "partition": "validation",
+      "scene": "validation-scene-04"
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed1",
+      "partition": "validation",
+      "scene": "validation-scene-04"
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed1",
+      "partition": "validation",
+      "scene": "validation-scene-04"
+    }
+  ],
+  "windows_sha256": "343725306bc6f18df9d7d7a3e1ed3b2187d5e7ec96818cf5953f76a53547775b"
+}

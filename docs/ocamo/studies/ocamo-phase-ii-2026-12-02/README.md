@@ -1,0 +1,18 @@
+# OCaMo Ceiling Phase II
+
+Research branch `noah/ocamo-experiments`. The experimental baseline remains [1c8191b7](https://github.com/Strange-Noah/Camera-LiDAR-backfire/tree/1c8191b73eedd34561733a2536c5ff2b463bbba8). This archive is the canonical entry for Phase II. Line A Test was frozen after Validation and is isolated from all Line B strategy selection. The Test split had previously been exposed in v1.
+
+| Evidence | Entry |
+|---|---|
+| Mathematical objectives, physical basis, hypotheses and evaluation | [Frozen Phase II protocol](PROTOCOL.md) · [physical-time revision](REALTIME_BUDGET_PROTOCOL_v1.1.md) · [B1 mathematics](B1_MATHEMATICS.md) |
+| Code and executable provenance | [Phase II source and tests](source/) · [recovered runtime overlays](source/runtime/) · [source hashes](records/runtime-source-sha256.json) · [environment receipt](line-a/development/PREFLIGHT.json) |
+| Line A scientific conclusions and limits | [Line A report](LINE_A_REPORT.md) · [Tmix Test figure](figures/A3-Tmix-test.svg) · [original development analysis](PHASE_II_SCIENTIFIC_ANALYSIS.md) · [historical capacity evidence](../conditional-audit-optimization-cloud-2026-11-27/capacity-identifiability.json) |
+| Eight A3, fourteen A4, 31 model identities and other controls | [Validation A3](line-a/development/A3-eight-cells.csv) · [Validation A4](line-a/development/A4-fourteen-cells.csv) · [ablations and seeds](line-a/development/ablation-and-additional-seeds.csv) · [checkpoint inventory](line-a/development/A_MODEL_INVENTORY.json) · [parameter and normalization manifest](line-a/development/checkpoint-topology-and-config.json) |
+| Training and constraint evidence | [Epoch tables](line-a/development/train-epoch-metrics.csv) · [78,120 updates, compressed JSONL](line-a/development/train-update-history.jsonl.gz) · [final C duals](line-a/development/C-duals-epoch30.json) · [Validation scene-paired statistics](line-a/development/scene-paired-statistics.csv) |
+| Numerical evidence | [M 528 certificates](line-a/numerical/M-528-certificates.csv) · [M witness and margin data](line-a/numerical/A_M_MARGIN_ANALYSIS.json) · [G0 84 completed runs](line-a/numerical/G0-84-run-receipts.csv) · [C+ frontier](line-a/numerical/C-plus-final-frontier.csv) |
+| **Line A Test only** | [A3](line-a/test-sealed/A3-eight-cells.csv) · [A4](line-a/test-sealed/A4-fourteen-cells.csv) · [all models](line-a/test-sealed/all-model-scores.csv) · [scene-paired statistics](line-a/test-sealed/scene-paired-statistics.csv) · [108 track/frame records, compressed JSONL](line-a/test-sealed/track-frame-results.jsonl.gz) · [per-window tables](line-a/test-sealed/window-metrics.csv) |
+| Acceptance, cost and recovery | [Acceptance](ACCEPTANCE.json) · [public file manifest](MANIFEST.json) · [execution and stop receipt](records/line-a-execution-and-stop.json) · [original asset recovery](RECOVERY.md) · [cloud pilot](CLOUD_ACCEPTANCE.md) · [efficiency acceptance](EFFICIENCY_V11_ACCEPTANCE.md) |
+
+`track-frame-results.jsonl.gz` contains one JSON object per track. Each has 33 complete result groups and 40 online observations per group. The CSV has one row per track/model/probe-family/window. For oversized GitHub previews use an ordinary authenticated or public checkout and open the file locally. `train-update-history.jsonl.gz` has one object per model/epoch with 84 updates; the CSV summarizes this population. Track and scene aliases preserve pairing. Dataset lookup IDs, credentials and provider account details stay outside Git. The original signed content and hashes are listed separately from publication-format hashes.
+
+Line B's final archive is pending completion and independent readback. Do not import this archive's `line-a/test-sealed/` files into B development or ranking.

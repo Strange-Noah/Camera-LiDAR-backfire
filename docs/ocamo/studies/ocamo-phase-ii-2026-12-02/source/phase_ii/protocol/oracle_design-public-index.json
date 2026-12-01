@@ -1,0 +1,194 @@
+{
+  "CARLA_pre_repair_conditions": [
+    "x_2",
+    "y_neg_5",
+    "z_8"
+  ],
+  "archive_format": "Lossless per-frame NPZ, stable ID arrays and explicit condition axis. Membership reconstructed from sorted GT membership and changed-row patches. Directional odd/even and fit residual vectors are exact derived views.",
+  "common_candidate_scope": "GT and the original sphere for all cases; original saved GT-start Powell endpoints if available, matched by domain/scene/camera",
+  "construction_directions": "A only",
+  "construction_radii_deg": [
+    0.01,
+    0.1,
+    0.5
+  ],
+  "coordinate": "GT-centered right-multiplicative SO(3); rotation vectors in radians; accepted dataset-specific native maps",
+  "coverage": {
+    "CARLA_unique": 200,
+    "nuScenes": 8640,
+    "unique_total": 8840
+  },
+  "cumulative": "sum of original weighted feature sums divided by number of frames; normalized variant divided by total original feature count",
+  "delta_deg": [
+    0,
+    0.01,
+    0.05,
+    0.1,
+    0.25
+  ],
+  "direction_sha256": "aaffc05d655b2a477706de3bb35527fac80e200cccc1c5ca107a3b1f4e494e86",
+  "feature_key": [
+    "dataset",
+    "scene",
+    "camera",
+    "token",
+    "feature_id"
+  ],
+  "fit": {
+    "curvature_floor": 0.0001,
+    "gradient_floor": 1e-08,
+    "pinv_rcond": 1e-14,
+    "relative_eigenspace_gap": 0.0001
+  },
+  "input_scale": "max over rows of mean absolute construction feature coefficient with independent curvature and bias scales and 1e-8 floor",
+  "inputs_sha256": {
+    "ACCEPTANCE.json": "26f4c11aa4fc38688e7f982521d41b5c5c3d8619037a04c43b2e6048786d6dd1",
+    "HANDOFF.md": "2270e2a5cf09561913008f306e77d30b88fa0f9b59e0620f3481176375114125",
+    "directions.json": "aaffc05d655b2a477706de3bb35527fac80e200cccc1c5ca107a3b1f4e494e86",
+    "frozen.json": "cb50c6e5e1be04899e84dac975f8e0456dd572edf2786603798507f0b0372b0f",
+    "pilot-profile.json": "7eef444208868a85e767154c9cc699ee97aaa7517d3bcd663ea1be10adc36097",
+    "results/F2-status.json": "ad905f10b5bec0fcc48b1bec086425fcc7adadb4c4d469dae5cdf94f0d06ff2d",
+    "results/F3-status.json": "2d8c8679e6750b64c5b8521e3e1e621d0241a520d484c68538cc3c2806c5bdda",
+    "results/F4-local-status.json": "6e233d850861a5ab66f7da3e23a12bdeddb8a6e30401a0c3cc353744e865535c",
+    "results/inventory.json": "b1bb71c1c2b779fa6d47f57163e4bf53ac6ee3bf2f24c19b6b13e41ec65b1511"
+  },
+  "matching_key": [
+    "dataset",
+    "scene",
+    "camera",
+    "token",
+    "feature_id",
+    "condition"
+  ],
+  "missing_policy": "Explicit NaN fields and per-method statuses. No fallback weight. Skip full cumulative oracle summaries when any constituent frame lacks a selected weight.",
+  "nuScenes_partition": {
+    "deterioration_or_oscillation": [
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene"
+    ],
+    "improvement": [
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene"
+    ],
+    "independent": [
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene"
+    ],
+    "late_stability": [
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene",
+      "restricted-scene"
+    ]
+  },
+  "nuScenes_pre_repair_conditions": {
+    "[restricted identifier]": "sigma5_seed0",
+    "[restricted identifier]": "sigma1_seed0",
+    "[restricted identifier]": "sigma3_seed1",
+    "[restricted identifier]": "sigma3_seed0",
+    "[restricted identifier]": "sigma5_seed0",
+    "[restricted identifier]": "sigma3_seed0",
+    "[restricted identifier]": "sigma5_seed1",
+    "[restricted identifier]": "sigma3_seed0",
+    "[restricted identifier]": "sigma1_seed1",
+    "[restricted identifier]": "sigma1_seed0",
+    "[restricted identifier]": "sigma1_seed1",
+    "[restricted identifier]": "sigma3_seed1",
+    "[restricted identifier]": "sigma5_seed1",
+    "[restricted identifier]": "sigma5_seed0",
+    "[restricted identifier]": "sigma3_seed1",
+    "[restricted identifier]": "sigma1_seed0",
+    "[restricted identifier]": "sigma1_seed0",
+    "[restricted identifier]": "sigma1_seed0",
+    "[restricted identifier]": "sigma3_seed1",
+    "[restricted identifier]": "sigma3_seed0",
+    "[restricted identifier]": "sigma3_seed0",
+    "[restricted identifier]": "sigma1_seed1",
+    "[restricted identifier]": "sigma1_seed1",
+    "[restricted identifier]": "sigma3_seed1",
+    "[restricted identifier]": "sigma3_seed0",
+    "[restricted identifier]": "sigma5_seed0",
+    "[restricted identifier]": "sigma1_seed1",
+    "[restricted identifier]": "sigma5_seed1",
+    "[restricted identifier]": "sigma5_seed0",
+    "[restricted identifier]": "sigma5_seed1",
+    "[restricted identifier]": "sigma5_seed1",
+    "[restricted identifier]": "sigma5_seed0",
+    "[restricted identifier]": "sigma5_seed1",
+    "[restricted identifier]": "sigma3_seed1",
+    "[restricted identifier]": "sigma1_seed0",
+    "[restricted identifier]": "sigma1_seed1"
+  },
+  "observation_key": [
+    "dataset",
+    "scene",
+    "camera",
+    "token"
+  ],
+  "previous_output_root": "/workspace/results/ocamo/2026-11-26-conditional-ocamo-gt-centered-v1",
+  "probe_loss_tie": {
+    "absolute": 1e-07,
+    "relative": 1e-08
+  },
+  "radii_deg": [
+    0.005,
+    0.01,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "solvers": {
+    "conic_primal_gap_tolerances": 1e-09,
+    "epsilon_gamma": "2e-6 times fixed per-frame curvature coefficient scale",
+    "independent_near_optimal_gap_tolerance": 2e-06,
+    "independent_normalized_primal_tolerance": 2e-07,
+    "lp_feasibility_tolerance": 1e-09,
+    "positive_strength": "gamma_scaled greater than 4e-6",
+    "primary_analytical": "Clarabel 0.11.1 PSD and SOC",
+    "primary_numerical": "SciPy HiGHS LP",
+    "secondary": "Clarabel 0.11.1 minimum mean squared weights under original constraints"
+  },
+  "statistical_units": "nuScenes scene; descriptive for the single CARLA sequence",
+  "sum_weights": "number of original features",
+  "weight_bounds": [
+    0,
+    4
+  ],
+  "weight_key": [
+    "dataset",
+    "scene",
+    "camera",
+    "token",
+    "feature_id",
+    "method",
+    "delta_deg"
+  ]
+}

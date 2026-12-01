@@ -1,0 +1,34 @@
+{
+  "recovered_originals": {
+    "A_FROZEN_CHECKPOINTS.tar": "23c252ca67d6639d8a3671a5ac8875ab7f1d52f289f3b4e93273482e804249f9",
+    "A_SEAL_INDEPENDENT_READBACK.json": "5c11bf788126fcc74685ef2b16716bd1e1c0811152c0d4b41df8ec41e3435487",
+    "A_TEST_SEALED_RESULTS.tar.gz": "508ce49ea56c66cbe6dd22e9a92dc7975efde1963a71d59ab1e5a7db1bcd3a40",
+    "receipts.tar.gz": "56f1a71f338406569b32215b058df96d5efc14975515ef4cea5193e542a61f62"
+  },
+  "restricted_population_sha256": "f8d9968f91812e0342a0dfac8128d9c3ba154100aa1a98841613a770312280ab",
+  "source_sha256": {
+    "line-a/development/A3_CORE_SELECTION.json": "003fe0f36d8417a3bdd39cb0b5e2a0b2551006684f8fe5ab020e5aa44b2a029d",
+    "line-a/development/A4_VALIDATION_GATE_EVIDENCE.json": "933d1ddf493952f8c8ca66cd77169eade17e6f84b0a60a7b4f68374c5198686d",
+    "line-a/development/A5_GATE_DECISION.json": "1248bb53ed7b6b459c72b755c175363976d1b60df24f447324cfcdd85256b2df",
+    "line-a/development/A_CONTROLS_A4.json": "7d68b88b48856105edd636af229313d4c7f7d06e34cf122b5ec678e544c95af7",
+    "line-a/development/A_DEVELOPMENT_SELECTION.json": "77ae7f53bb144c2e4c741c9c1df1800d1541a065f28d44d79d8753eaa724d24f",
+    "line-a/development/A_EVAL_validation_0.json": "0096757aa2f2ae6d780c6211c6248314b1a44ab51b47075e606fa8e05661d143",
+    "line-a/development/A_EVAL_validation_1.json": "69beeaeff490baf9cedee88b358d9d1a44fcd46199d32dfd1a743d1bf2ee3533",
+    "line-a/development/A_EVAL_validation_STATUS.json": "b49446eeb38aacfa7292abc110925dc19df78f820b6ff56d5acd904bd02b04e3",
+    "line-a/development/A_MODEL_INVENTORY.json": "418645d18073fb4e870a1b1124e26621b785cb2b22166157338e22b9a1fa65a6",
+    "line-a/development/A_TRAINING_LIVE.json": "5aa4a55d7b775c2b5c22945eb539b4595403e68af6adc60bc5a1dd24d128372d",
+    "line-a/development/A_validation_SCIENTIFIC_COMPARISONS.json": "b6e474ad933ca240b0c89fac58ec7b04524cd4ebfe42a1701f39264fa25b4c47",
+    "line-a/development/PREFLIGHT.json": "cc3293fbfef6268e344d03e4f4f45af7fc5e1e0f6e92a9d94d8ef27df8c85960",
+    "line-a/development/XNEW_CACHE_BUILD.json": "cdad5df2df40f307eb1171d432f85ded58286ffc4122200c7dcb2fefaf66771b",
+    "line-a/numerical/A0_G0_PROGRESS.json": "6f8e2a49f979939db0b3f62383637caa7679c046f0811b93a0891a689665919b",
+    "line-a/numerical/A_C_CONTINUATION_PROGRESS.json": "20a2dfb0b5998c8adc21511d9a2f09a6557b80720bc6e8c8dd11143872d0d09c",
+    "line-a/numerical/A_M_CERTIFICATES_1796096306.json": "a0e281a0dcf30c475496edb446481f11ee0af16d360f95f087c064b93659b6ca",
+    "line-a/numerical/A_M_FREEZE.json": "9f3849582249598d7a533aec4da667ef86200ea8f9985a4d14b100094a4d2567",
+    "line-a/numerical/A_M_MARGIN_ANALYSIS.json": "cf47b94e3bcf01da86ff47c3670d41f33e6272bc8f6d5bceb8ff84f9c6f8b0f9",
+    "line-a/numerical/A_NUMERICAL_PROGRESS.json": "f74509797436ae33001d7db4a62dfb0b8628c358f2fb36177643e0c26d51a795",
+    "line-a/test-sealed/A_CLOSURE.json": "1659ac018965644b59cea30badc0c25c71a706193a88b2e0fe646d8063ac2007",
+    "line-a/test-sealed/A_EVAL_test_STATUS.json": "31f25da8bf3567c18e95850bd02212e22d951cf9a6823ea1dc5679c80f461a10",
+    "line-a/test-sealed/A_PRETEST_FREEZE.json": "20755038dc3eab61203dd33bfe298e395afab53e7f37460f407ee11e4eaeb5df",
+    "line-a/test-sealed/A_test_SCIENTIFIC_COMPARISONS.json": "9e2e5ca4452522333b1d3d0dbda73dff7ce83341032c72b709dfd3ec9a2ac204"
+  }
+}

@@ -1,0 +1,47 @@
+# Line B real-time budget protocol v1.1
+
+This revision adds the primary wall-clock comparison and causal replay alongside the existing fixed-FEU matrix. All fixed-FEU receipts retain their original interpretation. Objective, native rotvec domain, Oracle row 6 with δ = 0.01°, track populations, algorithm candidates, GT isolation and calibration thresholds remain frozen.
+
+## Observation availability
+
+Use matched keyframe camera and LIDAR_TOP records by sample token. The availability instant is the later of the two sensor timestamps. The archive has 216 tracks, 8,640 paired observations and 8,424 strictly positive within-track intervals. Intervals span 399.199–649.709 ms, with median 499.887 ms, P95 549.647 ms and P99 599.947 ms. The observed median interval implies 2.0005 paired observations per second. All pairs were present. Camera minus LiDAR time had a median of −24.694 ms. This audit covers recorded timestamps. Deployment transport and feature extraction latency require separate measurement.
+
+## Fixed actual time and replay
+
+Fix hardware, CPU affinity, library threads and concurrent load for comparative measurements. Use α in {0.1, 0.25, 0.5, 1.0}. In irregular replay use the preceding observed interval and declare the first interval in advance. Original-matched uses one P95 measured on Train/Validation and frozen before Test. The controller alone sees the next arrival for deadline evaluation. All algorithms see an immutable prefix of arrived observations. Never bank unused execution time.
+
+Use a monotonic wall clock to gate each operation and record the measured duration. Include data preparation, indexes, region construction, Loss, bounds, derivatives, failed candidates, backtracking, state rebuild, tracker updates and scheduling. Record actual overruns of indivisible operations. Save the latest complete candidate and its observation version. The anytime control can retain a late valid result and continue serialized search state. The strict control suppresses late publication and commits optimizer changes only when the candidate is valid in-slot. Keep CPU and FEU counters as explanatory variables.
+
+The candidate adds a causal replay primitive and callback-boundary guards for DIRECT, Powell and BOBYQA. The synthetic clock fixtures exercise allowance causality, strict versus anytime publication and retained incumbents. Full stateful B2/B12 integration must also test cross-frame continuation, actual hardware isolation and recovery of each algorithm. Existing FEU entry points remain unchanged.
+
+## Experimental comparisons
+
+B1 retains matched exact candidate sequences and charges prep. Repeat a representative subset under isolated hardware to quantify contention. B2 keeps equal-FEU results and adds real-budget runs with identical observed support and deadline policy. B12 compares the original six cells plus unchanged official-style frame updates and a budget-adaptive original-evaluator control. Run matched physical arrival schedules and an Original-matched development condition. Archive original measurements independently of the policy used by the budget-adaptive control.
+
+Record physical scene time, cumulative compute, logical and physical FEU, deadline misses, output age, output version, worst-case latency, recovery, rebound and A/B/C/G. Compute Time-to-Calibration from the time of the fifth qualifying fresh output using 0.5°, 1° and 2° thresholds. Retain failed, late, right-censored and never-confirmed trajectories. Keep GT and empirical reference candidates in offline scoring only.
+
+### Fair B2 controls
+
+The primary resource is the wall-clock slot obtained from the preceding observed frame interval and resource share α, on the same pinned one-thread workers of the same CPU Pod. The first interval is fixed at 500 ms. Seven Loss evaluations describe the fixed SGDSchaul update, and 16.01 ms Original-matched and fixed FEU are auxiliary controls. Kernel-ready comparisons account for archived input staging separately.
+
+Match the objective, support, initialization, slot, hardware, operation accounting and strict output validity within an optimizer comparison. The current-frame objective uses only the newly arrived frame; the cumulative objective averages raw weighted frame losses across all uniquely arrived frames. Current versus cumulative comparisons change support explicitly. The enhanced SGDSchaul control records the physical frame number, accepted distinct observations and within-frame optimization iterations separately. Each physical observation contributes at most once to burn-in. Ten distinct accepted observations complete burn-in, and extra optimization becomes eligible only once the next physical observation has produced a valid update. A complete stencil and an in-slot publication are required for a committed tracker transition. Intermediate output updates keep the same observation version.
+
+Run the development matrix at α=0.5 first. Compare SGDSchaul, BOBYQA and analytical trust-region on both supports, and screen DIRECT, hierarchical grid and region-bounded search on current-frame support. Reuse existing coordinate-search, Powell and fixed-tracker records. Use separate labels for historical Pod results and same-Pod matched results. Rank by the 0.5° stable recovery fraction, then restricted mean recovery time, then median final SO(3) error and declared order. Test the leading broad and local combinations on the same 50% slots before fixing the selected arm. When broad search is active it receives the first half of the remaining slot, and local optimization gets the rest. Compare the frozen primary arms at 10%, 25%, 50% and 100%. Publish recovery-rate, recovery-time and fixed-resource SO(3) curves with split counts and scene-paired uncertainty. Retain censored runs and use each trajectory's observation horizon for restricted recovery time.
+
+Keep the original fixed-update OCaMo system as a separate reference with its own input and Loss provenance. The archived `Original` arm in the B2 Oracle comparison is only the original-style optimizer and schedule under the privileged Numerical Oracle Loss. Its result isolates an optimizer contrast when support and resource match. Claims about the full system require a separate verified full-pipeline trace. Preserve the development decision and exact code and input hashes before opening Test. Test outcomes cannot alter the selected arms, resource ratios or stopping rules.
+
+### Phase II closure scope
+
+Line A and Line B release Test independently from their own frozen Validation decisions. A's fixed model inventory includes G0-Xnew/T20, R-Xnew/T40 and the declared controls. A5 remains closed. Seal A Test in an independent result directory. No A Test output is a B strategy-selection input.
+
+Retain the four original B failure receipts. Record the solver, raw coordinate and executed coordinate when an endpoint correction is used. The frozen native cube remains ±18° per coordinate. If the original CPU configuration cannot be allocated, repeat the existing necessary Validation comparisons in a separate hardware cohort. New absolute timing comparisons must use the new cohort's fixed CPU, one pinned thread per replay and the same two-worker concurrency. Keep earlier timing as a separate historical result.
+
+B2 retains all four shared resource proportions and all 108 Test tracks. For B12, the final matrix is the complete six-cell joint ablation and its controls at α=0.5 on all 216 frozen tracks. Identical control traces may be referenced by hash when inputs, evaluator, policy and hardware agree. The negative B1 timing evidence supports reducing B12 resource levels to preserve full B2 and Test coverage. Admit B12 after B2 using actual throughput and remaining authorized lease. The 10%, 25% and 100% B12 conditions are outside this revised scope.
+
+## First real smoke
+
+The frozen Train trajectory produced 40 outputs and 280 logical FEU in the original tracker benchmark. Kernel-ready tracker P50/P95/P99 was 4.84/5.77/6.16 ms. With archived input preparation and an α=0.5 causal replay, output latency P95 was 56.15 ms and all outputs preceded the next effective arrival. This is the one-thread shared-Pod result. The full raw-sensor path and isolated Train/Validation P95 freeze remain separate gates. The valid output snapshots and raw latency receipts are under the durable efficiency directory.
+
+[Official OCaMo tracker](https://github.com/moravecj/OCaMo/blob/1ac55de3c0eabb02f155cd44f7481117536c9526/python/inference/ocamo_drift_tracking.py) · [Official SGDSchaul](https://github.com/moravecj/OCaMo/blob/1ac55de3c0eabb02f155cd44f7481117536c9526/python/inference/include/SGDSchaul.py) · [Frozen Optimization Foundation](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/1c8191b73eedd34561733a2536c5ff2b463bbba8/ocamo/optimization/online.py)
+
+A separate strict smoke applied one provisional 65.99 ms allowance, the P95 of archived input preparation plus Original tracker work on the same Train trajectory. Powell published 40 fresh outputs with 0 missed next arrivals, DIRECT published 19 with 20 missed next arrivals, and BOBYQA published 38 with 2 missed next arrivals. They consumed 1,691, 237 and 893 exact objective calls respectively. The last observation has no next-arrival deadline. These candidate tests use current-frame exact objectives on one shared CPU and do not determine the formal search ranking. `TIMED_LIBRARY_SMOKE.json` preserves unsuccessful and late cases alongside accepted outputs.

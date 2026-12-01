@@ -1,5 +1,9 @@
 # OCaMo handoff — 2026-11-09 executed checkpoint
 
+## Current research handoff · OCaMo Ceiling Phase II
+
+Use the [Phase II archive](studies/ocamo-phase-ii-2026-12-02/README.md) on `noah/ocamo-experiments` for the frozen protocol, exact source provenance, numeric evidence, and restricted-asset recovery. [GitHub First](../CLOUD_ARCHITECTURE.md#github-first-publication-gate) governs validation and closure. Line A Test is isolated from all Line B strategy selection. The historical baseline checkpoint below remains the reference for the earlier original-method work.
+
 Latest status: **Gate A FAIL; Gate B NOT RUN; authorized CPU GET-confirmed EXITED**.
 Read FULL_METHOD_RESULTS.md and the final milestone below before continuing.
 

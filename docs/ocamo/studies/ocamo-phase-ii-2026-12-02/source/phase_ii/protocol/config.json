@@ -1,0 +1,33 @@
+{
+  "protocol": "1.0",
+  "base_commit": "1c8191b73eedd34561733a2536c5ff2b463bbba8",
+  "branch": "noah/ocamo-experiments",
+  "oracle": {"row": 6, "delta_deg": 0.01, "cap": 4, "root": "/workspace/project-archives/2026-11-27-cloud-migration-v1/oracle/archive/nuScenes"},
+  "auxiliary_archive": "/workspace/project-archives/2026-11-27-legacy-evidence-v1",
+  "geometry": {"gaussian_scale_px": 9, "neighbors": 10, "prefixes": [5, 10, 20, 40], "descriptor_certification_radii_deg": [0.1, 0.5, 1]},
+  "line_a": {
+    "weight_space": {"accepted_steps": 200, "backtracking_attempts": 20, "frontier_alpha": [0, 0.5, 1]},
+    "construction": {"direction_set": "A", "pairs": 13, "radii_deg": [0.01, 0.1, 0.5]},
+    "held_out": {"direction_set": "B", "radii": "non-construction"},
+    "training": {"model": "M2", "encoder_widths": [64, 32], "decoder_width": 32, "optimizer": "AdamW", "lr": 0.001, "weight_decay": 0.01, "epochs": 30, "seeds": [20261127, 20261128, 20261129]},
+    "ids": ["A-G0-X0", "A-G0-Xnew", "A-R-X0", "A-R-Xnew", "A-M-X0", "A-M-Xnew", "A-C-X0", "A-C-Xnew"],
+    "margin_temperature": [null, 0.1, 0.01],
+    "constraint_mu": [1, 10],
+    "temporal": ["T1", "T5", "T10", "T20", "T40", "Tmulti", "Tmix"],
+    "history": ["last5", "last10", "ema0.9"],
+    "bootstrap_resamples": 2000
+  },
+  "line_b": {
+    "ids": ["B00", "B01-P", "B01-Q", "B02", "B03", "B04", "B05"],
+    "explore_lengths": [5, 10, 20],
+    "global_budget_share": [0.25, 0.5, 0.75],
+    "burn_in": 10,
+    "native_box_deg": [-18, 18],
+    "baseline_frame_requests": 7,
+    "budget_multipliers": [0.5, 1, 2, 4],
+    "reference_new_prefix_queries": 128,
+    "thresholds_deg": [0.5, 1, 2],
+    "confirm_frames": 5
+  },
+  "launch": {"default": "disabled", "test_selection_requires_frozen_development_receipt": true}
+}

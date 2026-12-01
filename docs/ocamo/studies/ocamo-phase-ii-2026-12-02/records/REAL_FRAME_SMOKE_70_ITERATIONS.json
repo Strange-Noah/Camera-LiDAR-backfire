@@ -1,0 +1,31 @@
+{
+  "LP": {
+    "dual": 4.663390507879673e-11,
+    "gamma": 0.1289390177378276,
+    "gap": 1.3877787807814457e-16,
+    "peak_rss_platform_units": 310640640,
+    "primal": 3.9965789011553454e-10,
+    "seconds": 0.017775416956283152,
+    "status": "ACCEPTED"
+  },
+  "QP": {
+    "iterations": 70,
+    "objective": 9.827051327998078e-07,
+    "peak_rss_platform_units": 398098432,
+    "primal": 3.3014657674357295e-10,
+    "seconds": 4.682542499969713,
+    "solver_message": "The maximum number of function evaluations is exceeded.",
+    "stationarity": 3.575213105084864e-10,
+    "status": "REJECTED"
+  },
+  "archive_max_abs_error": 3.410605131648481e-13,
+  "archive_member": "Camera_LiDAR_backfire/recovered-workspaces/2026-11-04/rotation-publication/reports/conditional-ocamo-constraint-oracle-2026-11-26/pilot-data/nuScenes/train-scene-01/CAM_FRONT/[dataset identifier omitted].npz",
+  "features": 4595,
+  "gamma_oracle": -0.04786719530539996,
+  "observation": 2,
+  "packet_sha256": "cd1d5dc2bbc39bffe9a065220178b9dcc81d9c7f132d3370cd8a38cc7960269c",
+  "partition": "train",
+  "solver_wall_seconds": 4.702103208051994,
+  "source": "retained local pilot evidence",
+  "status": "REAL-FRAME-PARTIAL"
+}

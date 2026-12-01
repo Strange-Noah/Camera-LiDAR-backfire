@@ -1,0 +1,764 @@
+{
+  "expected_tracks": 108,
+  "rows": [
+    {
+      "camera": "CAM_BACK",
+      "features": 184285,
+      "partition": "train",
+      "scene": "train-scene-01",
+      "seconds": 13.273599525913596
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 184285,
+      "partition": "train",
+      "scene": "train-scene-01",
+      "seconds": 8.995125135406852
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 184285,
+      "partition": "train",
+      "scene": "train-scene-01",
+      "seconds": 10.867794985882938
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 184285,
+      "partition": "train",
+      "scene": "train-scene-01",
+      "seconds": 11.9765759781003
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 184285,
+      "partition": "train",
+      "scene": "train-scene-01",
+      "seconds": 8.311478396877646
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 184285,
+      "partition": "train",
+      "scene": "train-scene-01",
+      "seconds": 10.618346873205155
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 185143,
+      "partition": "train",
+      "scene": "train-scene-02",
+      "seconds": 10.601779330987483
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 185143,
+      "partition": "train",
+      "scene": "train-scene-02",
+      "seconds": 10.53329964959994
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 185143,
+      "partition": "train",
+      "scene": "train-scene-02",
+      "seconds": 10.146688836626709
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 185143,
+      "partition": "train",
+      "scene": "train-scene-02",
+      "seconds": 9.431279672775418
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 185143,
+      "partition": "train",
+      "scene": "train-scene-02",
+      "seconds": 9.99758687056601
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 185143,
+      "partition": "train",
+      "scene": "train-scene-02",
+      "seconds": 8.620250414125621
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 148379,
+      "partition": "train",
+      "scene": "train-scene-03",
+      "seconds": 7.724011024925858
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 148379,
+      "partition": "train",
+      "scene": "train-scene-03",
+      "seconds": 8.158045131713152
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 148379,
+      "partition": "train",
+      "scene": "train-scene-03",
+      "seconds": 7.087043753825128
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 148379,
+      "partition": "train",
+      "scene": "train-scene-03",
+      "seconds": 6.653261115308851
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 148379,
+      "partition": "train",
+      "scene": "train-scene-03",
+      "seconds": 6.967359486036003
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 148379,
+      "partition": "train",
+      "scene": "train-scene-03",
+      "seconds": 6.7610096307471395
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 142620,
+      "partition": "train",
+      "scene": "train-scene-04",
+      "seconds": 9.381197175942361
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 142620,
+      "partition": "train",
+      "scene": "train-scene-04",
+      "seconds": 9.583252999931574
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 142620,
+      "partition": "train",
+      "scene": "train-scene-04",
+      "seconds": 8.377818900160491
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 142620,
+      "partition": "train",
+      "scene": "train-scene-04",
+      "seconds": 7.922745141200721
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 142620,
+      "partition": "train",
+      "scene": "train-scene-04",
+      "seconds": 8.868146150372922
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 142620,
+      "partition": "train",
+      "scene": "train-scene-04",
+      "seconds": 7.917168729007244
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 175714,
+      "partition": "train",
+      "scene": "train-scene-05",
+      "seconds": 10.441958425100893
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 175714,
+      "partition": "train",
+      "scene": "train-scene-05",
+      "seconds": 11.677760764956474
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 175714,
+      "partition": "train",
+      "scene": "train-scene-05",
+      "seconds": 9.372910554986447
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 175714,
+      "partition": "train",
+      "scene": "train-scene-05",
+      "seconds": 9.581362625118345
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 175714,
+      "partition": "train",
+      "scene": "train-scene-05",
+      "seconds": 10.967248308006674
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 175714,
+      "partition": "train",
+      "scene": "train-scene-05",
+      "seconds": 9.612286101095378
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 208862,
+      "partition": "train",
+      "scene": "train-scene-06",
+      "seconds": 12.5531035666354
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 208862,
+      "partition": "train",
+      "scene": "train-scene-06",
+      "seconds": 11.462329833302647
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 208862,
+      "partition": "train",
+      "scene": "train-scene-06",
+      "seconds": 10.925066511146724
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 208862,
+      "partition": "train",
+      "scene": "train-scene-06",
+      "seconds": 12.36786902602762
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 208862,
+      "partition": "train",
+      "scene": "train-scene-06",
+      "seconds": 11.546419735997915
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 208862,
+      "partition": "train",
+      "scene": "train-scene-06",
+      "seconds": 11.39902839390561
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 151583,
+      "partition": "train",
+      "scene": "train-scene-07",
+      "seconds": 10.94854718632996
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 151583,
+      "partition": "train",
+      "scene": "train-scene-07",
+      "seconds": 11.668424614705145
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 151583,
+      "partition": "train",
+      "scene": "train-scene-07",
+      "seconds": 9.801918550394475
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 151583,
+      "partition": "train",
+      "scene": "train-scene-07",
+      "seconds": 8.24187441309914
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 151583,
+      "partition": "train",
+      "scene": "train-scene-07",
+      "seconds": 10.102648122236133
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 151583,
+      "partition": "train",
+      "scene": "train-scene-07",
+      "seconds": 9.914029479026794
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 224841,
+      "partition": "train",
+      "scene": "train-scene-08",
+      "seconds": 15.673435984645039
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 224841,
+      "partition": "train",
+      "scene": "train-scene-08",
+      "seconds": 12.936957548838109
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 224841,
+      "partition": "train",
+      "scene": "train-scene-08",
+      "seconds": 13.929728572722524
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 224841,
+      "partition": "train",
+      "scene": "train-scene-08",
+      "seconds": 13.402799554169178
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 224841,
+      "partition": "train",
+      "scene": "train-scene-08",
+      "seconds": 12.805436750873923
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 224841,
+      "partition": "train",
+      "scene": "train-scene-08",
+      "seconds": 12.073437660001218
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 115490,
+      "partition": "train",
+      "scene": "train-scene-09",
+      "seconds": 6.955323104280978
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 115490,
+      "partition": "train",
+      "scene": "train-scene-09",
+      "seconds": 5.880191840231419
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 115490,
+      "partition": "train",
+      "scene": "train-scene-09",
+      "seconds": 7.949785903096199
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 115490,
+      "partition": "train",
+      "scene": "train-scene-09",
+      "seconds": 6.559783996082842
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 115490,
+      "partition": "train",
+      "scene": "train-scene-09",
+      "seconds": 6.36086875712499
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 115490,
+      "partition": "train",
+      "scene": "train-scene-09",
+      "seconds": 7.681635065935552
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 220996,
+      "partition": "train",
+      "scene": "train-scene-10",
+      "seconds": 12.630804494954646
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 220996,
+      "partition": "train",
+      "scene": "train-scene-10",
+      "seconds": 10.0827999538742
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 220996,
+      "partition": "train",
+      "scene": "train-scene-10",
+      "seconds": 12.37048514187336
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 220996,
+      "partition": "train",
+      "scene": "train-scene-10",
+      "seconds": 7.657473247032613
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 220996,
+      "partition": "train",
+      "scene": "train-scene-10",
+      "seconds": 8.2508359788917
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 220996,
+      "partition": "train",
+      "scene": "train-scene-10",
+      "seconds": 9.170313868205994
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 193952,
+      "partition": "train",
+      "scene": "train-scene-11",
+      "seconds": 12.853083682246506
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 193952,
+      "partition": "train",
+      "scene": "train-scene-11",
+      "seconds": 10.318800298962742
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 193952,
+      "partition": "train",
+      "scene": "train-scene-11",
+      "seconds": 11.423748013097793
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 193952,
+      "partition": "train",
+      "scene": "train-scene-11",
+      "seconds": 11.614574298262596
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 193952,
+      "partition": "train",
+      "scene": "train-scene-11",
+      "seconds": 9.81221524393186
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 193952,
+      "partition": "train",
+      "scene": "train-scene-11",
+      "seconds": 11.556717013008893
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 196873,
+      "partition": "train",
+      "scene": "train-scene-12",
+      "seconds": 13.223983962088823
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 196873,
+      "partition": "train",
+      "scene": "train-scene-12",
+      "seconds": 10.275373358745128
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 196873,
+      "partition": "train",
+      "scene": "train-scene-12",
+      "seconds": 11.864734010770917
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 196873,
+      "partition": "train",
+      "scene": "train-scene-12",
+      "seconds": 11.953412388917059
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 196873,
+      "partition": "train",
+      "scene": "train-scene-12",
+      "seconds": 10.06505607208237
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 196873,
+      "partition": "train",
+      "scene": "train-scene-12",
+      "seconds": 12.04566992400214
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 190606,
+      "partition": "train",
+      "scene": "train-scene-13",
+      "seconds": 12.397399405017495
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 190606,
+      "partition": "train",
+      "scene": "train-scene-13",
+      "seconds": 11.19996883906424
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 190606,
+      "partition": "train",
+      "scene": "train-scene-13",
+      "seconds": 10.791334373876452
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 190606,
+      "partition": "train",
+      "scene": "train-scene-13",
+      "seconds": 10.093504133168608
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 190606,
+      "partition": "train",
+      "scene": "train-scene-13",
+      "seconds": 10.016993234865367
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 190606,
+      "partition": "train",
+      "scene": "train-scene-13",
+      "seconds": 10.564545379951596
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 157302,
+      "partition": "train",
+      "scene": "train-scene-14",
+      "seconds": 9.221269497647882
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 157302,
+      "partition": "train",
+      "scene": "train-scene-14",
+      "seconds": 9.537260057870299
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 157302,
+      "partition": "train",
+      "scene": "train-scene-14",
+      "seconds": 9.10064931306988
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 157302,
+      "partition": "train",
+      "scene": "train-scene-14",
+      "seconds": 8.586892925202847
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 157302,
+      "partition": "train",
+      "scene": "train-scene-14",
+      "seconds": 9.68747491762042
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 157302,
+      "partition": "train",
+      "scene": "train-scene-14",
+      "seconds": 8.96518220519647
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 172823,
+      "partition": "validation",
+      "scene": "validation-scene-01",
+      "seconds": 10.533029092941433
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 172823,
+      "partition": "validation",
+      "scene": "validation-scene-01",
+      "seconds": 10.50940257916227
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 172823,
+      "partition": "validation",
+      "scene": "validation-scene-01",
+      "seconds": 9.34949473803863
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 172823,
+      "partition": "validation",
+      "scene": "validation-scene-01",
+      "seconds": 8.307788975071162
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 172823,
+      "partition": "validation",
+      "scene": "validation-scene-01",
+      "seconds": 9.541662332136184
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 172823,
+      "partition": "validation",
+      "scene": "validation-scene-01",
+      "seconds": 9.160294322762638
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 156860,
+      "partition": "validation",
+      "scene": "validation-scene-02",
+      "seconds": 9.228149836882949
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 156860,
+      "partition": "validation",
+      "scene": "validation-scene-02",
+      "seconds": 10.868652956094593
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 156860,
+      "partition": "validation",
+      "scene": "validation-scene-02",
+      "seconds": 8.089999895077199
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 156860,
+      "partition": "validation",
+      "scene": "validation-scene-02",
+      "seconds": 8.340639664791524
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 156860,
+      "partition": "validation",
+      "scene": "validation-scene-02",
+      "seconds": 9.811227157711983
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 156860,
+      "partition": "validation",
+      "scene": "validation-scene-02",
+      "seconds": 7.2368384399451315
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 167053,
+      "partition": "validation",
+      "scene": "validation-scene-03",
+      "seconds": 9.328055842779577
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 167053,
+      "partition": "validation",
+      "scene": "validation-scene-03",
+      "seconds": 9.367346147075295
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 167053,
+      "partition": "validation",
+      "scene": "validation-scene-03",
+      "seconds": 9.417293721809983
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 167053,
+      "partition": "validation",
+      "scene": "validation-scene-03",
+      "seconds": 8.304788916837424
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 167053,
+      "partition": "validation",
+      "scene": "validation-scene-03",
+      "seconds": 9.670841978862882
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 167053,
+      "partition": "validation",
+      "scene": "validation-scene-03",
+      "seconds": 8.85880633117631
+    },
+    {
+      "camera": "CAM_BACK",
+      "features": 194428,
+      "partition": "validation",
+      "scene": "validation-scene-04",
+      "seconds": 13.023598033003509
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "features": 194428,
+      "partition": "validation",
+      "scene": "validation-scene-04",
+      "seconds": 10.37851626612246
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "features": 194428,
+      "partition": "validation",
+      "scene": "validation-scene-04",
+      "seconds": 12.311688342597336
+    },
+    {
+      "camera": "CAM_FRONT",
+      "features": 194428,
+      "partition": "validation",
+      "scene": "validation-scene-04",
+      "seconds": 11.568075773306191
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "features": 194428,
+      "partition": "validation",
+      "scene": "validation-scene-04",
+      "seconds": 10.120025580748916
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "features": 194428,
+      "partition": "validation",
+      "scene": "validation-scene-04",
+      "seconds": 12.08105988893658
+    }
+  ],
+  "stage_scratch": "/tmp/ocamo-staged-exact-cache",
+  "status": "COMPLETE",
+  "tracks": 108
+}

@@ -1,0 +1,197 @@
+{
+  "archive": "A_TEST_SEALED_RESULTS.tar.gz",
+  "archive_bytes": 8204135,
+  "frames_per_result": 40,
+  "results_per_track": 33,
+  "sha256": "508ce49ea56c66cbe6dd22e9a92dc7975efde1963a71d59ab1e5a7db1bcd3a40",
+  "statistics_verified": true,
+  "verified_test_tracks": 108,
+  "verified_weights": [
+    {
+      "bytes": 1578757,
+      "model": "A-C-X0",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A-C-X0.pt",
+      "sha256": "da41b2187faf2c77c4b4b45abb7634338937e97633e8256a810e1f17f957ce24"
+    },
+    {
+      "bytes": 564743,
+      "model": "A-G0-X0",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A-G0-X0.pt",
+      "sha256": "7d1e562c04d63f554206bd5fc4dff8e6c16a770fe2f8bce2227cbda5a2f199e4"
+    },
+    {
+      "bytes": 655947,
+      "model": "A-G0-Xnew",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A-G0-Xnew.pt",
+      "sha256": "989267ecc6326363a7bb69362139f0866500e8e1cb5a2d5018f7f8053853da60"
+    },
+    {
+      "bytes": 1578757,
+      "model": "A-M-X0",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A-M-X0.pt",
+      "sha256": "0bdf68a0af20f9df33bb5dee12557bdc7567db1f56bbb553bc7c81d6f865a864"
+    },
+    {
+      "bytes": 1578757,
+      "model": "A-R-X0",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A-R-X0.pt",
+      "sha256": "37ac28d618c9f57cbb9d08741c180b5ee32c6f31e8038b0c6f9be5df1a2a9f3d"
+    },
+    {
+      "bytes": 1671369,
+      "model": "A-R-Xnew",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A-R-Xnew.pt",
+      "sha256": "6e1615e15d7e5415a95752b7a5434e390d27bbdd63c60693eb4407c0e2aa4a3d"
+    },
+    {
+      "bytes": 656597,
+      "model": "A4-baseline-T1",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A4-baseline-T1.pt",
+      "sha256": "26f800679c5d0744201f34be51ddc84b55e54c797455117e85eb933ab20c6fe0"
+    },
+    {
+      "bytes": 629847,
+      "model": "A4-baseline-T10",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A4-baseline-T10.pt",
+      "sha256": "e6aed3686a2b2bf1daf19b9ef2f479531329fe777e09e750ad4ffa9836871958"
+    },
+    {
+      "bytes": 629847,
+      "model": "A4-baseline-T20",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A4-baseline-T20.pt",
+      "sha256": "fdaf0d3d1be5c8554d3173df28e935617861ba7290db4ee028af9e7800b33d0f"
+    },
+    {
+      "bytes": 629847,
+      "model": "A4-baseline-T40",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A4-baseline-T40.pt",
+      "sha256": "bc71b020f77ce5d39a0eec101d3e8adc2ca9f6a4fb13feb1706bbfe403ae9394"
+    },
+    {
+      "bytes": 635093,
+      "model": "A4-baseline-T5",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A4-baseline-T5.pt",
+      "sha256": "66e383f46d0031b6862ea5c5703132ed1dde3c7dc4cebf8eebde9b94aa73092e"
+    },
+    {
+      "bytes": 630301,
+      "model": "A4-baseline-Tmulti",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A4-baseline-Tmulti.pt",
+      "sha256": "ea1f85c50f2516098d8a2b73a352abd623dc1648656a0022bcfd645ffb648f02"
+    },
+    {
+      "bytes": 1581461,
+      "model": "A4-selected-T1",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A4-selected-T1.pt",
+      "sha256": "b1a769560540a11404e57feb75f944142ddebb90c166c919e928262929b3fe1c"
+    },
+    {
+      "bytes": 738263,
+      "model": "A4-selected-T10",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A4-selected-T10.pt",
+      "sha256": "f81c0d72a1edb007895475ed4855d6d219416f9456fab213b6a2cf9e3a459d3a"
+    },
+    {
+      "bytes": 692887,
+      "model": "A4-selected-T20",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A4-selected-T20.pt",
+      "sha256": "a75a5ee023abe24527a27692aafe3fb51a1fd0c8664dd3dabf2c3d79e2368a08"
+    },
+    {
+      "bytes": 667671,
+      "model": "A4-selected-T40",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A4-selected-T40.pt",
+      "sha256": "43f37ad9957de10f6b3a199eb6a87226777edeebfee021386569ef520d14ac1c"
+    },
+    {
+      "bytes": 834197,
+      "model": "A4-selected-T5",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A4-selected-T5.pt",
+      "sha256": "f02ee2acc5b6b01fd27efa572d3def508a5dd3ff45000836b0b502a161f82399"
+    },
+    {
+      "bytes": 738653,
+      "model": "A4-selected-Tmulti",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/A4-selected-Tmulti.pt",
+      "sha256": "2c0a6896189fb5eca415e094a2bb680a117eed002cfb324bac7dd01bfe3c8eab"
+    },
+    {
+      "bytes": 1671499,
+      "model": "DEV-C-mu1",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/DEV-C-mu1.pt",
+      "sha256": "2e41e14bed1ce3427a7f9944966c958ad98d5032f2b50dc04df89d0cb019c9e1"
+    },
+    {
+      "bytes": 1671629,
+      "model": "DEV-C-mu10",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/DEV-C-mu10.pt",
+      "sha256": "175f32e150652892d79ccbcfa314ee560fe0e948d90c7f264f3303b2cc14c5ea"
+    },
+    {
+      "bytes": 1671629,
+      "model": "DEV-M-hard",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/DEV-M-hard.pt",
+      "sha256": "f71dd05881904f0f3394c3900eef12603ed4dca6ea6596541e23828ab8008e2f"
+    },
+    {
+      "bytes": 1672083,
+      "model": "DEV-M-soft001",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/DEV-M-soft001.pt",
+      "sha256": "7ac5ae284e49beb4a54f74c33195ff9b306bdd1c11698f0fa40d0e1b7e7634b6"
+    },
+    {
+      "bytes": 1671953,
+      "model": "DEV-M-soft01",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/DEV-M-soft01.pt",
+      "sha256": "bfb34a0c64427480b310cbf2adb58439ceea3c296c07140e27a097358d0c294f"
+    },
+    {
+      "bytes": 1672603,
+      "model": "module-X0-matched",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/module-X0-matched.pt",
+      "sha256": "c80167d8b02602d9ee45a2daded107366c0e55b72053678fcf71cf7be4b2140e"
+    },
+    {
+      "bytes": 1672213,
+      "model": "module-Xnew-XJ",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/module-Xnew-XJ.pt",
+      "sha256": "56e8d2965ee45f9caf7f829cde012c37c14f7f3bf56738390cb1cb0fba8916dc"
+    },
+    {
+      "bytes": 1672213,
+      "model": "module-Xnew-XS",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/module-Xnew-XS.pt",
+      "sha256": "c620d81fce21cb31624295f9ebe09c3a000691b1272173f17e95493dbd4be987"
+    },
+    {
+      "bytes": 1672213,
+      "model": "module-Xnew-XV",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/module-Xnew-XV.pt",
+      "sha256": "318b3043f42b907310b9cf8395204395de0964db1acdd8212ae8154411648f7f"
+    },
+    {
+      "bytes": 657765,
+      "model": "seed-baseline-20261128",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/seed-baseline-20261128.pt",
+      "sha256": "7ed78ac0bf0265b5b891cee85d91792203ff3478356b41bdbd654a3d86da09d8"
+    },
+    {
+      "bytes": 657765,
+      "model": "seed-baseline-20261129",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/seed-baseline-20261129.pt",
+      "sha256": "0f5c92e45cd1c4fff4b35a0965555f744a26ff79e6afb9de63e2011823daf453"
+    },
+    {
+      "bytes": 1673509,
+      "model": "seed-selected-20261128",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/seed-selected-20261128.pt",
+      "sha256": "8724369d5007848a72c5bfb22653b125971eaf55745ae78c2fc71045e8479fa6"
+    },
+    {
+      "bytes": 1673509,
+      "model": "seed-selected-20261129",
+      "path": "/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-formal-a-1796069896/line-a/seed-selected-20261129.pt",
+      "sha256": "152b50b71f3edc125f1400175497b6ffa9330b22a03930925311f5f237fe21cf"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+test_schema_and_feature_binding (test_archive.ArchiveTests.test_schema_and_feature_binding) ... ok
+test_streaming_metadata_checks_exact_tokens_and_camera (test_archive.ArchiveTests.test_streaming_metadata_checks_exact_tokens_and_camera) ... ok
+test_box_and_in_region_certificates (test_b1_exact.ExactTests.test_box_and_in_region_certificates) ... ok
+test_exact_and_lower_bound_with_roundoff (test_b1_exact.ExactTests.test_exact_and_lower_bound_with_roundoff) ... ok
+test_hessian_and_coordinates_nonzero_rotvec (test_b1_exact.ExactTests.test_hessian_and_coordinates_nonzero_rotvec) ... ok
+test_stable_neighbors_and_hybrid_approval (test_b1_exact.ExactTests.test_stable_neighbors_and_hybrid_approval) ... ok
+test_strict_and_nonstrict_projection (test_b1_exact.ExactTests.test_strict_and_nonstrict_projection) ... ok
+test_budget_rejection_is_nonmutating (test_common.CommonTests.test_budget_rejection_is_nonmutating) ... ok
+test_frozen_population (test_common.CommonTests.test_frozen_population) ... ok
+test_resume_does_not_run_accepted_operation_again (test_common.CommonTests.test_resume_does_not_run_accepted_operation_again) ... ok
+test_camera_right_derivatives_with_skew (test_line_a.Descriptors.test_camera_right_derivatives_with_skew) ... ok
+test_history_is_strictly_prior_and_resets (test_line_a.Descriptors.test_history_is_strictly_prior_and_resets) ... ok
+test_image_rotation_hessian_and_leakage (test_line_a.Descriptors.test_image_rotation_hessian_and_leakage) ... ok
+test_all_disjoint_windows_cover_forty (test_line_a.Responses.test_all_disjoint_windows_cover_forty) ... ok
+test_joint_oracle_feasible_but_individual_optima_conflict (test_line_a.Responses.test_joint_oracle_feasible_but_individual_optima_conflict) ... ok
+test_margin_smooth_approaches_minimum (test_line_a.Responses.test_margin_smooth_approaches_minimum) ... ok
+test_max_margin_and_frontier (test_line_a.Responses.test_max_margin_and_frontier) ... ok
+test_projection_and_frame_mass (test_line_a.Responses.test_projection_and_frame_mass) ... ok
+test_projection_descent_budget (test_line_a.Responses.test_projection_descent_budget) ... ok
+test_r_gradient_and_equivalent_weight (test_line_a.Responses.test_r_gradient_and_equivalent_weight) ... ok
+test_signed_even_and_window_normalization (test_line_a.Responses.test_signed_even_and_window_normalization) ... ok
+test_bounded_epoch_restart_and_immutable_configuration (test_line_a.Runner.test_bounded_epoch_restart_and_immutable_configuration) ... ok
+test_zero_not_success_and_scene_bootstrap (test_line_a.Runner.test_zero_not_success_and_scene_bootstrap) ... ok
+test_historical_relative_candidate_is_translated_to_native (test_line_a_bank.BankTests.test_historical_relative_candidate_is_translated_to_native) ... ok
+test_adaptive_region_exact_fallback_and_integrated_controls (test_line_b_search.SearchTests.test_adaptive_region_exact_fallback_and_integrated_controls) ... ok
+test_budget_future_and_identity (test_line_b_search.SearchTests.test_budget_future_and_identity) ... ok
+test_candidate_sequence_accounting (test_line_b_search.SearchTests.test_candidate_sequence_accounting) ... ok
+test_direct_grid_powell_and_bounded_budgets (test_line_b_search.SearchTests.test_direct_grid_powell_and_bounded_budgets) ... ok
+test_online_causal_budget_and_resume (test_line_b_search.SearchTests.test_online_causal_budget_and_resume) ... ok
+test_reference_versions_and_metrics (test_line_b_search.SearchTests.test_reference_versions_and_metrics) ... ok
+test_trust_validates_actual_descent_and_indefinite_hard_case (test_line_b_search.SearchTests.test_trust_validates_actual_descent_and_indefinite_hard_case) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.669s
+
+OK

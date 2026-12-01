@@ -1,0 +1,21 @@
+{
+  "result": "Line A evaluation completed on isolated CPU; provider stop independently read back",
+  "provider_status": "EXITED",
+  "stop_readback_utc": "2026-12-01T15:30:50.999659+00:00",
+  "evaluation_elapsed_seconds": 4319.824256896973,
+  "accepted": 108,
+  "exit_codes": [
+    0
+  ],
+  "a_b_billing_attribution": "Phase II project-wide and pilot resource figures appear in their historical reports. Final per-Line-A attribution across all pods is not in the sealed evidence set.",
+  "closure_evaluation_provider_billing": {
+    "currency": "USD",
+    "cpu": 0.14884267933666706,
+    "disk": 0.0037037041038274765,
+    "total": 0.15254638344049454,
+    "records": 2,
+    "start_utc": "2026-12-01T12:00:00Z",
+    "end_utc": "2026-12-01T18:00:00Z",
+    "scope": "Line A closure evaluation Pod only; excludes earlier training and other runs"
+  }
+}

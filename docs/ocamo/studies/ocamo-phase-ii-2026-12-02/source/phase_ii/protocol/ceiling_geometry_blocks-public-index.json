@@ -1,0 +1,12 @@
+{
+  "blocks_by_condition": {
+    "sigma1_seed0": 36,
+    "sigma1_seed1": 36,
+    "sigma3_seed0": 36,
+    "sigma3_seed1": 36,
+    "sigma5_seed0": 36,
+    "sigma5_seed1": 36
+  },
+  "original_sha256": "699d278d9826041de49548ef3954eaebc8d1c9d846f2e754968708fa5d861c10",
+  "revision": "e803cef"
+}
