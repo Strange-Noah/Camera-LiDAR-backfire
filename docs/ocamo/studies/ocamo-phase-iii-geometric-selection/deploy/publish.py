@@ -1,4 +1,4 @@
-import argparse, base64, concurrent.futures, hashlib, json, subprocess
+import argparse, base64, concurrent.futures, gzip, hashlib, json, subprocess
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
@@ -29,7 +29,42 @@ def ask(method,path,data=None,kind=None):
 ref=ask("GET","/git/ref/"+branch)
 assert ref["object"]["sha"]==opts.parent
 base_tree=ask("GET","/git/commits/"+opts.parent)["tree"]["sha"]
-files={name:(opts.root/name).read_bytes() for name in opts.paths}
+
+def publication_files(names):
+    paths={}
+    limit=8*1024**2
+    for name in names:
+        source=opts.root/name
+        original=source.read_bytes()
+        if len(original)<=limit or not name.endswith(".jsonl.gz"):
+            paths[name]=original
+            continue
+        prefix=name.removesuffix(".jsonl.gz")
+        parts=[]
+        with gzip.open(source,"rb") as stream:
+            header=next(stream)
+            lines=[]
+            def put(chunk):
+                combined=gzip.compress(header+b"".join(chunk),mtime=0)
+                if len(combined)>limit:
+                    if len(chunk)<2:raise ValueError("individual scientific unit exceeds package limit")
+                    pivot=len(chunk)//2
+                    put(chunk[:pivot]);put(chunk[pivot:]);return
+                part=f"{prefix}-part-{len(parts)+1:03}.jsonl.gz"
+                paths[part]=combined
+                parts.append({"path":Path(part).name,"sha256":hashlib.sha256(combined).hexdigest(),
+                    "bytes":len(combined),"records":len(chunk)})
+            for item in stream:
+                lines.append(item)
+                if len(lines)==40:put(lines);lines=[]
+            if lines:put(lines)
+        meta={"format":"gzip JSONL with one repeated stage header per part",
+              "original_unsharded_sha256":hashlib.sha256(original).hexdigest(),
+              "original_records":sum(x["records"] for x in parts),"parts":parts}
+        paths[prefix+"-index.json"]=(json.dumps(meta,indent=2)+"\n").encode()
+    return paths
+
+files=publication_files(opts.paths)
 def blob(v):
     name,data=v
     oid=hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest()
