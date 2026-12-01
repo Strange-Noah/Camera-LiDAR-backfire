@@ -1,0 +1,54 @@
+{
+  "commit": "8ca2e58fb99ff20819ae5871b4825103935dbae6",
+  "blobs": 36,
+  "byte_verified": [
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "dea1581c91b526dabddb27819903007a1fb50956eb07ea965b5adfc321ae2c83"
+    },
+    {
+      "path": "CONFIG.json",
+      "sha256": "54cf5164fdc489838b49eb732139be908e8359842a61edef5f8deaff8ae4b694"
+    },
+    {
+      "path": "POPULATION_MANIFEST.json",
+      "sha256": "3facf823ae064b7a5523dd8cb97ff7c73402bc2e151e8aeed45940b74b7cedc9"
+    },
+    {
+      "path": "ACCEPTANCE.json",
+      "sha256": "3e9153298dc49f8d8a418544d0710fb2257a1824173cadd983754c8770d6f45c"
+    },
+    {
+      "path": "LINE_A_I_REPORT.md",
+      "sha256": "a7b3239330176e915fb93b2d878a1e9f9d4c4d9c6848ed79ce076efb95ebe016"
+    },
+    {
+      "path": "LINE_A_II_REPORT.md",
+      "sha256": "9e13542864539390aaec9013b67d8d519103a61d034867e2133a9222b04052bd"
+    },
+    {
+      "path": "RECOVERY.md",
+      "sha256": "ca6edd19c1df57df84fbacb59f30ad70426796cc83719cf5389f158267bccbc4"
+    },
+    {
+      "path": "phase_iii/teacher.py",
+      "sha256": "8bb699be1479e0df3179aa7976be17e5c7b023c96c7c53988d27e29890ae5047"
+    },
+    {
+      "path": "phase_iii/networks.py",
+      "sha256": "ab41351f7f19a45bedce65e4ded6d2b407b3351f3c9edc6abcc4d40f45451254"
+    },
+    {
+      "path": "results/synthetic-ground-truth.jsonl.gz",
+      "sha256": "7f67cdbf9c14e559636c78c2142757a48c5cbee49ebb30c87a1ec9ce0aa3d153"
+    },
+    {
+      "path": "results/synthetic-model-cases.jsonl.gz",
+      "sha256": "e8bf2bcbd8fb109d3545e40ac465acb158c4a32daeffeffcf21be5b3a8437001"
+    }
+  ],
+  "status": "GITHUB_READBACK_PASS",
+  "scope": "synthetic-verified preparation checkpoint",
+  "scientific_closure": false,
+  "verified_at_utc": "2026-12-01T18:56:11.040273+00:00"
+}
