@@ -1,0 +1,16 @@
+{
+  "as_of_utc": "2026-12-01T18:47:41+00:00",
+  "phase_ii_known_pods_posted_usd": 8.90803649299778,
+  "all_account_pods_in_query_posted_usd": 8.918854980147444,
+  "phase_ii_pre_B_recovery_conservative_upper": 8.71823,
+  "line_b_status": "RUNNING",
+  "line_b_posted": 0.2728966017020866,
+  "line_b_estimated_unposted_upper": 0.11243303938392946,
+  "line_b_remaining_lease_usd": 2.1484064233461293,
+  "line_b_safety_trigger_utc": "2026-12-02T13:50:41+00:00",
+  "standing_storage_remaining_reserve_usd": 0.3889348798666142,
+  "stop_recovery_reserve_usd": 0.3,
+  "phase_ii_plus_reserves_upper_usd": 11.940900944298761,
+  "authorization_usd": 15,
+  "phase_iii_remaining_authorization_upper_usd": 3.059099055701239
+}

@@ -1,0 +1,21 @@
+{
+  "frozen_population": {"train_tracks": 84, "validation_tracks": 24, "historical_test_tracks": 108, "frames_per_track": 40, "a0_pilot_tracks": 12},
+  "phase_ii_baseline": "1c8191b73eedd34561733a2536c5ff2b463bbba8",
+  "phase_ii_evidence_commit": "4d8b408e5e14d3cd1575f36273fc2cc30456935d",
+  "selection": {"use_historical_test": false, "schedule": "T1", "landscape_frames": [0, 9, 19, 29, 39], "max_final_arms": 7},
+  "geometry": {"sigma_px": 9, "neighbors": 10, "native_cube_deg": 18, "coarse_deg": [-18, -9, 0, 9, 18], "refine_deg": [4.5, 1.5, 0.5, 0.1, 0.02],
+    "radii_deg": [0.005, 0.01, 0.05, 0.1, 0.25, 0.5, 1, 2, 5, 10]},
+  "teachers": {"weight_cap": 4, "certificate_tolerance": 1e-7, "effective_mass_main_beta": 0.5, "effective_mass_pilot_beta": [0.25, 0.5, 0.75],
+    "conditional_c_plus_alpha": 0.5, "max_accepted_exchanges": 20, "enter_leave_candidates": 16},
+  "binary_validation": {"max_success_05_drop_fraction": 0.05, "max_held_out_correct_drop_fraction": 0.01, "max_mean_so3_increase_deg": 0.05},
+  "synthetic": {"train_cases": 256, "validation_cases": 64, "unseen_cases": 24, "sizes": [12, 16], "seed": 20261127, "mirror_iterations": [16, 64], "mirror_eta": [0.1, 1, 10]},
+  "formal_training": {"epochs": 30, "track_updates_per_epoch": 84, "optimizer": "AdamW", "learning_rate": 0.001, "weight_decay": 0.01, "seeds": [20261127, 20261128, 20261129],
+    "smooth_start_temperature": 1, "smooth_final_temperature": 0.2, "anneal_epochs": 20},
+  "statistical": {"paired_unit": "scene", "bootstrap_draws": 2000, "bootstrap_seed": 20261130},
+  "execution": {
+    "authorization_usd": 15,
+    "cloud_job_admitted": false,
+    "historical_test_admitted": false,
+    "reason": "No confirmed Phase III paid admission, verified M weight inventory, real throughput, or full stage-controller acceptance."
+  }
+}

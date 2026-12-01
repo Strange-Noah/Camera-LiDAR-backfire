@@ -1,0 +1,32 @@
+{
+  "stage": "synthetic",
+  "config_sha256": "54cf5164fdc489838b49eb732139be908e8359842a61edef5f8deaff8ae4b694",
+  "dependencies": {},
+  "status": "accepted",
+  "outputs": [
+    {
+      "path": "synthetic-summary.json",
+      "sha256": "57dcfa9d0e5787f391b90591d3747f7804e593dcf751edd9689a71a19e6ab52f"
+    },
+    {
+      "path": "synthetic-ground-truth.jsonl.gz",
+      "sha256": "7f67cdbf9c14e559636c78c2142757a48c5cbee49ebb30c87a1ec9ce0aa3d153"
+    },
+    {
+      "path": "synthetic-model-summary.json",
+      "sha256": "66e75441da7b7d4a6141dd6e7455613abf130bac5805984d09ebf6ebf52e12c0"
+    },
+    {
+      "path": "synthetic-model-cases.jsonl.gz",
+      "sha256": "e8bf2bcbd8fb109d3545e40ac465acb158c4a32daeffeffcf21be5b3a8437001"
+    },
+    {
+      "path": "test-log.txt",
+      "sha256": "7b69de023538d2c1fbe02d40d2f829b5f13c71d9ed32d1ed818a795c5764ef65"
+    },
+    {
+      "path": "mirror-grid-synthetic.csv",
+      "sha256": "1f05c181443c3f02e7fb7d1701e703d2cc105a655f63b387f315c61a37e279d3"
+    }
+  ]
+}

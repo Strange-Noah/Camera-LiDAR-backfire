@@ -1,0 +1,7 @@
+# Shared fixed-weight landscape benchmark
+
+The finite bank uses the native correction rotvec cube. The common bank evaluates the 125 coarse points, available original archive candidates, the initial correction, the exact GT and right-composed radial probes. Every retained minimum and its geodesically separated competitor generate a common 26-neighbor refinement stencil at 4.5°, 1.5°, 0.5°, 0.1° and 0.02°. Every weight column sees every accepted proposal. Loss terms are accumulated in float64 and evaluated once per candidate on a single prepared camera frame. Independent evaluation of each column on synthetic terms agrees with shared matrix evaluation.
+
+Stored outputs distinguish the lowest evaluated candidate, maximum near-tie SO(3) error, success at four thresholds, GT-to-far gap at four thresholds, near-to-far competition, refinement changes and the count of competitive far candidates. A flat objective can include GT and still have a large tie-set error. Extrema of this finite bank carry no global certificate.
+
+The real adapter uses the Phase II exact ten-neighbor evaluator and signed responses on fully aligned feature IDs. Real fixed-frame candidate timings, actual cache reuse, memory, and rowwise scalar parity remain unmeasured. The Train pilot is 60 banks, Validation is 120, and Historical Test is 540. Those are frozen intended coverage counts. [Implementation](phase_iii/geometry.py) · [frozen protocol](PROTOCOL.md) · [tests](tests/test_math.py).

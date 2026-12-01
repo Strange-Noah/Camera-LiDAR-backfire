@@ -1,0 +1,54 @@
+{
+  "status": "SYNTHETIC_VERIFIED_PREPARATION",
+  "scientific_closure": false,
+  "cloud_deploy": false,
+  "additional_paid_compute_usd": 0,
+  "local_runtime": {
+    "python": "3.15",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.15.0",
+    "platform": "macOS CPU"
+  },
+  "synthetic_exact_cases": {
+    "train": 256,
+    "validation": 64,
+    "unseen": 24
+  },
+  "synthetic_model_configurations": 5,
+  "synthetic_scored_model_cases": 440,
+  "local_tests_passed": 18,
+  "protocol_gates": {
+    "1_original_scalar_loss": "USES_UNCHANGED_PHASE_II_EVALUATOR; PHASE_III_REAL_PARITY_NOT_RUN",
+    "2_shared_Loss": "PASS_SYNTHETIC",
+    "3_native_so3": "PASS_SYNTHETIC",
+    "4_response_transform": "PASS_SYNTHETIC",
+    "5_primal_dual": "PASS_SYNTHETIC",
+    "6_contribution_identity": "PASS_SYNTHETIC",
+    "7_discrete_perturbation": "PASS_SYNTHETIC",
+    "8_bounded_mass": "PASS_SYNTHETIC",
+    "9_observed_mass_projection": "PASS_SYNTHETIC",
+    "10_projection_gradient": "PASS_SYNTHETIC",
+    "11_track_gradient": "PASS_SYNTHETIC",
+    "12_permutation": "PASS_SYNTHETIC",
+    "13_combination_truth": "PASS_SYNTHETIC",
+    "14_joint_solver": "PASS_SYNTHETIC",
+    "15_shared_candidate_scoring": "PASS_SYNTHETIC",
+    "16_historical_test_gate": "PASS_LOCAL_DEPENDENCY_TEST; NO_REAL_TEST",
+    "17_no_runtime_privileged_inputs": "SYNTHETIC_INTERFACES_ONLY; REAL_FEATURE_PIPELINE_NOT_ACCEPTED",
+    "18_resume": "RECEIPT_IDENTITY_VERIFIED; REAL_INTERRUPTION_REPLAY_PENDING",
+    "19_budget_stop": "LEASE_ADMISSION_SIMULATED; INDEPENDENT_PROVIDER_STOP_NOT_VERIFIED",
+    "20_readback": "PUBLIC_RECORDS_ONLY; RESTRICTED_VOLUME_AUDIT_PENDING"
+  },
+  "remaining": [
+    "separate Phase III paid admission confirmation",
+    "authorized EU-RO-1 input and original M vectors readback",
+    "Phase II missing G0/Validation files",
+    "real pilots and validation",
+    "real stage orchestrator and independent termination verification",
+    "all formal A-II runs",
+    "Historical Test and online evaluation",
+    "complete scientific archive after real execution"
+  ],
+  "line_b": "Existing run unchanged. No Phase III evidence enters Line B selection."
+}

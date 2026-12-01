@@ -1,0 +1,180 @@
+{
+  "scope": "Public Phase III preparation checkpoint",
+  "files": [
+    {
+      "path": "ACCEPTANCE.json",
+      "bytes": 2158,
+      "sha256": "3e9153298dc49f8d8a418544d0710fb2257a1824173cadd983754c8770d6f45c"
+    },
+    {
+      "path": "CONFIG.json",
+      "bytes": 1817,
+      "sha256": "54cf5164fdc489838b49eb732139be908e8359842a61edef5f8deaff8ae4b694"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 951,
+      "sha256": "6f5f7ca5d06fb8aec66b6ac292448ccbd2612b4192eabf38af6a7c963d9472c4"
+    },
+    {
+      "path": "LANDSCAPE_BENCHMARK.md",
+      "bytes": 1483,
+      "sha256": "d2c84399d2b5f5c99138f9447ef7bdc8e6ed71f4f34d3df17c4f52cd28ea8c27"
+    },
+    {
+      "path": "LINE_A_II_REPORT.md",
+      "bytes": 2131,
+      "sha256": "9e13542864539390aaec9013b67d8d519103a61d034867e2133a9222b04052bd"
+    },
+    {
+      "path": "LINE_A_I_REPORT.md",
+      "bytes": 2014,
+      "sha256": "a7b3239330176e915fb93b2d878a1e9f9d4c4d9c6848ed79ce076efb95ebe016"
+    },
+    {
+      "path": "POPULATION_MANIFEST.json",
+      "bytes": 778,
+      "sha256": "3facf823ae064b7a5523dd8cb97ff7c73402bc2e151e8aeed45940b74b7cedc9"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "bytes": 44830,
+      "sha256": "dea1581c91b526dabddb27819903007a1fb50956eb07ea965b5adfc321ae2c83"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1445,
+      "sha256": "25086ea8574d4a72ac6c8ad93cd9906a67cc272cbd18c9c5f2db676f19cd5791"
+    },
+    {
+      "path": "RECOVERY.md",
+      "bytes": 1528,
+      "sha256": "ca6edd19c1df57df84fbacb59f30ad70426796cc83719cf5389f158267bccbc4"
+    },
+    {
+      "path": "RESOURCE_PLAN.md",
+      "bytes": 1993,
+      "sha256": "5e6e3b67e7623779eed3d51c4af6c2dc11d11d9ff18107dcb95dbd282ebfc64e"
+    },
+    {
+      "path": "SCIENTIFIC_SUMMARY.md",
+      "bytes": 800,
+      "sha256": "cd6c64700d1f6fd7a06f69de00d171c5956c4d34d1ea06c53f780492b7a20df9"
+    },
+    {
+      "path": "phase_iii/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "phase_iii/admission.py",
+      "bytes": 1529,
+      "sha256": "bffb26d0f5c63c84019bfd58b96b638c85b38a7aa6653d76af2d49687a28a3e7"
+    },
+    {
+      "path": "phase_iii/diagnostics.py",
+      "bytes": 3906,
+      "sha256": "968fc4bb40816339fba210b8aaa4e9c182727ebb166e4c677ca77ef35dbbab68"
+    },
+    {
+      "path": "phase_iii/geometry.py",
+      "bytes": 6833,
+      "sha256": "ca4fd3b43c74318bb12903a6102a52a8674a64cbb9b65507a3cb6ff273630416"
+    },
+    {
+      "path": "phase_iii/networks.py",
+      "bytes": 7343,
+      "sha256": "ab41351f7f19a45bedce65e4ded6d2b407b3351f3c9edc6abcc4d40f45451254"
+    },
+    {
+      "path": "phase_iii/pilot.py",
+      "bytes": 12003,
+      "sha256": "1d7d9ed62f8c280c842c6d31054a644e058a0b549de769bc62882d716698411c"
+    },
+    {
+      "path": "phase_iii/stages.py",
+      "bytes": 2415,
+      "sha256": "9d22698d2f05e16e89bfd562250ac2b3ea93123acc1d279c6ba0feb1309fa783"
+    },
+    {
+      "path": "phase_iii/synthetic.py",
+      "bytes": 3372,
+      "sha256": "a86af42e8a87d7852b4a637483727112874859e43c6243092083af27f71a4a77"
+    },
+    {
+      "path": "phase_iii/synthetic_models.py",
+      "bytes": 5175,
+      "sha256": "cbef3d05b23b3d139d4403c1ab90ecc52d50dc68f81cfd73ecd2ece133a145ae"
+    },
+    {
+      "path": "phase_iii/teacher.py",
+      "bytes": 11445,
+      "sha256": "8bb699be1479e0df3179aa7976be17e5c7b023c96c7c53988d27e29890ae5047"
+    },
+    {
+      "path": "phase_iii/volume_audit.py",
+      "bytes": 3688,
+      "sha256": "56a8ace07ef95f12107e13e80f0682d4b396211534a9be5659014b248370ed2b"
+    },
+    {
+      "path": "requirements-synthetic.txt",
+      "bytes": 55,
+      "sha256": "d3453cfc1c4979f22d8692dee0ddc6de1a45fb13a302dbc82bce039a8209727b"
+    },
+    {
+      "path": "results/mirror-grid-synthetic.csv",
+      "bytes": 1554,
+      "sha256": "1f05c181443c3f02e7fb7d1701e703d2cc105a655f63b387f315c61a37e279d3"
+    },
+    {
+      "path": "results/resource-provider-accounting.json",
+      "bytes": 711,
+      "sha256": "f27ab25f930fa0fb3af9a4c67f7070378c107fc2a0205d0a65131080d7c821e2"
+    },
+    {
+      "path": "results/synthetic-ground-truth.jsonl.gz",
+      "bytes": 2303616,
+      "sha256": "7f67cdbf9c14e559636c78c2142757a48c5cbee49ebb30c87a1ec9ce0aa3d153"
+    },
+    {
+      "path": "results/synthetic-model-cases.jsonl.gz",
+      "bytes": 18902,
+      "sha256": "e8bf2bcbd8fb109d3545e40ac465acb158c4a32daeffeffcf21be5b3a8437001"
+    },
+    {
+      "path": "results/synthetic-model-summary.json",
+      "bytes": 6489,
+      "sha256": "66e75441da7b7d4a6141dd6e7455613abf130bac5805984d09ebf6ebf52e12c0"
+    },
+    {
+      "path": "results/synthetic-summary.json",
+      "bytes": 407,
+      "sha256": "57dcfa9d0e5787f391b90591d3747f7804e593dcf751edd9689a71a19e6ab52f"
+    },
+    {
+      "path": "results/synthetic.json",
+      "bytes": 1011,
+      "sha256": "67bc5b6590ee1f95d46e0444c321e3155df184fc8fcea270b5cec8b93adf7bab"
+    },
+    {
+      "path": "results/test-log.txt",
+      "bytes": 99,
+      "sha256": "7b69de023538d2c1fbe02d40d2f829b5f13c71d9ed32d1ed818a795c5764ef65"
+    },
+    {
+      "path": "tests/test_math.py",
+      "bytes": 3807,
+      "sha256": "4d52c98578b9681b6927928dc264991793158479e3f766e148d9fab0511783b3"
+    },
+    {
+      "path": "tests/test_networks.py",
+      "bytes": 2168,
+      "sha256": "70351687deeb384c5a30607b07dc0c12d44a51bf8cf8512e0d23d247a3b07d63"
+    },
+    {
+      "path": "tests/test_stage_state.py",
+      "bytes": 1756,
+      "sha256": "fdd29530d553ceede3121bf51e18f1d0bbb3de8d7ff4b812adb8f6585ed029dc"
+    }
+  ]
+}

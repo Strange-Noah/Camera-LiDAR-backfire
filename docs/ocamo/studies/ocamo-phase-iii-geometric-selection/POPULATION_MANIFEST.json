@@ -1,0 +1,11 @@
+{
+  "restricted_original": "phase_ii/protocol/population.json",
+  "source_commit": "4d8b408e5e14d3cd1575f36273fc2cc30456935d",
+  "sha256": "f8d9968f91812e0342a0dfac8128d9c3ba154100aa1a98841613a770312280ab",
+  "public_index": "../ocamo-phase-ii-2026-12-02/source/phase_ii/protocol/population-public-index.json",
+  "recovery": "../ocamo-phase-ii-2026-12-02/RECOVERY.md",
+  "counts": {"train": {"scenes":14,"tracks":84,"frames":3360},"validation":{"scenes":4,"tracks":24,"frames":960},
+    "historical-test":{"scenes":18,"tracks":108,"frames":4320}},
+  "original_a0_pilot": {"scenes":12,"tracks":12,"frames":480,"landscape_frames_per_track":5},
+  "historical_test_policy": "No evaluation data enters teacher or method selection. This is the previously exposed historical split."
+}

@@ -1,0 +1,17 @@
+{
+  "train": {
+    "cases": 256,
+    "mean_relaxation_gap": 0.33253851940609913,
+    "max_relaxation_gap": 1.0743732236852503
+  },
+  "validation": {
+    "cases": 64,
+    "mean_relaxation_gap": 0.34007360111178103,
+    "max_relaxation_gap": 1.0893826529954023
+  },
+  "unseen-combinations": {
+    "cases": 24,
+    "mean_relaxation_gap": 0.36638867512923984,
+    "max_relaxation_gap": 1.0901237149969019
+  }
+}
