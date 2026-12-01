@@ -1,0 +1,25 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "6f67cca93c0276e17ddec40e4d0677b394a43b07238dfee91cba2c2bc7a38904",
+  "original_records": 60,
+  "parts": [
+    {
+      "path": "landscape-part-001.jsonl.gz",
+      "sha256": "1a034743db65613ff10dc762e188162bcf5797dbd4af5a7bbfc63e417a6a0000",
+      "bytes": 7631741,
+      "records": 20
+    },
+    {
+      "path": "landscape-part-002.jsonl.gz",
+      "sha256": "9932228f59abbfe54a475b8f441ce7cb4ce6f5c5fbd7f08c1ade7af6fea88baf",
+      "bytes": 7860457,
+      "records": 20
+    },
+    {
+      "path": "landscape-part-003.jsonl.gz",
+      "sha256": "2855054d3827f09634288ae744d3e38aa98e9d357b52c161e3360f0576e6b606",
+      "bytes": 7564185,
+      "records": 20
+    }
+  ]
+}
