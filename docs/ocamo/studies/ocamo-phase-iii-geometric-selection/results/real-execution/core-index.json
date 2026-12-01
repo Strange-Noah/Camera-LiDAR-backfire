@@ -1,0 +1,79 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "77febedd7cdcac65d48a6b373b78988ec5650478e6bd2882c74dfdbdb600ba6a",
+  "original_records": 480,
+  "parts": [
+    {
+      "path": "core-part-001.jsonl.gz",
+      "sha256": "a841ed2abc9907fa5ba26fdb1a692f7e46041ba0e65ced31596570de02596a66",
+      "bytes": 3887498,
+      "records": 40
+    },
+    {
+      "path": "core-part-002.jsonl.gz",
+      "sha256": "5ebd9dc50d683cfab957989d741ff62c29896d164f52e6ceaaec876d8ef269e8",
+      "bytes": 3931444,
+      "records": 40
+    },
+    {
+      "path": "core-part-003.jsonl.gz",
+      "sha256": "f75dfaa1aae3f9ca2bbb8f055eaba62ddbe6b11da11b63e004bda4c1937b92a0",
+      "bytes": 3843607,
+      "records": 40
+    },
+    {
+      "path": "core-part-004.jsonl.gz",
+      "sha256": "0070034cbac41dfd08770f9e7703674055105f3bf8cdee3ca64959f77311427c",
+      "bytes": 3795180,
+      "records": 40
+    },
+    {
+      "path": "core-part-005.jsonl.gz",
+      "sha256": "375b56709503660197ff64df7e62629f7b5a1842c2114c9eb5d97740928b8375",
+      "bytes": 3893876,
+      "records": 40
+    },
+    {
+      "path": "core-part-006.jsonl.gz",
+      "sha256": "f5ddf96b6734e810adbdb52056ea60bf1983b8ef16013694e9da6716dd08a869",
+      "bytes": 3891899,
+      "records": 40
+    },
+    {
+      "path": "core-part-007.jsonl.gz",
+      "sha256": "c656cbbe710730cfddaf389fd8639da5b99d0a116ce9139ef193f396a5c4a8be",
+      "bytes": 3707271,
+      "records": 40
+    },
+    {
+      "path": "core-part-008.jsonl.gz",
+      "sha256": "50b677c33b5740a1d56ec5063ed0b63e3af55eb7eca1de7b3f5236ac3f45918c",
+      "bytes": 3991426,
+      "records": 40
+    },
+    {
+      "path": "core-part-009.jsonl.gz",
+      "sha256": "99d3c9404e4ee7b5e035f381c0b298a9045cc50476b2315c24825e78e656bde7",
+      "bytes": 3934888,
+      "records": 40
+    },
+    {
+      "path": "core-part-010.jsonl.gz",
+      "sha256": "39c9b90aa3aaa983fea67184a6782190888e40bd114ae7a4e7cd38f3ebe5fd7d",
+      "bytes": 3846730,
+      "records": 40
+    },
+    {
+      "path": "core-part-011.jsonl.gz",
+      "sha256": "261fdfb2a9efde12c1960dc9aab74d86791bf7a35f70383b2355769da460a92a",
+      "bytes": 3888265,
+      "records": 40
+    },
+    {
+      "path": "core-part-012.jsonl.gz",
+      "sha256": "ec46751e52423e92ad1d78f754a8dc94ff31d83b140fd293df10b7bea1e7cb8c",
+      "bytes": 3835418,
+      "records": 40
+    }
+  ]
+}
