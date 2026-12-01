@@ -16,3 +16,7 @@ python -B -m phase_iii.synthetic_models /tmp/ocamo-phase-iii-model-cases.jsonl.g
 ```
 
 The synthetic macOS dependency versions document this test run. They are not the cloud parity receipt. The approved Linux Phase II source and environment are the starting point for cloud integration. Phase II A Test is isolated from Line B and is excluded from Phase III model selection.
+
+### Actual-data admission
+
+Follow the [real execution and recovery](REAL_EXECUTION.md), including the additional [source and admission evidence](results/real-admission/). The introduction above refers to the original preparation checkpoint.

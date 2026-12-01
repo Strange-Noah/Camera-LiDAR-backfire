@@ -1,5 +1,5 @@
 {
-  "scope": "Public Phase III preparation checkpoint",
+  "scope": "Phase III preparation and staged real execution evidence",
   "files": [
     {
       "path": "ACCEPTANCE.json",
@@ -43,8 +43,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 1445,
-      "sha256": "25086ea8574d4a72ac6c8ad93cd9906a67cc272cbd18c9c5f2db676f19cd5791"
+      "bytes": 1687,
+      "sha256": "82b1998fa952c19bb2a24830046e7fff01c3f802f3804041456e74d20cb377d8"
+    },
+    {
+      "path": "REAL_EXECUTION.md",
+      "bytes": 3761,
+      "sha256": "4705c72354b47f90e67f2df886306b5134ba48ce119acef1054f24c8cc3325de"
     },
     {
       "path": "RECOVERY.md",
@@ -62,6 +67,21 @@
       "sha256": "cd6c64700d1f6fd7a06f69de00d171c5956c4d34d1ea06c53f780492b7a20df9"
     },
     {
+      "path": "deploy/bootstrap.sh",
+      "bytes": 2666,
+      "sha256": "c375c4aa0d81df173ed11bfcd7134ae95c0e39bd9832b0237b9202b9c5d3e9c4"
+    },
+    {
+      "path": "deploy/lease.py",
+      "bytes": 14807,
+      "sha256": "da7a575ea7f22e232e96cd5c202967b493e88cc17fe818f6f60c4342fc206f9f"
+    },
+    {
+      "path": "deploy/safety.sh",
+      "bytes": 1118,
+      "sha256": "01209513889d4f1417fa1c85a076271dd6603e6b258b51fc4c3275b955d9cedf"
+    },
+    {
       "path": "phase_iii/__init__.py",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -77,6 +97,11 @@
       "sha256": "968fc4bb40816339fba210b8aaa4e9c182727ebb166e4c677ca77ef35dbbab68"
     },
     {
+      "path": "phase_iii/execution.py",
+      "bytes": 14027,
+      "sha256": "7c7bee21caaea2b70b1a081c3184260496601cc84e4f6a9b4bfd8400472e0fda"
+    },
+    {
       "path": "phase_iii/geometry.py",
       "bytes": 6833,
       "sha256": "ca4fd3b43c74318bb12903a6102a52a8674a64cbb9b65507a3cb6ff273630416"
@@ -90,6 +115,11 @@
       "path": "phase_iii/pilot.py",
       "bytes": 12003,
       "sha256": "1d7d9ed62f8c280c842c6d31054a644e058a0b549de769bc62882d716698411c"
+    },
+    {
+      "path": "phase_iii/run.py",
+      "bytes": 19547,
+      "sha256": "dbc878472ebcd6160178824d52c0d560ca8789e48590e1d3e336053b00b1cd72"
     },
     {
       "path": "phase_iii/stages.py",
@@ -125,6 +155,31 @@
       "path": "results/mirror-grid-synthetic.csv",
       "bytes": 1554,
       "sha256": "1f05c181443c3f02e7fb7d1701e703d2cc105a655f63b387f315c61a37e279d3"
+    },
+    {
+      "path": "results/real-admission/deployed-source-r2.tar.gz",
+      "bytes": 36256,
+      "sha256": "bd660b9306ad250cf40c69b22d5f6004b14363e5513a2569d7ff9d990b3f47f4"
+    },
+    {
+      "path": "results/real-admission/duplicate-qualifier-stop.json",
+      "bytes": 96,
+      "sha256": "9ba329e63362385e2a1c13b343ce1a87fe426f09bd29ed2da06c4024a4305ca2"
+    },
+    {
+      "path": "results/real-admission/first-real-parity.json",
+      "bytes": 333,
+      "sha256": "6ac5203fcaae00692f2a0104e2411881a4bc6097b3a739d6bb73c1531548ba34"
+    },
+    {
+      "path": "results/real-admission/original-M-T1-480-census.json",
+      "bytes": 121292,
+      "sha256": "808338ab6033efcefc2bedb27035205f087da5fde700d52fbc70b4c0299806d1"
+    },
+    {
+      "path": "results/real-admission/resource-authorization-22-quote.json",
+      "bytes": 741,
+      "sha256": "3caf5c76e3e4a1d08ff10e12dce03f7c5dcce40f35814e56186b16295907e51e"
     },
     {
       "path": "results/resource-provider-accounting.json",
@@ -170,6 +225,11 @@
       "path": "tests/test_networks.py",
       "bytes": 2168,
       "sha256": "70351687deeb384c5a30607b07dc0c12d44a51bf8cf8512e0d23d247a3b07d63"
+    },
+    {
+      "path": "tests/test_real_queue_contract.py",
+      "bytes": 1725,
+      "sha256": "35b8b964ada42a9321a23c116c34a159430a17644096fa6990b420916cd18152"
     },
     {
       "path": "tests/test_stage_state.py",
