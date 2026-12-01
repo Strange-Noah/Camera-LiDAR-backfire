@@ -1,0 +1,91 @@
+{
+  "commit": "4d8b408e5e14d3cd1575f36273fc2cc30456935d",
+  "whole_tree_blob_count": 155,
+  "critical_remote_content": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 2991,
+      "sha256": "8d735ed7a40a1827a1ef92a371a0cd1ed87a2f2a56497b946860e0feffb69944"
+    },
+    {
+      "path": "docs/CLOUD_ARCHITECTURE.md",
+      "bytes": 3083,
+      "sha256": "6f0544aa8a412d1b6a2d97796d3fb3e161f3c444f9534070fec146f18083f60f"
+    },
+    {
+      "path": "docs/ocamo/HANDOFF.md",
+      "bytes": 47353,
+      "sha256": "748a6f3ed21ce93f252517c321a3a0176dfab5235b6cd82f8676d7352956221b"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/README.md",
+      "bytes": 3780,
+      "sha256": "fbf3102c49f6ae9bd5037bcd64e2720b47888ab18d483af75549fe396e8c808a"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/ACCEPTANCE.json",
+      "bytes": 1326,
+      "sha256": "07729b986e2cfedf202eeb1ed5636df48afe0bcc8754f1af4450fca021686b62"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/PROTOCOL.md",
+      "bytes": 56618,
+      "sha256": "67e9025e6d975d0c29a0f0cef9002006b19ed77cfc790a76153c3b07006e8240"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/LINE_A_REPORT.md",
+      "bytes": 4487,
+      "sha256": "f19e8469ac0b6c7e922a526a447a9632153075b3cea91fa10ef5206d175a0c55"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/RECOVERY.md",
+      "bytes": 4118,
+      "sha256": "060745f12c7f021904d4cb3d7274eb0ed66c51bbb130d21aef7a54bfc920cbf1"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/verify_archive.py",
+      "bytes": 6727,
+      "sha256": "f38ac0c0a5c61831c6a21ae9863e228243c59f1a9c4b4b85b963acb2cf8e2f92"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/line-a/test-sealed/track-frame-results.jsonl.gz",
+      "bytes": 8180093,
+      "sha256": "59d8bbf059c380c433ca42758c20b22dc82fdd2ce93749b39d3da4bbcbb67319"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/line-a/test-sealed/scene-paired-statistics.csv",
+      "bytes": 37408,
+      "sha256": "a8c90485db2bbee540d9a3fbfd16de6eb1c0d16d236d5ef38ea10855d65a0a15"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/line-a/development/train-update-history.jsonl.gz",
+      "bytes": 15339339,
+      "sha256": "553b81e7c91e43028d082834666d28880dd0ff83bcedec60c5d4fc4750913e5e"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/line-a/development/A3-eight-cells.csv",
+      "bytes": 3144,
+      "sha256": "41dcd750dc855a0d79f97aff1dfce6ee133e53304c95b22a727eef53a4ea74f7"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/line-a/numerical/M-528-certificates.csv",
+      "bytes": 180043,
+      "sha256": "982594025d25be967da74d28fd191d497cc01027ab111c57eb7fa284f869fc94"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/line-a/numerical/G0-84-run-receipts.csv",
+      "bytes": 4991,
+      "sha256": "8e27085c512696c499aaa9b1b88a1ad310f76d2a235436719bf2b4211099248b"
+    },
+    {
+      "path": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/line-a/numerical/C-plus-final-frontier.csv",
+      "bytes": 1258,
+      "sha256": "18967c90a71c0134dde88d433a74f600d1c8130118e1d312ba9c2858f201aaae"
+    }
+  ],
+  "public_manifest_bytes": 38125734,
+  "status": "GITHUB_INDEPENDENT_READBACK_PASS",
+  "readback_utc": "2026-12-01T17:04:06.303469+00:00",
+  "scope": "Published scientific archive and policy; does not certify additional restricted-volume payloads",
+  "archive_acceptance": "docs/ocamo/studies/ocamo-phase-ii-2026-12-02/ACCEPTANCE.json"
+}
