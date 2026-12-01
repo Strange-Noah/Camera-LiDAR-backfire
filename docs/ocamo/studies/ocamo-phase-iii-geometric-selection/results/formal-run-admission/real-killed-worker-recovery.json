@@ -1,0 +1,8 @@
+{
+  "accepted_after": 2,
+  "accepted_before": 1,
+  "first_exit": -9,
+  "original_checkpoint_sha256": "92efebf3f9af93add015bab9ec5f3c6a3c95626fc4146d927ed6dc97d6436ea8",
+  "original_weight_sha256": "ec782feb61b044336f62996a1587e1715d7beb824325dbf0070cf4d11fee3a21",
+  "status": "ACCEPTED"
+}

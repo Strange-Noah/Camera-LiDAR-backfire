@@ -1,0 +1,7 @@
+{
+  "status": "EXITED",
+  "at": 1796153317,
+  "observed_source": "detached-host-watchdog",
+  "pod_requested_stop": true,
+  "pod_self_stop_verified": false
+}

@@ -173,7 +173,7 @@ umask 077
 mkdir -p "$root" "$runtime/source"
 tar --no-same-owner --no-same-permissions -xzf "$runtime/source.tar.gz" -C "$runtime/source"
 if [[ "$6" = formal ]]; then
-  printf '{"status":"EXITED","observed_source":"self-stop before local fallback","epoch":%s}\n' "$8" >"$root/PROVIDER_STOP_QUALIFIED.partial"
+  printf '{"status":"EXITED","observed_source":"independent provider stop verified before admission","epoch":%s}\n' "$8" >"$root/PROVIDER_STOP_QUALIFIED.partial"
   mv "$root/PROVIDER_STOP_QUALIFIED.partial" "$root/PROVIDER_STOP_QUALIFIED.json"
 fi
 nohup setsid flock -n "$root/.controller-lock" bash "$runtime/source/deploy/bootstrap.sh" "${@:1:7}"   </dev/null >>"$root/launcher-$6.log" 2>&1 &

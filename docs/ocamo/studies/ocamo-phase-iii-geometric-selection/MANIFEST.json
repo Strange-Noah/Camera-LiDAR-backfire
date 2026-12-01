@@ -1,5 +1,5 @@
 {
-  "scope": "Phase III preparation and staged real execution evidence",
+  "scope": "Public Phase III preparation, real intake and formal admission",
   "files": [
     {
       "path": "ACCEPTANCE.json",
@@ -10,6 +10,11 @@
       "path": "CONFIG.json",
       "bytes": 1817,
       "sha256": "54cf5164fdc489838b49eb732139be908e8359842a61edef5f8deaff8ae4b694"
+    },
+    {
+      "path": "FORMAL_ADMISSION.md",
+      "bytes": 1983,
+      "sha256": "c40628d6564085c05162fb231057425501e194a9de6bb169d614cd12bee31a72"
     },
     {
       "path": "HANDOFF.md",
@@ -48,8 +53,8 @@
     },
     {
       "path": "REAL_EXECUTION.md",
-      "bytes": 3761,
-      "sha256": "4705c72354b47f90e67f2df886306b5134ba48ce119acef1054f24c8cc3325de"
+      "bytes": 3827,
+      "sha256": "943442f3dda015680cf26fac4196dce65136c7584ff8720ed84a95f8033f6d55"
     },
     {
       "path": "RECOVERY.md",
@@ -72,14 +77,44 @@
       "sha256": "c375c4aa0d81df173ed11bfcd7134ae95c0e39bd9832b0237b9202b9c5d3e9c4"
     },
     {
+      "path": "deploy/forced_restart.py",
+      "bytes": 2293,
+      "sha256": "e7deef6d423e7c41af99d6fc650c9f969474573dc1ccac27f373bfd0b13a309b"
+    },
+    {
       "path": "deploy/lease.py",
-      "bytes": 14807,
-      "sha256": "da7a575ea7f22e232e96cd5c202967b493e88cc17fe818f6f60c4342fc206f9f"
+      "bytes": 14827,
+      "sha256": "66cbf2232e58cbfc15346fc415f42048722346396e65b1441f15e390bb3dc379"
+    },
+    {
+      "path": "deploy/publish.py",
+      "bytes": 2915,
+      "sha256": "56e7b8aca0d9bf3508febb4f7506212b43bd770a9301b416a4f286e9bd41b3db"
+    },
+    {
+      "path": "deploy/qualify_host_stop.py",
+      "bytes": 994,
+      "sha256": "7421dd7a32eb6339b9b2ac883109a85360a65347ff1a8187be5702288fcdc1f5"
+    },
+    {
+      "path": "deploy/resume_proven.py",
+      "bytes": 3417,
+      "sha256": "7b46e28ae9e62779f878879beed2918effb569824ec9c97b2fe0b7d0f1a994e2"
     },
     {
       "path": "deploy/safety.sh",
       "bytes": 1118,
       "sha256": "01209513889d4f1417fa1c85a076271dd6603e6b258b51fc4c3275b955d9cedf"
+    },
+    {
+      "path": "deploy/stage_capsule.py",
+      "bytes": 1832,
+      "sha256": "e83910c1cb23a9c2e0476ca245cea7e4a888de8960e07427db1dc0b27b5e227c"
+    },
+    {
+      "path": "deploy/watch_archive.py",
+      "bytes": 3260,
+      "sha256": "f9aeead0c33e651e26de67337c1735f3a178022899c7a3d13dd0a711ab42b266"
     },
     {
       "path": "phase_iii/__init__.py",
@@ -150,6 +185,21 @@
       "path": "requirements-synthetic.txt",
       "bytes": 55,
       "sha256": "d3453cfc1c4979f22d8692dee0ddc6de1a45fb13a302dbc82bce039a8209727b"
+    },
+    {
+      "path": "results/formal-run-admission/formal-lease.json",
+      "bytes": 857,
+      "sha256": "f5acf6a968b2933c48b3f485063835571a308c21e40df55c3449670275c095e7"
+    },
+    {
+      "path": "results/formal-run-admission/host-independent-stop-readback.json",
+      "bytes": 157,
+      "sha256": "b6f3c555062ac29cfa9d2a3810a597f03bd39924f9f63a54119d6dbaacd58bfb"
+    },
+    {
+      "path": "results/formal-run-admission/real-killed-worker-recovery.json",
+      "bytes": 290,
+      "sha256": "23d1703b884b4234244787f2b484c8de0560cdf389a3731b4fd31e27ed7bec89"
     },
     {
       "path": "results/mirror-grid-synthetic.csv",

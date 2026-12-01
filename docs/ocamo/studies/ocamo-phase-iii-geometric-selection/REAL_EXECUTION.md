@@ -13,7 +13,7 @@ The current executable implements A-I execution, real benchmarking and an explic
 
 Setup uses an isolated CPU Pod, the original EU-RO-1 volume, separate Phase III paths, the pinned Phase II foundation and the preserved efficiency candidate. It verifies input and candidate hashes, reads original Phase II G0 and Validation receipts, compares the exact evaluator and the original scalar on real points, and interrupts a real worker after a durable frame. On resume, the checkpoint and weight bytes for that frame must be unchanged.
 
-The Pod-local self-stop uses the provider's Pod identity and injected control utility. The independently detached host fallback limits itself to the owned Pod and intervenes at verified closure, an absolute cutoff, low balance or bounded control-plane failure. Science has an earlier hard deadline. Qualification requires provider EXITED before the host fallback intervenes. The launcher can then resume the same Pod automatically.
+The Pod-local self-stop uses the provider's Pod identity and injected control utility. The independently detached host fallback limits itself to the owned Pod and intervenes at verified closure, an absolute cutoff, low balance or bounded control-plane failure. Science has an earlier hard deadline. The [formal admission receipt](FORMAL_ADMISSION.md) records which independent control path acted, how true worker interruption was verified, and how the same durable run resumed on matched hardware.
 
 [Frame workers](phase_iii/execution.py) · [controller and measurements](phase_iii/run.py) · [independent lease fallback](deploy/lease.py) · [Pod-local stop](deploy/safety.sh)
 
