@@ -17,7 +17,7 @@ Using the cumulative target in BOBYQA lowered final median error from 0.00517° 
 | Prefix BOBYQA | 0.002203 | 2.896e-16 | 0.002234 | 0.003300 |
 | Prefix Schaul adaptive | 0.965685 | 2.896e-16 | 0.965685 | 388.259043 |
 
-The lower late prefix BOBYQA loss gap is consistent with better sustained-geometry solutions under the offline finite reference. It coexists with the online recovery delay. Curve B is effectively zero at the median because the fixed reference bank includes privileged Oracle probes. These diagnostics retain the locked finite reference, including its sampling limits.
+Curve A is the SO(3) distance from the emitted estimate to the best finite-bank rotation. Curve B is the distance from that best rotation to ground truth. Curve C is the distance from the emitted estimate to ground truth. Curve G is the emitted estimate's freshly scored cumulative loss minus the best bank loss. A–C use degrees. The lower late prefix BOBYQA loss gap is consistent with better sustained-geometry solutions under the offline finite reference. It coexists with online recovery delay. At the median the privileged finite-bank solution and ground truth coincide to numerical precision. The finite reference includes offline Oracle probes and inherits their sampling limits.
 
 ## B12 at 50% physical slots
 
@@ -33,8 +33,12 @@ The lower late prefix BOBYQA loss gap is consistent with better sustained-geomet
 
 RAEE added preparation cost to the fixed control without gaining recoveries. Forced RAEE with the B2 combination incurred 83,010 exact fallbacks and nearly doubled median worker CPU. The integrated policy reverted to original evaluation and retained no positive joint acceleration on this hardware at the approved share. Preserve the negative result and the exact fallback implementation.
 
+In paired Test comparisons, forced RAEE adds 0.869 s to restricted recovery time versus B2 alone (95% scene-bootstrap CI 0.177–1.608 s). Integrated adaptive evaluation adds 0.806 s versus the bound-only control (95% CI 0.273–1.351 s).
+
 The provider independently confirmed the Pod EXITED at 16:28 Beijing, 2 December 2026. The actual instance total was USD 1.9167303. Original volume recovery starts at `efficiency-v11/ocamo-phase-ii-recovery-b-1796138561/`. The protected input identifiers remain on that volume.
 
 [Matched B2 Test and curves](B2_TEST_REPORT.md) · [Curve A/B/C/G aggregates](B2_TEST_ABCG.json) · [B12 results](B12_50_PERCENT_RESULTS.json) · [Final controller coverage](B_FINAL_QUEUE_STATUS.json) · [Original phase recovery](../RECOVERY.md)
 
 [All per-track Curve A/B/C/G records](b2-abcg-by-track.jsonl.gz) · [All B12 replay traces](b12-by-track.jsonl.gz) · [Scene-paired B12 effects](B12_PAIRED_STATISTICS.json) · [Original receipt hashes](B_RAW_RECEIPT.json).
+
+[50% Curve A/B/C/G figure](B2_TEST_ABCG_50.png) · [50% B12 figure](B12_TEST_50.png).

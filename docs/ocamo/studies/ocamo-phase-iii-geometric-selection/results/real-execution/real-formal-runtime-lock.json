@@ -1,0 +1,15 @@
+{
+  "python": "3.12.3",
+  "linux": "6.8.0-138-generic",
+  "dependencies": {
+    "torch": "2.13.0",
+    "numpy": "2.3.3",
+    "scipy": "1.16.3",
+    "Py-BOBYQA": "1.5.0"
+  },
+  "omp_threads": 1,
+  "source_sha256": {
+    "formal_stage_a_verified.py": "84b8cd40360ed9326fdfc8a7872de42b73fbc35c7716fff3cc028ae510d7b73e",
+    "stage_s.py": "573772b3bd81d145794135405cfe14b2f6cd5571e9285fcd83316126ef58529f"
+  }
+}

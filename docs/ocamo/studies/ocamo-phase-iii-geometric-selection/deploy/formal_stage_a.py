@@ -147,6 +147,7 @@ def model_for(arch):
 step_size=1.
 def choose_mirror():
     comparisons={}
+    pilot=population('train',pilot=True)
     for eta in (.1,1.,10.):
         result=[]
         for j,i in enumerate((1,5,9)):
@@ -156,9 +157,18 @@ def choose_mirror():
             assert receipt['track']==i
             model=model_for('N3')
             model.load_state_dict(torch.load(original/'checkpoint.pt',weights_only=True)['model'])
-            track=read_track('train',i)
+            track=read_track('train',tracks['train'].index(pilot[i]))
             f=receipt['frames'][0]
-            _,_,x,_,b=next(z for z in prepared(track) if z[0]==f)
+            offsets=np.r_[0,np.cumsum(track.response.counts)]
+            span=slice(offsets[f],offsets[f+1])
+            raw={k:v[span] for k,v in {'X0':track.x0,**track.modules}.items()}
+            local_norm={}
+            for k,values in raw.items():
+                values=np.where(np.isfinite(values),values,np.nan)
+                sigma=np.nan_to_num(np.nanstd(values,axis=0),nan=1.)
+                local_norm[k]=(np.nan_to_num(np.nanmean(values,axis=0)),np.where(sigma>1e-6,sigma,1.))
+            x=torch.as_tensor(descriptors(raw,'Xnew',local_norm),dtype=torch.float32)
+            _,b=matrix(track.response,span)
             resp=track.response
             with torch.no_grad():
                 q=signed_matrix(model(x).double().numpy(),resp.radii,resp.scale_a,resp.scale_c)
@@ -170,6 +180,9 @@ def choose_mirror():
                                            -np.mean([i['gap'] for i in comparisons[x]])))
     atomic_json(root/'A_FORMAL_N3_MIRROR.json',dict(selected=float(selected),candidates=comparisons))
     return float(selected)
+if len(sys.argv)==7 and sys.argv[6]=='calibrate':
+    choose_mirror()
+    raise SystemExit(0)
 n3=root/'A_FORMAL_N3_MIRROR.json'
 step_size=json.loads(n3.read_bytes())['selected'] if n3.exists() else choose_mirror()
 # Interleave one epoch per arm to obtain measured matched throughput first.
