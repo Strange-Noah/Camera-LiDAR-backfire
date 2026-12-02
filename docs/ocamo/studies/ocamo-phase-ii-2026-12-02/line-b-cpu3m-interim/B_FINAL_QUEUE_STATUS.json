@@ -1,0 +1,59 @@
+{
+  "alternate_hardware": true,
+  "b12": {
+    "counts": {
+      "accepted": 972
+    },
+    "elapsed": 10366.538429260254,
+    "exit_codes": [
+      0,
+      0
+    ],
+    "expected": 972,
+    "failure_examples": {}
+  },
+  "curve_abg_returncode": 0,
+  "hardware": "CPU3M 2 vCPU 16 GB, fixed one thread and two isolated workers",
+  "hardware_rebase": {
+    "counts": {
+      "accepted": 216
+    },
+    "elapsed": 2278.8754251003265,
+    "exit_codes": [
+      0,
+      0
+    ],
+    "expected": 216,
+    "failure_examples": {}
+  },
+  "ratios": {
+    "counts": {
+      "accepted": 2160
+    },
+    "elapsed": 20958.225950956345,
+    "exit_codes": [
+      0,
+      0
+    ],
+    "expected": 2160,
+    "failure_examples": {}
+  },
+  "repair": {
+    "repetition": "none; replacement hardware has separate Validation controls",
+    "retained_cpu5c": 4
+  },
+  "scope": "B development selection never reads A Test",
+  "state": "CLOSED_B2_AND_50_PERCENT_B12",
+  "test": {
+    "counts": {
+      "accepted": 2592
+    },
+    "elapsed": 25802.3016808033,
+    "exit_codes": [
+      0,
+      0
+    ],
+    "expected": 2592,
+    "failure_examples": {}
+  }
+}

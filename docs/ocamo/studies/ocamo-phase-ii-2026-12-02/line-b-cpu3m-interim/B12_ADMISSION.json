@@ -1,0 +1,8 @@
+{
+  "cases": 972,
+  "cost_limit": "same independent provider guard and cumulative authorization, no extra allocation",
+  "measured_wall_seconds_per_case_with_two_workers": 9.95459169784078,
+  "remaining_lease_seconds": 29570.896154642105,
+  "required_lease_seconds": 10872.0,
+  "state": "ADMITTED"
+}

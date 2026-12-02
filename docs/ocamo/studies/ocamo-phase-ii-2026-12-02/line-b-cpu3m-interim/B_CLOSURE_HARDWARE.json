@@ -1,0 +1,7 @@
+{
+  "alternate": true,
+  "config": "CPU3M 2 vCPU 16 GB, fixed one thread and two isolated workers",
+  "device_environment": "fixed CPU product, isolated one thread per replay, two parallel workers",
+  "outputs_from_prior_role": "historical hardware evidence, excluded from absolute alternate-device comparisons",
+  "pinned_workers": 2
+}

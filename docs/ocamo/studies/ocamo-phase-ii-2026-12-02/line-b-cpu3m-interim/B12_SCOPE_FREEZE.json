@@ -1,0 +1,26 @@
+{
+  "adaptive_policy": "original exact fallback where no positive net speed gain was verified; region bounds still counted",
+  "alpha": 0.5,
+  "controls": "unchanged official-style update aliases the identical Oracle-loss fixed baseline; no duplicated compute; independent historical full system separate",
+  "labels": {
+    "b12_integrated": "current--BOBYQA--RegionBounded@adaptive",
+    "b1_only": "current--SchaulFixed@RAEE",
+    "b1_plus_b2": "current--BOBYQA--Grid@RAEE",
+    "b2_only": "current--BOBYQA--Grid",
+    "baseline": "current--SchaulFixed",
+    "bound_control": "current--BOBYQA--RegionBounded",
+    "budget_adaptive_original": "current--Schaul",
+    "unchanged_official_style": "current--SchaulFixed"
+  },
+  "new_cases": 972,
+  "omitted_ratios": [
+    0.1,
+    0.25,
+    1.0
+  ],
+  "plan_sha256": "a44a59b3758697486542eaa64c616cef57de94d96ac0300d956182dce86c32cf",
+  "population": 216,
+  "reason": "B1 fixed-neighbor negative timing evidence, conserve authorization for full B2 and held-out coverage",
+  "reused_cases": 540,
+  "system_reference_sha256": "b4cb1e4887fff48c9671ba0849d7f6a2041e66e6d6a52bd9f07d8182595323fe"
+}
