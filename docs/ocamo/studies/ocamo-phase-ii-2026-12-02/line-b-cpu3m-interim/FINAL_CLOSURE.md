@@ -36,3 +36,5 @@ RAEE added preparation cost to the fixed control without gaining recoveries. For
 The provider independently confirmed the Pod EXITED at 16:28 Beijing, 2 December 2026. The actual instance total was USD 1.9167303. Original volume recovery starts at `efficiency-v11/ocamo-phase-ii-recovery-b-1796138561/`. The protected input identifiers remain on that volume.
 
 [Matched B2 Test and curves](B2_TEST_REPORT.md) · [Curve A/B/C/G aggregates](B2_TEST_ABCG.json) · [B12 results](B12_50_PERCENT_RESULTS.json) · [Final controller coverage](B_FINAL_QUEUE_STATUS.json) · [Original phase recovery](../RECOVERY.md)
+
+[All per-track Curve A/B/C/G records](b2-abcg-by-track.jsonl.gz) · [All B12 replay traces](b12-by-track.jsonl.gz) · [Scene-paired B12 effects](B12_PAIRED_STATISTICS.json) · [Original receipt hashes](B_RAW_RECEIPT.json).
