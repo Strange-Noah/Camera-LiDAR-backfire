@@ -41,8 +41,13 @@ class Arm:
                    derivative_frames=0,intra_frame_steps=0,quota_boundary=False)
         costs.update(first_candidate_wall_s=None, first_candidate_cpu_s=None, objective_wall_s=0., derivative_wall_s=0.,
                      objective_cpu_s=0., derivative_cpu_s=0., trust_accepted=0, trust_rejected=0, trust_decisions=[])
+        costs.update(candidate_attempts=0, published_candidates=0, changed_publications=0,
+                     first_changed_candidate_wall_s=None, first_changed_candidate_cpu_s=None)
+        initial = (self.tracker.tracker.theta if self.tracker else self.theta).copy()
         first_wall,first_cpu=monotonic(),process_time()
         def observe_publish(theta):
+            if self.tracker:
+                costs['candidate_attempts']+=1
             if not publish(theta):
                 return False
             if costs['first_candidate_wall_s'] is None:
@@ -50,6 +55,12 @@ class Arm:
                 costs['first_candidate_cpu_s']=process_time()-first_cpu
                 costs['objectives_before_first']=costs['objectives']
                 costs['derivatives_before_first']=costs['derivative_frames']
+            costs['published_candidates']+=1
+            if not np.array_equal(theta,initial):
+                costs['changed_publications']+=1
+                if costs['first_changed_candidate_wall_s'] is None:
+                    costs['first_changed_candidate_wall_s']=monotonic()-first_wall
+                    costs['first_changed_candidate_cpu_s']=process_time()-first_cpu
             return True
         best=float('inf')
         costs.update(roundoff_repairs=0,maximum_repair_rad=0.)
@@ -99,6 +110,8 @@ class Arm:
                 costs['frame_evaluations']+=1
             costs['objectives']+=1
             result=math.fsum(terms)/len(terms)
+            if candidate:
+                costs['candidate_attempts']+=1
             if candidate and result<best and observe_publish(theta):
                 best=result
                 self.theta=np.asarray(theta).copy()

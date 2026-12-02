@@ -1,0 +1,28 @@
+{
+  "deployed_source_sha256": {
+    "supplement.json": "a2e07ff84c1319fbc18e9987510562e996a09d4b068488e6c63770428a498b31",
+    "supplement_replay.py": "c2de9e22f63d0c98c22e268a6d43062af5fa1052865cfb912f1f75e13a387fcb",
+    "instrumented_arm.py": "b5741fa867df6b797ad2609ea2f4c8c6c276f53f21d607f3710da3530bb581e6",
+    "supplement_summary.py": "6cb3969d28a3d4b549925649065f274ad0ef5a3ecb9982dbfd6d330e2f54b7a6",
+    "supplement_plots.py": "32841cfba08be88cd480fda77ea160f91a0418de374ba09b9e174843e032ef24",
+    "supplement_clock.py": "004d41426b6be328c1de0a5f411df34c9854e9641516738dadf51ffd95e4750c",
+    "supplement_math.py": "e33e52b9c306b252b268252dd40177e61c97818ce210b7f1e632cdab3f0ffeb9"
+  },
+  "original_matched_development_50_percent": [
+    {
+      "arm": "current--AnalyticalTrust",
+      "median_error": 0.004324518968279194,
+      "r": 1.0,
+      "time": 4.3514038257029215,
+      "tracks": 24
+    },
+    {
+      "arm": "current--BOBYQA",
+      "median_error": 0.004556405477331734,
+      "r": 0.9583333333333334,
+      "time": 5.502910456081658,
+      "tracks": 24
+    }
+  ],
+  "instrumentation_update": "Before the formal supplement, added candidate counter and first changed publication timing. The already running original-stencil benchmark uses the initial instrumentation commit; optimizer and replay rules are identical."
+}

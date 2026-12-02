@@ -60,12 +60,20 @@ for (split,slot,arm),d in sorted(group.items()):
     fresh=[x for x in frames if x['fresh_output']]
     changes=[x for x in fresh if x.get('candidate_changed')]
     first=[x for x in frames if x.get('first_candidate_wall_s') is not None]
+    first_change=[x for x in frames if x.get('first_changed_candidate_wall_s') is not None]
+    offered=sum(x.get('candidate_attempts',0) for x in frames)
+    accepted=sum(x.get('published_candidates',0) for x in frames)
     trust_decisions=Counter(x['status'] for f in frames for x in f.get('trust_decisions',[]))
     recovery={k:dict(count=sum(r['stable'][k] is not None for r in tracks),
                      restricted_mean_s=mean(min(r['stable'][k],horizon(r)) if r['stable'][k] is not None else horizon(r) for r in tracks))
               for k in ('0.5','1.0','2.0')}
     rows.append(dict(split=split,slot=slot,arm=arm,source=tracks[0].get('source','supplement'),tracks=len(tracks),frames=len(frames),fresh=len(fresh),
-      changed=len(changes),real_geometric_improvements=sum(x.get('geometric_improvement_deg',0)>0 for x in changes),
+      changed=len(changes) if tracks[0].get('source') is None else None,
+      real_geometric_improvements=(sum(x['geometric_improvement_deg']>0 for x in changes) if tracks[0].get('source') is None else None),
+      candidate_attempts=offered if offered else None, published_candidates=accepted if offered else None,
+      candidate_publication_fraction=accepted/offered if offered else None,
+      first_changed_candidate_wall_s=quantile(x['first_changed_candidate_wall_s'] for x in first_change),
+      first_changed_candidate_cpu_s=quantile(x['first_changed_candidate_cpu_s'] for x in first_change),
       prep_seconds=quantile(r['prep_seconds'] for r in tracks),
       replay_wall_seconds=quantile(r['replay_seconds'] for r in tracks),
       first_candidate_wall_s=quantile(x['first_candidate_wall_s'] for x in first),
