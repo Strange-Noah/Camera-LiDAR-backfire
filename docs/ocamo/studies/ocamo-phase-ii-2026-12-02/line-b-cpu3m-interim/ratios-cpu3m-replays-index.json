@@ -1,0 +1,43 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "593b53c4566b702a1f9465af5cc6f6c131cda64be540564a402cc21bdcd537a9",
+  "original_records": 2160,
+  "parts": [
+    {
+      "path": "ratios-cpu3m-replays-part-001.jsonl.gz",
+      "sha256": "acc7cefa8b8a226b3615e544d2c2172387f238c936124ce1c84abab804e4c3de",
+      "bytes": 1520125,
+      "records": 400
+    },
+    {
+      "path": "ratios-cpu3m-replays-part-002.jsonl.gz",
+      "sha256": "7d4f1d2efdd62e54d3e1e9628d83b89f28a11c137297db0151ecb40d706d0555",
+      "bytes": 1531573,
+      "records": 400
+    },
+    {
+      "path": "ratios-cpu3m-replays-part-003.jsonl.gz",
+      "sha256": "a11b2bf1adb2693a19b54633f2f76693910550393995fc6b9f1a90dbf33af2a0",
+      "bytes": 1543530,
+      "records": 400
+    },
+    {
+      "path": "ratios-cpu3m-replays-part-004.jsonl.gz",
+      "sha256": "5f6f3ab01d2f600d8bf6bbf0b7a5006a265ad34cd4f12cb501fb309633caad77",
+      "bytes": 1506126,
+      "records": 400
+    },
+    {
+      "path": "ratios-cpu3m-replays-part-005.jsonl.gz",
+      "sha256": "5811fd82e01d87ece32117bae902727a9009993eb82dc439c85e0c935f29587e",
+      "bytes": 1532251,
+      "records": 400
+    },
+    {
+      "path": "ratios-cpu3m-replays-part-006.jsonl.gz",
+      "sha256": "2867fb9e70aba8d85f84a9b750a3488138c38ec92101e5359614e0eab8bdf3db",
+      "bytes": 614603,
+      "records": 160
+    }
+  ]
+}

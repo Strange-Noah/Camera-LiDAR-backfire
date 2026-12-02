@@ -1,0 +1,49 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "1b16c0913d4c99711098ea710ad20f6d52f5aab08a17cbd1edc0e83daeeccd61",
+  "original_records": 2592,
+  "parts": [
+    {
+      "path": "test-cpu3m-replays-part-001.jsonl.gz",
+      "sha256": "f6160dc8fc09b949402ced9e32c7ceaf224dec567daf66ce15b2d23488a5b000",
+      "bytes": 1480361,
+      "records": 400
+    },
+    {
+      "path": "test-cpu3m-replays-part-002.jsonl.gz",
+      "sha256": "e3866091af3a8e0bc91e680fcd1543150efca858455fcf8c267ffd8af506e13e",
+      "bytes": 1461169,
+      "records": 400
+    },
+    {
+      "path": "test-cpu3m-replays-part-003.jsonl.gz",
+      "sha256": "6f9b96dd5477c93d3e1936517ea297e1f7b0db6c1c711a370f39cba0fc61dadc",
+      "bytes": 1457250,
+      "records": 400
+    },
+    {
+      "path": "test-cpu3m-replays-part-004.jsonl.gz",
+      "sha256": "28f32d4b763e1f8e53d8edecb60438eff1fcaed2d815555088e06220b295784d",
+      "bytes": 1459646,
+      "records": 400
+    },
+    {
+      "path": "test-cpu3m-replays-part-005.jsonl.gz",
+      "sha256": "1f007413f1abec3648ca0d5c31ad0092f10b94bae4634406c252ea06b0ae3efc",
+      "bytes": 1467676,
+      "records": 400
+    },
+    {
+      "path": "test-cpu3m-replays-part-006.jsonl.gz",
+      "sha256": "9e3b8cde9233acd4ca812fbb14f9dc83949b0ab7ed3ff74c1e02602d3f75eb51",
+      "bytes": 1456272,
+      "records": 400
+    },
+    {
+      "path": "test-cpu3m-replays-part-007.jsonl.gz",
+      "sha256": "fac3d769c7a24b01505b6de2f067f190755072791a1b27b7396b8178101a205f",
+      "bytes": 694485,
+      "records": 192
+    }
+  ]
+}
