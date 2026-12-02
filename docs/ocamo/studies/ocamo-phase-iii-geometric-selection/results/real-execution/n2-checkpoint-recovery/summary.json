@@ -1,0 +1,1293 @@
+{
+  "baseline": {
+    "reactivation_fraction": 0.0,
+    "true_effective_mass": 0.0,
+    "true_effective_mass_share": 0.0,
+    "true_score_gradient_l2": 0.0,
+    "R": 0.04473306054915885,
+    "construction_hard_minimum": 0.0,
+    "held_out_hard_minimum": 0.0,
+    "held_out_strength": 0.0,
+    "held_out_correct": 0.0,
+    "held_out_unresolved": 1.0,
+    "teacher_feasible": 1
+  },
+  "mapping": {
+    "0.1/L": {
+      "frames": 8,
+      "exact_zero_score_gradient_frames": 8,
+      "zero_score_and_nonzero_mapping": 8,
+      "strict_r_decrease_among_zero_score": 8,
+      "median_mapping_l2": 0.004407222339822283,
+      "median_R_before": 0.04850548830929112,
+      "median_R_after": 0.04534901547827533,
+      "newly_active_true_feature_instances": 1558
+    },
+    "1/L": {
+      "frames": 8,
+      "exact_zero_score_gradient_frames": 8,
+      "zero_score_and_nonzero_mapping": 8,
+      "strict_r_decrease_among_zero_score": 8,
+      "median_mapping_l2": 0.004038549007404729,
+      "median_R_before": 0.04850548830929112,
+      "median_R_after": 0.022554297245032454,
+      "newly_active_true_feature_instances": 1558
+    }
+  },
+  "controls": {
+    "W0-hard": {
+      "case_metrics": {
+        "0": {
+          "0": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.036660481110567744,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          },
+          "10": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.036660481110567744,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          },
+          "50": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.036660481110567744,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          },
+          "100": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.036660481110567744,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          }
+        },
+        "1": {
+          "0": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.04767903317747511,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          },
+          "10": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.04767903317747511,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          },
+          "50": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.04767903317747511,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          },
+          "100": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.04767903317747511,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          }
+        },
+        "2": {
+          "0": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.04475000803569561,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          },
+          "10": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.04475000803569561,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          },
+          "50": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.04475000803569561,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          },
+          "100": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.04475000803569561,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          }
+        },
+        "3": {
+          "0": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.04984271987289694,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          },
+          "10": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.04984271987289694,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          },
+          "50": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.04984271987289694,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          },
+          "100": {
+            "reactivation_fraction": 0.0,
+            "true_effective_mass": 0.0,
+            "true_effective_mass_share": 0.0,
+            "true_score_gradient_l2": 0.0,
+            "R": 0.04984271987289694,
+            "construction_hard_minimum": 0.0,
+            "held_out_hard_minimum": 0.0,
+            "held_out_strength": 0.0,
+            "held_out_correct": 0.0,
+            "held_out_unresolved": 1.0,
+            "teacher_feasible": 1
+          }
+        }
+      },
+      "case_weighted": {
+        "0": {
+          "reactivation_fraction": 0.0,
+          "true_effective_mass": 0.0,
+          "true_effective_mass_share": 0.0,
+          "true_score_gradient_l2": 0.0,
+          "R": 0.04473306054915885,
+          "construction_hard_minimum": 0.0,
+          "held_out_hard_minimum": 0.0,
+          "held_out_strength": 0.0,
+          "held_out_correct": 0.0,
+          "held_out_unresolved": 1.0,
+          "teacher_feasible": 1
+        },
+        "10": {
+          "reactivation_fraction": 0.0,
+          "true_effective_mass": 0.0,
+          "true_effective_mass_share": 0.0,
+          "true_score_gradient_l2": 0.0,
+          "R": 0.04473306054915885,
+          "construction_hard_minimum": 0.0,
+          "held_out_hard_minimum": 0.0,
+          "held_out_strength": 0.0,
+          "held_out_correct": 0.0,
+          "held_out_unresolved": 1.0,
+          "teacher_feasible": 1
+        },
+        "50": {
+          "reactivation_fraction": 0.0,
+          "true_effective_mass": 0.0,
+          "true_effective_mass_share": 0.0,
+          "true_score_gradient_l2": 0.0,
+          "R": 0.04473306054915885,
+          "construction_hard_minimum": 0.0,
+          "held_out_hard_minimum": 0.0,
+          "held_out_strength": 0.0,
+          "held_out_correct": 0.0,
+          "held_out_unresolved": 1.0,
+          "teacher_feasible": 1
+        },
+        "100": {
+          "reactivation_fraction": 0.0,
+          "true_effective_mass": 0.0,
+          "true_effective_mass_share": 0.0,
+          "true_score_gradient_l2": 0.0,
+          "R": 0.04473306054915885,
+          "construction_hard_minimum": 0.0,
+          "held_out_hard_minimum": 0.0,
+          "held_out_strength": 0.0,
+          "held_out_correct": 0.0,
+          "held_out_unresolved": 1.0,
+          "teacher_feasible": 1
+        }
+      },
+      "teacher_infeasible_frame_instances": 0,
+      "zero_parameter_gradient_updates_by_case": [
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    "W0-smooth": {
+      "case_metrics": {
+        "0": {
+          "0": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 10.434476109231612,
+            "true_effective_mass_share": 0.002116955997003776,
+            "true_score_gradient_l2": 0.0005767846014350653,
+            "R": 0.03581935286904131,
+            "construction_hard_minimum": -0.005410492714253343,
+            "held_out_hard_minimum": -0.011356753388442607,
+            "held_out_strength": 0.000277949070104249,
+            "held_out_correct": 0.6953125,
+            "held_out_unresolved": 0.03125,
+            "teacher_feasible": 1
+          },
+          "10": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1396.3593375584214,
+            "true_effective_mass_share": 0.28329465156389155,
+            "true_score_gradient_l2": 0.0009218179620802402,
+            "R": 0.009018425262331051,
+            "construction_hard_minimum": -1.1273334421875418,
+            "held_out_hard_minimum": -2.4041562206038014,
+            "held_out_strength": 0.03141436306629767,
+            "held_out_correct": 0.75,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          },
+          "50": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1501.612843243453,
+            "true_effective_mass_share": 0.30464857846286325,
+            "true_score_gradient_l2": 0.00016594074259046465,
+            "R": 0.0032242279651354387,
+            "construction_hard_minimum": -1.0665858793128957,
+            "held_out_hard_minimum": -2.363536376549667,
+            "held_out_strength": 0.03770340650598224,
+            "held_out_correct": 0.8125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          },
+          "100": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1455.4060281272104,
+            "true_effective_mass_share": 0.29527409781440667,
+            "true_score_gradient_l2": 6.376722012646496e-06,
+            "R": 0.002388546772816983,
+            "construction_hard_minimum": -0.9165114609142151,
+            "held_out_hard_minimum": -2.1021518682709397,
+            "held_out_strength": 0.03785068652396606,
+            "held_out_correct": 0.8359375,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          }
+        },
+        "1": {
+          "0": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 15.77321460088327,
+            "true_effective_mass_share": 0.002972712891233183,
+            "true_score_gradient_l2": 0.0009422499570064247,
+            "R": 0.04763479455781916,
+            "construction_hard_minimum": -0.029725734127876817,
+            "held_out_hard_minimum": -0.052653304926462044,
+            "held_out_strength": 0.00035746497109540856,
+            "held_out_correct": 0.4453125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          },
+          "10": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1409.623737655626,
+            "true_effective_mass_share": 0.26566598900407573,
+            "true_score_gradient_l2": 0.004761484917253256,
+            "R": 0.029285948728040776,
+            "construction_hard_minimum": -0.26547086234102646,
+            "held_out_hard_minimum": -0.5338746708387907,
+            "held_out_strength": 0.008392988034273694,
+            "held_out_correct": 0.625,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          },
+          "50": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1311.5756393052006,
+            "true_effective_mass_share": 0.24718726711368275,
+            "true_score_gradient_l2": 4.4605592847801745e-05,
+            "R": 0.004183946439919914,
+            "construction_hard_minimum": -0.7573494119686657,
+            "held_out_hard_minimum": -1.6974414599013372,
+            "held_out_strength": 0.026028894175516574,
+            "held_out_correct": 0.828125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          },
+          "100": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1309.6322658390159,
+            "true_effective_mass_share": 0.2468210075082955,
+            "true_score_gradient_l2": 8.350511052412912e-06,
+            "R": 0.003224810367409354,
+            "construction_hard_minimum": -0.8623538385866469,
+            "held_out_hard_minimum": -1.9084044163994425,
+            "held_out_strength": 0.027916919660607428,
+            "held_out_correct": 0.8203125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          }
+        },
+        "2": {
+          "0": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 30.354794821398865,
+            "true_effective_mass_share": 0.006662597634196415,
+            "true_score_gradient_l2": 0.00018816847295966,
+            "R": 0.04516306808805816,
+            "construction_hard_minimum": -0.043992116634495565,
+            "held_out_hard_minimum": -0.08606410345111626,
+            "held_out_strength": 0.0003681768612568354,
+            "held_out_correct": 0.3671875,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          },
+          "10": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 21.772468216776435,
+            "true_effective_mass_share": 0.004778856061627839,
+            "true_score_gradient_l2": 0.000558503728825599,
+            "R": 0.04204232696336238,
+            "construction_hard_minimum": -0.13236833489054065,
+            "held_out_hard_minimum": -0.27013539592633534,
+            "held_out_strength": 0.0018620855022484643,
+            "held_out_correct": 0.703125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          },
+          "50": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 327.4770585282733,
+            "true_effective_mass_share": 0.07187819546274656,
+            "true_score_gradient_l2": 0.00013906504318583757,
+            "R": 0.014445430970425752,
+            "construction_hard_minimum": -1.7362306517491435,
+            "held_out_hard_minimum": -3.500134331573731,
+            "held_out_strength": 0.03873487203514014,
+            "held_out_correct": 0.7578125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          },
+          "100": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 289.7293863481458,
+            "true_effective_mass_share": 0.06359292940038319,
+            "true_score_gradient_l2": 6.365656008711085e-05,
+            "R": 0.013292908923741709,
+            "construction_hard_minimum": -1.3961601010535614,
+            "held_out_hard_minimum": -2.8076577866352803,
+            "held_out_strength": 0.038214642614861974,
+            "held_out_correct": 0.765625,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          }
+        },
+        "3": {
+          "0": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 9.127567935237147,
+            "true_effective_mass_share": 0.0020629713471083883,
+            "true_score_gradient_l2": 0.0001677725900663063,
+            "R": 0.04959615818203392,
+            "construction_hard_minimum": -0.021252164867670474,
+            "held_out_hard_minimum": -0.04356846952564896,
+            "held_out_strength": 0.0002657242418415237,
+            "held_out_correct": 0.6328125,
+            "held_out_unresolved": 0.00625,
+            "teacher_feasible": 1
+          },
+          "10": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1283.0310452244685,
+            "true_effective_mass_share": 0.2902922581261696,
+            "true_score_gradient_l2": 0.0011427327757701279,
+            "R": 0.02209928373835902,
+            "construction_hard_minimum": -3.0363985189777964,
+            "held_out_hard_minimum": -5.903327467789791,
+            "held_out_strength": 0.04209202446721745,
+            "held_out_correct": 0.709375,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          },
+          "50": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1078.9417501918535,
+            "true_effective_mass_share": 0.24398508338791605,
+            "true_score_gradient_l2": 0.00032119910174515097,
+            "R": 0.01155741405384668,
+            "construction_hard_minimum": -1.9665867392117864,
+            "held_out_hard_minimum": -3.979568817298467,
+            "held_out_strength": 0.04126160321095732,
+            "held_out_correct": 0.771875,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          },
+          "100": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1177.3019864274381,
+            "true_effective_mass_share": 0.2662852714777417,
+            "true_score_gradient_l2": 0.00013853261480107905,
+            "R": 0.007093362532098414,
+            "construction_hard_minimum": -1.5541331133076937,
+            "held_out_hard_minimum": -3.3464360638748745,
+            "held_out_strength": 0.04722884361168761,
+            "held_out_correct": 0.8015625,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 1
+          }
+        }
+      },
+      "case_weighted": {
+        "0": {
+          "reactivation_fraction": 1.0,
+          "true_effective_mass": 16.422513366687724,
+          "true_effective_mass_share": 0.0034538094673854406,
+          "true_score_gradient_l2": 0.00046874390536686403,
+          "R": 0.04455334342423814,
+          "construction_hard_minimum": -0.02509512708607405,
+          "held_out_hard_minimum": -0.048410657822917466,
+          "held_out_strength": 0.0003173287860745042,
+          "held_out_correct": 0.53515625,
+          "held_out_unresolved": 0.009375,
+          "teacher_feasible": 1
+        },
+        "10": {
+          "reactivation_fraction": 1.0,
+          "true_effective_mass": 1027.6966471638232,
+          "true_effective_mass_share": 0.2110079386889412,
+          "true_score_gradient_l2": 0.0018461348459823056,
+          "R": 0.02561149617302331,
+          "construction_hard_minimum": -1.1403927895992263,
+          "held_out_hard_minimum": -2.2778734387896797,
+          "held_out_strength": 0.02094036526750932,
+          "held_out_correct": 0.696875,
+          "held_out_unresolved": 0.0,
+          "teacher_feasible": 1
+        },
+        "50": {
+          "reactivation_fraction": 1.0,
+          "true_effective_mass": 1054.9018228171951,
+          "true_effective_mass_share": 0.21692478110680216,
+          "true_score_gradient_l2": 0.00016770262009231375,
+          "R": 0.008352754857331947,
+          "construction_hard_minimum": -1.3816881705606228,
+          "held_out_hard_minimum": -2.8851702463308007,
+          "held_out_strength": 0.03593219398189907,
+          "held_out_correct": 0.792578125,
+          "held_out_unresolved": 0.0,
+          "teacher_feasible": 1
+        },
+        "100": {
+          "reactivation_fraction": 1.0,
+          "true_effective_mass": 1058.0174166854526,
+          "true_effective_mass_share": 0.21799332655020676,
+          "true_score_gradient_l2": 5.4229101988312325e-05,
+          "R": 0.006499907149016615,
+          "construction_hard_minimum": -1.1822896284655293,
+          "held_out_hard_minimum": -2.5411625337951342,
+          "held_out_strength": 0.03780277310278077,
+          "held_out_correct": 0.805859375,
+          "held_out_unresolved": 0.0,
+          "teacher_feasible": 1
+        }
+      },
+      "teacher_infeasible_frame_instances": 0,
+      "zero_parameter_gradient_updates_by_case": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "Wv-hard": {
+      "case_metrics": {
+        "0": {
+          "0": {
+            "reactivation_fraction": 0.7082405345211581,
+            "true_effective_mass": 647.4240243399248,
+            "true_effective_mass_share": 0.13134997450596975,
+            "true_score_gradient_l2": 0.0051017398945987225,
+            "R": 0.035295478835960105,
+            "construction_hard_minimum": -1.3818550522762074,
+            "held_out_hard_minimum": -3.041919325265152,
+            "held_out_strength": 0.015309749585752815,
+            "held_out_correct": 0.5859375,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "10": {
+            "reactivation_fraction": 0.6035634743875279,
+            "true_effective_mass": 697.636138655062,
+            "true_effective_mass_share": 0.14153705389634044,
+            "true_score_gradient_l2": 0.001078916946426034,
+            "R": 0.009875670194141305,
+            "construction_hard_minimum": -1.1949852420741793,
+            "held_out_hard_minimum": -2.617129877164279,
+            "held_out_strength": 0.02834421613980751,
+            "held_out_correct": 0.765625,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "50": {
+            "reactivation_fraction": 0.5011135857461024,
+            "true_effective_mass": 713.304218976938,
+            "true_effective_mass_share": 0.14471580827286226,
+            "true_score_gradient_l2": 3.673178071039729e-05,
+            "R": 0.001868129831420774,
+            "construction_hard_minimum": -0.5432320817237994,
+            "held_out_hard_minimum": -1.3855439798963183,
+            "held_out_strength": 0.038494151167002555,
+            "held_out_correct": 0.8671875,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "100": {
+            "reactivation_fraction": 0.4521158129175947,
+            "true_effective_mass": 702.4137359017624,
+            "true_effective_mass_share": 0.14250633716814007,
+            "true_score_gradient_l2": 1.495052310929168e-05,
+            "R": 0.0018251960652470368,
+            "construction_hard_minimum": -0.5924798509043765,
+            "held_out_hard_minimum": -1.4799682652392234,
+            "held_out_strength": 0.03856065792589112,
+            "held_out_correct": 0.8671875,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          }
+        },
+        "1": {
+          "0": {
+            "reactivation_fraction": 0.8728971962616823,
+            "true_effective_mass": 934.8239140089154,
+            "true_effective_mass_share": 0.17618241877288265,
+            "true_score_gradient_l2": 0.004240029491484165,
+            "R": 0.04815117429040304,
+            "construction_hard_minimum": -0.7829776428167728,
+            "held_out_hard_minimum": -1.4814551021201179,
+            "held_out_strength": 0.007775886756316069,
+            "held_out_correct": 0.453125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "10": {
+            "reactivation_fraction": 0.6467289719626168,
+            "true_effective_mass": 944.6584254574906,
+            "true_effective_mass_share": 0.17803588870288176,
+            "true_score_gradient_l2": 0.0018028406193479896,
+            "R": 0.022635948193931634,
+            "construction_hard_minimum": -0.3753742419265933,
+            "held_out_hard_minimum": -0.7504466115444918,
+            "held_out_strength": 0.011516439315503613,
+            "held_out_correct": 0.7890625,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "50": {
+            "reactivation_fraction": 0.44672897196261685,
+            "true_effective_mass": 945.2369612130251,
+            "true_effective_mass_share": 0.1781449229575999,
+            "true_score_gradient_l2": 0.0001071829829015769,
+            "R": 0.00916824514978833,
+            "construction_hard_minimum": -0.5554283183696626,
+            "held_out_hard_minimum": -1.2972940187560091,
+            "held_out_strength": 0.020066946844805488,
+            "held_out_correct": 0.8671875,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "100": {
+            "reactivation_fraction": 0.44299065420560746,
+            "true_effective_mass": 946.0,
+            "true_effective_mass_share": 0.17828872973991708,
+            "true_score_gradient_l2": 9.224812060892873e-07,
+            "R": 0.008922844988608994,
+            "construction_hard_minimum": -0.5815982189518862,
+            "held_out_hard_minimum": -1.2818085195808715,
+            "held_out_strength": 0.02007970512556491,
+            "held_out_correct": 0.8671875,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          }
+        },
+        "2": {
+          "0": {
+            "reactivation_fraction": 0.9279891304347826,
+            "true_effective_mass": 1368.3693079271648,
+            "true_effective_mass_share": 0.3003444486231705,
+            "true_score_gradient_l2": 0.004542182199656963,
+            "R": 0.06581992061764004,
+            "construction_hard_minimum": -2.1404319464026194,
+            "held_out_hard_minimum": -3.9377905350176445,
+            "held_out_strength": 0.015569634870444245,
+            "held_out_correct": 0.3828125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "10": {
+            "reactivation_fraction": 0.7010869565217391,
+            "true_effective_mass": 1389.6980350907315,
+            "true_effective_mass_share": 0.30502590761429577,
+            "true_score_gradient_l2": 0.0014155310345813632,
+            "R": 0.025674760955560927,
+            "construction_hard_minimum": -1.6928462684363288,
+            "held_out_hard_minimum": -3.243898013980354,
+            "held_out_strength": 0.024185902608839793,
+            "held_out_correct": 0.6953125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "50": {
+            "reactivation_fraction": 0.5230978260869565,
+            "true_effective_mass": 1405.165060156408,
+            "true_effective_mass_share": 0.3084207770316962,
+            "true_score_gradient_l2": 0.0002003377885557711,
+            "R": 0.008435012735118179,
+            "construction_hard_minimum": -1.291737220678272,
+            "held_out_hard_minimum": -2.69693469947123,
+            "held_out_strength": 0.04190336263842826,
+            "held_out_correct": 0.7890625,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "100": {
+            "reactivation_fraction": 0.5067934782608695,
+            "true_effective_mass": 1406.1639242113279,
+            "true_effective_mass_share": 0.30864001848361017,
+            "true_score_gradient_l2": 1.2378116480249446e-05,
+            "R": 0.0070070209848956694,
+            "construction_hard_minimum": -0.9218457007932896,
+            "held_out_hard_minimum": -1.947989562626321,
+            "held_out_strength": 0.04354075531918042,
+            "held_out_correct": 0.828125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          }
+        },
+        "3": {
+          "0": {
+            "reactivation_fraction": 0.7213690891035847,
+            "true_effective_mass": 601.2092483582468,
+            "true_effective_mass_share": 0.13602821029770015,
+            "true_score_gradient_l2": 0.03212782274931669,
+            "R": 0.05334750857385263,
+            "construction_hard_minimum": -2.4937557901839984,
+            "held_out_hard_minimum": -4.597648572753092,
+            "held_out_strength": 0.0241166733875676,
+            "held_out_correct": 0.6546875,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0.4
+          },
+          "10": {
+            "reactivation_fraction": 0.7325806382206739,
+            "true_effective_mass": 737.4992847719737,
+            "true_effective_mass_share": 0.16688280114263151,
+            "true_score_gradient_l2": 0.0016985909780487419,
+            "R": 0.020925400322652263,
+            "construction_hard_minimum": -2.2504726426980532,
+            "held_out_hard_minimum": -4.524923460038779,
+            "held_out_strength": 0.03342745594903325,
+            "held_out_correct": 0.7265625,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0.4
+          },
+          "50": {
+            "reactivation_fraction": 0.5519806414523802,
+            "true_effective_mass": 750.1691795434461,
+            "true_effective_mass_share": 0.16971920740246507,
+            "true_score_gradient_l2": 0.0004274195816833526,
+            "R": 0.006692654334450151,
+            "construction_hard_minimum": -0.9876732896363333,
+            "held_out_hard_minimum": -2.052226693431314,
+            "held_out_strength": 0.04453748766817689,
+            "held_out_correct": 0.840625,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0.4
+          },
+          "100": {
+            "reactivation_fraction": 0.45894123900387235,
+            "true_effective_mass": 689.7426217528692,
+            "true_effective_mass_share": 0.15599254353326433,
+            "true_score_gradient_l2": 0.00010370751260779798,
+            "R": 0.0034273995177528617,
+            "construction_hard_minimum": -0.633876672920621,
+            "held_out_hard_minimum": -1.475000243254823,
+            "held_out_strength": 0.04963964320664034,
+            "held_out_correct": 0.8578125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0.4
+          }
+        }
+      },
+      "case_weighted": {
+        "0": {
+          "reactivation_fraction": 0.807623987580302,
+          "true_effective_mass": 887.9566236585629,
+          "true_effective_mass_share": 0.18597626304993076,
+          "true_score_gradient_l2": 0.011502943583764136,
+          "R": 0.050653520579463956,
+          "construction_hard_minimum": -1.6997551079198996,
+          "held_out_hard_minimum": -3.2647033837890014,
+          "held_out_strength": 0.015692986150020183,
+          "held_out_correct": 0.519140625,
+          "held_out_unresolved": 0.0,
+          "teacher_feasible": 0.1
+        },
+        "10": {
+          "reactivation_fraction": 0.6709900102731394,
+          "true_effective_mass": 942.3729709938145,
+          "true_effective_mass_share": 0.19787041283903736,
+          "true_score_gradient_l2": 0.001498969894601032,
+          "R": 0.019777944916571533,
+          "construction_hard_minimum": -1.3784195987837886,
+          "held_out_hard_minimum": -2.784099490681976,
+          "held_out_strength": 0.024368503503296043,
+          "held_out_correct": 0.744140625,
+          "held_out_unresolved": 0.0,
+          "teacher_feasible": 0.1
+        },
+        "50": {
+          "reactivation_fraction": 0.5057302563120141,
+          "true_effective_mass": 953.4688549724543,
+          "true_effective_mass_share": 0.20025017891615585,
+          "true_score_gradient_l2": 0.00019291803346277447,
+          "R": 0.006541010512694358,
+          "construction_hard_minimum": -0.8445177276020168,
+          "held_out_hard_minimum": -1.8579998478887179,
+          "held_out_strength": 0.0362504870796033,
+          "held_out_correct": 0.841015625,
+          "held_out_unresolved": 0.0,
+          "teacher_feasible": 0.1
+        },
+        "100": {
+          "reactivation_fraction": 0.465210296096986,
+          "true_effective_mass": 936.0800704664898,
+          "true_effective_mass_share": 0.19635690723123292,
+          "true_score_gradient_l2": 3.29896583508571e-05,
+          "R": 0.00529561538912614,
+          "construction_hard_minimum": -0.6824501108925434,
+          "held_out_hard_minimum": -1.5461916476753097,
+          "held_out_strength": 0.037955190394319195,
+          "held_out_correct": 0.855078125,
+          "held_out_unresolved": 0.0,
+          "teacher_feasible": 0.1
+        }
+      },
+      "teacher_infeasible_frame_instances": 6,
+      "zero_parameter_gradient_updates_by_case": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "Wv-smooth": {
+      "case_metrics": {
+        "0": {
+          "0": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 651.2402506132016,
+            "true_effective_mass_share": 0.1321242139608849,
+            "true_score_gradient_l2": 0.004965145606547594,
+            "R": 0.03489535534328265,
+            "construction_hard_minimum": -1.366366134173022,
+            "held_out_hard_minimum": -3.011427146655348,
+            "held_out_strength": 0.01531643115870261,
+            "held_out_correct": 0.5859375,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "10": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 826.8711282420206,
+            "true_effective_mass_share": 0.16775636604626104,
+            "true_score_gradient_l2": 0.0009418455883860588,
+            "R": 0.007688955368843338,
+            "construction_hard_minimum": -0.8932876400542473,
+            "held_out_hard_minimum": -1.9510167448410174,
+            "held_out_strength": 0.027192967862846446,
+            "held_out_correct": 0.78125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "50": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 817.5482006438228,
+            "true_effective_mass_share": 0.16586492202146944,
+            "true_score_gradient_l2": 0.00019047921523451805,
+            "R": 0.0022387336219989065,
+            "construction_hard_minimum": -0.3886508614275245,
+            "held_out_hard_minimum": -0.8038395862599288,
+            "held_out_strength": 0.033919936599183756,
+            "held_out_correct": 0.859375,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "100": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 765.20877042288,
+            "true_effective_mass_share": 0.15524625084659768,
+            "true_score_gradient_l2": 5.107654578750953e-05,
+            "R": 0.0006009353938278547,
+            "construction_hard_minimum": -0.30040986646753676,
+            "held_out_hard_minimum": -0.9103644972497345,
+            "held_out_strength": 0.03760390574643133,
+            "held_out_correct": 0.8828125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          }
+        },
+        "1": {
+          "0": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 938.4768707557789,
+            "true_effective_mass_share": 0.17687087650881622,
+            "true_score_gradient_l2": 0.0040396880358457565,
+            "R": 0.04810118701780213,
+            "construction_hard_minimum": -0.7412475322632334,
+            "held_out_hard_minimum": -1.4019163351999566,
+            "held_out_strength": 0.007597636125418263,
+            "held_out_correct": 0.4765625,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "10": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 977.1732739301178,
+            "true_effective_mass_share": 0.1841638284828718,
+            "true_score_gradient_l2": 0.002374751027673483,
+            "R": 0.018176060084448716,
+            "construction_hard_minimum": -0.6002913527449445,
+            "held_out_hard_minimum": -1.217350396465724,
+            "held_out_strength": 0.012972536325672213,
+            "held_out_correct": 0.7265625,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "50": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1242.5546934070803,
+            "true_effective_mass_share": 0.23417917327687152,
+            "true_score_gradient_l2": 3.979549364885315e-05,
+            "R": 0.004418549435007759,
+            "construction_hard_minimum": -0.7348853028820397,
+            "held_out_hard_minimum": -1.6075427063533445,
+            "held_out_strength": 0.027279308874254053,
+            "held_out_correct": 0.84375,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "100": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1247.9128040032124,
+            "true_effective_mass_share": 0.2351889943466288,
+            "true_score_gradient_l2": 2.817162794599426e-06,
+            "R": 0.0038011663313865076,
+            "construction_hard_minimum": -0.9313464630817114,
+            "held_out_hard_minimum": -1.9907197124392064,
+            "held_out_strength": 0.027549435519548353,
+            "held_out_correct": 0.8203125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          }
+        },
+        "2": {
+          "0": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1370.2981657882724,
+            "true_effective_mass_share": 0.30076781514228984,
+            "true_score_gradient_l2": 0.004298927262425423,
+            "R": 0.06534771128122857,
+            "construction_hard_minimum": -2.162006609673737,
+            "held_out_hard_minimum": -4.003710849682804,
+            "held_out_strength": 0.015417084565428701,
+            "held_out_correct": 0.3828125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "10": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1398.9418225248246,
+            "true_effective_mass_share": 0.30705483374118187,
+            "true_score_gradient_l2": 0.0010253292275592685,
+            "R": 0.02600852851170967,
+            "construction_hard_minimum": -1.6517400489128642,
+            "held_out_hard_minimum": -3.2865764514075835,
+            "held_out_strength": 0.02279285731510152,
+            "held_out_correct": 0.6953125,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "50": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1396.0708830256779,
+            "true_effective_mass_share": 0.3064246889871988,
+            "true_score_gradient_l2": 0.0002269192336825654,
+            "R": 0.009179588766718648,
+            "construction_hard_minimum": -1.469049647858382,
+            "held_out_hard_minimum": -3.056760545685468,
+            "held_out_strength": 0.040191074269219265,
+            "held_out_correct": 0.765625,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          },
+          "100": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 1396.0305524168507,
+            "true_effective_mass_share": 0.30641583679035356,
+            "true_score_gradient_l2": 0.00026246419292874634,
+            "R": 0.0080719952768916,
+            "construction_hard_minimum": -1.5281522029012815,
+            "held_out_hard_minimum": -3.1912822193402364,
+            "held_out_strength": 0.04268110250166991,
+            "held_out_correct": 0.765625,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0
+          }
+        },
+        "3": {
+          "0": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 604.0091517759726,
+            "true_effective_mass_share": 0.13665908280077255,
+            "true_score_gradient_l2": 0.028804890485480426,
+            "R": 0.05446139877301589,
+            "construction_hard_minimum": -2.5153278916483726,
+            "held_out_hard_minimum": -4.605322081411595,
+            "held_out_strength": 0.024105954217817693,
+            "held_out_correct": 0.6546875,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0.4
+          },
+          "10": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 828.2985992411973,
+            "true_effective_mass_share": 0.18742357228235737,
+            "true_score_gradient_l2": 0.0012880296097137034,
+            "R": 0.021279637014274454,
+            "construction_hard_minimum": -2.4294958552495993,
+            "held_out_hard_minimum": -4.885808739755329,
+            "held_out_strength": 0.03435514342398877,
+            "held_out_correct": 0.7,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0.4
+          },
+          "50": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 717.7570987832365,
+            "true_effective_mass_share": 0.16240092194536193,
+            "true_score_gradient_l2": 0.00022058748872950674,
+            "R": 0.008421893899026332,
+            "construction_hard_minimum": -1.3256430692423262,
+            "held_out_hard_minimum": -2.812388352082469,
+            "held_out_strength": 0.043109609160814306,
+            "held_out_correct": 0.8109375,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0.4
+          },
+          "100": {
+            "reactivation_fraction": 1.0,
+            "true_effective_mass": 662.9430134324758,
+            "true_effective_mass_share": 0.14991952318525112,
+            "true_score_gradient_l2": 2.424977828923147e-05,
+            "R": 0.00538246359294101,
+            "construction_hard_minimum": -0.9169340971630663,
+            "held_out_hard_minimum": -1.9191449042751114,
+            "held_out_strength": 0.047481170085173136,
+            "held_out_correct": 0.8296875,
+            "held_out_unresolved": 0.0,
+            "teacher_feasible": 0.4
+          }
+        }
+      },
+      "case_weighted": {
+        "0": {
+          "reactivation_fraction": 1.0,
+          "true_effective_mass": 891.0061097333064,
+          "true_effective_mass_share": 0.18660549710319088,
+          "true_score_gradient_l2": 0.0105271628475748,
+          "R": 0.05070141310383231,
+          "construction_hard_minimum": -1.6962370419395914,
+          "held_out_hard_minimum": -3.255594103237426,
+          "held_out_strength": 0.015609276516841818,
+          "held_out_correct": 0.525,
+          "held_out_unresolved": 0.0,
+          "teacher_feasible": 0.1
+        },
+        "10": {
+          "reactivation_fraction": 1.0,
+          "true_effective_mass": 1007.82120598454,
+          "true_effective_mass_share": 0.211599650138168,
+          "true_score_gradient_l2": 0.0014074888633331284,
+          "R": 0.018288295244819043,
+          "construction_hard_minimum": -1.3937037242404138,
+          "held_out_hard_minimum": -2.8351880831174134,
+          "held_out_strength": 0.02432837623190224,
+          "held_out_correct": 0.72578125,
+          "held_out_unresolved": 0.0,
+          "teacher_feasible": 0.1
+        },
+        "50": {
+          "reactivation_fraction": 1.0,
+          "true_effective_mass": 1043.4827189649543,
+          "true_effective_mass_share": 0.2172174265577254,
+          "true_score_gradient_l2": 0.00016944535782386082,
+          "R": 0.006064691430687911,
+          "construction_hard_minimum": -0.9795572203525681,
+          "held_out_hard_minimum": -2.0701327975953028,
+          "held_out_strength": 0.036124982225867845,
+          "held_out_correct": 0.819921875,
+          "held_out_unresolved": 0.0,
+          "teacher_feasible": 0.1
+        },
+        "100": {
+          "reactivation_fraction": 1.0,
+          "true_effective_mass": 1018.0237850688547,
+          "true_effective_mass_share": 0.2116926512922078,
+          "true_score_gradient_l2": 8.515191995002169e-05,
+          "R": 0.0044641401487617435,
+          "construction_hard_minimum": -0.919210657403399,
+          "held_out_hard_minimum": -2.002877833326072,
+          "held_out_strength": 0.03882890346320568,
+          "held_out_correct": 0.824609375,
+          "held_out_unresolved": 0.0,
+          "teacher_feasible": 0.1
+        }
+      },
+      "teacher_infeasible_frame_instances": 6,
+      "zero_parameter_gradient_updates_by_case": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "final_paired_delta_vs_W0_hard": {
+    "W0-hard": {
+      "R": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "held_out_hard_minimum": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "held_out_strength": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "held_out_correct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reactivation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "W0-smooth": {
+      "R": [
+        -0.03427193433775076,
+        -0.04445422281006575,
+        -0.0314570991119539,
+        -0.04274935734079853
+      ],
+      "held_out_hard_minimum": [
+        -2.1021518682709397,
+        -1.9084044163994425,
+        -2.8076577866352803,
+        -3.3464360638748745
+      ],
+      "held_out_strength": [
+        0.03785068652396606,
+        0.027916919660607428,
+        0.038214642614861974,
+        0.04722884361168761
+      ],
+      "held_out_correct": [
+        0.8359375,
+        0.8203125,
+        0.765625,
+        0.8015625
+      ],
+      "reactivation_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Wv-hard": {
+      "R": [
+        -0.034835285045320706,
+        -0.038756188188866114,
+        -0.03774298705079994,
+        -0.046415320355144084
+      ],
+      "held_out_hard_minimum": [
+        -1.4799682652392234,
+        -1.2818085195808715,
+        -1.947989562626321,
+        -1.475000243254823
+      ],
+      "held_out_strength": [
+        0.03856065792589112,
+        0.02007970512556491,
+        0.04354075531918042,
+        0.04963964320664034
+      ],
+      "held_out_correct": [
+        0.8671875,
+        0.8671875,
+        0.828125,
+        0.8578125
+      ],
+      "reactivation_fraction": [
+        0.4521158129175947,
+        0.44299065420560746,
+        0.5067934782608695,
+        0.45894123900387235
+      ]
+    },
+    "Wv-smooth": {
+      "R": [
+        -0.03605954571673989,
+        -0.043877866846088596,
+        -0.03667801275880401,
+        -0.04446025627995593
+      ],
+      "held_out_hard_minimum": [
+        -0.9103644972497345,
+        -1.9907197124392064,
+        -3.1912822193402364,
+        -1.9191449042751114
+      ],
+      "held_out_strength": [
+        0.03760390574643133,
+        0.027549435519548353,
+        0.04268110250166991,
+        0.047481170085173136
+      ],
+      "held_out_correct": [
+        0.8828125,
+        0.8203125,
+        0.765625,
+        0.8296875
+      ],
+      "reactivation_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}
