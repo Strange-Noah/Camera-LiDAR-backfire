@@ -1,0 +1,22 @@
+{
+  "gate.json": "c9844d103cc65de2c81893501e76d3ac37df1376480f2194be2f7f30319fda30",
+  "DONE.json": "5af958b7ebde7b33cd6c4e89a00fc181a2bde18cdefc833d7c33a80f5add0def",
+  "checkpoint-audit.json": "9b163d167c5f8b35d9f018e2c698b552b6842978599ea1b9b3fab0b3b7a10dd5",
+  "pilot-feature-vectors.jsonl.gz": "8aa212b93f01220744bd949e769c30ce4e5e56fcaea3c1511977d722331c48ac",
+  "control-00-W0-hard.json": "222cf06db42f601b247646a0aa14aa8d70e782eac5c10ce1b1ded5f1bf2172b5",
+  "control-00-W0-smooth.json": "895574463fcf7244c1caa74413c55df002a3084c9cfb443aec8412e47127ea37",
+  "control-00-Wv-hard.json": "b9853b4a3de74bfce30bb532dc137e54405118283c2c8276c1bfe28b52fe9334",
+  "control-00-Wv-smooth.json": "8bf69d131b6935c95b57ffb35711cd324936c09bc040e0a4d13413cf78cca1d5",
+  "control-01-W0-hard.json": "1b9768e20f83f93e9888195a02ea67a63a688410437ceb370764dbb4b50de652",
+  "control-01-W0-smooth.json": "1cd036080d461185aafe0d1498e669750b41854539a080f115a3d4057dfbe882",
+  "control-01-Wv-hard.json": "5f8c2f405f458775625bbf63426c519bd56e630f277d74ca5e35aaf2cd3ded00",
+  "control-01-Wv-smooth.json": "c6f3a111662b82ecde9bc1e5484b3e4390d9b290744055c932bf0e947f01f95c",
+  "control-02-W0-hard.json": "1c3205250b20752a7fa6ebe684d8af2953d2eb29927e411bb9f6242f98e11b7a",
+  "control-02-W0-smooth.json": "f3c0dcb470dcf447bcb67b4e80d7c735784bb18f07065244550577507974b021",
+  "control-02-Wv-hard.json": "82e23b269a2eb2027de9c441426dec05c3813079a482585620952634c06847f9",
+  "control-02-Wv-smooth.json": "1b08ba0297922179a0dd3300ded808ceed9916898b3cd58b099b5cbd839e77fa",
+  "control-03-W0-hard.json": "6054b49b1281e9576ad50c50336e0b3fd381c048b3dda969bcd9cc34473f8373",
+  "control-03-W0-smooth.json": "80b89d54d1d6cb492b251bdbfdfac71140fc984d8d87bd16f5f1b77e4910f3c8",
+  "control-03-Wv-hard.json": "f14b7d7881c926fd165ee120ec5655be771bd5e673af12367a5356e7a7aa996e",
+  "control-03-Wv-smooth.json": "e62ab6c8ea13e488f794395944f554e868b8bb89bd68600d2cbe70be3f03cf88"
+}
