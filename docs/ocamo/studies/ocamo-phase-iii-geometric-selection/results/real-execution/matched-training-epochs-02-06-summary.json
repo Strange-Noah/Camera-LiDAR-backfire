@@ -1,0 +1,348 @@
+{
+  "epochs": [
+    2,
+    6
+  ],
+  "records": [
+    {
+      "architecture": "N0",
+      "epoch": 2,
+      "checkpoint": {
+        "architecture": "N0",
+        "checkpoint_sha256": "28f292c4cebfcd3f39e7995e507ed6e01f6c62bb938b277d13a57d51ec1a1238",
+        "epoch": 2,
+        "frames": 960,
+        "held_out_correct": 0.59697265625
+      },
+      "training_loss": 0.046592092871362754,
+      "training_compute_seconds": 105.78951234510168,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.0075056987266043425,
+      "validation_hard_minimum": -1.8607023169970036
+    },
+    {
+      "architecture": "N1-medium",
+      "epoch": 2,
+      "checkpoint": {
+        "architecture": "N1-medium",
+        "checkpoint_sha256": "6d60d6141bbf2c586ea2add70b3a221a944a8dc3bf2eb0b780abf8182911a12a",
+        "epoch": 2,
+        "frames": 960,
+        "held_out_correct": 0.5878662109375
+      },
+      "training_loss": 0.048385233472326795,
+      "training_compute_seconds": 189.4952183123678,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.003812974633372048,
+      "validation_hard_minimum": -1.010233947074333
+    },
+    {
+      "architecture": "N2",
+      "epoch": 2,
+      "checkpoint": {
+        "architecture": "N2",
+        "checkpoint_sha256": "0aff8ec6d403cc4c00476155d1b4f3da72d1e6fb7b5951e9f519a5f2a5b174a0",
+        "epoch": 2,
+        "frames": 960,
+        "held_out_correct": 0.008740234375
+      },
+      "training_loss": 0.04908002010332668,
+      "training_compute_seconds": 451.470479328651,
+      "measured_zero_gradient_updates": 58,
+      "zero_mass_frames": 917,
+      "validation_strength": 8.895312069942365e-07,
+      "validation_hard_minimum": -0.00023600177579216858
+    },
+    {
+      "architecture": "N3",
+      "epoch": 2,
+      "checkpoint": {
+        "architecture": "N3",
+        "checkpoint_sha256": "8dc859ba0a5c9351b0e7fa5501e4409bfa2d6b0d549cdcc3081ce26c1f962c58",
+        "epoch": 2,
+        "frames": 960,
+        "held_out_correct": 0.5639973958333333
+      },
+      "training_loss": 1288.0649458166745,
+      "training_compute_seconds": 142.38783488469198,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.01635370302561253,
+      "validation_hard_minimum": -4.888976030089878
+    },
+    {
+      "architecture": "N0",
+      "epoch": 3,
+      "checkpoint": {
+        "architecture": "N0",
+        "checkpoint_sha256": "b3ff0507cb0963e55cf5ac7f36ddfcccdbad0bb920441c07028d803906c9c17c",
+        "epoch": 3,
+        "frames": 960,
+        "held_out_correct": 0.5950439453125
+      },
+      "training_loss": 0.04518943374552961,
+      "training_compute_seconds": 106.8638722198084,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.010617569650077078,
+      "validation_hard_minimum": -2.6521738765280327
+    },
+    {
+      "architecture": "N1-medium",
+      "epoch": 3,
+      "checkpoint": {
+        "architecture": "N1-medium",
+        "checkpoint_sha256": "6e2f328217c7946334c9419e3a04006d21c196ff899940d316d0be99e67166c9",
+        "epoch": 3,
+        "frames": 960,
+        "held_out_correct": 0.5929280598958333
+      },
+      "training_loss": 0.046033014491104335,
+      "training_compute_seconds": 190.68686016090214,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.007421187196631884,
+      "validation_hard_minimum": -1.9859308136831744
+    },
+    {
+      "architecture": "N2",
+      "epoch": 3,
+      "checkpoint": {
+        "architecture": "N2",
+        "checkpoint_sha256": "25bfa4fd4e40c9459a9f9469405bc543bd3c3fff94d3ae3012dce914ad1b6b5a",
+        "epoch": 3,
+        "frames": 960,
+        "held_out_correct": 0.0030029296875
+      },
+      "training_loss": 0.04908000796044875,
+      "training_compute_seconds": 450.71882938826457,
+      "measured_zero_gradient_updates": 54,
+      "zero_mass_frames": 942,
+      "validation_strength": 3.137124179834172e-07,
+      "validation_hard_minimum": -9.467144615883212e-05
+    },
+    {
+      "architecture": "N3",
+      "epoch": 3,
+      "checkpoint": {
+        "architecture": "N3",
+        "checkpoint_sha256": "89b226894446c3ea6417c58a3b07e0bc4d4b600301549857878624458c59162f",
+        "epoch": 3,
+        "frames": 960,
+        "held_out_correct": 0.5722249348958334
+      },
+      "training_loss": 1288.0409000373668,
+      "training_compute_seconds": 138.19128523627296,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.014515253165162294,
+      "validation_hard_minimum": -4.63518210372747
+    },
+    {
+      "architecture": "N0",
+      "epoch": 4,
+      "checkpoint": {
+        "architecture": "N0",
+        "checkpoint_sha256": "b55a906b7bca79059334652486f03cb002639ff1c59f2b967b4cc596e549c6df",
+        "epoch": 4,
+        "frames": 960,
+        "held_out_correct": 0.5979899088541667
+      },
+      "training_loss": 0.044091120186518236,
+      "training_compute_seconds": 105.15477423975244,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.010855643969250072,
+      "validation_hard_minimum": -2.7729485113034786
+    },
+    {
+      "architecture": "N1-medium",
+      "epoch": 4,
+      "checkpoint": {
+        "architecture": "N1-medium",
+        "checkpoint_sha256": "3bbd02a6d9d0e9f7cbe47922c0b3b43ec6337b59457988a1d2b3c588030691c4",
+        "epoch": 4,
+        "frames": 960,
+        "held_out_correct": 0.5979248046875
+      },
+      "training_loss": 0.04482557408851552,
+      "training_compute_seconds": 187.4403435830027,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.013053796533264727,
+      "validation_hard_minimum": -3.306094010054455
+    },
+    {
+      "architecture": "N2",
+      "epoch": 4,
+      "checkpoint": {
+        "architecture": "N2",
+        "checkpoint_sha256": "0fa2ee6d98beaa40b365730cd549f7cb9d031f839b9dbd73cdc969aa1ee0dc19",
+        "epoch": 4,
+        "frames": 960,
+        "held_out_correct": 0.006201171875
+      },
+      "training_loss": 0.049079954810872704,
+      "training_compute_seconds": 458.67197399865836,
+      "measured_zero_gradient_updates": 51,
+      "zero_mass_frames": 931,
+      "validation_strength": 6.553917366468697e-07,
+      "validation_hard_minimum": -0.00017867809090283172
+    },
+    {
+      "architecture": "N3",
+      "epoch": 4,
+      "checkpoint": {
+        "architecture": "N3",
+        "checkpoint_sha256": "ff06ce9d8e3416638f048a38314ef29e2f173f8819d6e0cf09248e4c5eae9d11",
+        "epoch": 4,
+        "frames": 960,
+        "held_out_correct": 0.5739664713541667
+      },
+      "training_loss": 1288.030108804025,
+      "training_compute_seconds": 142.80714885052294,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.01563450281463813,
+      "validation_hard_minimum": -4.612275678308884
+    },
+    {
+      "architecture": "N0",
+      "epoch": 5,
+      "checkpoint": {
+        "architecture": "N0",
+        "checkpoint_sha256": "dafdcb1c9faa4d8d9f1c7332ce2f2a0527cb1a78778b86d7a4f0fdf523343de4",
+        "epoch": 5,
+        "frames": 960,
+        "held_out_correct": 0.5975016276041667
+      },
+      "training_loss": 0.043746852587762584,
+      "training_compute_seconds": 113.14481542818248,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.00977612689038019,
+      "validation_hard_minimum": -2.5566456099868686
+    },
+    {
+      "architecture": "N1-medium",
+      "epoch": 5,
+      "checkpoint": {
+        "architecture": "N1-medium",
+        "checkpoint_sha256": "ec9be014131bb1dea58465cb724b79c21688ca13e0b8a4e2218ffc0064d3c1d6",
+        "epoch": 5,
+        "frames": 960,
+        "held_out_correct": 0.5750081380208333
+      },
+      "training_loss": 0.044300814098357615,
+      "training_compute_seconds": 193.41109242569655,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.004881389446038332,
+      "validation_hard_minimum": -1.3617755362976542
+    },
+    {
+      "architecture": "N2",
+      "epoch": 5,
+      "checkpoint": {
+        "architecture": "N2",
+        "checkpoint_sha256": "3200bb30b4680df6110742e009cfd851f190ccc88f2329d658f1114e14db7834",
+        "epoch": 5,
+        "frames": 960,
+        "held_out_correct": 0.0072021484375
+      },
+      "training_loss": 0.049079911474690846,
+      "training_compute_seconds": 454.19795135455206,
+      "measured_zero_gradient_updates": 58,
+      "zero_mass_frames": 930,
+      "validation_strength": 7.4911527496848e-07,
+      "validation_hard_minimum": -0.00020425716607277118
+    },
+    {
+      "architecture": "N3",
+      "epoch": 5,
+      "checkpoint": {
+        "architecture": "N3",
+        "checkpoint_sha256": "1994f6e0ec1cb0f4150ccab5f8d17efc3149ac049e7cd04ed83b3b51ef7b9eab",
+        "epoch": 5,
+        "frames": 960,
+        "held_out_correct": 0.5623942057291667
+      },
+      "training_loss": 1288.0167256389523,
+      "training_compute_seconds": 142.58412635698915,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.01487573117148434,
+      "validation_hard_minimum": -4.309235699395493
+    },
+    {
+      "architecture": "N0",
+      "epoch": 6,
+      "checkpoint": {
+        "architecture": "N0",
+        "checkpoint_sha256": "6041efef0d57eaeac378feaeed08fd2f6cfd14b96a6dc17f4b66066838c7ac82",
+        "epoch": 6,
+        "frames": 960,
+        "held_out_correct": 0.5972900390625
+      },
+      "training_loss": 0.043521266795869304,
+      "training_compute_seconds": 109.51688986411318,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.014236615201300394,
+      "validation_hard_minimum": -3.562101387920198
+    },
+    {
+      "architecture": "N1-medium",
+      "epoch": 6,
+      "checkpoint": {
+        "architecture": "N1-medium",
+        "checkpoint_sha256": "9c053955aa2a87ba3dba5159d92c5a1c73476961d689ea005d18bfec62b7a31e",
+        "epoch": 6,
+        "frames": 960,
+        "held_out_correct": 0.5783284505208334
+      },
+      "training_loss": 0.04505437718873522,
+      "training_compute_seconds": 188.977592067793,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.006744313347660469,
+      "validation_hard_minimum": -1.7550237801827469
+    },
+    {
+      "architecture": "N2",
+      "epoch": 6,
+      "checkpoint": {
+        "architecture": "N2",
+        "checkpoint_sha256": "80cd7cbb65a53275f39f0d8bd512ea9e8806a84c6a56371754ddb88cdc3dc29c",
+        "epoch": 6,
+        "frames": 960,
+        "held_out_correct": 0.04226888020833333
+      },
+      "training_loss": 0.04907969246916673,
+      "training_compute_seconds": 449.17238090513274,
+      "measured_zero_gradient_updates": 57,
+      "zero_mass_frames": 839,
+      "validation_strength": 5.414832136244214e-06,
+      "validation_hard_minimum": -0.0015914158101227544
+    },
+    {
+      "architecture": "N3",
+      "epoch": 6,
+      "checkpoint": {
+        "architecture": "N3",
+        "checkpoint_sha256": "96ed35c580f95c0993e99781588e1c01ca6323a7da96d6afc75a18efc9171f81",
+        "epoch": 6,
+        "frames": 960,
+        "held_out_correct": 0.5841389973958333
+      },
+      "training_loss": 1287.9913381054644,
+      "training_compute_seconds": 138.8479399252683,
+      "measured_zero_gradient_updates": 0,
+      "zero_mass_frames": 0,
+      "validation_strength": 0.014597612754050946,
+      "validation_hard_minimum": -4.2942996069403065
+    }
+  ]
+}
