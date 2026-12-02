@@ -1,0 +1,1 @@
+{"at": 1796218297.3070571, "train": 46, "validation": 0, "complete_stencils": 1839, "frames": 1840, "guard": {"status": "ARMED", "role": "formal", "stop_at": 1796264281}, "benchmark_provisional": true, "replay_median_s": 19.51747516868636, "optimizer_cpu_mean_ms": 6.394137399673731, "optimizer_cpu_to_interval": 0.012783257943426742}

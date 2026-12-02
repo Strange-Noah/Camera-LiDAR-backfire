@@ -116,4 +116,24 @@ for key,arm_rows in sorted(group.items()):
         return dict(mean=float(np.nanmean(z[:,i])),ci95=np.quantile(v,[.025,.975]).tolist()) if len(v) else None
     pairs.append(dict(split=split,slot=slot,arm=arm,reference=anchor,scenes=len(z),
         recovery_fraction=stat(0),restricted_time_s=stat(1),final_so3_deg=stat(2)))
-print(json.dumps(dict(groups=rows,paired=pairs,reused=reused,unavailable_original_groups=missing),indent=2,allow_nan=False))
+original_slot={r['arm']:r for r in rows if r['split']=='test' and r['slot']=='original-matched'}
+deployment={}
+if original_slot:
+    fixed=original_slot['current--SchaulFixed']
+    order=lambda r:(-r['recovery']['0.5']['count'],r['recovery']['0.5']['restricted_mean_s'])
+    alternatives=[]
+    for arm,r in original_slot.items():
+        if arm=='current--SchaulFixed':continue
+        effects=next(p for p in pairs if p['split']=='test' and p['slot']=='original-matched' and p['arm']==arm)
+        alternatives.append(dict(arm=arm,stable=r['recovery']['0.5']['count'],
+          restricted_mean_s=r['recovery']['0.5']['restricted_mean_s'],
+          cpu_ratio_to_matched_fixed=r['full_optimizer_cpu_seconds']/fixed['full_optimizer_cpu_seconds'],
+          arrival_miss_delta=r['physical_arrival_misses']-fixed['physical_arrival_misses'],
+          fresh_delta=r['fresh']-fixed['fresh'],paired=effects))
+    within=[r for r in original_slot.values() if r['full_optimizer_cpu_seconds']<=fixed['full_optimizer_cpu_seconds']
+            and r['physical_arrival_misses']<=fixed['physical_arrival_misses']]
+    deployment=dict(same_fixed_slot_highest_recovery=min(original_slot.values(),key=order)['arm'],
+        no_extra_cpu_or_arrival_misses_highest_recovery=min(within,key=order)['arm'],
+        alternatives=alternatives)
+print(json.dumps(dict(groups=rows,paired=pairs,reused=reused,unavailable_original_groups=missing,
+      deployment_tradeoffs=deployment),indent=2,allow_nan=False))
