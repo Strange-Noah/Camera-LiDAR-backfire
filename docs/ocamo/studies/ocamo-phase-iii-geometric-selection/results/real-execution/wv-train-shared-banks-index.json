@@ -1,0 +1,31 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "4fc3a9ae752db58d7aa332db6fe7b514bb98afbcd567e42ab3349865e701468d",
+  "original_records": 60,
+  "parts": [
+    {
+      "path": "wv-train-shared-banks-part-001.jsonl.gz",
+      "sha256": "464bc99a5789b800912aad5785d73a5cb71dfe46ec08e84b66fa38270b909d38",
+      "bytes": 5306581,
+      "records": 15
+    },
+    {
+      "path": "wv-train-shared-banks-part-002.jsonl.gz",
+      "sha256": "d1ab749f3514e0efe04e7d1e01ad35cbe5be3df1877de3bcfc2cb594f18281f4",
+      "bytes": 5642393,
+      "records": 15
+    },
+    {
+      "path": "wv-train-shared-banks-part-003.jsonl.gz",
+      "sha256": "cc84ce0be9b6915193d5dd4b0626335eb288eec5cf3fcb63b8516e246d02349e",
+      "bytes": 5652226,
+      "records": 15
+    },
+    {
+      "path": "wv-train-shared-banks-part-004.jsonl.gz",
+      "sha256": "8935c28c93f0a560c4d82f9a4cf3a3780f6ec300f6f3d37f12705408642ac2f6",
+      "bytes": 5337108,
+      "records": 15
+    }
+  ]
+}
