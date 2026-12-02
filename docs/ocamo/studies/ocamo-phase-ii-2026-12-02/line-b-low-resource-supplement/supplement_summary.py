@@ -1,0 +1,111 @@
+"""Aggregate causal held-out evidence with paired, scene-cluster bootstrap."""
+from collections import defaultdict,Counter
+from pathlib import Path
+from statistics import mean,median
+import gzip,json,sys
+import numpy as np
+root=Path(sys.argv[1])
+datasets={'validation':('validation-supplement.jsonl.gz',24),
+          'test':('historical-test-supplement.jsonl.gz',108)}
+group=defaultdict(dict)
+def quantile(x):
+    x=list(x)
+    return np.quantile(x,[.5,.95,.99]).tolist() if x else None
+def horizon(r):
+    f=r['trace'][-1];return f['available_time']+f['slot_allowance']
+for split,(name,n) in datasets.items():
+    path=root/name
+    if not path.is_file():continue
+    with gzip.open(path,'rt') as f:
+        next(f)
+        for line in f:
+            r=json.loads(line);k=(split,r['slot'],r['arm'])
+            assert len(r['trace'])==40 and r['ordinal'] not in group[k]
+            group[k][r['ordinal']]=r
+    assert sum(len(v) for k,v in group.items() if k[0]==split)==n*20
+# Attach only existing (same CPU3M, same physical cap) high-share evidence.
+# Historical population indices are local to Test; Validation follows 84 Train tracks.
+import hashlib
+old=Path('/workspace/results/phase-ii-formal/ocamo-phase-ii-formal-1796049877/efficiency-v11/ocamo-phase-ii-recovery-b-1796138561')
+old_arms=('current--SchaulFixed','current--Schaul','current--BOBYQA')
+reused=[];missing=[]
+for split,(_,n) in datasets.items():
+    if not (root/datasets[split][0]).exists():continue
+    for slot in ('alpha-0.1','alpha-0.25','alpha-0.5','alpha-1'):
+        for arm in old_arms:
+            files=[]
+            for idx in range(n):
+                i=idx+(84 if split=='validation' else 0)
+                path=old/'line-b-fair'/split/f'{i:03}'/f'{arm}-{slot}'/'checkpoint.json'
+                if path.is_file():files.append((idx,path))
+            if len(files)!=n:
+                missing.append(dict(split=split,slot=slot,arm=arm,available=len(files),expected=n))
+                continue
+            manifest=[]
+            for idx,path in files:
+                raw=path.read_bytes();s=json.loads(raw)['state']
+                assert s['status']=='accepted'
+                v=s['output'];assert 'CPU3M' in v['hardware'] and len(v['trace'])==40
+                group[split,slot,arm][idx]=dict(ordinal=idx,scene=hashlib.sha256(v['scene'].encode()).hexdigest()[:16],
+                     trace=v['trace'],stable={k:(u['output_time'] if u else None) for k,u in v['stable_calibration'].items()},
+                     final_so3_deg=v['final_so3_error'],prep_seconds=v['prep_seconds_outside_kernel'],
+                     replay_seconds=v['trace'][-1]['finish_time'],source='accepted original CPU3M')
+                manifest.append(dict(track=idx,sha256=hashlib.sha256(raw).hexdigest()))
+            reused.append(dict(split=split,slot=slot,arm=arm,source='accepted original CPU3M',receipts=manifest))
+rows=[]
+for (split,slot,arm),d in sorted(group.items()):
+    assert len(d)==datasets[split][1]
+    tracks=list(d.values())
+    frames=[x for r in tracks for x in r['trace']]
+    fresh=[x for x in frames if x['fresh_output']]
+    changes=[x for x in fresh if x.get('candidate_changed')]
+    first=[x for x in frames if x.get('first_candidate_wall_s') is not None]
+    trust_decisions=Counter(x['status'] for f in frames for x in f.get('trust_decisions',[]))
+    recovery={k:dict(count=sum(r['stable'][k] is not None for r in tracks),
+                     restricted_mean_s=mean(min(r['stable'][k],horizon(r)) if r['stable'][k] is not None else horizon(r) for r in tracks))
+              for k in ('0.5','1.0','2.0')}
+    rows.append(dict(split=split,slot=slot,arm=arm,source=tracks[0].get('source','supplement'),tracks=len(tracks),frames=len(frames),fresh=len(fresh),
+      changed=len(changes),real_geometric_improvements=sum(x.get('geometric_improvement_deg',0)>0 for x in changes),
+      prep_seconds=quantile(r['prep_seconds'] for r in tracks),
+      replay_wall_seconds=quantile(r['replay_seconds'] for r in tracks),
+      first_candidate_wall_s=quantile(x['first_candidate_wall_s'] for x in first),
+      first_candidate_cpu_s=quantile(x['first_candidate_cpu_s'] for x in first),
+      first_candidate_loss_calls=quantile(x['objectives_before_first'] for x in first),
+      first_candidate_derivatives=quantile(x['derivatives_before_first'] for x in first),
+      output_latency_s=quantile(x['output_latency'] for x in fresh),
+      slot_overrun=sum(x['slot_overrun'] for x in frames), quota_boundaries=sum(x.get('quota_boundary',False) for x in frames),
+      physical_arrival_misses=sum(x['deadline_miss'] for x in frames),
+      worker_cpu_seconds=sum(x['worker_cpu_seconds'] for x in frames),
+      full_optimizer_cpu_seconds=sum(x.get('total_optimizer_cpu_s',0) for x in frames),
+      full_optimizer_wall_seconds=sum(x.get('total_optimizer_wall_s',0) for x in frames),
+      objective_cpu_seconds=sum(x.get('objective_cpu_s',0) for x in frames),
+      derivative_cpu_seconds=sum(x.get('derivative_cpu_s',0) for x in frames),
+      trust_model_solve_cpu_s=sum(x.get('trust_model_solve_cpu_s',0) for x in frames),
+      loss_calls=sum(x.get('frame_evaluations',0) for x in frames), derivative_calls=sum(x.get('derivative_frames',0) for x in frames),
+      trust_decisions=trust_decisions,recovery=recovery,
+      final_so3_deg=quantile(r['final_so3_deg'] for r in tracks if r['final_so3_deg'] is not None),
+      tracks_without_output=sum(r['final_so3_deg'] is None for r in tracks)))
+rng=np.random.default_rng(20261202)
+pairs=[]
+for key,arm_rows in sorted(group.items()):
+    split,slot,arm=key; anchor='current--SchaulFixed'
+    reference=group.get((split,slot,anchor))
+    if not reference or arm==anchor:continue
+    by=defaultdict(list)
+    assert arm_rows.keys()==reference.keys()
+    for i,r in arm_rows.items():
+        a=reference[i];assert a['scene']==r['scene']
+        cr=lambda x:float(x['stable']['0.5'] is not None)
+        t=lambda x:min(horizon(x),x['stable']['0.5']) if cr(x) else horizon(x)
+        by[r['scene']].append([cr(r)-cr(a),t(r)-t(a),
+             (r['final_so3_deg']-a['final_so3_deg']) if None not in (r['final_so3_deg'],a['final_so3_deg']) else np.nan])
+    z=np.asarray([np.nanmean(q,axis=0) for q in by.values()])
+    ix=rng.integers(0,len(z),size=(2000,len(z)))
+    with np.errstate(invalid='ignore'):
+        bs=np.nanmean(z[ix],axis=1)
+    def stat(i):
+        v=bs[:,i];v=v[np.isfinite(v)]
+        return dict(mean=float(np.nanmean(z[:,i])),ci95=np.quantile(v,[.025,.975]).tolist()) if len(v) else None
+    pairs.append(dict(split=split,slot=slot,arm=arm,reference=anchor,scenes=len(z),
+        recovery_fraction=stat(0),restricted_time_s=stat(1),final_so3_deg=stat(2)))
+print(json.dumps(dict(groups=rows,paired=pairs,reused=reused,unavailable_original_groups=missing),indent=2,allow_nan=False))

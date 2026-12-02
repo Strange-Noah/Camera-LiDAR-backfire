@@ -1,0 +1,13 @@
+{
+  "revision": "b2-low-resource-post-closure-v1",
+  "hardware": "CPU3M, two isolated workers, one pinned CPU each",
+  "populations": {"benchmark":{"train":84,"validation":24},"validation":24,"test":108},
+  "low_shares": [0.01,0.02,0.05],
+  "original_matched": "development-only fixed SGDSchaul complete-stencil wall P95 from observation availability",
+  "trust_shares": [0.1,0.25,0.5,1.0],
+  "arms": ["current--SchaulFixed","current--Schaul","current--BOBYQA","current--AnalyticalTrust"],
+  "historical_policy": "no tune; original matched CPU3M high-share rows reused separately",
+  "first_period_seconds": 0.5,
+  "feu": {"loss_call_cap":7,"derivative_calls_counted_separately":true,"validation_trajectories":2},
+  "budget": {"phase_ii_iii_cumulative_usd":22,"protected_line_a_reserve_usd":4.5,"max_hours":13}
+}
