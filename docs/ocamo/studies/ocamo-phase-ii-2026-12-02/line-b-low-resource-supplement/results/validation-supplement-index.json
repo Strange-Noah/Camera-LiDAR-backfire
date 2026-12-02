@@ -1,0 +1,19 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "ed4998464cf282ced3c225491ba3040871a5549b44857fa34aac94cfdeb6b5d2",
+  "original_records": 480,
+  "parts": [
+    {
+      "path": "validation-supplement-part-001.jsonl.gz",
+      "sha256": "1e22bf922d73c18257d354da822db3f5554faa841d74907ef9ad417aafd3468a",
+      "bytes": 6869765,
+      "records": 400
+    },
+    {
+      "path": "validation-supplement-part-002.jsonl.gz",
+      "sha256": "243b27c89f09577dd68a62a25b9013fd687ce533a1ec5b1aac93325dc911a481",
+      "bytes": 1317919,
+      "records": 80
+    }
+  ]
+}
