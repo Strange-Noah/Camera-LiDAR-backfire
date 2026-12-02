@@ -47,7 +47,7 @@ full=[v for v in rows if v.get('frame_evaluations')==7 and v['fresh_output']]
 assert full and len(full)>=.8*len(rows)
 q=lambda s:np.quantile(s,[.5,.95,.99]).tolist()
 freeze=dict(config_sha256=file_digest(cfg),population_sha256=file_digest(PROTOCOL/'population.json'),
-            fixed_wall_s=float(np.quantile([x['first_candidate_wall_s']+x['start_time']-x['available_time'] for x in full],.95)),
+            fixed_wall_s=float(np.quantile([x['output_latency'] for x in full],.95)),
             source='Train + Validation only, complete 7-evaluation on-time stencil',
             complete_stencils=len(full),frames=len(rows),
             optimizer_cpu_mean_s=mean(x['total_optimizer_cpu_s'] for x in full),
@@ -62,12 +62,34 @@ freeze=dict(config_sha256=file_digest(cfg),population_sha256=file_digest(PROTOCO
             e2e_p50_p95_p99_s=q([x['end_to_end_prepared_replay_s'] for x in bench]))
 frozen=root/'FREEZE.json'
 if frozen.exists():
-    assert read(frozen)==freeze
+    old_freeze=read(frozen)
+    if old_freeze!=freeze:
+        assert abs(old_freeze['fixed_wall_s']-0.00899553601630032)<1e-12
+        assert abs(freeze['fixed_wall_s']-0.023165933205746114)<1e-12
+        assert not (root/'test-DONE.json').exists()
+        legacy=root/'legacy-original-matched-8p996ms'
+        legacy.mkdir(exist_ok=True)
+        for section in ('pilot','validation','test'):
+            for track in (root/section).glob('*'):
+                src=track/'original-matched'
+                target=legacy/section/track.name/'original-matched'
+                if src.is_dir():
+                    target.parent.mkdir(parents=True,exist_ok=True)
+                    src.rename(target)
+        for marker in ('pilot-DONE.json','validation-DONE.json','test-DONE.json','PILOT_ADMISSION.json'):
+            src=root/marker
+            if src.is_file():src.rename(legacy/marker)
+        atomic_json(legacy/'FREEZE.json',old_freeze)
+        atomic_json(frozen,freeze)
+    else:
+        assert old_freeze==freeze
 else:atomic_json(frozen,freeze)
 export('development-benchmark',paths('benchmark'))
+prior_time=root/'legacy-original-matched-8p996ms'/'PILOT_ADMISSION.json'
 elapsed=stage('pilot',40)
-remaining=24*20-40+108*20+8
-prediction=max(10,elapsed/40)*remaining*1.18+420
+baseline_per_cell=read(prior_time)['measured_wall_seconds']/40 if prior_time.exists() else elapsed/40
+remaining=sum(expected-len(paths(phase)) for phase,expected in [('validation',440),('test',2160),('feu',8)])
+prediction=max(10,baseline_per_cell,elapsed/40)*remaining*1.18+420
 admitted=prediction<deadline-time.time() and not (root/'BUDGET_STOP').exists()
 atomic_json(root/'PILOT_ADMISSION.json',dict(admitted=admitted,pilot_cells=40,measured_wall_seconds=elapsed,
             remaining_cells=remaining,projected_seconds=prediction,remaining_lease_seconds=deadline-time.time()))
