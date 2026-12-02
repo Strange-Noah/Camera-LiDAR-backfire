@@ -1,0 +1,121 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "a2f734743ad730e08d7a9d57e557a55b76e0f043d280fb67fbed55b6e2d95115",
+  "original_records": 2160,
+  "parts": [
+    {
+      "path": "matched-training-epochs-12-16-part-001.jsonl.gz",
+      "sha256": "0b08bbccffd60587948879105dc2e1871cd80aa0bced6552292059c4be12f18f",
+      "bytes": 7754037,
+      "records": 200
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-002.jsonl.gz",
+      "sha256": "2b8b20a27d369044529683a33781cd32928cc24df1eac42cd381ef8cee67fad6",
+      "bytes": 4844265,
+      "records": 200
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-003.jsonl.gz",
+      "sha256": "33ebf51b8546e6e37006dc673d6105d0e3352012ca7523fd337a605b7e61f85c",
+      "bytes": 5838237,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-004.jsonl.gz",
+      "sha256": "90d44d6b0d45d7e84988ad8abd4331a4ef6ba9e421404fdecb3dfbd75e508dd6",
+      "bytes": 5808595,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-005.jsonl.gz",
+      "sha256": "ff9ee46e8bc558f16990b076429a8bc5c9854f57ad99a74036f68f50827091d6",
+      "bytes": 5809349,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-006.jsonl.gz",
+      "sha256": "5182ace45dc13d621b5b7ac7b20b265e884a5481f9697eb4f4f0196fb0c6ed39",
+      "bytes": 5812878,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-007.jsonl.gz",
+      "sha256": "f6d070ac2c1e52626c3cde635d662fc9ffcc0729cde9b584581624e2110ce16e",
+      "bytes": 5836112,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-008.jsonl.gz",
+      "sha256": "b0e46be9b32c28a707da3326bdcb69aa70d2e0072a21bee6772a83781d10d431",
+      "bytes": 5814904,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-009.jsonl.gz",
+      "sha256": "272eedd8cfafdbb9d79a4a4176781b7979b0f7380eb1651dfdcfa20292e7cfd8",
+      "bytes": 5809260,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-010.jsonl.gz",
+      "sha256": "5376185bd5cbd902b32fbe50a3d28a5f94befd6b0cec468f11e5920839f41734",
+      "bytes": 5823058,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-011.jsonl.gz",
+      "sha256": "245af36e6b4cc555193b152819795594b8987bb5dda669fa6bad42ba39a25134",
+      "bytes": 5836911,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-012.jsonl.gz",
+      "sha256": "4de7639a04b72413804eac4226d7d7108312e83340b6624ddd8674cd5b63561f",
+      "bytes": 4843034,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-013.jsonl.gz",
+      "sha256": "77b80e3a950e82df43da471822f5f0a8a0de0bb24ae6fc3a544a460f65ab3c76",
+      "bytes": 7757255,
+      "records": 200
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-014.jsonl.gz",
+      "sha256": "601b42a00df45accf51b4304df22e8408474a3c6bc7594f5e21c85b2f52401f9",
+      "bytes": 4842190,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-015.jsonl.gz",
+      "sha256": "3c5f8a45fe29a548a752ea0b83ade22a3dc721ea4665cfa7ab6ca2d2d7d30844",
+      "bytes": 5836975,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-016.jsonl.gz",
+      "sha256": "b282f938d49105cc0995ced3326e3916cb07f23bdb306424ffd25b50964cc400",
+      "bytes": 5811948,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-017.jsonl.gz",
+      "sha256": "7da44cb211e315d259a174f02658b5e4e3dcb8f53d6348223c335d8c3f15417b",
+      "bytes": 5816498,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-018.jsonl.gz",
+      "sha256": "8d952a691b3dc870e4c6422e7badb3ecb72c97834d355819e424b06fe4684f2e",
+      "bytes": 5809115,
+      "records": 80
+    },
+    {
+      "path": "matched-training-epochs-12-16-part-019.jsonl.gz",
+      "sha256": "dd82abdbfdf5b4368a82c63c21525e996518a47ad2704c3c2d859f6d8135272f",
+      "bytes": 5834578,
+      "records": 80
+    }
+  ]
+}
