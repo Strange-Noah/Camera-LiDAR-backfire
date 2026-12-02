@@ -1,0 +1,37 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "21f9ffecc0b6eb3f9592984a4cbcf24f4fc6cdf829febe30e4fa9c4767720632",
+  "original_records": 960,
+  "parts": [
+    {
+      "path": "tradeoff-continuation-part-001.jsonl.gz",
+      "sha256": "abdf084a8d360ff42adee78098ef554854e4fc8dfcb525fca641a11e4f8775af",
+      "bytes": 6782573,
+      "records": 200
+    },
+    {
+      "path": "tradeoff-continuation-part-002.jsonl.gz",
+      "sha256": "4c867cf74e2d7092ed8f5baf7ac6fe165ae12e38b027389cbe442dc25c35c487",
+      "bytes": 6657465,
+      "records": 200
+    },
+    {
+      "path": "tradeoff-continuation-part-003.jsonl.gz",
+      "sha256": "9ac391dd17df8f20d88d0152980136dfbfaa25c3d0af354ad903b8d73e302c5f",
+      "bytes": 6687748,
+      "records": 200
+    },
+    {
+      "path": "tradeoff-continuation-part-004.jsonl.gz",
+      "sha256": "fa103f8f67ccbb80f651d42ef9471cc7726e5bb4458a305ff38e5fb8602ce0c7",
+      "bytes": 6872135,
+      "records": 200
+    },
+    {
+      "path": "tradeoff-continuation-part-005.jsonl.gz",
+      "sha256": "3b0852713d3ec2f3469e1538ae349834be4510ac60d6b4654a887fd2973f0e58",
+      "bytes": 5646967,
+      "records": 160
+    }
+  ]
+}
