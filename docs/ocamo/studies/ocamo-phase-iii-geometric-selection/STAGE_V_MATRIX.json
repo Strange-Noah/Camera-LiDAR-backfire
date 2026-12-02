@@ -1,0 +1,32 @@
+{
+  "revision": "2026-12-02",
+  "stage_a_prerequisites": {
+    "required_architectures": ["N0", "N1-medium", "N2", "N3"],
+    "epochs_per_architecture": 30,
+    "train_tracks_per_epoch": 84,
+    "validation_tracks_per_epoch": 24,
+    "shared_validation_frames": [0, 9, 19, 29, 39],
+    "shared_validation_bank_count": 120
+  },
+  "shared_conditions": [["W0", "hard"], ["W0", "smooth"], ["Wv", "hard"]],
+  "best_direct_additional_conditions": [["Wv", "smooth"]],
+  "always_include": ["N2"],
+  "reuse_stage_a": ["W0", "hard"],
+  "fixed_response_target": "Numerical Oracle Pw_Oracle",
+  "restricted_teacher_evidence_only": "Wv-R A-I response approximation",
+  "input": "Xnew",
+  "training_protocol_source": "CONFIG.json#formal_training",
+  "observability": {"mask": "V_obs", "beta": 0.5},
+  "selection": {
+    "use_historical_test": false,
+    "require_full_validation": true,
+    "require_shared_landscape": true,
+    "require_non_degenerate_geometry": true
+  },
+  "stage_x": {
+    "requires": "frozen Stage V selection",
+    "inputs": ["Xphysics", "Xnew"],
+    "reuse_matching_xnew": true
+  },
+  "cumulative_authorization_usd": 22
+}

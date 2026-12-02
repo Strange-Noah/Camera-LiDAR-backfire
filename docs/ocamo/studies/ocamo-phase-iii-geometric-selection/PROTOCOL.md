@@ -1080,25 +1080,22 @@ Stage A：架构比较。
 
 N3 使用其专门的响应监督，作为分解式系统对照，不把不同监督的整体比较冒充纯架构消融。
 
-Stage V：可行域比较。
+Stage V：投影与可行域比较（2026-12-02 修订）。
 
-只对 Stage A 冻结的较优直接权重架构比较：
+Stage A 保持原四架构、原训练配置和所有历史 checkpoint。完成 Stage A 后，依据第 7 节和第 11.5 节冻结一个最佳直接权重参照。N2 进入 Stage V 的最小匹配对照，即使它在 Stage A 的 W0＋P-hard 下发生梯度截断或响应坍缩。
 
-- W0＋P-hard；
-- W_V＋P-hard；
-- W_V＋P-smooth。
-
-其中 W0＋P-hard 复用 Stage A 结果。
-
-必要时补一个 W0＋P-smooth，以分离平滑投影与有效质量约束的作用。
+- 最佳直接权重参照与 N2 分别比较 W0＋P-hard、W0＋P-smooth、W_V＋P-hard。
+- W0＋P-hard 复用各架构的 Stage A 记录。最佳直接权重参照继续执行原定 W_V＋P-smooth。若该架构就是 N2，按身份去重。
+- 每个新增条件使用本架构在 Stage A 相同种子的初始参数、相同优化器初始状态、冻结 Xnew、T1、轨迹顺序、更新预算及完整人口。P-smooth 沿用第 6.4 节的温度安排，W_V 使用可观测 mask 和 β=0.5。
+- 纯投影或纯可行域对照的监督统一为原 Numerical Oracle 响应 Pw_Oracle。它是固定响应目标。W_V 的运行时投影只接收可观测 mask。此前的坍缩 checkpoint 恢复记录单独归档。
+- Wv-R 数值对照继续作为第 6.3 节的受约束响应保真教师证据。报告 Oracle 原权重在 W_V 的可行性、最优响应误差上下界以及 gap。若正式训练使用受约束教师自己的响应目标，单列教师变化并标明来源，纯可行域配对仍使用相同 Oracle 响应目标。
+- 完整 Validation、共享广搜和非退化几何响应共同决定正式选择。逐帧保留响应强度、有效质量、投影饱和和梯度。最低 R、最高 hard minimum 或最高有效质量分别只提供部分证据。
 
 Stage X：描述子正式消融。
 
-固定较优架构、投影、可行域及教师。
+Stage V 冻结架构、投影、可行域及同一教师响应目标后，按完整人口匹配 Xphysics 与 Xnew。复用已验收的同配置 Xnew。该对照使用既定种子与优化预算，且保持 Historical Test 封存。
 
-比较 Xnew 与冻结的简洁描述子，原则上优先 Xphysics。
-
-复用已经存在的对应条件。
+详见 [Stage V 修订及准入要求](A_II_STAGE_V_REVISION.md) 和 [执行矩阵](STAGE_V_MATRIX.json)。
 
 Stage L：训练目标定向消融。
 
