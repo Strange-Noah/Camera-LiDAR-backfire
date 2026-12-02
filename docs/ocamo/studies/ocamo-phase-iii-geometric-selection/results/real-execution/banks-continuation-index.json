@@ -1,0 +1,37 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "3ab35ed58ca7a877bfe763f5913241ac11c251e5b151e7e4c2da33cd65618cd9",
+  "original_records": 36,
+  "parts": [
+    {
+      "path": "banks-continuation-part-001.jsonl.gz",
+      "sha256": "f3d253c6d2fe2309aeca04fed29e2a0b504e019df7cbe62fb30248c0015297ed",
+      "bytes": 1778352,
+      "records": 18
+    },
+    {
+      "path": "banks-continuation-part-002.jsonl.gz",
+      "sha256": "692d709d133c7b90fd8c960ee2751228c32bba42fde54f159ea09de5936c2c9c",
+      "bytes": 5909312,
+      "records": 9
+    },
+    {
+      "path": "banks-continuation-part-003.jsonl.gz",
+      "sha256": "d03be29694e1a0aff1849ab34b571ca307d409e2115428fb37f2060850e36d5c",
+      "bytes": 7361790,
+      "records": 4
+    },
+    {
+      "path": "banks-continuation-part-004.jsonl.gz",
+      "sha256": "9b537500246e2bff82b270f58782f254b0f43de14433291bf8efd5cc62e4afd0",
+      "bytes": 3930437,
+      "records": 2
+    },
+    {
+      "path": "banks-continuation-part-005.jsonl.gz",
+      "sha256": "d65002e54cd32a44e00ae02e467c24db3d5afcdfcedfeea5a95eeb8667623b2f",
+      "bytes": 5336014,
+      "records": 3
+    }
+  ]
+}
