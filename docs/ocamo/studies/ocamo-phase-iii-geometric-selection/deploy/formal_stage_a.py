@@ -82,35 +82,50 @@ def prepared(track):
         span=slice(offsets[i],offsets[i+1])
         p,b=matrix(track.response,span)
         yield i,span,torch.from_numpy(x[span]),torch.from_numpy(p),b
-def update(model,optim,arch,track,step):
+def update(model, optim, arch, track, step):
     optim.zero_grad(set_to_none=True)
-    trace=[]
-    for _,span,x,p,b in prepared(track):
+    losses, margins, saturations, residuals, strengths, effective_masses = [], [], [], [], [], []
+    odd_errors, even_errors = [], []
+    response = track.response
+    signed_scale = np.tile(np.square(response.radii) * response.scale_c / 2, 2)
+    for _, span, features, p, b in prepared(track):
         leased()
-        output=model(x)
-        if arch=='N3':
-            value=response_loss(output,(p.T*len(x)).to(output))
-            margin=saturated=residual=None
+        output = model(features)
+        if arch == 'N3':
+            expected = (p.T * len(features)).to(output)
+            value = response_loss(output, expected)
+            odd, even = (output.detach() - expected).double().square().chunk(2, dim=1)
+            odd_errors.append(float(odd.mean()))
+            even_errors.append(float(even.mean()))
         else:
-            w=weights(output)
-            a=w.detach().numpy()
-            value=(p@w-p@torch.from_numpy(track.teacher[span]).to(p)).square().mean()
-            margin=float(min(b@a))
-            saturated=float(np.mean((a<=1e-9)|(a>=4-1e-9)))
-            residual=float(abs(a.sum()-len(a)))
-            if residual>1e-7:raise ArithmeticError('W0 mass residual above tolerance')
-        if not torch.isfinite(value):raise FloatingPointError('nonfinite Stage A objective')
-        (value/40).backward()
-        trace.append((float(value.detach()),margin,saturated,residual))
-    gradients=[x.grad for x in model.parameters() if x.grad is not None]
-    if not gradients or not all(torch.isfinite(x).all() for x in gradients):
+            projected = weights(output)
+            mass = projected.detach().numpy()
+            target = p @ torch.from_numpy(track.teacher[span]).to(p)
+            value = (p @ projected - target).square().mean()
+            responses = b @ mass
+            margins.append(float(responses.min()))
+            strengths.append(float(np.abs(responses * signed_scale).mean()))
+            effective_masses.append(float(mass[np.any(b != 0, axis=0)].sum()))
+            saturations.append(float(np.mean((mass <= 1e-9) | (mass >= 4-1e-9))))
+            residuals.append(float(abs(mass.sum() - len(mass))))
+            if residuals[-1] > 1e-7:
+                raise ArithmeticError('W0 mass residual above tolerance')
+        if not torch.isfinite(value):
+            raise FloatingPointError('nonfinite Stage A objective')
+        (value / 40).backward()
+        losses.append(float(value.detach()))
+    gradients = [p.grad for p in model.parameters() if p.grad is not None]
+    if not gradients or not all(torch.isfinite(g).all() for g in gradients):
         raise FloatingPointError('missing or nonfinite Stage A gradient')
-    g=float(sum((x.double().square().sum() for x in gradients)).sqrt())
+    gradient_l2 = float(sum(g.double().square().sum() for g in gradients).sqrt())
     optim.step()
-    return dict(update=step,loss=float(np.mean([r[0] for r in trace])),gradient_l2=g,
-       frame_mean_hard_minimum=float(np.mean([r[1] for r in trace])) if arch!='N3' else None,
-       projection_saturated_fraction=float(np.mean([r[2] for r in trace])) if arch!='N3' else None,
-       max_mass_residual=max(r[3] for r in trace) if arch!='N3' else None)
+    average = lambda values: float(np.mean(values)) if values else None
+    return dict(update=step, loss=average(losses), gradient_l2=gradient_l2,
+        frame_mean_hard_minimum=average(margins), projection_saturated_fraction=average(saturations),
+        max_mass_residual=max(residuals, default=None),
+        frame_mean_abs_signed_loss=average(strengths), frame_mean_true_effective_mass=average(effective_masses),
+        frame_mean_odd_prediction_mse=average(odd_errors), frame_mean_even_prediction_mse=average(even_errors))
+
 def validation(model,arch,epoch,out):
     v=out/'validation'/f'{epoch:02}'
     for i in range(24):

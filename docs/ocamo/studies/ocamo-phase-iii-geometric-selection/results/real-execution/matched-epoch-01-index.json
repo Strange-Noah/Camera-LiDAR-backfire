@@ -1,0 +1,25 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "83568bdc2cb019aaf2a92bf011a7f716e0f5b2641a1aec29643733e050b2f4e9",
+  "original_records": 516,
+  "parts": [
+    {
+      "path": "matched-epoch-01-part-001.jsonl.gz",
+      "sha256": "192b8ab7a7df6d696af769d56a01dc22526f1903c5e947d427b7e1bd7d7e7694",
+      "bytes": 5848905,
+      "records": 200
+    },
+    {
+      "path": "matched-epoch-01-part-002.jsonl.gz",
+      "sha256": "3bd510d466c561e8f10ec237295df40d995452fe498ff30e3989fe518979affb",
+      "bytes": 6054535,
+      "records": 200
+    },
+    {
+      "path": "matched-epoch-01-part-003.jsonl.gz",
+      "sha256": "2d0d030c84918ee59e70ef2a5089642f83904f8c46885fc0b432e1e801ed2b73",
+      "bytes": 5889343,
+      "records": 116
+    }
+  ]
+}
