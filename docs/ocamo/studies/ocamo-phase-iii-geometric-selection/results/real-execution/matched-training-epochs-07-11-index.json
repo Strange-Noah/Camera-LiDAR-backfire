@@ -1,0 +1,115 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "be6e29c84a7b751af3c5e9c1f7a0266e10833c1629046fdbd36272ad5534f4eb",
+  "original_records": 2160,
+  "parts": [
+    {
+      "path": "matched-training-epochs-07-11-part-001.jsonl.gz",
+      "sha256": "01905b04927963053bfc47aa97e0daba258492947ef9c6295b78324f2c0f520e",
+      "bytes": 7755132,
+      "records": 200
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-002.jsonl.gz",
+      "sha256": "38034c2b5d74845f6cc9e0e317af802df305589f4b2e0e7805b5a8910683cfd7",
+      "bytes": 4478596,
+      "records": 200
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-003.jsonl.gz",
+      "sha256": "67ae4fc2e3e702102dfd22a5a9ff87d88dec0701aec7406dd0a466cffbad44a2",
+      "bytes": 5838835,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-004.jsonl.gz",
+      "sha256": "a8faa772f2b72093da72e2e64c34b9e6d44e74dd6c1170455d8062dd3da1a8b5",
+      "bytes": 5815002,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-005.jsonl.gz",
+      "sha256": "8b76bd6066eb8ac5a27070f3c650108aa5bd99c9b083b792d7647316741394f0",
+      "bytes": 7880792,
+      "records": 200
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-006.jsonl.gz",
+      "sha256": "36da138e4fabf7d2afdd94fb109127f3b44f154fa24ac3026be6749247a5bdef",
+      "bytes": 5832720,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-007.jsonl.gz",
+      "sha256": "cfe9456202174d45324d7520fe4c9556cfb9beea1665ab7c87a558950537e72d",
+      "bytes": 5808554,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-008.jsonl.gz",
+      "sha256": "9b17b61b9b9fa3577cdea38260016d4defaeaee8f468180f83ab0aed292bd1ba",
+      "bytes": 5808441,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-009.jsonl.gz",
+      "sha256": "f4dda176cdf485a9f62657b1172dd8b845b9acd80171447c36127edd04d27962",
+      "bytes": 5823526,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-010.jsonl.gz",
+      "sha256": "dafa288ac414de108cbebf4ef44296068d61d403c61efc1b0f01f5f71ea5c9be",
+      "bytes": 5837242,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-011.jsonl.gz",
+      "sha256": "f5539c1df48c07d784a7e56d45b5b3d11900ab62b67967a0b005490ac0d7c3d1",
+      "bytes": 4845229,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-012.jsonl.gz",
+      "sha256": "40530d5e1759765a978fa7b7c4b0aebc671436a604ba7b042dc41714745570c8",
+      "bytes": 7760709,
+      "records": 200
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-013.jsonl.gz",
+      "sha256": "c4486f605486051c4ba5d6a99ca9284519de921c3e8bca08b08517f3d0b06d55",
+      "bytes": 4846751,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-014.jsonl.gz",
+      "sha256": "3dd0d26f89670d413c0154ef27b74471b8541d43851b7cec95283bfdc191c8c0",
+      "bytes": 5839358,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-015.jsonl.gz",
+      "sha256": "e52b8b06094b9d7906c3444530ba893ea23a471c47808a18e38a1b77cedc04cd",
+      "bytes": 5812356,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-016.jsonl.gz",
+      "sha256": "7ece37af8057a7fc47b104eb37a6c6be5f22443ddab15e92252c3818cdb042ea",
+      "bytes": 5816332,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-017.jsonl.gz",
+      "sha256": "d05fa1d71dc2df7b806daceca9463decf7e4f981e221a3a34e2d699671e9e712",
+      "bytes": 5812887,
+      "records": 80
+    },
+    {
+      "path": "matched-training-epochs-07-11-part-018.jsonl.gz",
+      "sha256": "4fa3e991e0f8dc8827aae0a04e13d65fdde01dd075e2c25df6f6981641e3fa3b",
+      "bytes": 5834756,
+      "records": 80
+    }
+  ]
+}
