@@ -1,0 +1,31 @@
+{
+  "at": 1796206899.732667,
+  "live": {
+    "architecture": "N0",
+    "epoch": 1,
+    "latest": {
+      "frame_mean_hard_minimum": -0.1684692316990702,
+      "gradient_l2": 0.004578938776735396,
+      "load_s": 17.45338881202042,
+      "loss": 0.066277982887645,
+      "max_mass_residual": 3.637978807091713e-12,
+      "peak_rss_kib": 2248064,
+      "projection_saturated_fraction": 0.03971470638621253,
+      "total_s": 18.201917925849557,
+      "track": 35,
+      "update": 34
+    },
+    "update": 34,
+    "updates_total": 84
+  },
+  "guard": {
+    "status": "ARMED",
+    "role": "formal",
+    "stop_at": 1796227602
+  },
+  "count": 34,
+  "median_total_s": 17.53061560727656,
+  "median_load_s": 16.84725538897328,
+  "median_compute_s": 0.6787732499651611,
+  "checkpoint_bytes": 209667
+}
