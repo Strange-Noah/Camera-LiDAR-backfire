@@ -1,1 +1,161 @@
-{"deadline_propagates":true,"derivative_source_sha256":"8c7a2e545d9b06eb0651978697b19618f6a06b5a999c273f1d17cce8651e2f1d","eligible_calls":4,"finite_difference":{"native":{"gradient_relative":3.292861864625136e-08,"hessian_relative":1.7441596520406887e-08,"offdiag_frobenius":806.0081771337345},"right":{"gradient_relative":3.262607059068952e-08,"hessian_relative":2.27157720830245e-08,"offdiag_frobenius":1224.6302759946814}},"quadratic_decisions":[{"objective":0.0034069794578990243,"radius":0.017453292519943295,"ratio":1.0000000000000009,"status":"accepted","theta":[0.0825467074800567,0.0,0.0]},{"objective":0.0011347906330572,"radius":0.03490658503988659,"ratio":0.9999999999999998,"status":"accepted","theta":[0.047640122440170116,0.0,0.0]},{"objective":0.0,"radius":0.06981317007977318,"ratio":1.0,"status":"accepted","theta":[0.0,0.0,0.0]},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"},{"reason":"infeasible_or_nonpositive_prediction","status":"rejected"}],"trust_source_sha256":"eb2bc36cfc1a21520babac82203e56dec115412b358c1bf789dcc7d8545cd1ce"}
+{
+  "deadline_propagates": true,
+  "derivative_source_sha256": "8c7a2e545d9b06eb0651978697b19618f6a06b5a999c273f1d17cce8651e2f1d",
+  "eligible_calls": 4,
+  "finite_difference": {
+    "native": {
+      "gradient_relative": 3.292861864625136e-08,
+      "hessian_relative": 1.7441596520406887e-08,
+      "offdiag_frobenius": 806.0081771337345
+    },
+    "right": {
+      "gradient_relative": 3.262607059068952e-08,
+      "hessian_relative": 2.27157720830245e-08,
+      "offdiag_frobenius": 1224.6302759946814
+    }
+  },
+  "quadratic_decisions": [
+    {
+      "objective": 0.0034069794578990243,
+      "radius": 0.017453292519943295,
+      "ratio": 1.0000000000000009,
+      "status": "accepted",
+      "theta": [
+        0.0825467074800567,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "objective": 0.0011347906330572,
+      "radius": 0.03490658503988659,
+      "ratio": 0.9999999999999998,
+      "status": "accepted",
+      "theta": [
+        0.047640122440170116,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "objective": 0.0,
+      "radius": 0.06981317007977318,
+      "ratio": 1.0,
+      "status": "accepted",
+      "theta": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    },
+    {
+      "reason": "infeasible_or_nonpositive_prediction",
+      "status": "rejected"
+    }
+  ],
+  "trust_source_sha256": "eb2bc36cfc1a21520babac82203e56dec115412b358c1bf789dcc7d8545cd1ce"
+}
