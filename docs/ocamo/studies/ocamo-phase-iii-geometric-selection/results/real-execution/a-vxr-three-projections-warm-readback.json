@@ -1,0 +1,80 @@
+{
+  "matched_warm_measurement": {
+    "N2-W0-smooth-Xnew": {
+      "accepted_epochs": 18,
+      "benchmark_epoch": 2,
+      "seconds": {
+        "train": {
+          "tracks": 84,
+          "total": 447.76855401694775,
+          "p50": 5.403258617501706,
+          "p95": 6.665584181039594
+        },
+        "validation": {
+          "tracks": 24,
+          "total": 72.07060586847365,
+          "p50": 2.9554326327051967,
+          "p95": 3.4002851219382135
+        }
+      }
+    },
+    "N2-Wv-hard-Xnew": {
+      "accepted_epochs": 30,
+      "benchmark_epoch": 2,
+      "seconds": {
+        "train": {
+          "tracks": 84,
+          "total": 476.18681531585753,
+          "p50": 5.846078275004402,
+          "p95": 7.176023959298618
+        },
+        "validation": {
+          "tracks": 24,
+          "total": 75.38771732430905,
+          "p50": 3.1049006055109203,
+          "p95": 3.497408779757097
+        }
+      }
+    },
+    "N2-Wv-smooth-Xnew": {
+      "accepted_epochs": 2,
+      "benchmark_epoch": 2,
+      "seconds": {
+        "train": {
+          "tracks": 84,
+          "total": 461.63310242211446,
+          "p50": 5.649674847489223,
+          "p95": 6.848728874139487
+        },
+        "validation": {
+          "tracks": 24,
+          "total": 76.22180550778285,
+          "p50": 3.1317813699133694,
+          "p95": 3.5820231574354695
+        }
+      }
+    }
+  },
+  "cost_forecast": {
+    "baseline": {
+      "remaining_v_hours": 4.183315950565868,
+      "x_and_seeds_hours": 13.446372698247433,
+      "evaluation_hours_estimate": 4.515,
+      "pod_hours": 22.1446886488133,
+      "pod_estimate_usd": 2.4974336964358663,
+      "storage_estimate_usd": 0.4521207265799383
+    },
+    "conservative": {
+      "remaining_v_hours": 5.143147187159087,
+      "x_and_seeds_hours": 17.16809558238136,
+      "evaluation_hours_estimate": 6.80625,
+      "pod_hours": 29.117492769540448,
+      "pod_estimate_usd": 3.2838125995632326,
+      "storage_estimate_usd": 0.5944821440447842
+    }
+  },
+  "active_lease_cap_usd": 2.6784775,
+  "future_lease_cap_usd": null,
+  "b_compute_remaining": 0,
+  "limits": "downstream bank and online throughput updated after first admitted results"
+}
