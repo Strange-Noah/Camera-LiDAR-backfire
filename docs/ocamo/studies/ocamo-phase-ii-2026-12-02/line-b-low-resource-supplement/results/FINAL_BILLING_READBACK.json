@@ -1,0 +1,9 @@
+{
+  "status": "PROVIDER_EXITED",
+  "readback_utc": "2026-12-03T10:49:39.918814+00:00",
+  "completed_historical_test_cells": 2160,
+  "actual_continuation_pod_posted_usd": 0.47746146796271205,
+  "wall_guarded_ceiling_usd": 0.48104241973574624,
+  "late_posting_conservative_usd": 0.003580951773034191,
+  "additional_line_b_compute_admitted": false
+}
