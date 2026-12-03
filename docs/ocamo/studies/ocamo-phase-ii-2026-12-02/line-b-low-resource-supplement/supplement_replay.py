@@ -8,7 +8,7 @@ import numpy as np
 from scipy.spatial.transform import Rotation
 from ocamo.full_method.core import project
 from phase_ii.archive import Archive,prepare_frame
-from phase_ii.common import PROTOCOL,atomic_json,file_digest,population
+from phase_ii.common import PROTOCOL,WorkLimitExceeded,atomic_json,file_digest,population
 from phase_ii.line_b.exact import RAEE
 from phase_ii.line_b.experiments import so3_error_degrees
 from phase_ii.line_b.realtime import DeadlineReached
@@ -63,7 +63,7 @@ def replay(arm,frames,arrivals,alpha,reference):
             frame_count+=1
             return score(frame,theta)
         try:
-            if stop():raise DeadlineReached('provider deadline')
+            if stop():raise WorkLimitExceeded('provider deadline')
             arm.step(prefix,meter,publish,loss)
         finally:
             row=arm.trace.setdefault(len(prefix),{})

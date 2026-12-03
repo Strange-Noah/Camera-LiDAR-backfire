@@ -5,7 +5,7 @@ here=Path.cwd()
 top=here.parent
 m=runpy.run_path(str(here/'lease.py'))
 d=m['read']('delivery.json'); ssh=m['read']('ssh.json'); lease=m['read']('lease.json')
-assert d['root']==lease['root'] and lease['name'].startswith('ocamo-b-supplement-')
+assert d['root']==lease['root'] and lease['name'].startswith('ocamo-recovery-b-')
 assert m['read']('REMOTE_GUARD-formal.json')['status']=='ARMED'
 api=m['api']; root=d['root']; pod=d['id']
 assert api('GET','pods/'+pod)['name']==lease['name']
@@ -83,7 +83,7 @@ def report(summary):
     (data/'FINAL_SUPPLEMENT.md').write_text('\n'.join(header))
 def deliver_pending(published, completed=False):
     pending=[]
-    for n in ('MATH_ACCEPTANCE.json','FREEZE.json','PILOT_ADMISSION.json','SUPPLEMENT_COMPLETE.json','benchmark-DONE.json',
+    for n in ('MATH_ACCEPTANCE.json','FREEZE.json','PILOT_ADMISSION.json','SUPPLEMENT_COMPLETE.json','PROCESS_EXITED.json','BUDGET_REPLAY_ACCEPTANCE.json','FEU_RECOVERY_ACCEPTED.json','benchmark-DONE.json',
               'pilot-DONE.json','validation-DONE.json','test-DONE.json','feu-DONE.json'):
         if n in published:continue
         x=get(n)
@@ -111,9 +111,21 @@ while time.time()+180<lease['end']:
             m['save']('stopped.json',dict(id=pod,status=status,when=time.time()))
             break
         complete=get('SUPPLEMENT_COMPLETE.json') is not None
+        process=get('PROCESS_EXITED.json')
+        if process is not None:
+            cmd = 'cd '+shlex.quote(root)+' && find test -type f -name "*.json" 2>/dev/null | wc -l'
+            count=int(subprocess.check_output([*ssh,cmd],timeout=15))
+            m['save']('test-checkpoint-count.json',dict(cells=count,at=time.time()))
+            path=data/'test-checkpoint-count.json'
+            path.write_text(json.dumps(dict(cells=count,required=2160,process=process),indent=2)+'\n')
+            if not complete:
+                try:
+                    publish([path.name],'Record Line B resumable Historical Test checkpoint')
+                except (OSError,ValueError,subprocess.SubprocessError):
+                    pass
         closed=deliver_pending(published,complete)
-        done=get('DONE.json')
-        if closed or (done is not None and not complete):
+        done=get('PROCESS_EXITED.json')
+        if closed or (done is not None and (not complete or done.get('exit') != 0)):
             m['save']('workload-end.json',dict(done=done,complete=complete,at=time.time()))
             break
     except (OSError,ValueError,subprocess.SubprocessError) as error:

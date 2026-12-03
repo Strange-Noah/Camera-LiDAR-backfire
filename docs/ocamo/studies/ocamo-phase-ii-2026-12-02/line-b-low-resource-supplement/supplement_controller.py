@@ -39,6 +39,24 @@ def export(name,sources):
             f.write(json.dumps(dict(sha256=sha256(raw).hexdigest(),**json.loads(raw)),separators=(',',':'),allow_nan=False)+'\n')
     filename.with_suffix('.partial').replace(filename)
 
+if len(sys.argv)>3 and sys.argv[3]=='resume':
+    for name,count in [('benchmark',108),('pilot',40),('validation',440)]:
+        assert read(root/f'{name}-DONE.json')['cells']==count and len(paths(name))==count
+    freeze=read(root/'FREEZE.json')
+    assert freeze['fixed_wall_s']==0.023165933205746114
+    assert freeze['config_sha256']==file_digest(cfg)
+    assert read(root/'PILOT_ADMISSION.json')['admitted']
+    before=len(paths('feu'))
+    stage('feu',8)
+    export('validation-feu',paths('feu'))
+    atomic_json(root/'FEU_RECOVERY_ACCEPTED.json',{'previous_valid':before,'total':8,'frozen_validation_reused':480})
+    # Reuse admission and advance the durable queue within the already-authorized lease.
+    if deadline-time.time()<120:raise SystemExit(75)
+    stage('test',2160)
+    export('historical-test-supplement',paths('test'))
+    atomic_json(root/'SUPPLEMENT_COMPLETE.json',dict(validation=480,test=2160,feu=8,benchmark=108))
+    raise SystemExit(0)
+
 stage('benchmark',108)
 bench=[read(p) for p in paths('benchmark')]
 assert Counter(r['partition'] for r in bench)=={'train':84,'validation':24}

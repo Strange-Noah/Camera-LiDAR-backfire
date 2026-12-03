@@ -4,8 +4,7 @@ from math import isfinite
 from time import monotonic, process_time, sleep
 
 
-class DeadlineReached(RuntimeError):
-    pass
+from phase_ii.line_b.realtime import DeadlineReached
 
 
 @dataclass
