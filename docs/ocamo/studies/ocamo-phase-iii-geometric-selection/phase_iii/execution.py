@@ -75,7 +75,7 @@ def inspect_m():
 
 
 class RealTrack:
-    def __init__(self, split, index, checkout):
+    def __init__(self, split, index, checkout, loaded_track=None):
         from phase_ii.archive import Archive
         from phase_ii.common import population
         from phase_ii.line_a.cloud import frozen_module, load_track, read_protocol
@@ -83,8 +83,10 @@ class RealTrack:
         self.source = source
         self.archive = Archive()
         meta = self.archive.camera_metadata([source])
-        frozen = frozen_module(checkout, "data")
-        self.track = load_track(self.archive, source, meta, frozen, "X0", held_out=True)
+        self.track = loaded_track
+        if self.track is None:
+            frozen = frozen_module(checkout, "data")
+            self.track = load_track(self.archive, source, meta, frozen, "X0", held_out=True)
         self.geometry, self.gt = self.archive.geometry(source, meta)
         self.offsets = np.r_[0, np.cumsum(self.track.response.counts)]
         self.tolerance = read_protocol("oracle_design.json")["probe_loss_tie"]
