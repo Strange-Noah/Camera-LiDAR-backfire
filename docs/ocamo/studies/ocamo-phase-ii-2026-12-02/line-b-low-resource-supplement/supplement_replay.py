@@ -71,48 +71,54 @@ def replay(arm,frames,arrivals,alpha,reference):
                        attempted_loss_calls=frame_count,initial_rotation=initial.tolist())
     options={'reference_seconds':reference} if alpha is None else {'alpha':alpha,'initial_period':config['first_period_seconds']}
     return causal_replay(arrivals,lambda i:frames[i],step,strict=True,**options)
-for idx in range(shard,len(tracks),2):
-    if stop():break
-    track=tracks[idx]
-    pending=[(slot,alpha,arm) for slot,alpha,arms in matrix for arm in arms
-      if not (root/stage/f'{idx:03}'/slot/f'{arm}.json').exists()
-      and not (stage=='validation' and (root/'pilot'/f'{idx:03}'/slot/f'{arm}.json').exists())
-      and not (stage=='validation' and slot=='alpha-0.5' and (root/'REUSE_VALIDATION_50.json').exists())]
-    if not pending:continue
-    start=monotonic();geo,truth=archive.geometry(track,meta); evaluator=RAEE()
-    frames=tuple(prepare_frame(evaluator,archive.packet(track,i,keys=('xyz','image_edge_xy','feature_id','weights')),g)
-                 for i,g in enumerate(geo))
-    prep=monotonic()-start
-    arrivals=np.r_[0.,np.cumsum(timing[(track.scene,track.camera)])]
-    assert len(arrivals)==40
-    for slot,alpha,name in pending:
+def run():
+    for idx in range(shard,len(tracks),2):
         if stop():break
-        clock=monotonic()
-        arm=Arm(name)
-        trace=replay(arm,frames,arrivals,alpha,.25 if benchmark or feu else fixed)
-        if stop():break
-        actual_wall=monotonic()-clock
-        errors=[]
-        for i,(r,fr) in enumerate(zip(trace,frames,strict=True)):
-            r.update(arm.trace.get(i+1,{}))
-            r['slot_overrun']=r['finish_time']>r['available_time']+r['slot_allowance']
-            r['physical_period_s']=float(.5 if i==0 else arrivals[i]-arrivals[i-1])
-            value=r['candidate'];error=so3_error_degrees(value,truth) if value is not None else None
-            errors.append(error)
-            if r.get('fresh_output') and 'initial_rotation' in r:
-                incumbent=r['initial_rotation']
-                r['geometric_improvement_deg']=so3_error_degrees(incumbent,truth)-error
-                r['candidate_changed']=not np.array_equal(incumbent,value)
-                r['objective_improvement']=score(fr,incumbent)-score(fr,value)
-        events={}
-        for threshold in (.5,1.,2.):
-            count=0; events[str(threshold)]=None
-            for row,error in zip(trace,errors,strict=True):
-                count=count+1 if row['fresh_output'] and error is not None and error<=threshold else 0
-                if count==5:
-                    events[str(threshold)]=row['output_time'];break
-        receipt=dict(ordinal=idx,partition=track.partition,scene=sha256(track.scene.encode()).hexdigest()[:16],
-               arm=name,slot=slot,trace=trace,stable=events,so3_error=errors,final_so3_deg=errors[-1],
-               prep_seconds=prep,replay_seconds=actual_wall,worker=shard,end_to_end_prepared_replay_s=prep+actual_wall)
-        atomic_json(root/stage/f'{idx:03}'/slot/f'{name}.json',receipt)
-        atomic_json(root/f'LIVE-{stage}-{shard}.json',dict(last=[idx,slot,name],at=time(),replay_seconds=actual_wall))
+        track=tracks[idx]
+        pending=[(slot,alpha,arm) for slot,alpha,arms in matrix for arm in arms
+          if not (root/stage/f'{idx:03}'/slot/f'{arm}.json').exists()
+          and not (stage=='validation' and (root/'pilot'/f'{idx:03}'/slot/f'{arm}.json').exists())
+          and not (stage=='validation' and slot=='alpha-0.5' and (root/'REUSE_VALIDATION_50.json').exists())]
+        if not pending:continue
+        start=monotonic();geo,truth=archive.geometry(track,meta); evaluator=RAEE()
+        frames=tuple(prepare_frame(evaluator,archive.packet(track,i,keys=('xyz','image_edge_xy','feature_id','weights')),g)
+                     for i,g in enumerate(geo))
+        prep=monotonic()-start
+        arrivals=np.r_[0.,np.cumsum(timing[(track.scene,track.camera)])]
+        assert len(arrivals)==40
+        for slot,alpha,name in pending:
+            if stop():break
+            clock=monotonic()
+            arm=Arm(name)
+            trace=replay(arm,frames,arrivals,alpha,.25 if benchmark or feu else fixed)
+            if stop():break
+            actual_wall=monotonic()-clock
+            errors=[]
+            for i,(r,fr) in enumerate(zip(trace,frames,strict=True)):
+                r.update(arm.trace.get(i+1,{}))
+                r['slot_overrun']=r['finish_time']>r['available_time']+r['slot_allowance']
+                r['physical_period_s']=float(.5 if i==0 else arrivals[i]-arrivals[i-1])
+                value=r['candidate'];error=so3_error_degrees(value,truth) if value is not None else None
+                errors.append(error)
+                if r.get('fresh_output') and 'initial_rotation' in r:
+                    incumbent=r['initial_rotation']
+                    r['geometric_improvement_deg']=so3_error_degrees(incumbent,truth)-error
+                    r['candidate_changed']=not np.array_equal(incumbent,value)
+                    r['objective_improvement']=score(fr,incumbent)-score(fr,value)
+            events={}
+            for threshold in (.5,1.,2.):
+                count=0; events[str(threshold)]=None
+                for row,error in zip(trace,errors,strict=True):
+                    count=count+1 if row['fresh_output'] and error is not None and error<=threshold else 0
+                    if count==5:
+                        events[str(threshold)]=row['output_time'];break
+            receipt=dict(ordinal=idx,partition=track.partition,scene=sha256(track.scene.encode()).hexdigest()[:16],
+                   arm=name,slot=slot,trace=trace,stable=events,so3_error=errors,final_so3_deg=errors[-1],
+                   prep_seconds=prep,replay_seconds=actual_wall,worker=shard,end_to_end_prepared_replay_s=prep+actual_wall)
+            atomic_json(root/stage/f'{idx:03}'/slot/f'{name}.json',receipt)
+            atomic_json(root/f'LIVE-{stage}-{shard}.json',dict(last=[idx,slot,name],at=time(),replay_seconds=actual_wall))
+
+try:
+    run()
+except WorkLimitExceeded:
+    raise SystemExit(75) from None

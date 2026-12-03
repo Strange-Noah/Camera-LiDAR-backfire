@@ -26,6 +26,9 @@ def stage(s,expected):
                  str(root),str(old),str(deadline),str(i),s],stdout=log,stderr=log))
     codes=[w.wait() for w in workers]
     count=len(paths(s))
+    if set(codes) <= {0,75} and count < expected and (time.time()+50>=deadline or (root/'BUDGET_STOP').exists()):
+        atomic_json(root/f'{s}-lease-checkpoint.json',dict(status='WORK_LEASE_CUTOFF',cells=count,required=expected))
+        raise SystemExit(75)
     assert codes==[0,0] and count==expected,(s,codes,count,expected)
     elapsed=time.monotonic()-started
     atomic_json(locked,dict(cells=count,elapsed=elapsed))
@@ -48,11 +51,15 @@ if len(sys.argv)>3 and sys.argv[3]=='resume':
     assert read(root/'PILOT_ADMISSION.json')['admitted']
     before=len(paths('feu'))
     stage('feu',8)
-    export('validation-feu',paths('feu'))
-    atomic_json(root/'FEU_RECOVERY_ACCEPTED.json',{'previous_valid':before,'total':8,'frozen_validation_reused':480})
+    if not (root/'FEU_RECOVERY_ACCEPTED.json').exists():
+        export('validation-feu',paths('feu'))
+        atomic_json(root/'FEU_RECOVERY_ACCEPTED.json',{'previous_valid':before,'total':8,'frozen_validation_reused':480})
+    else:
+        assert read(root/'FEU_RECOVERY_ACCEPTED.json')['total']==8
     # Reuse admission and advance the durable queue within the already-authorized lease.
     if deadline-time.time()<120:raise SystemExit(75)
     stage('test',2160)
+    atomic_json(root/'STAGE_COMPLETE.json',{'status':'STAGE_COMPLETE','benchmark':108,'validation':480,'feu':8,'test':2160})
     export('historical-test-supplement',paths('test'))
     atomic_json(root/'SUPPLEMENT_COMPLETE.json',dict(validation=480,test=2160,feu=8,benchmark=108))
     raise SystemExit(0)

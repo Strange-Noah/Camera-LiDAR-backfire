@@ -55,14 +55,14 @@ def require_admission(args):
 def run(args):
     cell = require_admission(args)
     torch.set_num_threads(1)
-    torch.manual_seed(SEED)
+    torch.manual_seed(args.seed)
     arch, descriptor = cell["architecture"], cell["input"]
     in_dim = 194 if descriptor == "Xnew" else 88
     model = SetTransformer(in_dim) if arch == "N2" else DeepSets(in_dim, arch)
     optimizer = torch.optim.AdamW(model.parameters(), lr=.001, weight_decay=.01)
     condition = args.output / cell["id"]
     condition.mkdir(parents=True, exist_ok=True)
-    identity = {"freeze_sha256": digest(args.freeze), "condition": cell, "seed": SEED}
+    identity = {"freeze_sha256": digest(args.freeze), "condition": cell, "seed": args.seed}
     lock = condition / "INPUT_IDENTITY.json"
     if lock.is_file():
         if read(lock) != identity:
@@ -95,7 +95,7 @@ def run(args):
         return track
 
     def observable(split, index, track):
-        target = args.output / "observable-mask" / split / f"{index:03}.npz"
+        target = (args.mask_cache or args.output / "observable-mask") / split / f"{index:03}.npz"
         feature_ids = np.concatenate(track.feature_ids)
         if not target.is_file():
             obj = RealTrack(split, index, args.checkout, loaded_track=track, source=tracks[split][index])
@@ -150,7 +150,7 @@ def run(args):
         return items
 
     checkpoint = condition / "latest.pt"
-    for epoch in range(1,31):
+    for epoch in range(1,args.through_epoch+1):
         check()
         marker = condition / f"epoch-{epoch:02}.json"
         if marker.is_file():
@@ -166,8 +166,9 @@ def run(args):
             optimizer.load_state_dict(state["optimizer"])
             offset = state["offset"] if state["epoch"] == epoch else 0
         temperature = (1.-.8*min(epoch-1,19)/19) if cell["projection"]=="smooth" else 0.
-        order = np.random.default_rng(SEED+epoch).permutation(84)
-        for position in range(offset,84):
+        order = np.random.default_rng(args.seed+epoch).permutation(84)
+        limit = args.through_updates if args.through_updates is not None else 84
+        for position in range(offset,limit):
             check()
             started = monotonic()
             optimizer.zero_grad(set_to_none=True)
@@ -182,6 +183,8 @@ def run(args):
                                 "grad_l2":norm_grad,"seconds":monotonic()-started})
             save_checkpoint(checkpoint,{"epoch":epoch,"offset":position+1,"model":model.state_dict(),
                                         "optimizer":optimizer.state_dict()})
+        if args.through_updates is not None and args.through_updates < 84:
+            return
         with torch.no_grad():
             for index in range(24):
                 check()
@@ -193,6 +196,8 @@ def run(args):
         save_checkpoint(marker.with_suffix(".pt"),torch.load(checkpoint,weights_only=True))
         atomic_json(marker,{"checkpoint_sha256":digest(marker.with_suffix(".pt")),"epoch":epoch,
                              "train":84,"validation":24,"temperature":temperature})
+    if args.through_epoch != 30:
+        return
     atomic_json(condition / "STAGE_COMPLETE.json",
                 {"status":"STAGE_COMPLETE","condition":cell["id"],"matched_epochs":30,
                  "shared_bank_acceptance_required":True})
@@ -204,4 +209,11 @@ if __name__ == "__main__":
         parser.add_argument(key,type=Path)
     parser.add_argument("condition")
     parser.add_argument("deadline",type=int)
-    run(parser.parse_args())
+    parser.add_argument("--mask-cache",type=Path)
+    parser.add_argument("--seed", type=int, choices=(20261127,20261128,20261129), default=SEED)
+    parser.add_argument("--through-epoch", type=int, choices=range(1,31), default=30)
+    parser.add_argument("--through-updates",type=int,choices=range(1,85))
+    opts=parser.parse_args()
+    if opts.through_updates is not None and opts.through_epoch!=1:
+        parser.error("prefix limit applies to the first formal epoch only")
+    run(opts)
