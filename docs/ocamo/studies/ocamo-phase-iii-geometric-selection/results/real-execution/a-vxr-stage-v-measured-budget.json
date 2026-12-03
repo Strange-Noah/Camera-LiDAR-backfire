@@ -1,0 +1,89 @@
+{
+  "active_lease_remaining_upper_usd": 2.583780366015189,
+  "baseline_estimate_usd": 0.4838203427718322,
+  "baseline_pod_hours": 4.2900241427568515,
+  "conservative_estimate_usd": 0.602368194894606,
+  "conservative_pod_hours": 5.341185292296423,
+  "forecast": {
+    "N2-W0-smooth-Xnew": {
+      "baseline_cpu_work_hours": 4.0431934657754995,
+      "baseline_epoch_s": 519.8391598854214,
+      "conservative_cpu_work_hours": 4.989568221041001,
+      "conservative_epoch_s": 641.5159141338429,
+      "remaining_epochs": 28
+    },
+    "N2-Wv-hard-Xnew": {
+      "baseline_cpu_work_hours": 4.2900241427568515,
+      "baseline_epoch_s": 551.5745326401666,
+      "conservative_cpu_work_hours": 5.341185292296423,
+      "conservative_epoch_s": 686.7238232952543,
+      "remaining_epochs": 28
+    }
+  },
+  "measurement_conditions": {
+    "N2-W0-smooth-Xnew": {
+      "cold_and_first": {
+        "train": {
+          "count": 84,
+          "p50_s": 5.561754790367559,
+          "p95_s": 6.665233159973286,
+          "total_s": 456.1104778232984
+        },
+        "validation": {
+          "count": 24,
+          "p50_s": 2.9538975968025625,
+          "p95_s": 3.474408463598229,
+          "total_s": 72.89317941432819
+        }
+      },
+      "warm": {
+        "train": {
+          "count": 84,
+          "p50_s": 5.403258617501706,
+          "p95_s": 6.665584181039594,
+          "total_s": 447.76855401694775
+        },
+        "validation": {
+          "count": 24,
+          "p50_s": 2.9554326327051967,
+          "p95_s": 3.4002851219382135,
+          "total_s": 72.07060586847365
+        }
+      }
+    },
+    "N2-Wv-hard-Xnew": {
+      "cold_and_first": {
+        "train": {
+          "count": 84,
+          "p50_s": 20.060602920828387,
+          "p95_s": 22.304573453799822,
+          "total_s": 1671.3924420149997
+        },
+        "validation": {
+          "count": 24,
+          "p50_s": 17.451120513724163,
+          "p95_s": 19.274530625343324,
+          "total_s": 423.0836439584382
+        }
+      },
+      "warm": {
+        "train": {
+          "count": 84,
+          "p50_s": 5.846078275004402,
+          "p95_s": 7.176023959298618,
+          "total_s": 476.18681531585753
+        },
+        "validation": {
+          "count": 24,
+          "p50_s": 3.1049006055109203,
+          "p95_s": 3.497408779757097,
+          "total_s": 75.38771732430905
+        }
+      }
+    }
+  },
+  "missing_benchmarks": [
+    "N2-Wv-smooth-Xnew"
+  ],
+  "stage_scope": "remaining Stage V training only; bank evaluation and later stages are separately gated"
+}
