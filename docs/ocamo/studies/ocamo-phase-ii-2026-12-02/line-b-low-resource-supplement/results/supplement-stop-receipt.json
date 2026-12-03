@@ -1,0 +1,8 @@
+{
+  "provider": "RunPod",
+  "status": "EXITED",
+  "provider_readback_at": "2026-12-03T03:17:03.466867+00:00",
+  "posted_usd": 1.2308951057493687,
+  "estimated_lease_charge_upper_usd": 1.348400845243391,
+  "provider_bill_may_still_update": true
+}
