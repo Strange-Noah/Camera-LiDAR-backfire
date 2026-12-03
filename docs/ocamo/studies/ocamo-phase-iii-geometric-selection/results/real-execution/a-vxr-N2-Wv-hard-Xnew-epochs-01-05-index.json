@@ -1,0 +1,115 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "cb9368979508dfb426245f4a89ccedd19117d5569e9351ff61052a5554ef35fc",
+  "original_records": 545,
+  "parts": [
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-001.jsonl.gz",
+      "sha256": "8c027eeaa310437e1f3f9adc8d70937026c1d8fb5beac8602181034c26b3da4f",
+      "bytes": 3837791,
+      "records": 100
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-002.jsonl.gz",
+      "sha256": "972c2adc452c5f81c03a082571c91841cdecb2c52b6e0aeb336a5372dc5be500",
+      "bytes": 3840483,
+      "records": 100
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-003.jsonl.gz",
+      "sha256": "a4689cd57876f657bf007275c89b855f44827690bb9a6fd340bc3aeda928e925",
+      "bytes": 2920721,
+      "records": 12
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-004.jsonl.gz",
+      "sha256": "3201b8906b79bcfee7112bbea5144f97c42e57fcd765fe3c253c013ed5c7a3d7",
+      "bytes": 1476894,
+      "records": 13
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-005.jsonl.gz",
+      "sha256": "8ec859331bfaa3021c5dd1ad848404d69714c3915ac55cbbffb21575f9a65783",
+      "bytes": 52657,
+      "records": 25
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-006.jsonl.gz",
+      "sha256": "e21400a74e844a83fd4283d9bf1438c25c16b89975c412c4668c911852111c00",
+      "bytes": 104983,
+      "records": 50
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-007.jsonl.gz",
+      "sha256": "94ef385fb21328e3690d08d113bc545fde86cc66e647b97065aa19b095b2e242",
+      "bytes": 2197175,
+      "records": 12
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-008.jsonl.gz",
+      "sha256": "cd1e5b50d9bf1c6232cd2dec4df254fc1d19cf04bfb4d6f0dbf6cae9cecac217",
+      "bytes": 3165531,
+      "records": 13
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-009.jsonl.gz",
+      "sha256": "c7160d03b740582c6bcf2477643720016eff09e19c42e60505a96cf8467e62df",
+      "bytes": 536302,
+      "records": 25
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-010.jsonl.gz",
+      "sha256": "fa07370f4b3dfac49d49b3ab3f7b71ce9ca903c75f8c6b7ee1009a4f57b85600",
+      "bytes": 105513,
+      "records": 50
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-011.jsonl.gz",
+      "sha256": "2f455df764897871fabfc67547d3904b7a6c915ae9b6b5e38d9998796b1f5c27",
+      "bytes": 1487342,
+      "records": 18
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-012.jsonl.gz",
+      "sha256": "27f34e43b6ac3cc831a2ccf2a50d36fd51ff2fe2b615d0f39d84bc82a73ed052",
+      "bytes": 2192059,
+      "records": 9
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-013.jsonl.gz",
+      "sha256": "1ef032ffca910c958574ba6db5479ee99e2fdc03674b95236ade2c5fdbb23329",
+      "bytes": 2195447,
+      "records": 9
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-014.jsonl.gz",
+      "sha256": "3c70b08f04b9d5122df9ab7361d04ee7294502b077871d544ff298afd97b0266",
+      "bytes": 79342,
+      "records": 36
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-015.jsonl.gz",
+      "sha256": "d14cd62960f299031b88c5679fddbfb2cbecf98f7695ab9c9699311559b4bce8",
+      "bytes": 78552,
+      "records": 36
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-016.jsonl.gz",
+      "sha256": "5fab84448ffb811b41bdf1990afc38fd870733cc1a1c9eb453e7b1bfeddca992",
+      "bytes": 1245807,
+      "records": 18
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-017.jsonl.gz",
+      "sha256": "1a1d2af7b53a9f5f9bdd249cf4ead753ee3829cdf636fbea84da056968eae669",
+      "bytes": 2190098,
+      "records": 9
+    },
+    {
+      "path": "a-vxr-N2-Wv-hard-Xnew-epochs-01-05-part-018.jsonl.gz",
+      "sha256": "f140005c25c29d8e03db85ef3f9d6a6f7b99f92e44e3f88741b5802f7f35094d",
+      "bytes": 2436653,
+      "records": 10
+    }
+  ]
+}
