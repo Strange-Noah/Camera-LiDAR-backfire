@@ -1,0 +1,6 @@
+{
+  "lease_cutoff_propagates": true,
+  "optimizer_error_propagates": true,
+  "seven_loss_budget": "accepted",
+  "wall_slot": "accepted"
+}
