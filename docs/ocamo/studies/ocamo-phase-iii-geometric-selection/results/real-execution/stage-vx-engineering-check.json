@@ -1,0 +1,13 @@
+{
+  "engineering_import": true,
+  "frozen_projection_forward_backward_smoke": 4,
+  "checks": ["W0 hard", "W0 smooth", "Wv hard", "Wv smooth"],
+  "real_training_executed": false,
+  "requires_before_formal_admission": [
+    "complete Stage A shared Validation and architecture selection",
+    "freeze revised Stage V admission manifest",
+    "real full-population cache and mask alignment",
+    "matching training and Validation throughput with bounded cost"
+  ],
+  "historical_test_used": false
+}

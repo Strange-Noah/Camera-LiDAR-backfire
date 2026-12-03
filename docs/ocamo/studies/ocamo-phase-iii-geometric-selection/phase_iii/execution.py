@@ -75,11 +75,12 @@ def inspect_m():
 
 
 class RealTrack:
-    def __init__(self, split, index, checkout, loaded_track=None):
+    def __init__(self, split, index, checkout, loaded_track=None, source=None):
         from phase_ii.archive import Archive
         from phase_ii.common import population
         from phase_ii.line_a.cloud import frozen_module, load_track, read_protocol
-        source = population(split, pilot=split=="train")[index]
+        if source is None:
+            source = population(split, pilot=split=="train")[index]
         self.source = source
         self.archive = Archive()
         meta = self.archive.camera_metadata([source])
@@ -94,30 +95,44 @@ class RealTrack:
         self.axes = np.asarray(directions["A"])[::2]
         self.directions = np.concatenate((self.axes, np.asarray(directions["B"])[::2]))
 
-    def frame(self, i):
+    def _prepare_camera(self, i, keys):
         from phase_ii.archive import prepare_frame
-        from phase_ii.line_b.derivatives import feature_derivatives
         from phase_ii.line_b.exact import RAEE
+
+        packet = self.archive.packet(self.source, i, keys=keys)
+        np.testing.assert_array_equal(packet["feature_id"], self.track.feature_ids[i])
+        evaluator = RAEE()
+        return packet, evaluator, prepare_frame(evaluator, packet, self.geometry[i])
+
+    def _observable(self, evaluator, camera, feature_count):
+        from phase_ii.line_b.derivatives import feature_derivatives
+
+        t = self.track
+        visible,_,_,neighbors = evaluator.terms(camera,np.zeros(3))
+        _, grad, hess = feature_derivatives(camera.points[visible],camera.intrinsic,camera.tree.data[neighbors[visible]])
+        ax = np.tile(self.axes,(3,1))
+        odd=grad @ ax.T
+        even=np.einsum("ja,nab,jb->nj",ax,hess,ax)
+        v = np.zeros(feature_count,dtype=bool)
+        v[visible] = np.isfinite(np.column_stack((odd,even))).all(1) & (
+            np.linalg.norm(np.column_stack((odd/t.response.scale_a,even/t.response.scale_c)),axis=1)>1e-8)
+        return v
+
+    def observable(self, i):
+        _, evaluator, camera = self._prepare_camera(i, ("xyz","feature_id","weights","image_edge_xy"))
+        return self._observable(evaluator, camera, len(self.track.feature_ids[i]))
+
+    def frame(self, i):
         subset = slice(self.offsets[i], self.offsets[i+1])
         t = self.track
         feature_ids = t.feature_ids[i]
         p,b = matrix(t.response, subset)
         _,bh = matrix(t.held_out, subset)
-        packet = self.archive.packet(self.source, i, keys=("xyz","feature_id","weights","gt_loss",
-                                                          "image_edge_xy","candidate_bank_rad"))
-        np.testing.assert_array_equal(packet["feature_id"], feature_ids)
-        feature_terms = RAEE()
-        camera = prepare_frame(feature_terms, packet, self.geometry[i])
-        visible,_,_,neighbors = feature_terms.terms(camera,np.zeros(3))
-        _, grad, hess = feature_derivatives(camera.points[visible],camera.intrinsic,camera.tree.data[neighbors[visible]])
-        ax = np.tile(self.axes,(3,1))
-        odd=grad @ ax.T
-        even=np.einsum("ja,nab,jb->nj",ax,hess,ax)
-        v = np.zeros(len(feature_ids),dtype=bool)
-        v[visible] = np.isfinite(np.column_stack((odd,even))).all(1) & (
-            np.linalg.norm(np.column_stack((odd/t.response.scale_a,even/t.response.scale_c)),axis=1)>1e-8)
-        return dict(id=feature_ids,p=p,b=b,bh=bh,packet=packet,camera=camera,evaluator=feature_terms,
-                    v=v,teacher=t.teacher[subset],gt=self.gt)
+        packet, evaluator, camera = self._prepare_camera(i, ("xyz","feature_id","weights","gt_loss",
+                                                             "image_edge_xy","candidate_bank_rad"))
+        valid = self._observable(evaluator, camera, len(feature_ids))
+        return dict(id=feature_ids,p=p,b=b,bh=bh,packet=packet,camera=camera,evaluator=evaluator,
+                    v=valid,teacher=t.teacher[subset],gt=self.gt)
 
     def probes(self, frame, weight):
         n = len(weight)
