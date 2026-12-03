@@ -6,6 +6,8 @@ from hashlib import sha256
 import json
 from pathlib import Path
 from statistics import mean, median
+import subprocess
+import sys
 
 
 FRAMES = (0, 9, 19, 29, 39)
@@ -82,10 +84,18 @@ def report(sources, shortlist):
         candidates = [x for x in admissible if x.startswith(arch + "/")]
         if candidates:
             winners[arch] = min(candidates, key=order)
-    direct = [winner for arch, winner in winners.items() if arch in DIRECT]
-    return {"status": "STAGE_A_SHARED_EVALUATED", "banks": receipts, "scores": scores,
-            "direct_preference": sorted(direct, key=order), "representatives": winners,
-            "historical_test_used": False}
+    direct = sorted((winner for arch, winner in winners.items() if arch in DIRECT), key=order)
+    result = {"status": "STAGE_A_SHARED_EVALUATED", "banks": receipts, "scores": scores,
+              "direct_preference": direct, "representatives": winners,
+              "historical_test_used": False}
+    if direct:
+        reference = direct[0].split("/")[0]
+        resolver = Path(__file__).with_name("resolve_stage_v_matrix.py")
+        stage_v = json.loads(subprocess.check_output([sys.executable,str(resolver),reference],timeout=15))
+        result.update(stage_v_eligibility=stage_v,
+                      conditions=stage_v["conditions"],
+                      stage_v_execution_status="PENDING_REAL_BUDGET_AND_CACHE_ADMISSION")
+    return result
 
 
 if __name__ == "__main__":
