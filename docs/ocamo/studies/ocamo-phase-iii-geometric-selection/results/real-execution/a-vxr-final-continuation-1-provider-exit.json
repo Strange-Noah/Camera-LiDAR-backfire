@@ -1,0 +1,12 @@
+{
+  "status": "PROVIDER_EXITED",
+  "independent_runpod_check_utc": "2026-12-03T20:47:30.848572+00:00",
+  "lease": 1,
+  "paid_cpu_usd_h": 0.11,
+  "paid_cpu_plus_disk_bound_usd_h": 0.112778,
+  "lease_posted_usd": 1.0795691814273596,
+  "lease_actual_time_cost_bound_usd": 1.148979194123369,
+  "lease_yet_unposted_bound_usd": 0.06941001269600933,
+  "full_account_posted_study_window_usd": 18.72491514578178,
+  "all_provisioned_study_pods_exited": true
+}
