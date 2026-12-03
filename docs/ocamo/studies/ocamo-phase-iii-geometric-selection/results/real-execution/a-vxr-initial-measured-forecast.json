@@ -1,0 +1,161 @@
+{
+  "state": "PROVISIONAL_FROM_REAL_MATCHED_PREFIX",
+  "early_epochs": {
+    "N2-Wv-smooth-Xnew": {
+      "first_two_epochs_completed": 0,
+      "timing": {
+        "1": {
+          "train": {
+            "count": 16,
+            "total_s": 94.86183271883056,
+            "p50_s": 5.894993546186015,
+            "p95_s": 6.708539712126367
+          },
+          "validation": {
+            "count": 0,
+            "total_s": 0,
+            "p50_s": null,
+            "p95_s": null
+          }
+        },
+        "2": {
+          "train": {
+            "count": 0,
+            "total_s": 0,
+            "p50_s": null,
+            "p95_s": null
+          },
+          "validation": {
+            "count": 0,
+            "total_s": 0,
+            "p50_s": null,
+            "p95_s": null
+          }
+        }
+      }
+    },
+    "N2-W0-smooth-Xnew": {
+      "first_two_epochs_completed": 1,
+      "timing": {
+        "1": {
+          "train": {
+            "count": 84,
+            "total_s": 456.1104778232984,
+            "p50_s": 5.561754790367559,
+            "p95_s": 6.665233159973286
+          },
+          "validation": {
+            "count": 24,
+            "total_s": 72.89317941432819,
+            "p50_s": 2.9538975968025625,
+            "p95_s": 3.474408463598229
+          }
+        },
+        "2": {
+          "train": {
+            "count": 29,
+            "total_s": 161.71399351814762,
+            "p50_s": 5.7688640700653195,
+            "p95_s": 6.689762181602418
+          },
+          "validation": {
+            "count": 0,
+            "total_s": 0,
+            "p50_s": null,
+            "p95_s": null
+          }
+        }
+      }
+    },
+    "N2-Wv-hard-Xnew": {
+      "first_two_epochs_completed": 0,
+      "timing": {
+        "1": {
+          "train": {
+            "count": 48,
+            "total_s": 968.4323006407358,
+            "p50_s": 20.21433737850748,
+            "p95_s": 22.457449429202825
+          },
+          "validation": {
+            "count": 0,
+            "total_s": 0,
+            "p50_s": null,
+            "p95_s": null
+          }
+        },
+        "2": {
+          "train": {
+            "count": 0,
+            "total_s": 0,
+            "p50_s": null,
+            "p95_s": null
+          },
+          "validation": {
+            "count": 0,
+            "total_s": 0,
+            "p50_s": null,
+            "p95_s": null
+          }
+        }
+      }
+    }
+  },
+  "post_mask_hard_sample": {
+    "masked_updates": 51,
+    "post_mask_wall_p50_s": 5.0,
+    "post_mask_wall_p95_s": 6.0
+  },
+  "baseline_epoch_s": {
+    "N2-W0-smooth-Xnew": 540.0805818052031,
+    "N2-Wv-hard-Xnew": 534.8931794143282,
+    "N2-Wv-smooth-Xnew": 568.0726372939534
+  },
+  "conservative_epoch_s": {
+    "N2-W0-smooth-Xnew": 643.2653885641134,
+    "N2-Wv-hard-Xnew": 650.3858031263575,
+    "N2-Wv-smooth-Xnew": 653.2835328880465
+  },
+  "base": {
+    "A_hours": 26.930097689040316,
+    "A_cost_usd": 3.037122557174589,
+    "A_blocks": {
+      "V_training_hours": 8.913083143910239,
+      "X_training_hours": 4.50067151504336,
+      "R_seed_training_hours": 9.00134303008672,
+      "shared_validation_banks_hours": 1.59,
+      "final_540_banks_hours": 2.385,
+      "final_io_and_online_allowance_hours": 0.54
+    },
+    "B_remaining_hours": 4.072222222222222,
+    "B_cost_usd": 0.45925707777777774,
+    "projected_original_volume_holding_usd": 0.5498228278179066
+  },
+  "conservative": {
+    "A_hours": 33.81298965601619,
+    "A_cost_usd": 3.8133613474261945,
+    "A_blocks": {
+      "V_training_hours": 10.67465133381503,
+      "X_training_hours": 5.44402944073372,
+      "R_seed_training_hours": 10.88805888146744,
+      "shared_validation_banks_hours": 2.1465000000000005,
+      "final_540_banks_hours": 3.219750000000001,
+      "final_io_and_online_allowance_hours": 1.44
+    },
+    "B_remaining_hours": 5.178333333333334,
+    "B_cost_usd": 0.5840020766666667,
+    "projected_original_volume_holding_usd": 0.6903485388103306
+  },
+  "lease_upper_usd": {
+    "A": 2.6784775,
+    "B": 0.5988511799999999
+  },
+  "replace_with": "full accepted warmed second epochs; X/seed/final costs remain projections until measured",
+  "assumptions": [
+    "A Wv-hard excludes initial mask build in its estimated warm cost and includes explicit cache read overhead",
+    "Wv Validation uses the measured W0 Validation lengths until real Wv accepted Validation timing",
+    "future bank work borrows the accepted Stage A 15.9 second rate with a broad conservative allowance"
+  ],
+  "source_validation": "only accepted W0-smooth full epoch; Wv-hard post-mask timings and Wv-smooth complete matched prefix",
+  "additional_lease_budget_status": "future leases are bounded by fresh full billing, forward storage and late-posting margin"
+}
