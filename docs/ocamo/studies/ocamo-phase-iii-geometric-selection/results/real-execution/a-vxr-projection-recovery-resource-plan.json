@@ -1,0 +1,45 @@
+{
+  "state": "PROVISIONAL_REMAINING_FROM_REAL_TRAINING",
+  "posted_at_utc": "2026-12-03T10:45:47.118454+00:00",
+  "posted_total_usd": 17.422462389689827,
+  "posted_storage_usd": 2.1641665771603584,
+  "authorization_usd": 22,
+  "b_original_and_recovery_same_pod_posted_total_usd": 1.8171911532990634,
+  "actual_a_lease_upper_usd": 2.6784775,
+  "future_lease_upper_usd": null,
+  "current_lease_end_utc": "2026-12-04T10:19:51+00:00",
+  "b_formal_compute_remaining_usd": 0,
+  "forecasts": {
+    "baseline": {
+      "hours": 22.695555555555554,
+      "hours_by_stage": {
+        "stage_v_remaining": 4.430555555555555,
+        "stage_x": 4.583333333333333,
+        "matched_seed_jobs": 9.166666666666666,
+        "v_x_and_seed_landscapes": 1.59,
+        "historical_test_landscapes": 2.385,
+        "historical_online_and_data_preparation": 0.54
+      },
+      "cpu_and_temporary_disk_usd": 2.5595593644444445,
+      "forward_storage_usd": 0.46336759259259264,
+      "posterior_total_with_late_posting_buffer_usd": 20.81728130825299,
+      "later_lease_work_estimate_usd": 0.0
+    },
+    "conservative": {
+      "hours": 29.614583333333332,
+      "hours_by_stage": {
+        "stage_v_remaining": 5.558333333333334,
+        "stage_x": 5.75,
+        "matched_seed_jobs": 11.5,
+        "v_x_and_seed_landscapes": 2.1465,
+        "historical_test_landscapes": 3.21975,
+        "historical_online_and_data_preparation": 1.44
+      },
+      "cpu_and_temporary_disk_usd": 3.3398734791666667,
+      "forward_storage_usd": 0.6046310763888889,
+      "posterior_total_with_late_posting_buffer_usd": 21.738858906771505,
+      "later_lease_work_estimate_usd": 0.6613959791666666
+    }
+  },
+  "late_posting_buffer_usd": 0.4
+}
