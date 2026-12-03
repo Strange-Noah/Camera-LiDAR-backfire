@@ -1,0 +1,8 @@
+{
+  "partition": "train",
+  "dynamic_v1_ready": true,
+  "features": 4571,
+  "included_X0": 53,
+  "logical_requests": 7,
+  "visible": 333
+}

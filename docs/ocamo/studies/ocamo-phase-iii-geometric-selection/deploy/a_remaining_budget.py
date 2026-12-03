@@ -25,8 +25,9 @@ def report(measured, bank_seconds, remaining_lease_hours, price, b_seconds):
         online=(18 if percentile=="baseline" else 48)*108/3600
         blocks={"V_training":v,"V_X_R_shared_Validation":a_targets,"X_training":x,"R_four_seed_jobs":seeds,
                 "final_540_banks":final_bank,"final_108_track_online_and_io_allowance":online}
+        b_hours=(b_seconds if percentile=="baseline" else 1.20*b_seconds+1050)/3600
         out[percentile]={"a_pod_hours":blocks,"a_total_pod_hours":sum(blocks.values()),
-             "a_total_usd":sum(blocks.values())*price,"b_remaining_usd":b_seconds*price/3600}
+             "a_total_usd":sum(blocks.values())*price,"b_remaining_usd":b_hours*price}
     out["actual_current_a_lease_upper_usd"]=remaining_lease_hours*price
     out["actual_current_a_lease_remaining_hours"]=remaining_lease_hours
     out["future_a_lease_upper_usd"]=None
