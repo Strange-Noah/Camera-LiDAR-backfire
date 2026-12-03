@@ -1,0 +1,25 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "9920c7230097531b90200ed16e180ba268d524a7c762ec06baa591050d9d362e",
+  "original_records": 656,
+  "parts": [
+    {
+      "path": "historical-test-recovered-prefix-part-001.jsonl.gz",
+      "sha256": "3f8cbc937907a9643e8ff993e37e346ce65451ea9aad5252f9cf650fb3f028bf",
+      "bytes": 3634227,
+      "records": 200
+    },
+    {
+      "path": "historical-test-recovered-prefix-part-002.jsonl.gz",
+      "sha256": "e0ee773a8cbe24a41a0d73faa1010787c2cf2021b38a8cfad633b59c75a06abc",
+      "bytes": 3273446,
+      "records": 200
+    },
+    {
+      "path": "historical-test-recovered-prefix-part-003.jsonl.gz",
+      "sha256": "d13893b84983ff3cd10d79bd97f68a27a77d78ead62858bcc64d5c4e00390536",
+      "bytes": 3895081,
+      "records": 256
+    }
+  ]
+}

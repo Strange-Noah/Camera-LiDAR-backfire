@@ -1,0 +1,2251 @@
+{
+  "coverage": {
+    "validation": 480,
+    "validation_feu": 8,
+    "scenes": 4,
+    "tracks": 24,
+    "historical_test": null
+  },
+  "freeze": {
+    "archive_prep_p50_p95_p99_s": [
+      4.540903048124164,
+      6.173359708022323,
+      11.762039444185756
+    ],
+    "complete_stencils": 4316,
+    "config_sha256": "a2e07ff84c1319fbc18e9987510562e996a09d4b068488e6c63770428a498b31",
+    "e2e_p50_p95_p99_s": [
+      24.087783119408414,
+      25.810790007351898,
+      31.31587909864258
+    ],
+    "fixed_wall_s": 0.023165933205746114,
+    "frames": 4320,
+    "full_stencil_wall_p50_p95_p99_s": [
+      0.009390024468302727,
+      0.023100309656001627,
+      0.034420894389040876
+    ],
+    "metered_cpu_to_physical_period": 0.012115050200147038,
+    "optimizer_cpu_mean_s": 0.006496645477757233,
+    "optimizer_cpu_p50_p95_p99_s": [
+      0.006475545000000693,
+      0.009057959999996257,
+      0.010233910499999511
+    ],
+    "optimizer_cpu_to_physical_period": 0.01299287331296138,
+    "population_sha256": "f8d9968f91812e0342a0dfac8128d9c3ba154100aa1a98841613a770312280ab",
+    "source": "Train + Validation only, complete 7-evaluation on-time stencil",
+    "stencil_objective_wall_p50_p95_p99_s": [
+      0.0060567541513592005,
+      0.008626541239209473,
+      0.009796762722544379
+    ],
+    "update_latency_p50_p95_p99_s": [
+      0.009479130385443568,
+      0.023165933205746114,
+      0.03467000245582316
+    ],
+    "worker_cpu_p50_p95_p99_s": [
+      0.006037655000007192,
+      0.008614934999997104,
+      0.009746785500006185
+    ]
+  },
+  "sha256": {
+    "validation": "ed4998464cf282ced3c225491ba3040871a5549b44857fa34aac94cfdeb6b5d2",
+    "validation_feu": "7e357917da15b0b1f78f220f2f097e454be6730abeb0e3d9b3b1134e304d91c6"
+  },
+  "groups": {
+    "7-loss-feu/current--AnalyticalTrust": {
+      "tracks": 2,
+      "frames": 80,
+      "fresh": 80,
+      "changed": 79,
+      "geometric_improvements": 48,
+      "slot_overruns": 0,
+      "quota_boundaries": 80,
+      "arrival_misses": 0,
+      "loss_calls": 560,
+      "derivative_calls": 533,
+      "objective_cpu_s": 0.5277895669999992,
+      "derivative_cpu_s": 0.8701277390000044,
+      "trust_model_solve_cpu_s": 0.013533712999997505,
+      "first_changed_candidate_wall_s": [
+        0.004279693006537855,
+        0.004866791074164212,
+        0.006291634571971369
+      ],
+      "archive_preparation_s": [
+        10.778602423000848,
+        10.794223919193609,
+        10.795612496632966
+      ],
+      "kernel_ready_replay_s": [
+        19.423800937016495,
+        19.427405018545688,
+        19.42772538134828
+      ],
+      "prepared_end_to_end_s": [
+        30.202403360017342,
+        30.221628937739297,
+        30.223337877981248
+      ],
+      "cpu_s": 1.4619969340000054,
+      "frames_with_optimizer_trace": 80,
+      "observed_frame_cpu_fraction": 0.03506074387290231,
+      "first_candidate_wall_s": [
+        0.0015356010117102414,
+        0.0018191139941336587,
+        0.0019421768083702773
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.01909506699303165,
+        0.023409785953117535,
+        0.026090294200112083
+      ],
+      "final_so3_deg": [
+        5.101384858816269,
+        5.42887953064416,
+        5.457990168139973
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 0,
+          "restricted_mean_s": 19.64893700001994
+        },
+        "1.0": {
+          "stable": 0,
+          "restricted_mean_s": 19.64893700001994
+        },
+        "2.0": {
+          "stable": 0,
+          "restricted_mean_s": 19.64893700001994
+        }
+      }
+    },
+    "7-loss-feu/current--BOBYQA": {
+      "tracks": 2,
+      "frames": 80,
+      "fresh": 80,
+      "changed": 44,
+      "geometric_improvements": 26,
+      "slot_overruns": 0,
+      "quota_boundaries": 80,
+      "arrival_misses": 0,
+      "loss_calls": 560,
+      "derivative_calls": 0,
+      "objective_cpu_s": 0.5507729630000302,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.003983570000855252,
+        0.0064710461825598035,
+        0.08773150270455521
+      ],
+      "archive_preparation_s": [
+        10.778602423000848,
+        10.794223919193609,
+        10.795612496632966
+      ],
+      "kernel_ready_replay_s": [
+        19.410849947977113,
+        19.412599957475322,
+        19.41275551387516
+      ],
+      "prepared_end_to_end_s": [
+        30.18945237097796,
+        30.20682387666893,
+        30.208368010508128
+      ],
+      "cpu_s": 0.9710306029999956,
+      "frames_with_optimizer_trace": 80,
+      "observed_frame_cpu_fraction": 0.013802746674357784,
+      "first_candidate_wall_s": [
+        0.0016399910091422498,
+        0.001975043994025327,
+        0.14719614806002937
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.006233227963093668,
+        0.015389996548765208,
+        0.15095557862776326
+      ],
+      "final_so3_deg": [
+        2.1542332285579935,
+        2.885585712412005,
+        2.9505948220879175
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 0,
+          "restricted_mean_s": 19.64893700001994
+        },
+        "1.0": {
+          "stable": 0,
+          "restricted_mean_s": 19.64893700001994
+        },
+        "2.0": {
+          "stable": 1,
+          "restricted_mean_s": 16.776814985991223
+        }
+      }
+    },
+    "7-loss-feu/current--Schaul": {
+      "tracks": 2,
+      "frames": 80,
+      "fresh": 80,
+      "changed": 60,
+      "geometric_improvements": 32,
+      "slot_overruns": 0,
+      "quota_boundaries": 60,
+      "arrival_misses": 0,
+      "loss_calls": 560,
+      "derivative_calls": 0,
+      "objective_cpu_s": 0.5417884200000103,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.0068294130032882094,
+        0.008151673222891986,
+        0.00887537643779069
+      ],
+      "archive_preparation_s": [
+        10.778602423000848,
+        10.794223919193609,
+        10.795612496632966
+      ],
+      "kernel_ready_replay_s": [
+        19.410613535466837,
+        19.41137373262027,
+        19.411441305700574
+      ],
+      "prepared_end_to_end_s": [
+        30.189215958467685,
+        30.20559765181388,
+        30.20705380233354
+      ],
+      "cpu_s": 0.5782022589999976,
+      "frames_with_optimizer_trace": 80,
+      "observed_frame_cpu_fraction": 0.013583898979126442,
+      "first_candidate_wall_s": [
+        0.006977115001063794,
+        0.008509621082339436,
+        0.008781191462767308
+      ],
+      "first_candidate_loss_calls": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.009202812449075282,
+        0.014533462969120592,
+        0.018593019132967997
+      ],
+      "final_so3_deg": [
+        8.580353535200945,
+        10.709406611259482,
+        10.898655773575795
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 0,
+          "restricted_mean_s": 19.64893700001994
+        },
+        "1.0": {
+          "stable": 0,
+          "restricted_mean_s": 19.64893700001994
+        },
+        "2.0": {
+          "stable": 0,
+          "restricted_mean_s": 19.64893700001994
+        }
+      }
+    },
+    "7-loss-feu/current--SchaulFixed": {
+      "tracks": 2,
+      "frames": 80,
+      "fresh": 80,
+      "changed": 60,
+      "geometric_improvements": 32,
+      "slot_overruns": 0,
+      "quota_boundaries": 0,
+      "arrival_misses": 0,
+      "loss_calls": 560,
+      "derivative_calls": 0,
+      "objective_cpu_s": 0.5433197049999663,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.006911974982358515,
+        0.008145037514623255,
+        0.008605754253803749
+      ],
+      "archive_preparation_s": [
+        13.273046931513818,
+        13.278138220278198,
+        13.278590779279476
+      ],
+      "kernel_ready_replay_s": [
+        19.417558348504826,
+        19.41803866995615,
+        19.41808136519627
+      ],
+      "prepared_end_to_end_s": [
+        32.690605280018644,
+        32.69617689023435,
+        32.69667214447574
+      ],
+      "cpu_s": 0.5755231909999967,
+      "frames_with_optimizer_trace": 80,
+      "observed_frame_cpu_fraction": 0.01362521965369315,
+      "first_candidate_wall_s": [
+        0.007082047464791685,
+        0.008155693087610416,
+        0.009145880460855548
+      ],
+      "first_candidate_loss_calls": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.009660746000008658,
+        0.025317642997833893,
+        0.03003132238110992
+      ],
+      "final_so3_deg": [
+        8.580353535200945,
+        10.709406611259482,
+        10.898655773575795
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 0,
+          "restricted_mean_s": 19.64893700001994
+        },
+        "1.0": {
+          "stable": 0,
+          "restricted_mean_s": 19.64893700001994
+        },
+        "2.0": {
+          "stable": 0,
+          "restricted_mean_s": 19.64893700001994
+        }
+      }
+    },
+    "alpha-0.01/current--AnalyticalTrust": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 514,
+      "changed": 43,
+      "geometric_improvements": 26,
+      "slot_overruns": 960,
+      "quota_boundaries": 0,
+      "arrival_misses": 437,
+      "loss_calls": 778,
+      "derivative_calls": 548,
+      "objective_cpu_s": 0.9794008190002135,
+      "derivative_cpu_s": 0.8885439339998698,
+      "trust_model_solve_cpu_s": 0.03451081699985892,
+      "first_changed_candidate_wall_s": [
+        0.00307260500267148,
+        0.0037340692244470118,
+        0.0038891317637171595
+      ],
+      "archive_preparation_s": [
+        6.3441195274645,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.464453893480822,
+        19.56730585191981,
+        19.572300378759973
+      ],
+      "prepared_end_to_end_s": [
+        25.833482682472095,
+        32.273581700609064,
+        32.85555147747509
+      ],
+      "cpu_s": 2.1921849580001087,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.00390201531097761,
+      "first_candidate_wall_s": [
+        0.0014610595826525241,
+        0.001868530997307971,
+        0.0020159851579228416
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.003933917265385389,
+        0.004930615611374378,
+        0.005157017037272454
+      ],
+      "final_so3_deg": [
+        4.382371424416357,
+        10.996139935100613,
+        11.596999082769383
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 0,
+          "restricted_mean_s": 19.3923573445214
+        },
+        "1.0": {
+          "stable": 1,
+          "restricted_mean_s": 19.392323343729302
+        },
+        "2.0": {
+          "stable": 2,
+          "restricted_mean_s": 19.18389907827204
+        }
+      }
+    },
+    "alpha-0.01/current--BOBYQA": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 509,
+      "changed": 77,
+      "geometric_improvements": 32,
+      "slot_overruns": 960,
+      "quota_boundaries": 0,
+      "arrival_misses": 441,
+      "loss_calls": 1555,
+      "derivative_calls": 0,
+      "objective_cpu_s": 1.62813767999962,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.0026447970303706825,
+        0.003245936427265406,
+        0.0033995908498764033
+      ],
+      "archive_preparation_s": [
+        6.3441195274645,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.46169759472832,
+        19.562590100581293,
+        19.565677946977665
+      ],
+      "prepared_end_to_end_s": [
+        25.82951127301203,
+        32.27304134434089,
+        32.86862329702359
+      ],
+      "cpu_s": 2.5642018260000334,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.00339936735901213,
+      "first_candidate_wall_s": [
+        0.0015411159838549793,
+        0.0019483704469166695,
+        0.0020551157416775824
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.0041374689899384975,
+        0.0049414212815463545,
+        0.005064609781838954
+      ],
+      "final_so3_deg": [
+        5.668094626282956,
+        12.699225462372777,
+        18.365205441718032
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 0,
+          "restricted_mean_s": 19.3923573445214
+        },
+        "1.0": {
+          "stable": 1,
+          "restricted_mean_s": 19.142331816062928
+        },
+        "2.0": {
+          "stable": 1,
+          "restricted_mean_s": 19.142331816062928
+        }
+      }
+    },
+    "alpha-0.01/current--Schaul": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 5,
+      "changed": 0,
+      "geometric_improvements": 0,
+      "slot_overruns": 955,
+      "quota_boundaries": 0,
+      "arrival_misses": 931,
+      "loss_calls": 1702,
+      "derivative_calls": 0,
+      "objective_cpu_s": 1.6920840189997364,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": null,
+      "archive_preparation_s": [
+        6.3441195274645,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.46396709396504,
+        19.56396850332967,
+        19.570158332554858
+      ],
+      "prepared_end_to_end_s": [
+        25.82847245837911,
+        32.27283982166555,
+        32.854723683558404
+      ],
+      "cpu_s": 2.0055437920002888,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.0035336790145365417,
+      "first_candidate_wall_s": [
+        0.003334740176796913,
+        0.0037402831949293613,
+        0.003797642234712839
+      ],
+      "first_candidate_loss_calls": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.004655615426599979,
+        0.0057700396515429015,
+        0.005934326145797968
+      ],
+      "final_so3_deg": [
+        3.2222675281839166,
+        3.5743419255006827,
+        3.605637427484395
+      ],
+      "no_final_output_tracks": 22,
+      "recovery": {
+        "0.5": {
+          "stable": 0,
+          "restricted_mean_s": 19.3923573445214
+        },
+        "1.0": {
+          "stable": 0,
+          "restricted_mean_s": 19.3923573445214
+        },
+        "2.0": {
+          "stable": 0,
+          "restricted_mean_s": 19.3923573445214
+        }
+      }
+    },
+    "alpha-0.01/current--SchaulFixed": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 2,
+      "changed": 0,
+      "geometric_improvements": 0,
+      "slot_overruns": 958,
+      "quota_boundaries": 0,
+      "arrival_misses": 934,
+      "loss_calls": 1875,
+      "derivative_calls": 0,
+      "objective_cpu_s": 1.839677568999953,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": null,
+      "archive_preparation_s": [
+        6.3441195274645,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.501701450906694,
+        19.567221594788133,
+        19.56775542571675
+      ],
+      "prepared_end_to_end_s": [
+        25.836877371824812,
+        32.28199398689903,
+        32.85824985871091
+      ],
+      "cpu_s": 2.161595473000256,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.0038420683674198967,
+      "first_candidate_wall_s": [
+        0.003157983534038067,
+        0.003323958208784461,
+        0.0033387115132063627
+      ],
+      "first_candidate_loss_calls": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.004933655960485339,
+        0.005326462746597827,
+        0.005361378905363381
+      ],
+      "final_so3_deg": [
+        2.8310737533875097,
+        2.8310737533875097,
+        2.8310737533875097
+      ],
+      "no_final_output_tracks": 23,
+      "recovery": {
+        "0.5": {
+          "stable": 0,
+          "restricted_mean_s": 19.3923573445214
+        },
+        "1.0": {
+          "stable": 0,
+          "restricted_mean_s": 19.3923573445214
+        },
+        "2.0": {
+          "stable": 0,
+          "restricted_mean_s": 19.3923573445214
+        }
+      }
+    },
+    "alpha-0.02/current--AnalyticalTrust": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 790,
+      "changed": 667,
+      "geometric_improvements": 454,
+      "slot_overruns": 960,
+      "quota_boundaries": 0,
+      "arrival_misses": 166,
+      "loss_calls": 2402,
+      "derivative_calls": 2055,
+      "objective_cpu_s": 2.38806209600007,
+      "derivative_cpu_s": 3.1769038190000387,
+      "trust_model_solve_cpu_s": 0.08163281999974359,
+      "first_changed_candidate_wall_s": [
+        0.004145402985159308,
+        0.005507118697278197,
+        0.006263801571913066
+      ],
+      "archive_preparation_s": [
+        6.3441195274645,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.464727500919253,
+        19.565123811989906,
+        19.567864956163685
+      ],
+      "prepared_end_to_end_s": [
+        25.832450817892095,
+        32.28712329794653,
+        32.862501263441516
+      ],
+      "cpu_s": 6.047546970999981,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.011631031461481653,
+      "first_candidate_wall_s": [
+        0.0014905873977113515,
+        0.0021329535782570017,
+        0.0031979144702199845
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.008741910045500845,
+        0.009959438140504063,
+        0.010944725228473545
+      ],
+      "final_so3_deg": [
+        3.4944012935847857,
+        10.93915399277777,
+        11.381675082833954
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 5,
+          "restricted_mean_s": 17.642901661742876
+        },
+        "1.0": {
+          "stable": 5,
+          "restricted_mean_s": 17.161682610327386
+        },
+        "2.0": {
+          "stable": 6,
+          "restricted_mean_s": 16.086680795494175
+        }
+      }
+    },
+    "alpha-0.02/current--BOBYQA": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 842,
+      "changed": 432,
+      "geometric_improvements": 231,
+      "slot_overruns": 960,
+      "quota_boundaries": 0,
+      "arrival_misses": 117,
+      "loss_calls": 5587,
+      "derivative_calls": 0,
+      "objective_cpu_s": 5.13606703699962,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.0037585499230772257,
+        0.007424631534377112,
+        0.008343572478042915
+      ],
+      "archive_preparation_s": [
+        6.3441195274645,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.46443837811239,
+        19.56446659200592,
+        19.566368994882215
+      ],
+      "prepared_end_to_end_s": [
+        25.83263895084383,
+        32.27964206892066,
+        32.86593824734446
+      ],
+      "cpu_s": 6.425433395999855,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.010720813687067548,
+      "first_candidate_wall_s": [
+        0.0015757190994918346,
+        0.002124112486490048,
+        0.0027034662727965135
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.0065499243210069835,
+        0.009780930934357456,
+        0.010370723153464505
+      ],
+      "final_so3_deg": [
+        2.776049042546818,
+        19.37451344324893,
+        22.777605967520604
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 1,
+          "restricted_mean_s": 18.874182944496102
+        },
+        "1.0": {
+          "stable": 6,
+          "restricted_mean_s": 16.092239769295993
+        },
+        "2.0": {
+          "stable": 12,
+          "restricted_mean_s": 13.349398709599082
+        }
+      }
+    },
+    "alpha-0.02/current--Schaul": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 487,
+      "changed": 251,
+      "geometric_improvements": 173,
+      "slot_overruns": 725,
+      "quota_boundaries": 0,
+      "arrival_misses": 461,
+      "loss_calls": 6126,
+      "derivative_calls": 0,
+      "objective_cpu_s": 5.075667558999401,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.005815570009872317,
+        0.007015340495854616,
+        0.007405685901176184
+      ],
+      "archive_preparation_s": [
+        6.3441195274645,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.46509147877805,
+        19.571297186377343,
+        19.57452818926191
+      ],
+      "prepared_end_to_end_s": [
+        25.83812092061271,
+        32.29874895417597,
+        32.869091646876186
+      ],
+      "cpu_s": 5.46748039499994,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.010606584866363794,
+      "first_candidate_wall_s": [
+        0.0059792810352519155,
+        0.0074422263074666265,
+        0.00790256898268126
+      ],
+      "first_candidate_loss_calls": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.008650527335703373,
+        0.009938495408277959,
+        0.010715416574385014
+      ],
+      "final_so3_deg": [
+        3.8826465683371527,
+        10.98937681121229,
+        11.735053747095467
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 1,
+          "restricted_mean_s": 19.397301661480615
+        },
+        "1.0": {
+          "stable": 1,
+          "restricted_mean_s": 19.397301661480615
+        },
+        "2.0": {
+          "stable": 2,
+          "restricted_mean_s": 19.272210463707232
+        }
+      }
+    },
+    "alpha-0.02/current--SchaulFixed": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 474,
+      "changed": 241,
+      "geometric_improvements": 192,
+      "slot_overruns": 487,
+      "quota_boundaries": 0,
+      "arrival_misses": 472,
+      "loss_calls": 5023,
+      "derivative_calls": 0,
+      "objective_cpu_s": 4.687687207000394,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.006113401614129543,
+        0.0073058512061834335,
+        0.007706330996006725
+      ],
+      "archive_preparation_s": [
+        6.3441195274645,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.463964376831427,
+        19.564966670479045,
+        19.56775407165929
+      ],
+      "prepared_end_to_end_s": [
+        25.835281990410294,
+        32.27613312115427,
+        32.85746218539774
+      ],
+      "cpu_s": 5.062846655999788,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.009798366219701314,
+      "first_candidate_wall_s": [
+        0.006156222545541823,
+        0.0074788885249290615,
+        0.007950666529941372
+      ],
+      "first_candidate_loss_calls": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.008580303547205403,
+        0.009858838992659002,
+        0.010235677338205277
+      ],
+      "final_so3_deg": [
+        3.90805732670728,
+        10.933243253984616,
+        11.685212369717886
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 0,
+          "restricted_mean_s": 19.397355897438068
+        },
+        "1.0": {
+          "stable": 2,
+          "restricted_mean_s": 18.249236371938238
+        },
+        "2.0": {
+          "stable": 2,
+          "restricted_mean_s": 18.249236371938238
+        }
+      }
+    },
+    "alpha-0.05/current--AnalyticalTrust": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 943,
+      "changed": 925,
+      "geometric_improvements": 536,
+      "slot_overruns": 959,
+      "quota_boundaries": 0,
+      "arrival_misses": 17,
+      "loss_calls": 9521,
+      "derivative_calls": 7301,
+      "objective_cpu_s": 7.694880320000076,
+      "derivative_cpu_s": 10.936710308999666,
+      "trust_model_solve_cpu_s": 0.19905578199975515,
+      "first_changed_candidate_wall_s": [
+        0.004208454396575689,
+        0.006150715239346027,
+        0.00802703275810927
+      ],
+      "archive_preparation_s": [
+        6.3441195274645,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.479797621490434,
+        19.58183261117665,
+        19.58956096539099
+      ],
+      "prepared_end_to_end_s": [
+        25.84868254515459,
+        32.29146616628859,
+        32.884328026487495
+      ],
+      "cpu_s": 19.589580599000065,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.03894768455206823,
+      "first_candidate_wall_s": [
+        0.0015112949768081307,
+        0.002142457972513512,
+        0.002532685976475478
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.023373594973236322,
+        0.025004941457882523,
+        0.027895216806791752
+      ],
+      "final_so3_deg": [
+        2.2212944381315043,
+        16.038480577093598,
+        18.611629720076415
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 11,
+          "restricted_mean_s": 14.029894183809878
+        },
+        "1.0": {
+          "stable": 11,
+          "restricted_mean_s": 13.812951376009702
+        },
+        "2.0": {
+          "stable": 13,
+          "restricted_mean_s": 13.006362916293828
+        }
+      }
+    },
+    "alpha-0.05/current--BOBYQA": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 948,
+      "changed": 617,
+      "geometric_improvements": 383,
+      "slot_overruns": 960,
+      "quota_boundaries": 0,
+      "arrival_misses": 11,
+      "loss_calls": 15951,
+      "derivative_calls": 0,
+      "objective_cpu_s": 13.084333985998668,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.016078644955996424,
+        0.021546827605925502,
+        0.022560907225124542
+      ],
+      "archive_preparation_s": [
+        6.3441195274645,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.47835123888217,
+        19.58551077893062,
+        19.61867413278902
+      ],
+      "prepared_end_to_end_s": [
+        25.8464920813567,
+        32.29158045996446,
+        32.95132507276721
+      ],
+      "cpu_s": 19.88369336099986,
+      "frames_with_optimizer_trace": 959,
+      "observed_frame_cpu_fraction": 0.027311827409980206,
+      "first_candidate_wall_s": [
+        0.0016058499459177256,
+        0.00210464108386077,
+        0.0022592785058077425
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.02205473481444642,
+        0.0249124350346392,
+        0.02741160007659346
+      ],
+      "final_so3_deg": [
+        0.00543045743857143,
+        0.14756134032942228,
+        6.441050581360027
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 24,
+          "restricted_mean_s": 5.2051052538542235
+        },
+        "1.0": {
+          "stable": 24,
+          "restricted_mean_s": 4.9740664780280595
+        },
+        "2.0": {
+          "stable": 24,
+          "restricted_mean_s": 4.79105505219195
+        }
+      }
+    },
+    "alpha-0.05/current--Schaul": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 935,
+      "changed": 695,
+      "geometric_improvements": 441,
+      "slot_overruns": 720,
+      "quota_boundaries": 0,
+      "arrival_misses": 25,
+      "loss_calls": 21026,
+      "derivative_calls": 0,
+      "objective_cpu_s": 15.958375644999634,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.00640470499638468,
+        0.008905194932594895,
+        0.01252999217133029
+      ],
+      "archive_preparation_s": [
+        6.3441195274645,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.48243293352425,
+        19.584262729855254,
+        19.607103358095046
+      ],
+      "prepared_end_to_end_s": [
+        25.846294363902416,
+        32.294584749895144,
+        32.874932929668574
+      ],
+      "cpu_s": 16.629619779000024,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.03334842715026636,
+      "first_candidate_wall_s": [
+        0.006430143024772406,
+        0.008879995218012481,
+        0.011059239552123467
+      ],
+      "first_candidate_loss_calls": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.021486190147697926,
+        0.024828669568523764,
+        0.02726546050980687
+      ],
+      "final_so3_deg": [
+        1.4074778615669914,
+        8.917692914078424,
+        10.249944155915424
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 11,
+          "restricted_mean_s": 15.79458972186367
+        },
+        "1.0": {
+          "stable": 11,
+          "restricted_mean_s": 14.80674309232236
+        },
+        "2.0": {
+          "stable": 12,
+          "restricted_mean_s": 13.55881677111369
+        }
+      }
+    },
+    "alpha-0.05/current--SchaulFixed": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 925,
+      "changed": 685,
+      "geometric_improvements": 532,
+      "slot_overruns": 35,
+      "quota_boundaries": 0,
+      "arrival_misses": 34,
+      "loss_calls": 6569,
+      "derivative_calls": 0,
+      "objective_cpu_s": 5.874640103999466,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.006412026006728411,
+        0.008300904370844363,
+        0.01579120156355202
+      ],
+      "archive_preparation_s": [
+        6.3441195274645,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.4674521824345,
+        19.56615680651157,
+        19.566877922345885
+      ],
+      "prepared_end_to_end_s": [
+        25.836908779398073,
+        32.28315206810366,
+        32.864257033183236
+      ],
+      "cpu_s": 6.289393387999819,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.012282326777300998,
+      "first_candidate_wall_s": [
+        0.006454246991779655,
+        0.008441174787003545,
+        0.01584123816806823
+      ],
+      "first_candidate_loss_calls": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.010014996980316937,
+        0.02054205061867833,
+        0.02413697022013366
+      ],
+      "final_so3_deg": [
+        3.233246197392696,
+        10.398480404634117,
+        11.603472517301036
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 5,
+          "restricted_mean_s": 17.13870269089452
+        },
+        "1.0": {
+          "stable": 5,
+          "restricted_mean_s": 16.005037880187054
+        },
+        "2.0": {
+          "stable": 9,
+          "restricted_mean_s": 14.585896533989034
+        }
+      }
+    },
+    "alpha-0.1/current--AnalyticalTrust": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 953,
+      "changed": 951,
+      "geometric_improvements": 553,
+      "slot_overruns": 865,
+      "quota_boundaries": 0,
+      "arrival_misses": 7,
+      "loss_calls": 25944,
+      "derivative_calls": 13688,
+      "objective_cpu_s": 20.371254209000682,
+      "derivative_cpu_s": 20.963812818001376,
+      "trust_model_solve_cpu_s": 0.34695309200025903,
+      "first_changed_candidate_wall_s": [
+        0.004209873732179403,
+        0.006086874287575483,
+        0.007265944499522448
+      ],
+      "archive_preparation_s": [
+        5.943564375949791,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.50039606698556,
+        19.605750962381716,
+        19.607441654255965
+      ],
+      "prepared_end_to_end_s": [
+        25.550618276465684,
+        32.318084085616285,
+        32.89994138266425
+      ],
+      "cpu_s": 43.012751720000225,
+      "frames_with_optimizer_trace": 959,
+      "observed_frame_cpu_fraction": 0.0864079128250898,
+      "first_candidate_wall_s": [
+        0.001505519263446331,
+        0.002070692717097699,
+        0.0025480249500833456
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.033742974046617746,
+        0.049866996333003046,
+        0.054772031255997715
+      ],
+      "final_so3_deg": [
+        0.00626827255551538,
+        8.862513117639958,
+        15.534549450173163
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 19,
+          "restricted_mean_s": 9.048189080614359
+        },
+        "1.0": {
+          "stable": 19,
+          "restricted_mean_s": 8.945670302584393
+        },
+        "2.0": {
+          "stable": 19,
+          "restricted_mean_s": 8.48263473554409
+        }
+      }
+    },
+    "alpha-0.25/current--AnalyticalTrust": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 960,
+      "changed": 959,
+      "geometric_improvements": 542,
+      "slot_overruns": 232,
+      "quota_boundaries": 0,
+      "arrival_misses": 0,
+      "loss_calls": 48961,
+      "derivative_calls": 20967,
+      "objective_cpu_s": 40.128964682000586,
+      "derivative_cpu_s": 34.54998679999977,
+      "trust_model_solve_cpu_s": 0.5665295410007012,
+      "first_changed_candidate_wall_s": [
+        0.004353201016783714,
+        0.006417632219381627,
+        0.008344235400436445
+      ],
+      "archive_preparation_s": [
+        5.943564375949791,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.534587638569064,
+        19.67529876998742,
+        19.678922887068474
+      ],
+      "prepared_end_to_end_s": [
+        25.5908717084385,
+        32.35873191058636,
+        32.92333466891199
+      ],
+      "cpu_s": 77.43269227899984,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.15610485871017224,
+      "first_candidate_wall_s": [
+        0.0015213455189950764,
+        0.0020891418040264397,
+        0.0026187203306471925
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.025772396562388167,
+        0.12415614568162708,
+        0.12499580526724458
+      ],
+      "final_so3_deg": [
+        0.004324518968279194,
+        3.835822649014467,
+        15.704630903652289
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 24,
+          "restricted_mean_s": 5.593636568153063
+        },
+        "1.0": {
+          "stable": 24,
+          "restricted_mean_s": 5.492884426794869
+        },
+        "2.0": {
+          "stable": 24,
+          "restricted_mean_s": 5.222918864628203
+        }
+      }
+    },
+    "alpha-0.5/current--AnalyticalTrust": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 960,
+      "changed": 959,
+      "geometric_improvements": 525,
+      "slot_overruns": 47,
+      "quota_boundaries": 0,
+      "arrival_misses": 0,
+      "loss_calls": 60264,
+      "derivative_calls": 21812,
+      "objective_cpu_s": 48.4290441229996,
+      "derivative_cpu_s": 35.179736585000924,
+      "trust_model_solve_cpu_s": 0.5658696569995278,
+      "first_changed_candidate_wall_s": [
+        0.0043677850044332445,
+        0.006365898717194796,
+        0.008009424117626599
+      ],
+      "archive_preparation_s": [
+        5.943564375949791,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.538748395862058,
+        19.686373881367036,
+        19.737995323445066
+      ],
+      "prepared_end_to_end_s": [
+        25.59587667894084,
+        32.34949915781617,
+        32.92452802874614
+      ],
+      "cpu_s": 86.54784125499991,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.17477304201516547,
+      "first_candidate_wall_s": [
+        0.0015337610093411058,
+        0.002104758471250534,
+        0.0026718812965555116
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.02454830484930426,
+        0.2154133992939023,
+        0.24879368609341326
+      ],
+      "final_so3_deg": [
+        0.004834388407923423,
+        14.484280819387406,
+        19.035411692549665
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 23,
+          "restricted_mean_s": 4.502684454820399
+        },
+        "1.0": {
+          "stable": 23,
+          "restricted_mean_s": 4.48191212635593
+        },
+        "2.0": {
+          "stable": 23,
+          "restricted_mean_s": 4.33372714841844
+        }
+      }
+    },
+    "alpha-1/current--AnalyticalTrust": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 960,
+      "changed": 959,
+      "geometric_improvements": 518,
+      "slot_overruns": 3,
+      "quota_boundaries": 0,
+      "arrival_misses": 0,
+      "loss_calls": 63167,
+      "derivative_calls": 21716,
+      "objective_cpu_s": 50.64608603700333,
+      "derivative_cpu_s": 34.26742799100073,
+      "trust_model_solve_cpu_s": 0.5430538079992857,
+      "first_changed_candidate_wall_s": [
+        0.004309338983148336,
+        0.006476836022920905,
+        0.007560397033812478
+      ],
+      "archive_preparation_s": [
+        5.943564375949791,
+        12.779175651073455,
+        13.346276077236979
+      ],
+      "kernel_ready_replay_s": [
+        19.52900608535856,
+        19.677097076893553,
+        19.771782929832696
+      ],
+      "prepared_end_to_end_s": [
+        25.60108365296037,
+        32.33811717131175,
+        32.944216490141116
+      ],
+      "cpu_s": 87.81756421600015,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.17750627373299943,
+      "first_candidate_wall_s": [
+        0.0015252254961524159,
+        0.002107738924678415,
+        0.002594617913709953
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.023818815359845757,
+        0.21240082924778103,
+        0.3785414706054141
+      ],
+      "final_so3_deg": [
+        0.004834388407923423,
+        14.449068307596841,
+        19.02669625608345
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 23,
+          "restricted_mean_s": 4.411218528106961
+        },
+        "1.0": {
+          "stable": 23,
+          "restricted_mean_s": 4.411218528106961
+        },
+        "2.0": {
+          "stable": 23,
+          "restricted_mean_s": 4.260932262717569
+        }
+      }
+    },
+    "original-matched/current--AnalyticalTrust": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 934,
+      "changed": 926,
+      "geometric_improvements": 563,
+      "slot_overruns": 960,
+      "quota_boundaries": 0,
+      "arrival_misses": 26,
+      "loss_calls": 8275,
+      "derivative_calls": 6475,
+      "objective_cpu_s": 7.035283716000592,
+      "derivative_cpu_s": 9.967486786000947,
+      "trust_model_solve_cpu_s": 0.18127548799977156,
+      "first_changed_candidate_wall_s": [
+        0.00423314850195311,
+        0.006608455500099808,
+        0.01038626152148936
+      ],
+      "archive_preparation_s": [
+        5.416196726961061,
+        11.683174990949919,
+        11.7499754598015
+      ],
+      "kernel_ready_replay_s": [
+        19.477268721500877,
+        19.585773226982564,
+        19.58821689301345
+      ],
+      "prepared_end_to_end_s": [
+        24.942908666445874,
+        31.132665122675824,
+        31.175377896644058
+      ],
+      "cpu_s": 17.891442694000137,
+      "frames_with_optimizer_trace": 959,
+      "observed_frame_cpu_fraction": 0.035544809124990764,
+      "first_candidate_wall_s": [
+        0.0015393260109703988,
+        0.002171047002775594,
+        0.0028443467151373614
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.021651897521223873,
+        0.02299811992852483,
+        0.0231424064055318
+      ],
+      "final_so3_deg": [
+        0.5496608723262723,
+        11.841532510438666,
+        14.607934726189397
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 12,
+          "restricted_mean_s": 14.427074927324915
+        },
+        "1.0": {
+          "stable": 12,
+          "restricted_mean_s": 14.077692164195469
+        },
+        "2.0": {
+          "stable": 14,
+          "restricted_mean_s": 12.516038581212342
+        }
+      }
+    },
+    "original-matched/current--BOBYQA": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 924,
+      "changed": 499,
+      "geometric_improvements": 318,
+      "slot_overruns": 960,
+      "quota_boundaries": 0,
+      "arrival_misses": 35,
+      "loss_calls": 13456,
+      "derivative_calls": 0,
+      "objective_cpu_s": 11.605384877000082,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.014771191985346377,
+        0.02009655800065957,
+        0.020930059439269823
+      ],
+      "archive_preparation_s": [
+        5.416196726961061,
+        11.683174990949919,
+        11.7499754598015
+      ],
+      "kernel_ready_replay_s": [
+        19.477388947008876,
+        19.577919146567,
+        19.583592258015415
+      ],
+      "prepared_end_to_end_s": [
+        24.950992838974344,
+        31.131295755857717,
+        31.177347725837606
+      ],
+      "cpu_s": 17.754645387000043,
+      "frames_with_optimizer_trace": 958,
+      "observed_frame_cpu_fraction": 0.02420840012836537,
+      "first_candidate_wall_s": [
+        0.0016350070072803646,
+        0.0025559305096976453,
+        0.003756492650136351
+      ],
+      "first_candidate_loss_calls": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.018911718536401168,
+        0.02292443102924153,
+        0.023118208568193948
+      ],
+      "final_so3_deg": [
+        0.006448147693192679,
+        8.834700781262976,
+        15.248789188292466
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 22,
+          "restricted_mean_s": 6.030858321721705
+        },
+        "1.0": {
+          "stable": 22,
+          "restricted_mean_s": 5.565430521135568
+        },
+        "2.0": {
+          "stable": 23,
+          "restricted_mean_s": 4.646615290999762
+        }
+      }
+    },
+    "original-matched/current--Schaul": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 923,
+      "changed": 683,
+      "geometric_improvements": 456,
+      "slot_overruns": 720,
+      "quota_boundaries": 0,
+      "arrival_misses": 37,
+      "loss_calls": 18059,
+      "derivative_calls": 0,
+      "objective_cpu_s": 14.025303720999874,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.006511497020255774,
+        0.008745542907854542,
+        0.009853716725483519
+      ],
+      "archive_preparation_s": [
+        5.416196726961061,
+        11.683174990949919,
+        11.7499754598015
+      ],
+      "kernel_ready_replay_s": [
+        19.479170360515127,
+        19.579689251136735,
+        19.58152304090967
+      ],
+      "prepared_end_to_end_s": [
+        24.948677195468917,
+        31.136615753202932,
+        31.181525293354643
+      ],
+      "cpu_s": 14.67254517800024,
+      "frames_with_optimizer_trace": 960,
+      "observed_frame_cpu_fraction": 0.029309339487429625,
+      "first_candidate_wall_s": [
+        0.006507657002657652,
+        0.008738568000262603,
+        0.009773645355599
+      ],
+      "first_candidate_loss_calls": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.01955524500226602,
+        0.0228149515518453,
+        0.02309107295004651
+      ],
+      "final_so3_deg": [
+        0.20455810287830006,
+        8.589373947421732,
+        10.654791551051279
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 12,
+          "restricted_mean_s": 15.40293309702732
+        },
+        "1.0": {
+          "stable": 12,
+          "restricted_mean_s": 14.322377637060223
+        },
+        "2.0": {
+          "stable": 13,
+          "restricted_mean_s": 13.238809334143298
+        }
+      }
+    },
+    "original-matched/current--SchaulFixed": {
+      "tracks": 24,
+      "frames": 960,
+      "fresh": 880,
+      "changed": 640,
+      "geometric_improvements": 483,
+      "slot_overruns": 80,
+      "quota_boundaries": 0,
+      "arrival_misses": 80,
+      "loss_calls": 6472,
+      "derivative_calls": 0,
+      "objective_cpu_s": 6.523873039999781,
+      "derivative_cpu_s": 0.0,
+      "trust_model_solve_cpu_s": 0,
+      "first_changed_candidate_wall_s": [
+        0.006636228004936129,
+        0.010128971992526204,
+        0.014874405002337887
+      ],
+      "archive_preparation_s": [
+        5.416196726961061,
+        11.683174990949919,
+        11.7499754598015
+      ],
+      "kernel_ready_replay_s": [
+        19.46434216349735,
+        19.571440605452516,
+        19.574908328485325
+      ],
+      "prepared_end_to_end_s": [
+        24.92797975745634,
+        31.120709127254667,
+        31.16207630658231
+      ],
+      "cpu_s": 6.964711799999838,
+      "frames_with_optimizer_trace": 958,
+      "observed_frame_cpu_fraction": 0.013637459127068817,
+      "first_candidate_wall_s": [
+        0.006653903459664434,
+        0.01012434198055416,
+        0.016973538031452344
+      ],
+      "first_candidate_loss_calls": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "first_candidate_derivative_calls": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "new_output_latency_s": [
+        0.010252926469547674,
+        0.019936699362006035,
+        0.02217571792774834
+      ],
+      "final_so3_deg": [
+        3.267789245414914,
+        10.690057535185693,
+        11.737268290264097
+      ],
+      "no_final_output_tracks": 0,
+      "recovery": {
+        "0.5": {
+          "stable": 4,
+          "restricted_mean_s": 17.846818285390327
+        },
+        "1.0": {
+          "stable": 4,
+          "restricted_mean_s": 16.59039075980642
+        },
+        "2.0": {
+          "stable": 8,
+          "restricted_mean_s": 15.546870526433244
+        }
+      }
+    }
+  },
+  "scene_pairs_vs_fixed_sgd": {
+    "alpha-0.01/current--AnalyticalTrust": {
+      "stable_0p5": {
+        "scene_count": 4,
+        "mean": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "restricted_time_s": {
+        "scene_count": 4,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "final_so3_deg": {
+        "scene_count": 1,
+        "mean": -0.20106391789224354,
+        "ci95": [
+          -0.20106391789224354,
+          -0.20106391789224354
+        ]
+      }
+    },
+    "alpha-0.01/current--BOBYQA": {
+      "stable_0p5": {
+        "scene_count": 4,
+        "mean": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "restricted_time_s": {
+        "scene_count": 4,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "final_so3_deg": {
+        "scene_count": 1,
+        "mean": 1.0719248298355257,
+        "ci95": [
+          1.0719248298355257,
+          1.0719248298355257
+        ]
+      }
+    },
+    "alpha-0.01/current--Schaul": {
+      "stable_0p5": {
+        "scene_count": 4,
+        "mean": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "restricted_time_s": {
+        "scene_count": 4,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "final_so3_deg": {
+        "scene_count": 1,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "alpha-0.02/current--AnalyticalTrust": {
+      "stable_0p5": {
+        "scene_count": 4,
+        "mean": 0.20833333333333331,
+        "ci95": [
+          0.0,
+          0.5
+        ]
+      },
+      "restricted_time_s": {
+        "scene_count": 4,
+        "mean": -1.7544542356951929,
+        "ci95": [
+          -5.138304742997542,
+          0.0
+        ]
+      },
+      "final_so3_deg": {
+        "scene_count": 4,
+        "mean": -0.6126508737254044,
+        "ci95": [
+          -0.7868344747787405,
+          -0.3965826800169727
+        ]
+      }
+    },
+    "alpha-0.02/current--BOBYQA": {
+      "stable_0p5": {
+        "scene_count": 4,
+        "mean": 0.041666666666666664,
+        "ci95": [
+          0.0,
+          0.125
+        ]
+      },
+      "restricted_time_s": {
+        "scene_count": 4,
+        "mean": -0.523172952941965,
+        "ci95": [
+          -1.5695188588258948,
+          0.0
+        ]
+      },
+      "final_so3_deg": {
+        "scene_count": 4,
+        "mean": 0.4410172965573467,
+        "ci95": [
+          -3.3884170735764916,
+          4.8519025213931855
+        ]
+      }
+    },
+    "alpha-0.02/current--Schaul": {
+      "stable_0p5": {
+        "scene_count": 4,
+        "mean": 0.041666666666666664,
+        "ci95": [
+          0.0,
+          0.125
+        ]
+      },
+      "restricted_time_s": {
+        "scene_count": 4,
+        "mean": -5.423595745387052e-05,
+        "ci95": [
+          -0.00016270787236161155,
+          0.0
+        ]
+      },
+      "final_so3_deg": {
+        "scene_count": 4,
+        "mean": -0.0027660250823026067,
+        "ci95": [
+          -0.15343525422826224,
+          0.09473250289244863
+        ]
+      }
+    },
+    "alpha-0.05/current--AnalyticalTrust": {
+      "stable_0p5": {
+        "scene_count": 4,
+        "mean": 0.25,
+        "ci95": [
+          0.08333333333333333,
+          0.4166666666666667
+        ]
+      },
+      "restricted_time_s": {
+        "scene_count": 4,
+        "mean": -3.10880850708464,
+        "ci95": [
+          -4.456086528829834,
+          -1.1234713763841448
+        ]
+      },
+      "final_so3_deg": {
+        "scene_count": 4,
+        "mean": -0.07664043996011112,
+        "ci95": [
+          -1.6082013730632883,
+          1.4549204931430662
+        ]
+      }
+    },
+    "alpha-0.05/current--BOBYQA": {
+      "stable_0p5": {
+        "scene_count": 4,
+        "mean": 0.7916666666666666,
+        "ci95": [
+          0.37500000000000006,
+          1.0
+        ]
+      },
+      "restricted_time_s": {
+        "scene_count": 4,
+        "mean": -11.933597437040294,
+        "ci95": [
+          -15.109851550964319,
+          -7.538234479249327
+        ]
+      },
+      "final_so3_deg": {
+        "scene_count": 4,
+        "mean": -3.659446144011381,
+        "ci95": [
+          -6.621170943164756,
+          -1.1430118055888714
+        ]
+      }
+    },
+    "alpha-0.05/current--Schaul": {
+      "stable_0p5": {
+        "scene_count": 4,
+        "mean": 0.25,
+        "ci95": [
+          0.0,
+          0.5
+        ]
+      },
+      "restricted_time_s": {
+        "scene_count": 4,
+        "mean": -1.344112969030847,
+        "ci95": [
+          -3.244464528333873,
+          -0.018492266834073234
+        ]
+      },
+      "final_so3_deg": {
+        "scene_count": 4,
+        "mean": -1.1402725927043056,
+        "ci95": [
+          -1.7891679330605668,
+          -0.4855528751084679
+        ]
+      }
+    },
+    "original-matched/current--AnalyticalTrust": {
+      "stable_0p5": {
+        "scene_count": 4,
+        "mean": 0.3333333333333333,
+        "ci95": [
+          0.125,
+          0.5
+        ]
+      },
+      "restricted_time_s": {
+        "scene_count": 4,
+        "mean": -3.4197433580654133,
+        "ci95": [
+          -4.786525270542674,
+          -1.5996434967843622
+        ]
+      },
+      "final_so3_deg": {
+        "scene_count": 4,
+        "mean": -0.6198893758626487,
+        "ci95": [
+          -2.760722351182377,
+          2.674893799275175
+        ]
+      }
+    },
+    "original-matched/current--BOBYQA": {
+      "stable_0p5": {
+        "scene_count": 4,
+        "mean": 0.75,
+        "ci95": [
+          0.375,
+          1.0
+        ]
+      },
+      "restricted_time_s": {
+        "scene_count": 4,
+        "mean": -11.815959963668623,
+        "ci95": [
+          -14.00230434671054,
+          -8.916499143000692
+        ]
+      },
+      "final_so3_deg": {
+        "scene_count": 4,
+        "mean": -2.975671353297629,
+        "ci95": [
+          -6.422076864377859,
+          0.07149317302293612
+        ]
+      }
+    },
+    "original-matched/current--Schaul": {
+      "stable_0p5": {
+        "scene_count": 4,
+        "mean": 0.3333333333333333,
+        "ci95": [
+          0.16666666666666666,
+          0.5
+        ]
+      },
+      "restricted_time_s": {
+        "scene_count": 4,
+        "mean": -2.4438851883630073,
+        "ci95": [
+          -3.2817730340199587,
+          -0.9169231194149082
+        ]
+      },
+      "final_so3_deg": {
+        "scene_count": 4,
+        "mean": -1.3599297755349626,
+        "ci95": [
+          -1.9465455807850638,
+          -0.6607761885382045
+        ]
+      }
+    }
+  },
+  "bootstrap": {
+    "unit": "scene",
+    "draws": 2000,
+    "seed": 20261202,
+    "rng": "NumPy default_rng",
+    "version": "2.3.5"
+  },
+  "limitations": [
+    "Analytical Trust high-share columns are separately attributed; no unmatched high-share comparison is inferred.",
+    "FEU control has 2 trajectories and is descriptive.",
+    "Historical Test data and final count are pending original-volume readback."
+  ]
+}
