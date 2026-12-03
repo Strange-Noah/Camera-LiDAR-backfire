@@ -1,0 +1,17 @@
+{
+  "state": "SCIENTIFIC_ACCEPTED",
+  "coverage": {
+    "development-benchmark": 108,
+    "validation-supplement": 480,
+    "validation-feu": 8,
+    "historical-test-supplement": 2160
+  },
+  "historical_scene_count": 18,
+  "immutable_prefix_cells_rechecked": 656,
+  "complete_matrix": true,
+  "per_cell_original_sha256": true,
+  "official_source_commit": "18b8723736c0ae53336073dad6757f124ccb0037",
+  "config_sha256": "a2e07ff84c1319fbc18e9987510562e996a09d4b068488e6c63770428a498b31",
+  "historical_manifest_parts": 11,
+  "original_matched_ms": 23.165933205746114
+}
