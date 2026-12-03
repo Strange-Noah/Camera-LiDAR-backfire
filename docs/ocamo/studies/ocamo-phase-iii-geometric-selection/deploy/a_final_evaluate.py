@@ -48,7 +48,7 @@ def load_model(path, sha, model):
     return model.eval()
 
 
-def causal(frames, prediction, truth):
+def causal(frames, prediction, truth, original_scalar=False):
     tracker=core.PaperTracker()
     trace=[]
     time_origin=None
@@ -66,7 +66,11 @@ def causal(frames, prediction, truth):
             if calls>=7:
                 raise ValueError("unfrozen online stencil")
             t=time.perf_counter()
-            val=float(w@frame.feature_terms(x,core.camera_points,core.project))
+            if original_scalar:
+                width,height=frame.sensors["image_size"]
+                val=core.loss(frame.tree,frame.point_xyz,frame.pose,frame.sensors["intrinsics"],(height,width),x)
+            else:
+                val=float(w@frame.feature_terms(x,core.camera_points,core.project))
             loss_seconds+=time.perf_counter()-t
             calls+=1
             return val
@@ -170,7 +174,8 @@ gate={"population_sha256":digest(PROTOCOL/"population.json"),"val_freeze_sha256"
       "weights":{"Conditional v1":cond_lock["sha256"],"N2":chosen["sha256"],"N3":n3_sha},
       "teacher":"continuous Numerical Oracle W0","test_tracks":108,"frames":40,
       "shared_fixed_frames":[0,9,19,29,39],"seed_reference":20261127,
-      "original_edge_support_px":cond_lock["edge_support_px"]}
+      "original_edge_support_px":cond_lock["edge_support_px"],
+      "original_control":"pinned unweighted scalar OCaMo Loss and PaperTracker on frozen admitted observations"}
 path=root/"FINAL_PRETEST_FREEZE.json"
 if path.exists():
     if read(path)!=gate:raise ValueError("Historical Test freeze mismatch")
@@ -223,12 +228,12 @@ for i,item in enumerate(items):
             frame.reference_x0=t.x0[tr.offsets[f]:tr.offsets[f+1]]
             yield frame
     online={}
-    for arm in ("Uniform","Numerical Oracle","Conditional v1","N2","N3"):
+    for arm in ("Original OCaMo","Uniform","Numerical Oracle","Conditional v1","N2","N3"):
         def weights_at(frame,theta,f):
-            if arm=="Uniform":return np.ones(len(frame.point_xyz)),{}
+            if arm in ("Original OCaMo","Uniform"):return np.ones(len(frame.point_xyz)),{}
             if arm=="Numerical Oracle":return t.teacher[tr.offsets[f]:tr.offsets[f+1]],{}
             return predict(frame,theta,f,arm)
-        online[arm]=causal(frames(),weights_at,tr.gt)
+        online[arm]=causal(frames(),weights_at,tr.gt,original_scalar=arm=="Original OCaMo")
     atomic_json(target,{"freeze":digest(path),"track":i,"scene":hashlib.sha256(item.scene.encode()).hexdigest()[:16],
                         "probes":probes,"online":online,"runtime_s":time.monotonic()-started})
 def stable(trace,threshold):
@@ -266,11 +271,14 @@ for arm,scene in values.items():
         raise ValueError("frozen 18-scene matched population violated")
     samples=[x for group in scene.values() for x in group]
     scores[arm]={"online":{key:mean(x[key] for x in samples) for key in samples[0]},
-      "online_final_median":median(x["final_so3"] for x in samples),
-      "fixed_bank":{"count":len(bank_metrics[arm]),"success_0p5":sum(x[0] for x in bank_metrics[arm]),
-          "mean_so3_deg":mean(x[1] for x in bank_metrics[arm]),"far_competitors":mean(x[2] for x in bank_metrics[arm])},
-      "fixed_probes":{"frames":len(last_weights[arm]),"held_correct":mean(x[0] for x in last_weights[arm]),
-          "held_hard_minimum":mean(x[1] for x in last_weights[arm])}}
+      "online_final_median":median(x["final_so3"] for x in samples)}
+    if arm=="Original OCaMo":
+        scores[arm]["fixed_geometry_reference"]="Uniform on the same frozen feature population"
+    else:
+        scores[arm]["fixed_bank"]={"count":len(bank_metrics[arm]),"success_0p5":sum(x[0] for x in bank_metrics[arm]),
+            "mean_so3_deg":mean(x[1] for x in bank_metrics[arm]),"far_competitors":mean(x[2] for x in bank_metrics[arm])}
+        scores[arm]["fixed_probes"]={"frames":len(last_weights[arm]),"held_correct":mean(x[0] for x in last_weights[arm]),
+            "held_hard_minimum":mean(x[1] for x in last_weights[arm])}
 rng=np.random.default_rng(20261130)
 pairs={}
 for arm,x in values.items():

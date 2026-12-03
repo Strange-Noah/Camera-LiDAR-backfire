@@ -40,6 +40,27 @@ class Project(torch.autograd.Function):
                 slope = derivative.sum()
                 proposal = threshold + error / slope if slope > 0 else hi
                 threshold = proposal if lo < proposal < hi else (lo + hi) / 2
+            # Newton can hug a bracket endpoint for a saturated sigmoid. Continue
+            # on the same bracket by bisection, preserving the original mass and derivative.
+            for _ in range(180):
+                middle = lo + (hi - lo) / 2
+                adjusted = values - middle
+                out = 4 * torch.sigmoid(adjusted / temperature) if temperature else adjusted.clamp(0, 4)
+                error = out.sum() - mass
+                if abs(float(error)) <= 2e-13 * max(mass, 1):
+                    derivative = (out * (1 - out / 4) / temperature if temperature else
+                                  ((out > 0) & (out < 4)).to(score.dtype))
+                    return out, derivative
+                if middle == lo or middle == hi:
+                    if abs(float(error)) <= 1e-8:
+                        derivative = (out * (1 - out / 4) / temperature if temperature else
+                                      ((out > 0) & (out < 4)).to(score.dtype))
+                        return out, derivative
+                    break
+                if error > 0:
+                    lo = middle
+                else:
+                    hi = middle
             raise ArithmeticError("frame projection did not converge")
 
         weights, derivative = solve(score, len(score))

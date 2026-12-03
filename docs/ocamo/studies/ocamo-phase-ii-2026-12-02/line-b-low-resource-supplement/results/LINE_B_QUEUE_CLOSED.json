@@ -1,0 +1,10 @@
+{
+  "stage": "Phase II low-resource post-closure supplement",
+  "queue_status": "CLOSED",
+  "historical_test_cells": 2160,
+  "technical_completion": "SUPPLEMENT_COMPLETE.json",
+  "scientific_acceptance": "FINAL_ACCEPTANCE.json",
+  "provider_exit": "continuation-provider-exit.json",
+  "original_pre_test_freeze_preserved": true,
+  "additional_workload_admitted": false
+}
