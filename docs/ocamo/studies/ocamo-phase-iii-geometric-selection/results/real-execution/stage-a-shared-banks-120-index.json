@@ -1,0 +1,103 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "84b8cc6f18154322ae5c2821c899c8f2ee0b6bf94f78410bce41415fe4ac2934",
+  "original_records": 120,
+  "parts": [
+    {
+      "path": "stage-a-shared-banks-120-part-001.jsonl.gz",
+      "sha256": "83b84b0ab74d2586574f7298c8cce38a7f91ff8e391daceba20a280dda4c6d5f",
+      "bytes": 2875676,
+      "records": 7
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-002.jsonl.gz",
+      "sha256": "b0619236d4f0bc9014322daa4bab4b22c2b3a2b46ce27352d4616053b32ae7cf",
+      "bytes": 3464767,
+      "records": 8
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-003.jsonl.gz",
+      "sha256": "d2465bd137a9edcbfea7591cd8e61f95d2b6bcddc4ff7635037a6623f5fd60bb",
+      "bytes": 3208189,
+      "records": 7
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-004.jsonl.gz",
+      "sha256": "81bf0c2c677373af4321c836c2a8caf3fc2c337ff50bb15d1d38cc9d9c7c6da7",
+      "bytes": 3671572,
+      "records": 8
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-005.jsonl.gz",
+      "sha256": "929f422dda1c7274966170ba9aa2eeb1e1746c04a1602733c2033129d1d5db70",
+      "bytes": 2607221,
+      "records": 7
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-006.jsonl.gz",
+      "sha256": "1394c842f3de573be12b47c52c1c4721964727847b0fd784d9ea185493af8633",
+      "bytes": 3567698,
+      "records": 8
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-007.jsonl.gz",
+      "sha256": "79436927347b118665b6ca19bf1fd2bf26429a12a029582521ad2a7c5e9d2e97",
+      "bytes": 3089437,
+      "records": 7
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-008.jsonl.gz",
+      "sha256": "ec43ee0141a367f862585cbd61128ae9910992b64cb125403e96a6ddc898e693",
+      "bytes": 3642734,
+      "records": 8
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-009.jsonl.gz",
+      "sha256": "b1bf78fb676271bc10a702952ec5169e1266791f460e7043313a948df4f97c6d",
+      "bytes": 2626773,
+      "records": 7
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-010.jsonl.gz",
+      "sha256": "3d652af8f5ee982d5aed5879bbb09ac7f49dc27bee11704edbb57c68d60c2feb",
+      "bytes": 3449677,
+      "records": 8
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-011.jsonl.gz",
+      "sha256": "a844c5672b2075bd83a3cdf36d219a673d4f25a4432d503e8f8ae24256fa79da",
+      "bytes": 2726893,
+      "records": 7
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-012.jsonl.gz",
+      "sha256": "0b47815097c34e5acbaed202c34abe38f67ef9dc6b8a6b051d4ea9c490357173",
+      "bytes": 3424298,
+      "records": 8
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-013.jsonl.gz",
+      "sha256": "1d728ed4022f03e766a385645c42180611585dda12a0e49abfc0772b2e84960f",
+      "bytes": 2996017,
+      "records": 7
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-014.jsonl.gz",
+      "sha256": "32eabf097d506b0c007e58ba2b1db84d515da955ddecd5bf5a0386616f892831",
+      "bytes": 3794544,
+      "records": 8
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-015.jsonl.gz",
+      "sha256": "86db0de01fe3c3d5dd1b9e92a8333da27650df47d0287acb1de61f7abc8eb808",
+      "bytes": 3378693,
+      "records": 7
+    },
+    {
+      "path": "stage-a-shared-banks-120-part-016.jsonl.gz",
+      "sha256": "13459a09623a1db5734ca9bcb50bed4ac5bf7da326e2f89c38767926aa6656f0",
+      "bytes": 3779715,
+      "records": 8
+    }
+  ]
+}

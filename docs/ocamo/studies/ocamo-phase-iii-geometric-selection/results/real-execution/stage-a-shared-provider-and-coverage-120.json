@@ -1,0 +1,26 @@
+{
+  "provider_state": "PROVIDER_EXITED",
+  "readback_utc": "2026-12-03T02:15:45.457095+00:00",
+  "coverage": {
+    "format": "Stage A shared banks",
+    "banks": 120,
+    "stages": {
+      "PROCESS_EXITED": {
+        "status": "PROCESS_EXITED",
+        "exit": 0,
+        "banks": 120,
+        "at": 1796263825
+      },
+      "STAGE_COMPLETE": {
+        "banks": 120,
+        "status": "STAGE_COMPLETE"
+      },
+      "SELF_STOP-formal": {
+        "status": "REQUESTING_SELF_STOP",
+        "role": "formal",
+        "at": 1796263827
+      }
+    }
+  },
+  "scientific_acceptance_pending": false
+}
