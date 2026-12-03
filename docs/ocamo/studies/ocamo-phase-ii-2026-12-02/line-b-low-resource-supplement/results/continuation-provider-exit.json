@@ -1,0 +1,11 @@
+{
+  "state": "PROVIDER_EXITED",
+  "provider": "RunPod",
+  "lane": "B",
+  "verified_utc": "2026-12-03T08:30:40.368574+00:00",
+  "posted_usd_from_this_lease": 0.37683578254655004,
+  "posted_records": 4,
+  "actual_wall_charge_bound_usd": 0.48104241973574624,
+  "billing_can_post_after_readback": true,
+  "charged_through_query_window_only": true
+}
