@@ -1,0 +1,127 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "995a9346e428332bd309f28b9a59b9e69b336a4baed2d982a09523b1650339ec",
+  "original_records": 2160,
+  "parts": [
+    {
+      "path": "matched-training-epochs-22-26-part-001.jsonl.gz",
+      "sha256": "d38ab04c4a1ad30f77d7710568c7d369962870a3552eb0f2757899db078f19df",
+      "bytes": 7751659,
+      "records": 200
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-002.jsonl.gz",
+      "sha256": "8dff417d215d79647e4e8c6b6d072bafbde6e7daf92071bf7241f17c89acda50",
+      "bytes": 3879605,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-003.jsonl.gz",
+      "sha256": "00327a51a332c31ec83c25ad1eece70ee32f4af7ea3838aef483e3c54b1b8f21",
+      "bytes": 5806460,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-004.jsonl.gz",
+      "sha256": "266716c05dd344b7cd31ef5620b7961d036d3bce367cd6706693b3bb4e1fb1ad",
+      "bytes": 5836814,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-005.jsonl.gz",
+      "sha256": "ea840c5c2e1bbaebd3724e8f3b12036dc66bffeffcd38a33bea79f034b8e4834",
+      "bytes": 5812181,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-006.jsonl.gz",
+      "sha256": "77a1134616a9e0d062f25188a06a9090ce036156d2f09354b7106b9373a4824a",
+      "bytes": 5809167,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-007.jsonl.gz",
+      "sha256": "7ec9da6c1f95aa16ed1fa3895e23eb9fde46fce23c6a80edacb790304914bb90",
+      "bytes": 5807161,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-008.jsonl.gz",
+      "sha256": "5fc36a6939e382322510f80d128cef6045d385747e6e8c2dc5e987a53d14fccd",
+      "bytes": 5838169,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-009.jsonl.gz",
+      "sha256": "3e6ac54a59654ca62859c8e6ad3b6ce07471628a582e4ab8b604d8235676731c",
+      "bytes": 5814609,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-010.jsonl.gz",
+      "sha256": "8925d03281e76aec9d2bb7267cd51b6af4e8ee5a3354ff59db584c1024253d05",
+      "bytes": 5810489,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-011.jsonl.gz",
+      "sha256": "a8e4eb532128c2d0f201a48d1b9484b814dce985f9236399b4ca6daff1cf42b2",
+      "bytes": 5830318,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-012.jsonl.gz",
+      "sha256": "f7dfcf9bd9c2f6e0a057016d2466b0dbccb0f30fea0f1c8c209c7e362fa50b3f",
+      "bytes": 5836224,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-013.jsonl.gz",
+      "sha256": "1a8fca2bd83ede47209931aa286f69db29b074ef39a94bf4379de4a15c4b2c66",
+      "bytes": 4841899,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-014.jsonl.gz",
+      "sha256": "bd39612a039c051098d193cea53a449cf94914cfb02b5b69293d7e529c5935fc",
+      "bytes": 7757587,
+      "records": 200
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-015.jsonl.gz",
+      "sha256": "112ba63473be10ffe6eda696d6fddf621d478a97cc0140232921bb94a2b6e93d",
+      "bytes": 4849492,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-016.jsonl.gz",
+      "sha256": "7831b6f6fcd9eee81fc1052c3e49d1c24cfc076c5e4e3a719c8b846e38d1b6fe",
+      "bytes": 5839861,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-017.jsonl.gz",
+      "sha256": "2f0527a267763345c007ff1d6b852ad10b4970a65ae6bfe9e07e0a71e56d9fb4",
+      "bytes": 5807478,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-018.jsonl.gz",
+      "sha256": "7ed8f012314c9b55d7d6d352de5b4b9ca4785905ef346566ce6a8113d629d394",
+      "bytes": 5807093,
+      "records": 100
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-019.jsonl.gz",
+      "sha256": "7565fdf40ffd6116d6e79bb0b5ea35ca9d8da13d1fe874122201b8667eef4f67",
+      "bytes": 5808677,
+      "records": 80
+    },
+    {
+      "path": "matched-training-epochs-22-26-part-020.jsonl.gz",
+      "sha256": "ec42fb97b0f7980060cbdc167c1cbc4cfe0e05ed46aeee2d64b635bcd3a73c50",
+      "bytes": 5835392,
+      "records": 80
+    }
+  ]
+}
