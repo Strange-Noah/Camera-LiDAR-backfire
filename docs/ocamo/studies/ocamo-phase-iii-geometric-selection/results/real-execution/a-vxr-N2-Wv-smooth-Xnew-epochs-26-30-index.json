@@ -1,0 +1,73 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "81ceb8a671bebe946d94384e1a1edec78b077f8c56a1d76e627cf443c66bd7c0",
+  "original_records": 540,
+  "parts": [
+    {
+      "path": "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30-part-001.jsonl.gz",
+      "sha256": "c83cc62ccd2160c4da8a223246b8a2c6b9a910a56c771a48513273509e43a544",
+      "bytes": 939404,
+      "records": 400
+    },
+    {
+      "path": "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30-part-002.jsonl.gz",
+      "sha256": "9664844dc08f502924bf1cf0b3fc364c32535af3b4cbf5fe6f87231147ce489f",
+      "bytes": 3698317,
+      "records": 35
+    },
+    {
+      "path": "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30-part-003.jsonl.gz",
+      "sha256": "7251cb5e9a76d412a93b543d8981a12586c785881931e63a46265445b1f1e82d",
+      "bytes": 4143030,
+      "records": 17
+    },
+    {
+      "path": "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30-part-004.jsonl.gz",
+      "sha256": "4a75176a624f15c9dd1bba094ea8acf3ecb0c5c7d72b533d66349d655c390b68",
+      "bytes": 2193291,
+      "records": 9
+    },
+    {
+      "path": "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30-part-005.jsonl.gz",
+      "sha256": "af94464102743c7853c08f4b47dde910740f7ad6941e7509f0c8b21c013e73bd",
+      "bytes": 2195544,
+      "records": 9
+    },
+    {
+      "path": "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30-part-006.jsonl.gz",
+      "sha256": "c082f3f9e6120866c904bb85cb965380571c8ff1e4f8ca77a4128d5123d901af",
+      "bytes": 4141544,
+      "records": 17
+    },
+    {
+      "path": "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30-part-007.jsonl.gz",
+      "sha256": "e9289c3035087d3b72a96afaabf7b2b03ce9674f0d3b6246ed58e1fe2b982285",
+      "bytes": 2195850,
+      "records": 9
+    },
+    {
+      "path": "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30-part-008.jsonl.gz",
+      "sha256": "a6bd5ac548b042c8caf8c669291e7c6fc24f101a0b78069105421ed7cd0260f3",
+      "bytes": 2193347,
+      "records": 9
+    },
+    {
+      "path": "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30-part-009.jsonl.gz",
+      "sha256": "57ef94e912b91acd53f46789923248edda33636aad053da15f8422546b5d7431",
+      "bytes": 4141210,
+      "records": 17
+    },
+    {
+      "path": "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30-part-010.jsonl.gz",
+      "sha256": "ec1c69278fb79d0d8bd8c917bd2cfbbd3f1b838541e0afc1d36a69359b841347",
+      "bytes": 2190159,
+      "records": 9
+    },
+    {
+      "path": "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30-part-011.jsonl.gz",
+      "sha256": "4cbb1b60ff1887acb5059fddf071c8a1889bdeba8a8e7c62d88597e16c1ace4a",
+      "bytes": 2193967,
+      "records": 9
+    }
+  ]
+}
