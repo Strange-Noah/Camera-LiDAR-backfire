@@ -1,0 +1,19 @@
+{
+  "format": "gzip JSONL with one repeated stage header per part",
+  "original_unsharded_sha256": "fbf056433b4c229fe81cc718e5817b4f72cb11e2a32713c4e95b322defb17ed5",
+  "original_records": 24,
+  "parts": [
+    {
+      "path": "a-vxr-recovered-stage-v-banks-part-001.jsonl.gz",
+      "sha256": "d981c101ee2a826da3f1fe76c6eb9362e5da4122db63db0096e0739e14911cb0",
+      "bytes": 3752389,
+      "records": 12
+    },
+    {
+      "path": "a-vxr-recovered-stage-v-banks-part-002.jsonl.gz",
+      "sha256": "eb3a06036d011b95ee6a7ba7e781adca128515539aad0a9445b491ebbc26c97c",
+      "bytes": 3756978,
+      "records": 12
+    }
+  ]
+}
