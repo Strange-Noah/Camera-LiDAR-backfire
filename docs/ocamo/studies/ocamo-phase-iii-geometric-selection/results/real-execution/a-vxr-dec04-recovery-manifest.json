@@ -1,0 +1,55 @@
+{
+  "verified_raw_receipts": 13008,
+  "short_readback_export_sha256": "6e931a050cd5be456775464c58151a9e6af8ee6e265c1d3e06403188d7b940ff",
+  "new_archive_sets": [
+    "a-vxr-stage-x-N2-W0-hard-Xphysics-epochs-01-05.jsonl.gz",
+    "a-vxr-stage-x-N2-W0-hard-Xphysics-epochs-06-10.jsonl.gz",
+    "a-vxr-stage-x-N2-W0-hard-Xphysics-epochs-11-15.jsonl.gz",
+    "a-vxr-stage-x-N2-W0-hard-Xphysics-epochs-16-20.jsonl.gz",
+    "a-vxr-stage-x-N2-W0-hard-Xphysics-epochs-21-25.jsonl.gz",
+    "a-vxr-stage-x-N2-W0-hard-Xphysics-epochs-26-30.jsonl.gz",
+    "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30.jsonl.gz"
+  ],
+  "previous_accepted_epoch_exports": [
+    "a-vxr-N2-W0-smooth-Xnew-epochs-01-05.jsonl.gz",
+    "a-vxr-N2-W0-smooth-Xnew-epochs-06-10.jsonl.gz",
+    "a-vxr-N2-W0-smooth-Xnew-epochs-11-15.jsonl.gz",
+    "a-vxr-N2-W0-smooth-Xnew-epochs-16-20.jsonl.gz",
+    "a-vxr-N2-W0-smooth-Xnew-epochs-21-25.jsonl.gz",
+    "a-vxr-N2-W0-smooth-Xnew-epochs-26-30.jsonl.gz",
+    "a-vxr-N2-Wv-hard-Xnew-epochs-01-05.jsonl.gz",
+    "a-vxr-N2-Wv-hard-Xnew-epochs-06-10.jsonl.gz",
+    "a-vxr-N2-Wv-hard-Xnew-epochs-11-15.jsonl.gz",
+    "a-vxr-N2-Wv-hard-Xnew-epochs-16-20.jsonl.gz",
+    "a-vxr-N2-Wv-hard-Xnew-epochs-21-25.jsonl.gz",
+    "a-vxr-N2-Wv-hard-Xnew-epochs-26-30.jsonl.gz",
+    "a-vxr-N2-Wv-smooth-Xnew-epochs-01-05.jsonl.gz",
+    "a-vxr-N2-Wv-smooth-Xnew-epochs-06-10.jsonl.gz",
+    "a-vxr-N2-Wv-smooth-Xnew-epochs-11-15.jsonl.gz",
+    "a-vxr-N2-Wv-smooth-Xnew-epochs-16-20.jsonl.gz",
+    "a-vxr-N2-Wv-smooth-Xnew-epochs-21-25.jsonl.gz",
+    "a-vxr-stage-v-measured-budget.json",
+    "a-vxr-stage-v-training-exit.json"
+  ],
+  "original_volume_bank_matrices": "banks/STAGE_V/ and banks/STAGE_X/; original SHA-256 for each source is included in the recovered bank archive",
+  "both_formal_and_readback_pods_exited": true,
+  "prior_exit_code": 1,
+  "failure": "StopIteration after Stage X freeze while resolving the seed comparator",
+  "seed_replication_executed": false,
+  "final_historical_test_executed": false,
+  "new_archive_entrypoints": [
+    "a-vxr-stage-x-N2-W0-hard-Xphysics-epochs-01-05.jsonl.gz",
+    "a-vxr-stage-x-N2-W0-hard-Xphysics-epochs-06-10.jsonl.gz",
+    "a-vxr-stage-x-N2-W0-hard-Xphysics-epochs-11-15.jsonl.gz",
+    "a-vxr-stage-x-N2-W0-hard-Xphysics-epochs-16-20.jsonl.gz",
+    "a-vxr-stage-x-N2-W0-hard-Xphysics-epochs-21-25.jsonl.gz",
+    "a-vxr-stage-x-N2-W0-hard-Xphysics-epochs-26-30.jsonl.gz",
+    "a-vxr-N2-Wv-smooth-Xnew-epochs-26-30-index.json"
+  ],
+  "acquisition_lease": {
+    "state": "PROVIDER_EXITED",
+    "provider": "RunPod",
+    "guarded_compute_cost_upper_usd": 0.01523
+  },
+  "archive_scope": "Original-volume SHA-256 per training, Validation and landscape receipt. Large original shared-candidate arrays remain at the named volume paths."
+}
