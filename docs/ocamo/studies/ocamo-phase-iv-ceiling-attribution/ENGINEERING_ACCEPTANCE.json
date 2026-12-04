@@ -1,0 +1,21 @@
+{
+  "status": "ENGINEERING_PARTIAL",
+  "stage_r_status": "CANCELLED_BY_PRETEST_PROTOCOL_AMENDMENT",
+  "historical_test_opened": false,
+  "pretest_freeze_published": false,
+  "modules": {
+    "I": "candidate serial worker and pilot matrix proof only",
+    "II": "component code and synthetic checks, real causal parity pending",
+    "III": "component code and five-frame bounded LP/QP checks only"
+  },
+  "validation_pilot": {
+    "trajectory": 0,
+    "frames": 5,
+    "resume_verified": 5,
+    "sha256": "fcc6c1fb5e54ee5fca83fef6aca4a132d4a2b721f8fbb3f6acc7cf14d2e8a0f1"
+  },
+  "provider_exited": true,
+  "scientific_accepted": false,
+  "recovery_path": "/workspace/results/phase-iv/validation-pilot-1796377588",
+  "baseline_commit": "2317a93a8af883454eb94b19981da4e8dd904c0e"
+}

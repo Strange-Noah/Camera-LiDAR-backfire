@@ -6,8 +6,11 @@ import unittest
 
 import numpy as np
 
-from ceilings import (aggregate_groups, exact_descriptor_groups, geometric_ceiling,
+from approximate_groups import apply_tree, fit_tree
+from ceilings import (aggregate_groups, equivalent_input_sets, exact_descriptor_groups, geometric_ceiling,
                       grouped_response_approximation, search_attribution)
+from cumulative import prefix_preference
+from descriptor_frame import evaluate_descriptor_frame
 from paired import paired_scene_interval, stable_fresh_time
 from response_neighbors import module_balanced, response_neighbors
 from pretest import CUMULATIVE_FRAMES, FIXED_BANK_FRAMES, MODULES, STAGE_R_STATUS, authorize
@@ -75,6 +78,49 @@ class CeilingTests(unittest.TestCase):
         self.assertTrue(np.isnan(out[2]["conditional_variance_proxy"][1]))
         with self.assertRaises(ValueError):
             response_neighbors(x, q, x[[0, 2]], **(opts | {"query_identity": [3, 5]}))
+
+    def test_approximate_groups_are_nested_and_train_frozen(self):
+        training = np.column_stack((np.linspace(-1, 1, 32), np.zeros(32)))
+        tree = fit_tree(training, depth=3, min_population=2)
+        query = np.array([[-2, 0], [0, 1], [0.3, 0], [2, 1]])
+        groups = apply_tree(query, tree, levels=(0, 1, 2, 3))
+        for parent, child in zip(range(3), range(1, 4), strict=True):
+            for cell in np.unique(groups[child]):
+                self.assertEqual(len(np.unique(groups[parent][groups[child] == cell])), 1)
+        self.assertEqual(len(np.unique(groups[0])), 1)
+        self.assertEqual(len(np.unique(groups[3])), 4)
+
+    def test_descriptor_frame_reports_exact_collision_and_feasible_witness(self):
+        response = np.zeros((78, 2))
+        response[0] = [1.0, -1.0]
+        inputs = {"X0": [[0], [0]], "Xphysics": [[0], [1]], "Xnew": [[0], [1]]}
+        result, weights = evaluate_descriptor_frame(
+            feature_losses=np.array([[0.0, 2.0], [2.0, 0.0]]),
+            candidate_errors_deg=[0.0, 3.0], response=response, signed=response,
+            held_out_signed=response, oracle_weight=np.array([2.0, 0.0]),
+            descriptor_inputs=inputs, approximate_labels={name: {} for name in inputs},
+            thresholds=[0.5], seconds_per_lp=1, tie_tolerance=1e-8, response_steps=10,
+            response_tolerance=1e-9, near_indices={0.5: [0]}, check=lambda: None)
+        self.assertEqual(result["within_frame_collision_summary"]["X0"]["collision_features"], 2)
+        self.assertEqual(result["configurations"]["X0:exact"]["global_finite_bank"]["0.5"]["status"], "RULED_OUT")
+        self.assertEqual(result["configurations"]["Xnew:exact"]["global_finite_bank"]["0.5"]["status"], "FEASIBLE")
+        np.testing.assert_allclose(weights["free"]["0.5"], [2, 0])
+
+    def test_prefix_average_uses_same_candidates_and_all_observations(self):
+        values = [[4.0, 0.0], [0.0, 8.0], [3.0, 2.0]]
+        rows = prefix_preference(iter(values), [0.1, 3.0], thresholds=[0.5],
+                                 tolerance=lambda *args: 0, indices=[0, 2])
+        self.assertEqual(rows[0]["thresholds"]["0.5"]["cumulative"]["preference"], "far")
+        last = rows[1]["thresholds"]["0.5"]
+        self.assertEqual(last["current"]["preference"], "far")
+        self.assertEqual(last["cumulative"]["preference"], "near")
+        self.assertAlmostEqual(last["cumulative"]["gap"], 1.0)
+
+    def test_cross_frame_strict_equivalence_includes_context_and_multiplicity(self):
+        left = [[1, 2], [1, 2], [2, 3]]
+        self.assertTrue(equivalent_input_sets(left, [[2, 3], [1, 2], [1, 2]]))
+        self.assertFalse(equivalent_input_sets(left, [[1, 2], [2, 3], [2, 3]]))
+        self.assertFalse(equivalent_input_sets(left, [[1, 2], [1, 2], [3, 4]]))
 
     def test_pretest_requires_exact_amendment_and_modules(self):
         with tempfile.TemporaryDirectory() as folder:

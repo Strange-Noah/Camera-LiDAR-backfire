@@ -189,3 +189,25 @@ def geometric_ceiling(feature_losses, near_mask, groups, representative_indices,
     return {"status": status, "lower": fit.lower, "upper": max(upper, fit.lower),
             "near_candidate": best, "weight": feature_weight, "primal_residual": fit.primal_residual,
             "evaluated_indices": list(witnesses), "solver": fit.solver}
+
+
+def unordered_input_identity(inputs):
+    """Index genuinely identical unordered frame inputs, including multiplicity."""
+    import hashlib
+
+    value = np.array(inputs, dtype="<f4", copy=True, order="C")
+    if value.ndim != 2 or not value.size or not np.isfinite(value).all():
+        raise ValueError("effective model input must be a finite matrix")
+    value[value == 0] = 0
+    unique, counts = np.unique(value, axis=0, return_counts=True)
+    sha = hashlib.sha256()
+    sha.update(np.asarray(value.shape, dtype="<i8").tobytes())
+    sha.update(unique.tobytes())
+    sha.update(counts.astype("<i8").tobytes())
+    return sha.hexdigest(), unique, counts
+
+
+def equivalent_input_sets(left, right):
+    _, left_values, left_counts = unordered_input_identity(left)
+    _, right_values, right_counts = unordered_input_identity(right)
+    return np.array_equal(left_values, right_values) and np.array_equal(left_counts, right_counts)

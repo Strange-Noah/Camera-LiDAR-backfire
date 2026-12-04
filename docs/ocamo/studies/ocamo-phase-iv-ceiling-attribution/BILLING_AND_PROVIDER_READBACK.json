@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-12-04T09:50:58+00:00",
+  "project_accounting_window_start_utc": "2026-11-29T00:00:00Z",
+  "posted_compute_storage_and_related_usd": 19.10862325458038,
+  "authorized_cumulative_usd": 22,
+  "gross_authorization_headroom_usd": 2.8913767454196204,
+  "pilot_posted_in_provider_per_pod_detail_usd": 0,
+  "pilot_gross_lease_bounds_usd": 0.10901873333333334,
+  "all_visible_state": "EXITED",
+  "visible_pods": 38,
+  "pilot_provider_exit_receipts": [
+    {
+      "provider_status": "EXITED",
+      "verified_epoch": 1796377010.466062,
+      "authorization_upper_usd": 0.027254683333333335,
+      "disposition": "X0 loader omitted physical descriptor columns"
+    },
+    {
+      "provider_status": "EXITED",
+      "verified_epoch": 1796377245.406421,
+      "authorization_upper_usd": 0.027254683333333335,
+      "disposition": "packaged runtime lacked accepted loaded-track interface"
+    },
+    {
+      "provider_status": "EXITED",
+      "verified_epoch": 1796377555.775708,
+      "authorization_upper_usd": 0.027254683333333335,
+      "disposition": "provider SSH or mount not available before bounded startup deadline"
+    },
+    {
+      "provider_status": "EXITED",
+      "verified_epoch": 1796377805.390089,
+      "authorization_upper_usd": 0.027254683333333335,
+      "disposition": "five Validation frame outputs and five matching resume checks recovered"
+    }
+  ],
+  "billing_reconciliation": "interim; lease upper bounds are conservatively reserved while delayed provider details are pending"
+}

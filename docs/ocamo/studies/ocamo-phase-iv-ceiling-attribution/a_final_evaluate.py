@@ -27,6 +27,7 @@ from phase_iii.networks import ResponsePredictor, SetTransformer, weights
 from phase_iii.teacher import Domain, mirror
 from ocamo.full_method import core
 from pretest import FIXED_BANK_FRAMES, STAGE_R_STATUS, authorize
+from paired import paired_scene_interval
 
 
 training,phase_iii_results,runtime,root=(Path(arg).resolve() for arg in sys.argv[1:5])
@@ -54,7 +55,7 @@ def load_model(path, sha, model):
     return model.eval()
 
 
-def causal(frames, prediction, truth, original_scalar=False):
+def causal(frames, prediction, truth, original_scalar=False, capture=None):
     tracker=core.PaperTracker()
     trace=[]
     time_origin=None
@@ -86,6 +87,8 @@ def causal(frames, prediction, truth, original_scalar=False):
         available=(frame.observation_micros-time_origin)*1e-6
         started_at=max(available,previous_finish)
         previous_finish=started_at+wall
+        if capture is not None:
+            capture(i, frame, before, w, tracker.theta)
         trace.append({"observation":i+1,"theta":tracker.theta.tolist(),"theta_before":before.tolist(),
                       "optimizer_step":tracker_step,"available_s":available,"output_s":previous_finish,
                       "logical_frame_requests":calls,"loss_s":loss_seconds,"end_to_end_s":wall,
@@ -159,7 +162,9 @@ n3_path = training / "N3" / "epoch-08.pt"
 n3_sha = read(n3_path.with_suffix(".json"))["checkpoint_sha256"]
 identities = {
     "code": {name: digest(control/name) for name in
-             ("a_final_evaluate.py", "pretest.py", "ceilings.py", "PROTOCOL.md")},
+             ("a_final_evaluate.py", "pretest.py", "ceilings.py", "paired.py", "response_neighbors.py",
+              "approximate_groups.py", "online_ablation.py", "descriptor_frame.py", "matched_bank.py",
+              "cumulative.py", "PROTOCOL.md")},
     "population_sha256": digest(PROTOCOL / "population.json"),
     "stage_v_sha256": digest(stage_v_path), "stage_x_sha256": digest(stage_x_path),
     "conditional_v1_definition_sha256": digest(conditional_lock),
@@ -190,6 +195,13 @@ n3_step=read(training/"A_FORMAL_N3_MIRROR.json")["selected"]
 models={"N2":(dict(chosen["condition"],temperature=chosen["temperature"]),model_n2),
         "N3":({"input":"Xnew","domain":"W0","temperature":0.},model_n3)}
 def fixed_landscape(track, obj, fixed_weights, track_index, frame_index):
+    receipt_path = root / "fixed-matrices" / f"{track_index:03}-{frame_index:02}.json"
+    if receipt_path.exists():
+        saved = read(receipt_path)
+        if (saved["freeze_sha256"] != freeze_sha
+                or digest(root/saved["matrix"]["path"]) != saved["matrix"]["sha256"]):
+            raise ValueError("published fixed-matrix checkpoint failed identity readback")
+        return saved
     # Store the exact matrix drawn from Bank's original per-feature evaluations.
     camera = obj["camera"]
     evaluator = obj["evaluator"]
@@ -225,13 +237,15 @@ def fixed_landscape(track, obj, fixed_weights, track_index, frame_index):
                    feature_losses=matrix, freeze_sha256=np.asarray(freeze_sha))
     metrics = bank.metrics(track.gt, track.tolerance["absolute"] * len(feature_ids),
                            track.tolerance["relative"], 0)
-    return {"candidates": rotations.tolist(), "phases": phases, "sources": [sorted(x) for x in bank.sources],
+    result = {"freeze_sha256": freeze_sha, "candidates": rotations.tolist(), "phases": phases, "sources": [sorted(x) for x in bank.sources],
             "methods": list(fixed_weights), "losses": scores.tolist(),
             "per_method": dict(zip(fixed_weights, metrics, strict=True)),
             "matrix": {"path": str(matrix_path.relative_to(root)), "sha256": digest(matrix_path),
                        "shape": list(matrix.shape), "dtype": str(matrix.dtype)},
             "duplicate_candidates": bank.reuse, "rejected": bank.rejected,
             "accounting": asdict(evaluator.accounting)}
+    atomic_json(receipt_path, result)
+    return result
 
 
 items=population("test")
@@ -247,6 +261,9 @@ for i,item in enumerate(items):
         banks = [f["bank"]["matrix"] for f in restored["probes"] if "bank" in f]
         if len(banks) != len(FIXED_BANK_FRAMES) or any(digest(root / b["path"]) != b["sha256"] for b in banks):
             raise ValueError("recovered Test matrix failed independent checksum")
+        states = [f["online_state"] for f in restored["probes"] if "online_state" in f]
+        if len(states) != len(FIXED_BANK_FRAMES) or any(digest(root / a["path"]) != a["sha256"] for a in states):
+            raise ValueError("recovered N2 state snapshot failed independent checksum")
         continue
     started=time.monotonic()
     t=load_track(archive,item,metadata,data,"Xnew",held_out=True)
@@ -287,13 +304,22 @@ for i,item in enumerate(items):
             frame.observation_micros=timestamp
             frame.reference_x0=t.x0[tr.offsets[f]:tr.offsets[f+1]]
             yield frame
+    def capture(f, frame, before, w, after):
+        if f not in FIXED_BANK_FRAMES:
+            return
+        state_path = root / "online-state" / f"{i:03}-{f:02}.npz"
+        array_save(state_path, theta_before_rad=before, theta_after_rad=after, weights=w,
+                   feature_ids=np.asarray(t.feature_ids[f]), freeze_sha256=np.asarray(freeze_sha))
+        probes[f]["online_state"] = {"path": str(state_path.relative_to(root)), "sha256": digest(state_path)}
+
     online={}
     for arm in ("Original OCaMo","Uniform","Numerical Oracle","Conditional v1","N2","N3"):
         def weights_at(frame,theta,f):
             if arm in ("Original OCaMo","Uniform"):return np.ones(len(frame.point_xyz)),{}
             if arm=="Numerical Oracle":return t.teacher[tr.offsets[f]:tr.offsets[f+1]],{}
             return predict(frame,theta,f,arm)
-        online[arm]=causal(frames(),weights_at,tr.gt,original_scalar=arm=="Original OCaMo")
+        online[arm]=causal(frames(),weights_at,tr.gt,original_scalar=arm=="Original OCaMo",
+                           capture=capture if arm=="N2" else None)
     atomic_json(target,{"freeze":digest(path),"track":i,"scene":hashlib.sha256(item.scene.encode()).hexdigest()[:16],
                         "probes":probes,"online":online,"runtime_s":time.monotonic()-started})
 def stable(trace,threshold):
@@ -306,6 +332,7 @@ def stable(trace,threshold):
 values=defaultdict(lambda:defaultdict(list))
 bank_metrics=defaultdict(list)
 last_weights=defaultdict(list)
+arm_metrics={}
 for i in range(108):
     check()
     data=read(root/"final"/f"{i:03}.json")
@@ -317,8 +344,11 @@ for i in range(108):
         for name in (.5,1.,2.):
             t=stable(trace,name)
             row[f"stable_{name}"]=float(t is not None)
-            row[f"restricted_time_{name}"]=t if t is not None else trace[-1]["output_s"]
+            row[f"legacy_time_to_last_output_{name}"]=t if t is not None else trace[-1]["output_s"]
         values[method][data["scene"]].append(row)
+        if arm_metrics.get(method) is None:
+            arm_metrics[method] = {}
+        arm_metrics[method][(data["scene"], i)] = row
     for f in data["probes"]:
         for method,p in f["probes"].items():
             last_weights[method].append((p["held_out"]["correct"],p["held_out"]["hard_minimum"]))
@@ -331,7 +361,8 @@ for arm,scene in values.items():
         raise ValueError("frozen 18-scene matched population violated")
     samples=[x for group in scene.values() for x in group]
     scores[arm]={"online":{key:mean(x[key] for x in samples) for key in samples[0]},
-      "online_final_median":median(x["final_so3"] for x in samples)}
+      "online_final_median":median(x["final_so3"] for x in samples),
+      "online_final_p90_p95":np.quantile([x["final_so3"] for x in samples], [0.9, 0.95]).tolist()}
     if arm=="Original OCaMo":
         scores[arm]["fixed_geometry_reference"]="Uniform on the same frozen feature population"
     else:
@@ -339,18 +370,23 @@ for arm,scene in values.items():
             "mean_so3_deg":mean(x[1] for x in bank_metrics[arm]),"far_competitors":mean(x[2] for x in bank_metrics[arm])}
         scores[arm]["fixed_probes"]={"frames":len(last_weights[arm]),"held_correct":mean(x[0] for x in last_weights[arm]),
             "held_hard_minimum":mean(x[1] for x in last_weights[arm])}
-rng=np.random.default_rng(20261130)
-pairs={}
-for arm,x in values.items():
-    if arm=="Uniform":continue
-    pairs[arm]={}
-    for key in ("final_so3","stable_0.5","restricted_time_0.5"):
-        by_scene=np.array([mean(r[key] for r in x[s])-mean(r[key] for r in values["Uniform"][s]) for s in sorted(x)])
-        resample=rng.integers(0,len(by_scene),size=(2000,len(by_scene)))
-        pairs[arm][key]={"difference":float(by_scene.mean()),
-          "ci95":np.quantile(by_scene[resample].mean(1),[.025,.975]).tolist()}
+metrics = ("final_so3", "stable_0.5", "stable_1.0", "stable_2.0",
+           "legacy_time_to_last_output_0.5")
+pairs = {}
+for reference in ("Uniform", "Conditional v1", "Numerical Oracle", "Original OCaMo"):
+    pairs[reference] = {}
+    for method in arm_metrics:
+        if method == reference:
+            continue
+        pairs[reference][method] = {
+            key: paired_scene_interval(
+                {identity: row[key] for identity, row in arm_metrics[reference].items()},
+                {identity: row[key] for identity, row in arm_metrics[method].items()},
+                seed=20261130, draws=2000,
+            ) for key in metrics
+        }
 atomic_json(root/"FINAL_SCIENTIFIC_SUMMARY.json",{"population":108,"scenes":18,"banks":540,"per_method":scores,
-    "paired_vs_uniform":pairs,"timing":"causal serialized output from observed timestamps and measured per-update time",
+    "paired_by_reference":pairs,"timing":"causal serialized output from observed timestamps and measured per-update time",
     "freeze":digest(path),"stage_v_sha256":digest(stage_v_path),
     "stage_x_sha256":digest(stage_x_path),"stage_r_status":STAGE_R_STATUS})
 atomic_json(root / "MODULE_I_SERIAL_WORKER_COMPLETE.json", {
