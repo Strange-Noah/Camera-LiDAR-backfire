@@ -1,38 +1,64 @@
 {
-  "as_of": "2026-12-04T09:50:58+00:00",
-  "project_accounting_window_start_utc": "2026-11-29T00:00:00Z",
-  "posted_compute_storage_and_related_usd": 19.10862325458038,
-  "authorized_cumulative_usd": 22,
-  "gross_authorization_headroom_usd": 2.8913767454196204,
-  "pilot_posted_in_provider_per_pod_detail_usd": 0,
-  "pilot_gross_lease_bounds_usd": 0.10901873333333334,
-  "all_visible_state": "EXITED",
+  "as_of_utc": "2026-12-04T10:11:45+00:00",
   "visible_pods": 38,
-  "pilot_provider_exit_receipts": [
+  "provider_exit_verified": true,
+  "posted_usd": 19.132768156474413,
+  "authorization_usd": 22,
+  "gross_headroom_usd": 2.8672318435255875,
+  "phase_iv_pod_billing_rows_posted_usd": 0,
+  "phase_iv_gross_attempt_ceilings_usd": 0.20769948333333332,
+  "headroom_after_reserving_all_pilot_ceilings_before_future_storage_usd": 2.6595323601922543,
+  "phase_iv_elapsed_plus_buffer_usd": 0.08639365356732462,
+  "pilot_attempts": [
     {
-      "provider_status": "EXITED",
-      "verified_epoch": 1796377010.466062,
-      "authorization_upper_usd": 0.027254683333333335,
-      "disposition": "X0 loader omitted physical descriptor columns"
+      "status": "EXITED",
+      "exit_verified_epoch": 1796377010.466062,
+      "reason": "X0-only loader did not expose physical descriptor columns",
+      "lease_gross_ceiling_usd": 0.027254683333333335,
+      "observed_elapsed_with_150s_buffer_usd": 0.010571874318891897
     },
     {
-      "provider_status": "EXITED",
-      "verified_epoch": 1796377245.406421,
-      "authorization_upper_usd": 0.027254683333333335,
-      "disposition": "packaged runtime lacked accepted loaded-track interface"
+      "status": "EXITED",
+      "exit_verified_epoch": 1796377245.406421,
+      "reason": "legacy package lacked the checkpoint-backed cache interface",
+      "lease_gross_ceiling_usd": 0.027254683333333335,
+      "observed_elapsed_with_150s_buffer_usd": 0.010131424817072682
     },
     {
-      "provider_status": "EXITED",
-      "verified_epoch": 1796377555.775708,
-      "authorization_upper_usd": 0.027254683333333335,
-      "disposition": "provider SSH or mount not available before bounded startup deadline"
+      "status": "EXITED",
+      "exit_verified_epoch": 1796377555.775708,
+      "reason": "provider SSH or mount missed the bounded startup window",
+      "lease_gross_ceiling_usd": 0.027254683333333335,
+      "observed_elapsed_with_150s_buffer_usd": 0.012680498553424279
     },
     {
-      "provider_status": "EXITED",
-      "verified_epoch": 1796377805.390089,
-      "authorization_upper_usd": 0.027254683333333335,
-      "disposition": "five Validation frame outputs and five matching resume checks recovered"
+      "status": "EXITED",
+      "exit_verified_epoch": 1796377805.390089,
+      "reason": "five Validation frames completed and all five were independently read on worker restart",
+      "lease_gross_ceiling_usd": 0.027254683333333335,
+      "observed_elapsed_with_150s_buffer_usd": 0.011509310961442525
+    },
+    {
+      "status": "EXITED",
+      "exit_verified_epoch": 1796378244.264048,
+      "reason": "online observation callback arity failed before scoring",
+      "lease_gross_ceiling_usd": 0.03289358333333333,
+      "observed_elapsed_with_150s_buffer_usd": 0.011129435782379838
+    },
+    {
+      "status": "EXITED",
+      "exit_verified_epoch": 1796378492.152676,
+      "reason": "legacy frame preparation expected the Oracle row before candidate scoring",
+      "lease_gross_ceiling_usd": 0.03289358333333333,
+      "observed_elapsed_with_150s_buffer_usd": 0.011094619584951667
+    },
+    {
+      "status": "EXITED",
+      "exit_verified_epoch": 1796379059.3271239,
+      "reason": "ten fixed-slot Validation arms completed across two timing modes",
+      "lease_gross_ceiling_usd": 0.03289358333333333,
+      "observed_elapsed_with_150s_buffer_usd": 0.019276489549161727
     }
   ],
-  "billing_reconciliation": "interim; lease upper bounds are conservatively reserved while delayed provider details are pending"
+  "billing_status": "INTERIM_DETAILS_NOT_FULLY_POSTED"
 }

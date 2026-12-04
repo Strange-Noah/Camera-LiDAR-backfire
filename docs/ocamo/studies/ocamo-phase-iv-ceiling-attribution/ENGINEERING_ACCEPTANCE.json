@@ -5,7 +5,7 @@
   "pretest_freeze_published": false,
   "modules": {
     "I": "candidate serial worker and pilot matrix proof only",
-    "II": "component code and synthetic checks, real causal parity pending",
+    "II": "real fixed-slot five-arm causal Validation smoke and finite-bank unit tests only",
     "III": "component code and five-frame bounded LP/QP checks only"
   },
   "validation_pilot": {
@@ -17,5 +17,14 @@
   "provider_exited": true,
   "scientific_accepted": false,
   "recovery_path": "/workspace/results/phase-iv/validation-pilot-1796377588",
-  "baseline_commit": "2317a93a8af883454eb94b19981da4e8dd904c0e"
+  "baseline_commit": "2317a93a8af883454eb94b19981da4e8dd904c0e",
+  "online_validation": {
+    "trajectory": 1,
+    "modes": 2,
+    "paired_arms_per_mode": 5,
+    "observations_per_arm": 40,
+    "online_raw_sha256": "e2652e8b7339e90dbfa3229953984bc0c23e3065e7c1adbe9da7a4c0c5454205",
+    "executed_source_sha256": "b5b7bc1d8aba2ea1d6ef213d83d53a744598f56ccdf8a73466c1b598fa901791",
+    "recovery_path": "/workspace/results/phase-iv/online-validation-1796378594"
+  }
 }

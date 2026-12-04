@@ -12,6 +12,7 @@ def prefix_preference(loss_rows, errors_deg, *, thresholds, tolerance, indices=C
         raise ValueError("invalid shared bank or cumulative indices")
     running = np.zeros(len(errors))
     previous_minima = {threshold: set() for threshold in thresholds}
+    lost_minima = {threshold: set() for threshold in thresholds}
     output = []
 
     def measure(row, near, tol):
@@ -38,10 +39,16 @@ def prefix_preference(loss_rows, errors_deg, *, thresholds, tolerance, indices=C
                 raise ValueError("shared rotation bank lacks near or far reference")
             current = measure(row, near, tolerance(i, threshold, "current"))
             cumulative = measure(running / (i+1), near, tolerance(i, threshold, "cumulative"))
-            previously_inactive = set(cumulative["tie_indices"]) - previous_minima[threshold] if output else set()
-            estimates[str(threshold)] = {"current": current, "cumulative": cumulative,
-                                         "entered_cumulative_tie_set": sorted(previously_inactive)}
-            previous_minima[threshold] = set(cumulative["tie_indices"])
+            current_minima = set(cumulative["tie_indices"])
+            departed = previous_minima[threshold] - current_minima
+            entered = current_minima - previous_minima[threshold] if output else set()
+            lost_minima[threshold].update(departed)
+            estimates[str(threshold)] = {
+                "current": current, "cumulative": cumulative,
+                "entered_cumulative_tie_set": sorted(entered),
+                "regained_cumulative_tie_set": sorted(entered & lost_minima[threshold]),
+            }
+            previous_minima[threshold] = current_minima
         output.append({"frame": i, "observations": i+1, "thresholds": estimates})
     if [item["frame"] for item in output] != list(indices):
         raise ValueError("required causal prefix observations are missing")

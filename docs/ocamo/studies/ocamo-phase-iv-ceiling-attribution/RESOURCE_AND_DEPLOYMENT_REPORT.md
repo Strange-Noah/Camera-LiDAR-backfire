@@ -10,7 +10,7 @@ The fixed first Validation trajectory supplied five frames at one-based ordinals
 | Matrix serialization | 59.2 ms | 68.3 ms |
 | Pilot component frame | 1.664 s | 1.839 s |
 
-The five frames have 3,960–4,502 features. Peak RSS was 1.57 GiB. All four Free and exact-equality constraint settings returned positive finite-bank lower witnesses on these five frames. These are engineering observations with a 126-rotation stencil, no independent expanded bank, and no across-scene inference. The 23.165933 ms timing budget was smaller than every sampled N2 forward and projection. Dynamic descriptor, publication and optimizer costs are additional. A strict end-to-end online replay is required to measure fresh output and recovery.
+The five frames have 3,960–4,502 features. Peak RSS was 1.57 GiB. All four Free and exact-equality constraint settings returned positive finite-bank lower witnesses on these five frames. In these five frames the X0 and Xnew exact groups are singletons. Xphysics yields fewer groups than features in every frame. These are engineering observations with a 126-rotation stencil, no independent expanded bank, and no across-scene inference. The 23.165933 ms timing budget was smaller than every sampled N2 forward and projection. Dynamic descriptor, publication and optimizer costs are additional. A strict end-to-end online replay is required to measure fresh output and recovery.
 
 ## Planning evidence
 
@@ -19,3 +19,5 @@ Historic Phase III accepted CPU3M full banks had 120 Stage V frames with candida
 CPU3M with 2 vCPU, 16 GiB and zero GPU used the existing EU-RO-1 volume. Provider price was USD 0.11/h for compute, with the temporary disk reserve added separately. Each capped engineering attempt reserved at most USD 0.02726 including stop slack. The successful worker wrote results to the original volume and the provider independently confirmed the final instance exited. No formal lease was started.
 
 [Raw numeric receipt](VALIDATION_PILOT.json) · [Interim provider and billing reconciliation](BILLING_AND_PROVIDER_READBACK.json) · [Engineering acceptance and recovery location](ENGINEERING_ACCEPTANCE.json)
+
+The [fixed-slot causal Validation comparison](ONLINE_VALIDATION_ANALYSIS.md) measured both the end-to-end archive replay and optimizer-only clock. It provides a separate component planning estimate. All currently visible Pods were independently read back as EXITED after engineering work.

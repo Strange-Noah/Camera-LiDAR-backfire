@@ -1,0 +1,156 @@
+{
+  "status": "VALIDATION_ONLY",
+  "trajectory_count": 1,
+  "scenes": 1,
+  "fixed_wall_seconds": 0.023165933,
+  "historical_test_used": false,
+  "receipt_sha256": "e2652e8b7339e90dbfa3229953984bc0c23e3065e7c1adbe9da7a4c0c5454205",
+  "executed_source_sha256": "b5b7bc1d8aba2ea1d6ef213d83d53a744598f56ccdf8a73466c1b598fa901791",
+  "arms": [
+    {
+      "mode": "end_to_end",
+      "method": "S",
+      "fresh_outputs": 0,
+      "next_arrival_misses": 39,
+      "slot_exceeded": 40,
+      "stable_0p5_time": null,
+      "runtime_s": 19.581672843080014,
+      "observations": 40,
+      "policy_calls_measured": 0,
+      "policy_p50_p95_s": null,
+      "last_fresh_so3_deg": null
+    },
+    {
+      "mode": "end_to_end",
+      "method": "Q",
+      "fresh_outputs": 0,
+      "next_arrival_misses": 39,
+      "slot_exceeded": 40,
+      "stable_0p5_time": null,
+      "runtime_s": 19.647986366879195,
+      "observations": 40,
+      "policy_calls_measured": 0,
+      "policy_p50_p95_s": null,
+      "last_fresh_so3_deg": null
+    },
+    {
+      "mode": "end_to_end",
+      "method": "T",
+      "fresh_outputs": 0,
+      "next_arrival_misses": 39,
+      "slot_exceeded": 40,
+      "stable_0p5_time": null,
+      "runtime_s": 19.56989832269028,
+      "observations": 40,
+      "policy_calls_measured": 0,
+      "policy_p50_p95_s": null,
+      "last_fresh_so3_deg": null
+    },
+    {
+      "mode": "end_to_end",
+      "method": "GQ",
+      "fresh_outputs": 0,
+      "next_arrival_misses": 39,
+      "slot_exceeded": 40,
+      "stable_0p5_time": null,
+      "runtime_s": 19.71124058496207,
+      "observations": 40,
+      "policy_calls_measured": 0,
+      "policy_p50_p95_s": null,
+      "last_fresh_so3_deg": null
+    },
+    {
+      "mode": "end_to_end",
+      "method": "GT",
+      "fresh_outputs": 0,
+      "next_arrival_misses": 39,
+      "slot_exceeded": 40,
+      "stable_0p5_time": null,
+      "runtime_s": 19.63361435988918,
+      "observations": 40,
+      "policy_calls_measured": 0,
+      "policy_p50_p95_s": null,
+      "last_fresh_so3_deg": null
+    },
+    {
+      "mode": "optimizer_only",
+      "method": "S",
+      "fresh_outputs": 19,
+      "next_arrival_misses": 21,
+      "slot_exceeded": 21,
+      "stable_0p5_time": null,
+      "runtime_s": 34.56247397698462,
+      "observations": 40,
+      "policy_calls_measured": 29,
+      "policy_p50_p95_s": [
+        0.23343725875020027,
+        0.25956186531111597
+      ],
+      "last_fresh_so3_deg": 11.435243733343833
+    },
+    {
+      "mode": "optimizer_only",
+      "method": "Q",
+      "fresh_outputs": 30,
+      "next_arrival_misses": 10,
+      "slot_exceeded": 40,
+      "stable_0p5_time": null,
+      "runtime_s": 35.07872757082805,
+      "observations": 40,
+      "policy_calls_measured": 34,
+      "policy_p50_p95_s": [
+        0.2316442660521716,
+        0.2588674128288403
+      ],
+      "last_fresh_so3_deg": 17.737631070935503
+    },
+    {
+      "mode": "optimizer_only",
+      "method": "T",
+      "fresh_outputs": 30,
+      "next_arrival_misses": 10,
+      "slot_exceeded": 40,
+      "stable_0p5_time": null,
+      "runtime_s": 34.511126458179206,
+      "observations": 40,
+      "policy_calls_measured": 31,
+      "policy_p50_p95_s": [
+        0.23252361500635743,
+        0.25439399760216475
+      ],
+      "last_fresh_so3_deg": 10.37308886477964
+    },
+    {
+      "mode": "optimizer_only",
+      "method": "GQ",
+      "fresh_outputs": 29,
+      "next_arrival_misses": 11,
+      "slot_exceeded": 40,
+      "stable_0p5_time": null,
+      "runtime_s": 34.62872783187777,
+      "observations": 40,
+      "policy_calls_measured": 31,
+      "policy_p50_p95_s": [
+        0.23441466270014644,
+        0.27005555550567806
+      ],
+      "last_fresh_so3_deg": 14.42332075485604
+    },
+    {
+      "mode": "optimizer_only",
+      "method": "GT",
+      "fresh_outputs": 30,
+      "next_arrival_misses": 10,
+      "slot_exceeded": 40,
+      "stable_0p5_time": null,
+      "runtime_s": 35.1400413881056,
+      "observations": 40,
+      "policy_calls_measured": 33,
+      "policy_p50_p95_s": [
+        0.23143702000379562,
+        0.2586590033955872
+      ],
+      "last_fresh_so3_deg": 12.532968075517722
+    }
+  ]
+}

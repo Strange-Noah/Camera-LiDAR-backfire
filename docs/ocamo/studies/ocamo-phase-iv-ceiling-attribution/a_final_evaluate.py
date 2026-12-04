@@ -15,10 +15,8 @@ import torch
 from phase_ii.archive import Archive
 from phase_ii.common import PROTOCOL, WorkLimitExceeded, population
 from phase_ii.line_a.cloud import X0_FIELDS, frozen_module, load_track
-from phase_ii.line_a.descriptors import conservative_certificate, physical_descriptors
 from phase_ii.line_a.online import ObservedFrame, measured_so3
 from phase_ii.line_a.responses import validate_weights
-from phase_ii.line_b.derivatives import feature_derivatives
 from phase_iii.diagnostics import descriptors
 from phase_iii.execution import RealTrack, array_save, atomic_json, digest
 from phase_iii.geometry import Bank, right_probe, signed_matrix
@@ -28,6 +26,7 @@ from phase_iii.teacher import Domain, mirror
 from ocamo.full_method import core
 from pretest import FIXED_BANK_FRAMES, STAGE_R_STATUS, authorize
 from paired import paired_scene_interval
+from online_policy import model_dynamic
 
 
 training,phase_iii_results,runtime,root=(Path(arg).resolve() for arg in sys.argv[1:5])
@@ -98,55 +97,6 @@ def causal(frames, prediction, truth, original_scalar=False, capture=None):
     return measured_so3(trace,truth)
 
 
-def model_dynamic(track, models, data, norms, n3_step, conditional,edge_radius):
-    t=track.track
-    response=t.response
-    def predictor(frame,theta,i,arm):
-        begin=time.perf_counter()
-        points,vis,extra=frame.observable(theta,core.camera_points,core.project,edge_radius)
-        x0=data.inputs(frame.static_x0,dynamic=extra)[0]
-        from phase_ii.line_a.training import standardize
-        if arm=="Conditional v1":
-            x=standardize(x0,*conditional["normalization"])
-            took=time.perf_counter()-begin
-            start=time.perf_counter()
-            with torch.no_grad():
-                w=conditional["model"](x,torch.as_tensor([len(x)])).detach().numpy()
-            return w,{"descriptor_s":took,"network_s":time.perf_counter()-start,
-                      "solver_and_projection_s":0.,"visible_fraction":float(vis.mean())}
-        physical=physical_descriptors(dict(frame.sensors,points_camera=points),
-                                      conservative_certificate,b1_certificates=True)
-        config, model=models[arm]
-        x=torch.from_numpy(descriptors({"X0":x0,**physical},config["input"],norms).astype("float32"))
-        valid=None
-        if config["domain"]=="Wv":
-            k=frame.sensors["intrinsics"]; _,near=frame.tree.query(extra["pre_uv"][vis],k=10)
-            _,g,h=feature_derivatives(points[vis],k,frame.tree.data[near])
-            axes=np.tile(track.axes,(3,1))
-            coeff=np.column_stack(((g@axes.T)/response.scale_a,
-                                   np.einsum("ja,nab,jb->nj",axes,h,axes)/response.scale_c))
-            obs=np.zeros(len(x),dtype=bool)
-            obs[vis]=np.isfinite(coeff).all(1)&(np.linalg.norm(coeff,axis=1)>1e-8)
-            valid=torch.from_numpy(obs)
-        took=time.perf_counter()-begin
-        start=time.perf_counter()
-        with torch.no_grad(): raw=model(x)
-        model_s=time.perf_counter()-start
-        start=time.perf_counter()
-        if arm=="N3":
-            q=signed_matrix(raw.double().numpy(),response.radii,response.scale_a,response.scale_c)
-            value,cert=mirror(q,Domain(np.zeros(len(x),dtype=bool)),16,n3_step)
-        else:
-            with torch.no_grad():
-                value=weights(raw,valid,beta=.5 if valid is not None else 0.,
-                              temperature=config["temperature"]).numpy()
-            cert=None
-        shift=float(np.nanmean(np.abs(x0-frame.reference_x0))) if hasattr(frame,"reference_x0") else None
-        return value,{"descriptor_s":took,"network_s":model_s,"solver_and_projection_s":time.perf_counter()-start,
-                      "visible_fraction":float(vis.mean()),"x0_dynamic_mean_abs_shift":shift,"solver":cert}
-    return predictor
-
-
 stage_x_path = phase_iii_results / "STAGE_X_FREEZE.json"
 stage_v_path = phase_iii_results / "STAGE_V_FREEZE.json"
 stage_x = read(stage_x_path)
@@ -163,8 +113,9 @@ n3_sha = read(n3_path.with_suffix(".json"))["checkpoint_sha256"]
 identities = {
     "code": {name: digest(control/name) for name in
              ("a_final_evaluate.py", "pretest.py", "ceilings.py", "paired.py", "response_neighbors.py",
-              "approximate_groups.py", "online_ablation.py", "descriptor_frame.py", "matched_bank.py",
-              "cumulative.py", "PROTOCOL.md")},
+              "approximate_groups.py", "online_ablation.py", "online_policy.py", "descriptor_frame.py", "matched_bank.py",
+              "cumulative.py", "frame_pipeline.py", "local_probe.py", "observation_source.py",
+              "formal_controller.py", "PROTOCOL.md")},
     "population_sha256": digest(PROTOCOL / "population.json"),
     "stage_v_sha256": digest(stage_v_path), "stage_x_sha256": digest(stage_x_path),
     "conditional_v1_definition_sha256": digest(conditional_lock),
@@ -304,12 +255,21 @@ for i,item in enumerate(items):
             frame.observation_micros=timestamp
             frame.reference_x0=t.x0[tr.offsets[f]:tr.offsets[f+1]]
             yield frame
+    observed_inputs = {}
+
+    def capture_inputs(f, modules, normalized, visible):
+        observed_inputs[f] = {
+            "input_float32": normalized.copy(), "visible": visible.copy(),
+            **{f"raw_{name}": np.asarray(value).copy() for name, value in modules.items()},
+        }
+
     def capture(f, frame, before, w, after):
         if f not in FIXED_BANK_FRAMES:
             return
         state_path = root / "online-state" / f"{i:03}-{f:02}.npz"
         array_save(state_path, theta_before_rad=before, theta_after_rad=after, weights=w,
-                   feature_ids=np.asarray(t.feature_ids[f]), freeze_sha256=np.asarray(freeze_sha))
+                   feature_ids=np.asarray(t.feature_ids[f]), freeze_sha256=np.asarray(freeze_sha),
+                   **observed_inputs.pop(f))
         probes[f]["online_state"] = {"path": str(state_path.relative_to(root)), "sha256": digest(state_path)}
 
     online={}
@@ -317,7 +277,8 @@ for i,item in enumerate(items):
         def weights_at(frame,theta,f):
             if arm in ("Original OCaMo","Uniform"):return np.ones(len(frame.point_xyz)),{}
             if arm=="Numerical Oracle":return t.teacher[tr.offsets[f]:tr.offsets[f+1]],{}
-            return predict(frame,theta,f,arm)
+            audit = capture_inputs if arm == "N2" and f in FIXED_BANK_FRAMES else None
+            return predict(frame, theta, f, arm, capture_inputs=audit)
         online[arm]=causal(frames(),weights_at,tr.gt,original_scalar=arm=="Original OCaMo",
                            capture=capture if arm=="N2" else None)
     atomic_json(target,{"freeze":digest(path),"track":i,"scene":hashlib.sha256(item.scene.encode()).hexdigest()[:16],
