@@ -1,0 +1,39 @@
+{
+  "scope": "Single Validation trajectory and five shared banks. Three repeats of seven fixed candidate evaluations. Includes paid-in-time full-frame selector and subset setup in net cost. No descriptor/network/online clock.",
+  "0.05": {
+    "full_median_ms": 18.51138400002128,
+    "subset_7_median_ms": 7.191470999998728,
+    "subset_selection_setup_7_median_ms": 41.71511299995245,
+    "finite_bank_uniform_0_5_count": 0,
+    "finite_bank_native_QP_0_5_count": 1,
+    "finite_bank_background_0_5_count": 5,
+    "truncation_cap_exceeded": 0
+  },
+  "0.1": {
+    "full_median_ms": 18.51138400002128,
+    "subset_7_median_ms": 11.631131999990885,
+    "subset_selection_setup_7_median_ms": 46.141237999961504,
+    "finite_bank_uniform_0_5_count": 2,
+    "finite_bank_native_QP_0_5_count": 5,
+    "finite_bank_background_0_5_count": 5,
+    "truncation_cap_exceeded": 0
+  },
+  "0.2": {
+    "full_median_ms": 18.51138400002128,
+    "subset_7_median_ms": 21.379572000000735,
+    "subset_selection_setup_7_median_ms": 58.986861999983375,
+    "finite_bank_uniform_0_5_count": 3,
+    "finite_bank_native_QP_0_5_count": 5,
+    "finite_bank_background_0_5_count": 5,
+    "truncation_cap_exceeded": 0
+  },
+  "0.5": {
+    "full_median_ms": 18.51138400002128,
+    "subset_7_median_ms": 24.760026999956608,
+    "subset_selection_setup_7_median_ms": 61.34159699996644,
+    "finite_bank_uniform_0_5_count": 4,
+    "finite_bank_native_QP_0_5_count": 5,
+    "finite_bank_background_0_5_count": 5,
+    "truncation_cap_exceeded": 0
+  }
+}
