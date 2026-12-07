@@ -29,3 +29,17 @@ The owner grants standing authorization within the established OCaMo project for
 ### R2-First & GitHub-Complete
 
 R2 is authoritative for complete research assets and recoverable execution state. GitHub is authoritative for versioned research methods, reproducible source and environment, complete public research reports, reviewable results and navigation. Keep reciprocal versioned references and independent acceptance evidence. Restrict sensitive and licensed inputs to their approved R2 scope and publish their authorized object references and hashes. Use the [cross-phase research index](docs/ocamo/RESEARCH_INDEX.md) as the review entry point.
+
+## One-shot Deployment & Unsupervised Execution
+
+Formal OCaMo research uses one deployment of a frozen protocol and a deterministic task graph. Define task identities, dependencies, applicable experimental coordinates, input hashes, outputs, resource bounds, acceptance evidence and recoverable failure handling before large-scale execution.
+
+- **AI** owns research design, implementation, scientific decisions and final interpretation.
+- **Controller** owns task selection, deterministic batching, independent readback, recovery, resource admission, authorization cleanup and resource release. It preserves task-level state in R2 and distinguishes provider exit, artifact acceptance and scientific acceptance.
+- **Worker** executes approved frozen tasks and persists results and checkpoints at task boundaries.
+
+Reuse existing tools and keep implementations within approved scope. Size batches using measured throughput, storage, memory, platform limits and authorization expiry. Keep online timing isolated. Use deterministic priority, mutually exclusive task claims, bounded retries and backoff. Preserve accepted work and hold Historical Test and its inputs until the complete pretest freeze passes independent verification.
+
+Before unattended formal execution, verify a real cross-session handoff. The controller independently confirms the first session's terminal state, reads back outputs, removes its temporary authorization and starts a disjoint second session. Verify restart recovery, duplicate prevention and shutdown. Record the controlling environment and its availability requirements explicitly. Workers must remain independent of the controlling device once submitted. Report any remaining dependency of the control plane separately.
+
+Avoid manual or AI batch replenishment as routine operation. Scientific exceptions, integrity failure, true access or resource blockers and final attribution may require intervention. Use a verified completion event for final delivery when available, or one final delivery check. Apply Mandatory Research Delivery and all existing permission, budget, credential and cleanup rules.
