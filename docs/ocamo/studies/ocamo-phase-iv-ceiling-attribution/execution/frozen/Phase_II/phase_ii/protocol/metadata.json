@@ -1,0 +1,14 @@
+{
+  "sensor.json": {
+    "bytes": 1185,
+    "sha256": "4d5c96570e2d8b09b88ce4c605e40ee43c4909f97bea5741185f18f92eb491ae"
+  },
+  "calibrated_sensor.json": {
+    "bytes": 3268133,
+    "sha256": "67781a5dd7b2504b046ef89d6dcb267b12d1cc91af21f1ec5758624588e99865"
+  },
+  "sample_data.json": {
+    "bytes": 1345678379,
+    "sha256": "6dcad49f0b9bd7b1cef04e2a0ff2ac2879b46b938e8d48153f00693cebb4de21"
+  }
+}

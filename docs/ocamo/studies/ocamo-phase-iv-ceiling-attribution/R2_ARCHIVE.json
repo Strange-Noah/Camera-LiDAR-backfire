@@ -1,0 +1,16 @@
+{
+  "final_acceptance": {
+    "bytes": 5990,
+    "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/FINAL_ACCEPTANCE_77eed029a8aa.json",
+    "sha256": "77eed029a8aa74a27f8ff461f9687aa3060bbf56830f7d924474b3c9b02985a0"
+  },
+  "phase_iv_asset_registry": {
+    "bytes": 6387088,
+    "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/PHASE_IV_ASSET_REGISTRY_d7756eb42aa2.json",
+    "sha256": "d7756eb42aa23f2d2beb4217b9cc8d3d32713e77f334293a6d2175d76e47e0d3"
+  },
+  "publication_basis": {
+    "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/PHASE_IV_SUBMISSION_RECEIPT_8953a2d69d35.json",
+    "sha256": "8953a2d69d353e557bf935a3f847aff07392a5f2e8c9945bd0f00b1716f23185"
+  }
+}

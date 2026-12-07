@@ -1,0 +1,124 @@
+{
+  "account_invoice_verified": false,
+  "all_compute_released": true,
+  "billing_and_release": {
+    "bytes": 5855,
+    "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/FINAL_BILLING_READBACK_73b29193919d.json",
+    "sha256": "73b29193919d1bd808b5be99015b8f219f4295b18e4d8bbc9493efb2f61406dc"
+  },
+  "completed_at": "2026-12-06T21:08:36.747543+00:00",
+  "continuation_needed_for_formal_run": false,
+  "execution_tools": {
+    "bytes": 181983,
+    "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/FORMAL_BATCH_TOOLS_V3_59ebc2f6a630.tar.gz",
+    "sha256": "59ebc2f6a63096d640130c064893869d7f06ffc6796a7e8ba80ba6d6a72a2303"
+  },
+  "figures": {
+    "III": {
+      "bytes": 1403,
+      "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/figures/FIGURES_III_62d985103d4e.json",
+      "sha256": "62d985103d4e3efc6dad657e3dd1cb7bebb00c7842bd6f7d7fdae30fa7d22a7d"
+    },
+    "I_II": {
+      "bytes": 2311,
+      "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/figures/FIGURES_I_II_50eb74cc19fe.json",
+      "sha256": "50eb74cc19fe5e690ac7ed472626a88b8cc7a75b659e374f40f6c42e63aa8bc5"
+    },
+    "coverage_and_resource": {
+      "bytes": 1302,
+      "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/FINAL_COVERAGE_FIGURES_710cbe0d4114.json",
+      "sha256": "710cbe0d411422f347e1aae700815ae12b37252747b8aea7f494186f4b09670a"
+    }
+  },
+  "final_attribution": {
+    "bytes": 3932,
+    "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/FINAL_CEILING_ATTRIBUTION_74f5a5f5274c.md",
+    "sha256": "74f5a5f5274c8234db3ec5d4f7090696f2260c63522e6fb2e2be999ad64631c6"
+  },
+  "finite_bank_subset_witness_transfer": [
+    {
+      "also_certifies_xnew_exact": true,
+      "frame": 19,
+      "positive_lower_bound": 153.51379838033515,
+      "trajectory": 6,
+      "verified_archive": {
+        "archive_sha256": "774111eceaf0f5ab7e8c87dd5962a7c02626ce849090b773876be939dfcab5b0",
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-iii/track-006/III-ceiling-19.tar",
+        "result_json_sha256": "9e5782fdab7485cabdb4fac68889c1864e508a614cd761e94369f63b700811c3"
+      },
+      "weight_array": "w036",
+      "witness": "Xnew:approximate:8"
+    }
+  ],
+  "frozen_task_readbacks": {
+    "bytes": 127204,
+    "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/FORMAL_CONTINUATION_77672ba62d21.json",
+    "sha256": "77672ba62d21951014b2275f781c2689e6f96b972e227378eb340e897ad0db17"
+  },
+  "historical_test": {
+    "banks": 540,
+    "frames": 4320,
+    "module_ii_online_replays": 3564,
+    "module_iii_independent_extensions": 540,
+    "scenes": 18,
+    "tracks_per_module": 108
+  },
+  "limitations": [
+    "No strict cross-frame full-input equivalence proof in accepted records",
+    "CPU model missing in 9 Module II tracks, reported separately",
+    "R2 account invoice outside current S3 access"
+  ],
+  "pretest_freeze": {
+    "bytes": 8891,
+    "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/PRETEST_FREEZE.json",
+    "sha256": "91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf"
+  },
+  "public_review_note": "Private asset URIs are references to authenticated R2 objects.",
+  "publication_scope": "R2_ONLY_GITHUB_READ_ONLY",
+  "reports": {
+    "Module I": {
+      "bytes": 3902,
+      "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-i/aggregate-v1/MODULE_I_FINAL_EVALUATION_e27a7cd1c710.md",
+      "sha256": "e27a7cd1c7100cd581ea969e67a3c3da3d5edfcca46ca254bd6598ac0b5982c4"
+    },
+    "Module II": {
+      "bytes": 4416,
+      "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-ii/aggregate-v1/MODULE_II_SEARCH_CEILING_b2e5c97d72e7.md",
+      "sha256": "b2e5c97d72e722da9b827ea2bdf84c7313bae979a39eebcb9c2edc4c86177b22"
+    },
+    "Module III": {
+      "bytes": 18431,
+      "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/MODULE_III_DESCRIPTOR_CEILING_f66840c22c0d.md",
+      "sha256": "f66840c22c0dad10846cde58c054b28d7f05e5aeba822f1fd1c122ba6349fce0"
+    }
+  },
+  "resource_report": {
+    "bytes": 1407,
+    "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/RESOURCE_AND_DEPLOYMENT_REPORT_197dba4309c3.md",
+    "sha256": "197dba4309c3607c7861ee779341bbfdb9bdfed6bc257b71f3bc4356effc115f"
+  },
+  "statistics": {
+    "I": {
+      "bytes": 40351,
+      "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-i/aggregate-v1/MODULE_I_AGGREGATE_READBACK.json",
+      "sha256": "4f8bc35917732872fa4ac5ad0d23218f679cc2d8ed8b55b9fabab0b83973e1ac"
+    },
+    "II": {
+      "bytes": 11215978,
+      "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-ii/aggregate-v1/SEARCH_STATISTICS_61f385744819.json",
+      "sha256": "61f385744819decaf9d09babdd1c09ad7d09ed7e05dbed46c46ddd0095052f40"
+    },
+    "III": {
+      "bytes": 62078292,
+      "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-iii/aggregate-v1/DESCRIPTOR_STATISTICS_7f83a795aba5.json",
+      "sha256": "7f83a795aba5ed6d386b3fabe491614100da9e9373b7e28eef434af7e60797fb"
+    }
+  },
+  "status": "R2_SCIENTIFIC_ACCEPTANCE_COMPLETE",
+  "supersedes": {
+    "bytes": 5405,
+    "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/FINAL_ACCEPTANCE_7a3fbcf958f9.json",
+    "sha256": "7a3fbcf958f99993aaf974de7854dd4a84b1b0344e5b72745395e4a7278bf268"
+  },
+  "temporary_authorizations_left": 0
+}

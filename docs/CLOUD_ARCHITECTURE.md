@@ -2,7 +2,7 @@
 
 ## Mandatory cloud-only project architecture
 
-GitHub is authoritative for project source, configurations, tests, manifests and scientific records. Authorized persistent Runpod storage is authoritative for restricted datasets, large numerical archives, checkpoints and large experimental outputs. Confirm the exact persistent storage path, data version, manifest and recoverability before relying on it. A Pod's temporary container disk is disposable.
+GitHub is authoritative for project source, configurations, tests, manifests and scientific records. Authorized Cloudflare R2 storage is authoritative for restricted datasets, large numerical archives, checkpoints and large experimental outputs. Confirm the exact persistent storage path, data version, manifest and recoverability before relying on it. Compute-node storage is disposable. Use approved, replaceable CPU or GPU environments and independently release resources after durable verification.
 
 Use cloud execution for normal development, data handling, training, experiments, automated validation and intermediate scientific records. Record reproducible configurations, dependency versions, source revisions, durable results and recovery information. Keep navigation and handoff records linked to exact GitHub commits and keep private runtime details out of public records.
 
@@ -14,6 +14,6 @@ For local cleanup, verify equivalent cloud content or reproducibility first and 
 
 Nested project safeguards remain applicable. This architecture supersedes earlier instructions about using local worktrees for routine work. It does not change application binding or permissions.
 
-## GitHub First publication gate
+## Formal publication
 
-GitHub is the sole canonical scientific entry point. After verifying the computation, publish the source, design, frozen configuration, environment, complete result matrix, track/frame evidence, analysis, figures, failures and provenance to the authorized research branch. Read the immutable commit back independently and verify coverage and digests before creating any optional local archive or declaring closure. Record any unverified or unexecuted units. Use a same-commit manifest for restricted or large cloud objects with an approved mount, version, expected SHA-256, and executable recovery; the public repository must never carry protected raw data, credentials or private access identifiers. Keep separately frozen evaluation data out of other lines' model or strategy selection. See [Phase II's worked archive](ocamo/studies/ocamo-phase-ii-2026-12-02/README.md).
+Follow [Mandatory Research Delivery](../AGENTS.md#mandatory-research-delivery) and the [OCaMo research index](ocamo/RESEARCH_INDEX.md). Use R2 for persistent assets and the existing research branch for public review and reproducibility. Verify both remote copies before closure.

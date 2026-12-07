@@ -1,0 +1,209 @@
+{
+  "admission": "Independently read back this immutable object before granting access. Compare exact full SHA-256 in the worker.",
+  "amendment_sha256": "6281257b2471e3912f9c5e485138eaf19c81ec53fe7e75404deaa79f91159c70",
+  "formal_adapter_sha256": "dae3200fd453e265a5cc68810039bdbdd655d6ffe511a06befdb2db30a1888ae",
+  "formal_bootstrap_sha256": "edeeb34c71739c95165550c8986f1310f673138fb3777cd5d81a1360dad32c7e",
+  "historical_test_authorized": true,
+  "historical_test_opened_at_freeze": false,
+  "historical_test_results_used_to_freeze": false,
+  "identities": {
+    "code": {
+      "PROTOCOL.md": "9e826fa61c5f7fa1592fa39462d97e3f019d771acaeca782f94e60cd1870b9f2",
+      "a_final_evaluate.py": "5dbe24e819199439656d533434dcff34b9a0aa93b8070f8933dcfb958383d4b9",
+      "approximate_groups.py": "f874abc09437c4cbd58499f193cc7475c0493747c5e09e61c6a79a2a8a4c36a4",
+      "ceilings.py": "e4038eee9de67da5c9d51b3c3e2bf02173419dd8ff01a44338d9d8d2bda1fd94",
+      "cumulative.py": "5987ba3cae4a74f1fcf88c77777282aeb4be81665d06a2b8a26ccffd19492090",
+      "descriptor_frame.py": "cb6febba9988ed281c091f88f0cd591e22115f089c41e9f27063cab31b1da48a",
+      "formal_controller.py": "61c5908b6da220ca6e595d4fbfbb9d6bee3b1a67827603476094a2cd24d93779",
+      "frame_pipeline.py": "02557d0f02c01abc596c9628d17ed2bba5d4168e98f4f580a7666052d639b3ad",
+      "local_probe.py": "70bf58984af126c307b2474200c005384829026033b70bdaf8878c14f988e395",
+      "matched_bank.py": "3b2f5c642938428d8f7e4cbd510bfc8d6bb2aeff5f81daa6a53e126091db85d9",
+      "observation_source.py": "3f81ed40c895d5ffa77a21c55681f779d07f8c6a920c7332ffa26ad68bda24aa",
+      "online_ablation.py": "6ef06821dfb32583e4eb70836e2992a8d57ba418e6c2a371073ece3133920081",
+      "online_policy.py": "be8656c9a407ce8715483102ba10c78f2388babdfd9a0d50ddcf00758b4d94ed",
+      "paired.py": "a9abe3e1eea4f0db05812e05f7b32fe3b457a8155bafdd50708a0efee5ea43a0",
+      "pretest.py": "17db4a1c458269c2188743cfc0449e489f55ac69758561ab287293ad3c737889",
+      "response_neighbors.py": "08fc1bd05aed9bd0d824787c970d020f8b4a4ddc094dab0bbc0a687c0f6e5769"
+    },
+    "conditional_v1_definition_sha256": "1916e65a84be35d89455bd4309a3fc4847bcd6f3c61db2dd03e9bae195faf9cf",
+    "models": {
+      "Conditional v1": "d2c3a73deef0a15b992fac9a3aa6668efff188c6ea5828169ef21d09d9f0623a",
+      "N2": "d6f16cacc2f74b44391279625a74036e6283a70f5daddffdfff2f88504ed3d32",
+      "N3": "6439c2ea12f26e5d4e8c3216dda6c2868df55e56baef2e8086161578fa687aaa"
+    },
+    "n3_mirror_sha256": "3cd26f6dfd11995dea646943735a99508bd6f03841ad5b329761a7cd8e33fcce",
+    "population_sha256": "f8d9968f91812e0342a0dfac8128d9c3ba154100aa1a98841613a770312280ab",
+    "stage_v_sha256": "6d8413417266159b1eda46a42a4a1b2fce2adfe241aafa18b0e93c2592b3c3be",
+    "stage_x_sha256": "a0ec65f066ccdafe578aebf3b50ff9f781a0d290040de4e8217cab457fc6ed9b",
+    "train_normalization_sha256": "a1cfbe721cfc304dad5a0a1ef7b2b997fd1ae59241ef519c4f5a5387d913d8a3"
+  },
+  "joint_engineering_acceptance": {
+    "bytes": 17319,
+    "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/JOINT_ENGINEERING_ACCEPTANCE.json",
+    "sha256": "d51f92eab27a8d8c9b1c245228b556cb914acb4be5448e41cbaad7e83b15de9d"
+  },
+  "modules": {
+    "descriptor_ceiling": {
+      "requires": [
+        "final_historical_test",
+        "search_ceiling"
+      ]
+    },
+    "final_historical_test": {
+      "requires": []
+    },
+    "search_ceiling": {
+      "requires": [
+        "final_historical_test"
+      ]
+    }
+  },
+  "population": {
+    "cumulative_frames": [
+      0,
+      4,
+      9,
+      19,
+      39
+    ],
+    "frames_per_track": 40,
+    "scenes": 18,
+    "shared_bank_frames": [
+      0,
+      9,
+      19,
+      29,
+      39
+    ],
+    "tracks": 108
+  },
+  "resources": {
+    "budget": {
+      "gpu_authorized": false,
+      "kaggle_paid_compute_authorized_usd": 0
+    },
+    "caps": {
+      "logical_cpu": 4,
+      "minimum_workspace_example_bytes": 20900000000,
+      "ram_bytes": 32212254720
+    },
+    "cpu_account_quota": "UNKNOWN",
+    "deploy_track_per_shard": 1,
+    "history_fixed_cpu3m_separate": true,
+    "measurement": {
+      "extension_wall_s_by_frame": {
+        "0": 6.686717763000047,
+        "19": 8.093078934000005,
+        "29": 8.381272329000012,
+        "39": 7.049366553000027,
+        "9": 8.602672087000087
+      },
+      "previous_qualification_batches_total_s": 1246.0977764529998,
+      "restore_s_latest": 33.148680338000304,
+      "restored_bytes_latest": 1306685583,
+      "stratification_diagnostic_s": 4.744473362999997
+    },
+    "offline_diagnostic_best_in_probe": 3,
+    "offline_matrix_workers_measured": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "online_workers": 1
+  },
+  "rules": {
+    "interframe_shares": [
+      0.02,
+      0.05
+    ],
+    "reference_seconds": 0.023165933,
+    "so3_thresholds_deg": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "stability": 5
+  },
+  "sources": {
+    "controls": {
+      "ADDITIONAL_QUALIFICATION_READBACK.json": {
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/ADDITIONAL_QUALIFICATION_READBACK.json",
+        "sha256": "717e4a369f33ff47dfeb041c8531cb59718f247700bf6536cce4c002a152b81a"
+      },
+      "EXTENSION_BANK_FREEZE.json": {
+        "bytes": 714,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/EXTENSION_BANK_FREEZE.json",
+        "sha256": "2b2bede2052824995b90c8f6621367c85d69bab556344fd34bebff0a5ce773d4"
+      },
+      "EXTENSION_BANK_VALIDATION.json": {
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/EXTENSION_BANK_VALIDATION.json",
+        "sha256": "37c588b1b3db7f63c7f7763628b71ee5fdd95458f8aab98eda476d7a4d5ddd73"
+      },
+      "FORMAL_MODULE_I_BOOTSTRAP.py": {
+        "bytes": 4783,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/FORMAL_MODULE_I_BOOTSTRAP.py",
+        "sha256": "edeeb34c71739c95165550c8986f1310f673138fb3777cd5d81a1360dad32c7e"
+      },
+      "FORMAL_MODULE_I_PATCH.py": {
+        "bytes": 2601,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/FORMAL_MODULE_I_PATCH.py",
+        "sha256": "dae3200fd453e265a5cc68810039bdbdd655d6ffe511a06befdb2db30a1888ae"
+      },
+      "GATES_SCIENCE.py": {
+        "bytes": 14101,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/GATES_SCIENCE.py",
+        "sha256": "b26bb3f7f8ba14eacd08fd88e5a7a04f28af084841dbfe4b97d31127abb47ff2"
+      },
+      "HISTORICAL_TEST_PLANNED_MATRIX.json": {
+        "bytes": 3546256,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/HISTORICAL_TEST_PLANNED_MATRIX.json",
+        "sha256": "60fac2ee78063e9e265b528940cf78dd2659e9fdb7b7016d994840e094c5c087"
+      },
+      "JOINT_ENGINEERING_ACCEPTANCE.json": {
+        "bytes": 17319,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/JOINT_ENGINEERING_ACCEPTANCE.json",
+        "sha256": "d51f92eab27a8d8c9b1c245228b556cb914acb4be5448e41cbaad7e83b15de9d"
+      },
+      "KAGGLE_RESOURCE_PLAN.json": {
+        "bytes": 877,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/KAGGLE_RESOURCE_PLAN.json",
+        "sha256": "4308d39a057d0467a7cbb951450d8892c0baebcd0ae4fc93ede726d4f5d6af9f"
+      },
+      "PROTOCOL.md": {
+        "bytes": 35468,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/PROTOCOL.md",
+        "sha256": "9e826fa61c5f7fa1592fa39462d97e3f019d771acaeca782f94e60cd1870b9f2"
+      },
+      "PROTOCOL_AMENDMENT.md": {
+        "bytes": 1857,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/PROTOCOL_AMENDMENT.md",
+        "sha256": "6281257b2471e3912f9c5e485138eaf19c81ec53fe7e75404deaa79f91159c70"
+      },
+      "RESPONSE_STRATIFICATION_FREEZE.json": {
+        "bytes": 721,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/RESPONSE_STRATIFICATION_FREEZE.json",
+        "sha256": "a9bdde6a77793c63336452fe57e330be2ceb6993c2d6efeece029051836a2d4b"
+      },
+      "RESPONSE_STRATIFICATION_VALIDATION.json": {
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/RESPONSE_STRATIFICATION_VALIDATION.json",
+        "sha256": "4d9af1d50ad60891ae973f735e796f3ca1621b8a55482c8aede70e44a3d9f351"
+      }
+    },
+    "original": {
+      "bytes": 340312,
+      "key": "projects/ocamo/phase-iv/runs/validation-bootstrap-v2-fd77e96e283c/SOURCE.tar.gz",
+      "sha256": "fd77e96e283ce1c9f74d8f02d1c0faf49fe670a7bc7bf97f65f851c33f8af6bc"
+    }
+  },
+  "stage_r_status": "CANCELLED_BY_PRETEST_PROTOCOL_AMENDMENT",
+  "statistics": {
+    "confidence": 0.95,
+    "draws": 2000,
+    "method": "paired scene bootstrap",
+    "missing": "frozen paired coverage",
+    "scenes": 18,
+    "seed": 20261130
+  },
+  "status": "FROZEN"
+}

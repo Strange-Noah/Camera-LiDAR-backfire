@@ -1,0 +1,3356 @@
+{
+  "population_sha256": "f8d9968f91812e0342a0dfac8128d9c3ba154100aa1a98841613a770312280ab",
+  "tasks": [
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-01",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 0
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-01",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 1
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-01",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 2
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-01",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 3
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-01",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 4
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-01",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 5
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-02",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 6
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-02",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 7
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-02",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 8
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-02",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 9
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-02",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 10
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-02",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 11
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-03",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 12
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-03",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 13
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-03",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 14
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-03",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 15
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-03",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 16
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-03",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 17
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-04",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 18
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-04",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 19
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-04",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 20
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-04",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 21
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-04",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 22
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-04",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 23
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-05",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 24
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-05",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 25
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-05",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 26
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-05",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 27
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-05",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 28
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-05",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 29
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-06",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 30
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-06",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 31
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-06",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 32
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-06",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 33
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-06",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 34
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-06",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 35
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-07",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 36
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-07",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 37
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-07",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 38
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-07",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 39
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-07",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 40
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-07",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 41
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-08",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 42
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-08",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 43
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-08",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 44
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-08",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 45
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-08",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 46
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-08",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 47
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-09",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 48
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-09",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 49
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-09",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 50
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-09",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 51
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-09",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 52
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-09",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 53
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-10",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 54
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-10",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 55
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-10",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 56
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-10",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 57
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-10",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 58
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-10",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 59
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-11",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 60
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-11",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 61
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-11",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 62
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-11",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 63
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-11",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 64
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-11",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 65
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-12",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 66
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-12",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 67
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-12",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 68
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-12",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 69
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-12",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 70
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma3_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-12",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 71
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-13",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 72
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-13",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 73
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-13",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 74
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-13",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 75
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-13",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 76
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-13",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 77
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-14",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 78
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-14",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 79
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-14",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 80
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-14",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 81
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-14",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 82
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-14",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 83
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-15",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 84
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-15",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 85
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-15",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 86
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-15",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 87
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-15",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 88
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-15",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 89
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-16",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 90
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-16",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 91
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-16",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 92
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-16",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 93
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-16",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 94
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-16",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 95
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-17",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 96
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-17",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 97
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-17",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 98
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-17",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 99
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-17",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 100
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma5_seed1",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-17",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 101
+    },
+    {
+      "camera": "CAM_BACK",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-18",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 102
+    },
+    {
+      "camera": "CAM_BACK_LEFT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-18",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 103
+    },
+    {
+      "camera": "CAM_BACK_RIGHT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-18",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 104
+    },
+    {
+      "camera": "CAM_FRONT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-18",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 105
+    },
+    {
+      "camera": "CAM_FRONT_LEFT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-18",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 106
+    },
+    {
+      "camera": "CAM_FRONT_RIGHT",
+      "condition": "sigma1_seed0",
+      "cumulative_frames": [
+        0,
+        4,
+        9,
+        19,
+        39
+      ],
+      "fixed_bank_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
+      "modules": [
+        "MODULE_I",
+        "MODULE_II",
+        "MODULE_III"
+      ],
+      "observations": 40,
+      "scene": "scene-18",
+      "timing": [
+        "optimizer_only",
+        "kernel_ready_end_to_end",
+        "archive_end_to_end"
+      ],
+      "track": 107
+    }
+  ],
+  "total_banks": 540,
+  "total_frames": 4320,
+  "track_count": 108
+}

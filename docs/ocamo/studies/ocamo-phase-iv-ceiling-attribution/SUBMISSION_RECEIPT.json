@@ -1,0 +1,198 @@
+{
+  "phase": "IV",
+  "public_projection": "Private notebook names omitted. R2 retains the byte-identical hash-verified receipt.",
+  "publication_scope": "R2",
+  "resource_readback": {
+    "all_session_slots_released": true,
+    "listed_temporary_datasets": [],
+    "query": "Official Kaggle CLI authenticated listing and per-notebook status",
+    "terminal_status_counts": {
+      "COMPLETE": 15
+    }
+  },
+  "scientific_evidence": {
+    "account_invoice_verified": false,
+    "authoritative_manifest": {
+      "bytes": 127590,
+      "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/FORMAL_CONTINUATION_846783ea885c.json",
+      "sha256": "846783ea885c91dac538f1d9be17295dbc9b2a3ceb86303cf586b04f54e4df7d"
+    },
+    "coverage": {
+      "banks": 540,
+      "frames": 4320,
+      "module_ii_online_replays": 3564,
+      "module_iii_independent_extensions": 540,
+      "scenes": 18,
+      "tracks_per_module": 108
+    },
+    "deliverables_rehashed": {
+      "Archive tooling": {
+        "bytes": 181983,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/FORMAL_BATCH_TOOLS_V3_59ebc2f6a630.tar.gz",
+        "sha256": "59ebc2f6a63096d640130c064893869d7f06ffc6796a7e8ba80ba6d6a72a2303"
+      },
+      "Billing and release": {
+        "bytes": 5855,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/FINAL_BILLING_READBACK_73b29193919d.json",
+        "sha256": "73b29193919d1bd808b5be99015b8f219f4295b18e4d8bbc9493efb2f61406dc"
+      },
+      "CURVES_A_B_C_G": {
+        "bytes": 186629,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/CURVES_A_B_C_G_7e829dea71d4.png",
+        "sha256": "7e829dea71d480969012fce1565b8e02e9aac7ab4c59d83f4089f6fe5d4a3357"
+      },
+      "FINAL_SCIENTIFIC_SUMMARY.json": {
+        "bytes": 129964,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-i/aggregate-v1/FINAL_SCIENTIFIC_SUMMARY.json",
+        "sha256": "eb7127eef0ec0cff4b7e75cdd99f691fbc19981d4577625a576677a68be62d8b"
+      },
+      "Figure index III": {
+        "bytes": 1403,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/figures/FIGURES_III_62d985103d4e.json",
+        "sha256": "62d985103d4e3efc6dad657e3dd1cb7bebb00c7842bd6f7d7fdae30fa7d22a7d"
+      },
+      "Figure index I_II": {
+        "bytes": 2311,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/figures/FIGURES_I_II_50eb74cc19fe.json",
+        "sha256": "50eb74cc19fe5e690ac7ed472626a88b8cc7a75b659e374f40f6c42e63aa8bc5"
+      },
+      "Figure index coverage_and_resource": {
+        "bytes": 1302,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/FINAL_COVERAGE_FIGURES_710cbe0d4114.json",
+        "sha256": "710cbe0d411422f347e1aae700815ae12b37252747b8aea7f494186f4b09670a"
+      },
+      "Final Ceiling Attribution": {
+        "bytes": 3932,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/FINAL_CEILING_ATTRIBUTION_74f5a5f5274c.md",
+        "sha256": "74f5a5f5274c8234db3ec5d4f7090696f2260c63522e6fb2e2be999ad64631c6"
+      },
+      "Frozen source": {
+        "bytes": 340312,
+        "key": "projects/ocamo/phase-iv/runs/validation-bootstrap-v2-fd77e96e283c/SOURCE.tar.gz",
+        "sha256": "fd77e96e283ce1c9f74d8f02d1c0faf49fe670a7bc7bf97f65f851c33f8af6bc"
+      },
+      "MEASURED_CPU_THROUGHPUT": {
+        "bytes": 46883,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/MEASURED_CPU_THROUGHPUT_ddb43fc6840f.png",
+        "sha256": "ddb43fc6840f0fc602ca2cd7563b22e2cae7fc10e925c01f07e1db3621378015"
+      },
+      "MODULE_I_SERIAL_WORKER_COMPLETE.json": {
+        "bytes": 249,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-i/aggregate-v1/MODULE_I_SERIAL_WORKER_COMPLETE.json",
+        "sha256": "ad39bf1baebb7f1caa2369d2375b6f29ad0a80931d72ea3f47cb77a8413bf9e8"
+      },
+      "Module I": {
+        "bytes": 3902,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-i/aggregate-v1/MODULE_I_FINAL_EVALUATION_e27a7cd1c710.md",
+        "sha256": "e27a7cd1c7100cd581ea969e67a3c3da3d5edfcca46ca254bd6598ac0b5982c4"
+      },
+      "Module II": {
+        "bytes": 4416,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-ii/aggregate-v1/MODULE_II_SEARCH_CEILING_b2e5c97d72e7.md",
+        "sha256": "b2e5c97d72e722da9b827ea2bdf84c7313bae979a39eebcb9c2edc4c86177b22"
+      },
+      "Module III": {
+        "bytes": 18431,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/MODULE_III_DESCRIPTOR_CEILING_f66840c22c0d.md",
+        "sha256": "f66840c22c0dad10846cde58c054b28d7f05e5aeba822f1fd1c122ba6349fce0"
+      },
+      "Planned matrix": {
+        "bytes": 3546256,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/HISTORICAL_TEST_PLANNED_MATRIX.json",
+        "sha256": "60fac2ee78063e9e265b528940cf78dd2659e9fdb7b7016d994840e094c5c087"
+      },
+      "Protocol": {
+        "bytes": 35468,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/PROTOCOL.md",
+        "sha256": "9e826fa61c5f7fa1592fa39462d97e3f019d771acaeca782f94e60cd1870b9f2"
+      },
+      "Protocol amendment": {
+        "bytes": 1857,
+        "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/PROTOCOL_AMENDMENT.md",
+        "sha256": "6281257b2471e3912f9c5e485138eaf19c81ec53fe7e75404deaa79f91159c70"
+      },
+      "Resource and deployment": {
+        "bytes": 1407,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/RESOURCE_AND_DEPLOYMENT_REPORT_197dba4309c3.md",
+        "sha256": "197dba4309c3607c7861ee779341bbfdb9bdfed6bc257b71f3bc4356effc115f"
+      },
+      "Statistics I": {
+        "bytes": 40351,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-i/aggregate-v1/MODULE_I_AGGREGATE_READBACK.json",
+        "sha256": "4f8bc35917732872fa4ac5ad0d23218f679cc2d8ed8b55b9fabab0b83973e1ac"
+      },
+      "Statistics II": {
+        "bytes": 11215978,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-ii/aggregate-v1/SEARCH_STATISTICS_61f385744819.json",
+        "sha256": "61f385744819decaf9d09babdd1c09ad7d09ed7e05dbed46c46ddd0095052f40"
+      },
+      "Statistics III": {
+        "bytes": 62078292,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-iii/aggregate-v1/DESCRIPTOR_STATISTICS_7f83a795aba5.json",
+        "sha256": "7f83a795aba5ed6d386b3fabe491614100da9e9373b7e28eef434af7e60797fb"
+      },
+      "module_i_online_and_finite_bank": {
+        "bytes": 55850,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/figures/module_i_online_and_finite_bank_77b37f6b9bd8.png",
+        "sha256": "77b37f6b9bd85ac68820920f4d83e8557416e1b92cf6ccde87ed61ffdf39a3cb"
+      },
+      "module_ii_budget_and_fresh_output": {
+        "bytes": 52230,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/figures/module_ii_budget_and_fresh_output_7b2ee1d87867.png",
+        "sha256": "7b2ee1d87867bfd152e68c19c8003d49e674d2a82ee191ee3a3873b8bd9fa0bd"
+      },
+      "module_ii_current_to_cumulative": {
+        "bytes": 63511,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/figures/module_ii_current_to_cumulative_e273ace17b8e.png",
+        "sha256": "e273ace17b8ef85744366b8a7e927b2861b2418ed27e209c4ba149ecb43b047c"
+      },
+      "module_ii_curve_ab_c_g": {
+        "bytes": 51513,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/figures/module_ii_curve_ab_c_g_d530707a6e8d.png",
+        "sha256": "d530707a6e8d5b62896d1dcd7665df1bb9e9c43743d673315283eadf7ab46f6e"
+      },
+      "module_ii_finite_bank_attribution": {
+        "bytes": 45071,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/figures/module_ii_finite_bank_attribution_5d89f746ed73.png",
+        "sha256": "5d89f746ed734ee95b0d453de450bf717a40b6a3554c57e4d1b7a11e9ddada78"
+      },
+      "module_iii_descriptor_distance_conflict": {
+        "bytes": 113244,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/figures/module_iii_descriptor_distance_conflict_da4e260bc62f.png",
+        "sha256": "da4e260bc62f7c85e2bfa84df80ef20e56db8c5abaa19de889e8ac885ad623b2"
+      },
+      "module_iii_geometric_feasibility": {
+        "bytes": 119447,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/figures/module_iii_geometric_feasibility_fb07d932b9ba.png",
+        "sha256": "fb07d932b9ba1e60814efe5bfa6831db0191187701cbee8bd652a94ad5640fc0"
+      },
+      "phase_iv_three_ceiling_layers": {
+        "bytes": 56997,
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/figures/phase_iv_three_ceiling_layers_40db901630a3.png",
+        "sha256": "40db901630a332958db0e6aab9c1f79b1a54e5cf733a3ae488aad164f1d07b41"
+      }
+    },
+    "figure_count": 10,
+    "final_acceptance": {
+      "bytes": 5990,
+      "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/closure-v1/FINAL_ACCEPTANCE_77eed029a8aa.json",
+      "sha256": "77eed029a8aa74a27f8ff461f9687aa3060bbf56830f7d924474b3c9b02985a0"
+    },
+    "freeze": {
+      "bytes": 8891,
+      "key": "projects/ocamo/phase-iv/runs/cli-batches/ocamo-iv-gates-1796469296/PRETEST_FREEZE.json",
+      "sha256": "91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf"
+    },
+    "raw_content_basis": "Per-object SHA-256 verified at original acceptance. This check verified all receipt hashes and compared current R2 key and size against each receipt.",
+    "raw_objects_by_module": {
+      "I": 5508,
+      "II": 4212,
+      "III": 1188
+    },
+    "raw_objects_bytes": 15596882681,
+    "raw_objects_presence_and_size_verified": 10908,
+    "trajectory_receipts_sha256_verified": 324
+  },
+  "status": "R2_SUBMISSION_VERIFIED",
+  "verified_at_utc": "2026-12-07T16:49:09.298411+00:00"
+}

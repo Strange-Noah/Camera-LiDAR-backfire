@@ -1,0 +1,159 @@
+{
+  "freeze_sha256": "91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf",
+  "observed_at": "2026-12-06T21:04:38.075459+00:00",
+  "provider": {
+    "all_session_slots_released": true,
+    "listed_temporary_datasets": [],
+    "query": "Official Kaggle CLI authenticated listing and per-notebook status",
+    "terminal_status_counts": {
+      "COMPLETE": 15
+    }
+  },
+  "public_projection": "Private notebook names omitted. R2 retains the byte-identical hash-verified receipt.",
+  "status": "RESOURCE_RELEASE_READBACK_COMPLETE",
+  "storage_and_billing": {
+    "account_invoice_status": "NOT_AVAILABLE_TO_S3_CONTROL",
+    "formal_prefix": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf",
+    "free_cpu_compute_usd": 0,
+    "modules": {
+      "I": {
+        "independent_tracks": 108,
+        "measurements": {
+          "artifact_upload_seconds": {
+            "n": 93,
+            "p50": 63.2446388960002,
+            "p95": 77.65738411160005,
+            "total": 5076.955598076999
+          },
+          "peak_process_rss_bytes": {
+            "n": 93,
+            "p50": 1713414144,
+            "p95": 1928930099.2,
+            "total": 155805986816
+          },
+          "restore_seconds": {
+            "n": 108,
+            "p50": 36.79960067799999,
+            "p95": 64.45843538294997,
+            "total": 4147.663196024
+          },
+          "restored_bytes": {
+            "n": 108,
+            "p50": 1952924889.0,
+            "p95": 2024719139.05,
+            "total": 211564582193
+          },
+          "science_seconds": {
+            "n": 108,
+            "p50": 148.90253997000013,
+            "p95": 203.00712070299997,
+            "total": 16567.381102958
+          },
+          "worker_seconds": {
+            "n": 93,
+            "p50": 244.89165425300598,
+            "p95": 326.5527955055237,
+            "total": 22662.260182619095
+          }
+        },
+        "objects_in_module_prefix": 5751,
+        "stored_bytes": 12064935655
+      },
+      "II": {
+        "independent_tracks": 108,
+        "measurements": {
+          "artifact_upload_seconds": {
+            "n": 103,
+            "p50": 29.88384797600247,
+            "p95": 41.357019932700766,
+            "total": 3085.4969054120374
+          },
+          "peak_process_rss_bytes": {
+            "n": 103,
+            "p50": 1803268096,
+            "p95": 2278934528.0,
+            "total": 185549299712
+          },
+          "restore_seconds": {
+            "n": 108,
+            "p50": 82.66064437400235,
+            "p95": 108.6804788981512,
+            "total": 8974.101988032007
+          },
+          "restored_bytes": {
+            "n": 108,
+            "p50": 2057716822.5,
+            "p95": 2152937092.0,
+            "total": 222837803924
+          },
+          "science_seconds": {
+            "n": 108,
+            "p50": 1197.566332547,
+            "p95": 1345.8581329334504,
+            "total": 130100.056089777
+          },
+          "worker_seconds": {
+            "n": 103,
+            "p50": 1297.9948525428772,
+            "p95": 1429.1529983758926,
+            "total": 133385.74717617035
+          }
+        },
+        "objects_in_module_prefix": 4530,
+        "stored_bytes": 195577713
+      },
+      "III": {
+        "independent_tracks": 108,
+        "measurements": {
+          "artifact_upload_seconds": {
+            "n": 107,
+            "p50": 12.71507828,
+            "p95": 17.476563651500022,
+            "total": 1320.2027221520034
+          },
+          "peak_process_rss_bytes": {
+            "n": 107,
+            "p50": 1631895552,
+            "p95": 1828108697.6,
+            "total": 169856962560
+          },
+          "restore_seconds": {
+            "n": 108,
+            "p50": 56.7094099995,
+            "p95": 92.3140056257498,
+            "total": 6489.395581038993
+          },
+          "restored_bytes": {
+            "n": 108,
+            "p50": 2006610672.0,
+            "p95": 2091533267.3,
+            "total": 217142070357
+          },
+          "science_seconds": {
+            "n": 108,
+            "p50": 187.65570702300016,
+            "p95": 252.94332295119995,
+            "total": 20495.500397084
+          },
+          "worker_seconds": {
+            "n": 107,
+            "p50": 255.76230669021606,
+            "p95": 303.90087761878965,
+            "total": 26960.481966018677
+          }
+        },
+        "objects_in_module_prefix": 1405,
+        "stored_bytes": 3488136164
+      }
+    },
+    "objects": 11692,
+    "observed_r2_class_a_class_b_charges_usd": null,
+    "pricing_source": "https://developers.cloudflare.com/r2/pricing/",
+    "reported_science_times_are_worker_wall_time": true,
+    "scope": "Current immutable formal subtree. Includes retained retries. Excludes validation, other projects and next archive objects.",
+    "standard_storage_30_day_gross_list_price_usd": 0.24,
+    "stored_bytes_by_class": {
+      "STANDARD": 15748920018
+    }
+  }
+}

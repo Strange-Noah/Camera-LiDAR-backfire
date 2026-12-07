@@ -1,0 +1,194 @@
+{
+  "CARLA_pre_repair_conditions": [
+    "x_2",
+    "y_neg_5",
+    "z_8"
+  ],
+  "archive_format": "Lossless per-frame NPZ, stable ID arrays and explicit condition axis. Membership reconstructed from sorted GT membership and changed-row patches. Directional odd/even and fit residual vectors are exact derived views.",
+  "common_candidate_scope": "GT and the original sphere for all cases; original saved GT-start Powell endpoints if available, matched by domain/scene/camera",
+  "construction_directions": "A only",
+  "construction_radii_deg": [
+    0.01,
+    0.1,
+    0.5
+  ],
+  "coordinate": "GT-centered right-multiplicative SO(3); rotation vectors in radians; accepted dataset-specific native maps",
+  "coverage": {
+    "CARLA_unique": 200,
+    "nuScenes": 8640,
+    "unique_total": 8840
+  },
+  "cumulative": "sum of original weighted feature sums divided by number of frames; normalized variant divided by total original feature count",
+  "delta_deg": [
+    0,
+    0.01,
+    0.05,
+    0.1,
+    0.25
+  ],
+  "direction_sha256": "aaffc05d655b2a477706de3bb35527fac80e200cccc1c5ca107a3b1f4e494e86",
+  "feature_key": [
+    "dataset",
+    "scene",
+    "camera",
+    "token",
+    "feature_id"
+  ],
+  "fit": {
+    "curvature_floor": 0.0001,
+    "gradient_floor": 1e-08,
+    "pinv_rcond": 1e-14,
+    "relative_eigenspace_gap": 0.0001
+  },
+  "input_scale": "max over rows of mean absolute construction feature coefficient with independent curvature and bias scales and 1e-8 floor",
+  "inputs_sha256": {
+    "ACCEPTANCE.json": "26f4c11aa4fc38688e7f982521d41b5c5c3d8619037a04c43b2e6048786d6dd1",
+    "HANDOFF.md": "2270e2a5cf09561913008f306e77d30b88fa0f9b59e0620f3481176375114125",
+    "directions.json": "aaffc05d655b2a477706de3bb35527fac80e200cccc1c5ca107a3b1f4e494e86",
+    "frozen.json": "cb50c6e5e1be04899e84dac975f8e0456dd572edf2786603798507f0b0372b0f",
+    "pilot-profile.json": "7eef444208868a85e767154c9cc699ee97aaa7517d3bcd663ea1be10adc36097",
+    "results/F2-status.json": "ad905f10b5bec0fcc48b1bec086425fcc7adadb4c4d469dae5cdf94f0d06ff2d",
+    "results/F3-status.json": "2d8c8679e6750b64c5b8521e3e1e621d0241a520d484c68538cc3c2806c5bdda",
+    "results/F4-local-status.json": "6e233d850861a5ab66f7da3e23a12bdeddb8a6e30401a0c3cc353744e865535c",
+    "results/inventory.json": "b1bb71c1c2b779fa6d47f57163e4bf53ac6ee3bf2f24c19b6b13e41ec65b1511"
+  },
+  "matching_key": [
+    "dataset",
+    "scene",
+    "camera",
+    "token",
+    "feature_id",
+    "condition"
+  ],
+  "missing_policy": "Explicit NaN fields and per-method statuses. No fallback weight. Skip full cumulative oracle summaries when any constituent frame lacks a selected weight.",
+  "nuScenes_partition": {
+    "deterioration_or_oscillation": [
+      "7bd098ac88cb4221addd19202a7ea5de",
+      "7e8ff24069ff4023ac699669b2c920de",
+      "16be583c31a2403caa6c158bb55ae616",
+      "bd338b912ce9434995b29b6dac9fbf1d",
+      "afbc2583cc324938b2e8931d42c83e6b",
+      "7052d21b95fc4bae8761b8d9524f3e42"
+    ],
+    "improvement": [
+      "c92fdd793fbb4401b12782a9b8d4a499",
+      "e7ef871f77f44331aefdebc24ec034b7",
+      "4efbf4c0b77f467385fc2e19da45c989",
+      "2f56eb47c64f43df8902d9f88aa8a019",
+      "6741d407b1b44511853e5ec7aaee2992",
+      "64bfc5edd71147858ce7446892d7f864"
+    ],
+    "independent": [
+      "905cfed4f0fc46679e8df8890cca4141",
+      "41fde20fedcd4d22ab26811688612870",
+      "a2b005c4dd654af48194ada18662c8ca",
+      "ec7b7459461e4da1a236ba23e22377c9",
+      "813213458a214a39a1d1fc77fa52fa34",
+      "d29527ec841045d18d04a933e7a0afd2",
+      "e036014a715945aa965f4ec24e8639c9",
+      "d01e7279da2649ef896dc42f6b9ee7ab",
+      "e60ef590e3614187b7800db3e5284e1a",
+      "0ac05652a4c44374998be876ba5cd6fd",
+      "91c071bcc1ad4fa1b555399e1cfbab79",
+      "afd73f70ff7d46d6b772d341c08e31a5",
+      "aacd6706a091407fb1b0e5343d27da7e",
+      "4bb9626f13184da7a67ba1b241c19558",
+      "0e7ede02718341558414865d5c604745",
+      "0dae482684ce4cd69a7258f55bc98d73",
+      "848ac962547c4508b8f3b0fcc8d53270",
+      "931c5c57011944459bba3825ab8777a9"
+    ],
+    "late_stability": [
+      "6af9b75e439e4811ad3b04dc2220657a",
+      "30a1a4ccd60047b4a22ee3bf0645f3ad",
+      "f97bf749746c4c3a8ad9f1c11eab6444",
+      "cb3e964697d448b3bc04a9bc06c9e131",
+      "6d872d1448814fd189e631b1187c3771",
+      "201b7c65a61f4bc1a2333ea90ba9a932"
+    ]
+  },
+  "nuScenes_pre_repair_conditions": {
+    "0ac05652a4c44374998be876ba5cd6fd": "sigma5_seed0",
+    "0dae482684ce4cd69a7258f55bc98d73": "sigma1_seed0",
+    "0e7ede02718341558414865d5c604745": "sigma3_seed1",
+    "16be583c31a2403caa6c158bb55ae616": "sigma3_seed0",
+    "201b7c65a61f4bc1a2333ea90ba9a932": "sigma5_seed0",
+    "2f56eb47c64f43df8902d9f88aa8a019": "sigma3_seed0",
+    "30a1a4ccd60047b4a22ee3bf0645f3ad": "sigma5_seed1",
+    "41fde20fedcd4d22ab26811688612870": "sigma3_seed0",
+    "4bb9626f13184da7a67ba1b241c19558": "sigma1_seed1",
+    "4efbf4c0b77f467385fc2e19da45c989": "sigma1_seed0",
+    "64bfc5edd71147858ce7446892d7f864": "sigma1_seed1",
+    "6741d407b1b44511853e5ec7aaee2992": "sigma3_seed1",
+    "6af9b75e439e4811ad3b04dc2220657a": "sigma5_seed1",
+    "6d872d1448814fd189e631b1187c3771": "sigma5_seed0",
+    "7052d21b95fc4bae8761b8d9524f3e42": "sigma3_seed1",
+    "7bd098ac88cb4221addd19202a7ea5de": "sigma1_seed0",
+    "7e8ff24069ff4023ac699669b2c920de": "sigma1_seed0",
+    "813213458a214a39a1d1fc77fa52fa34": "sigma1_seed0",
+    "848ac962547c4508b8f3b0fcc8d53270": "sigma3_seed1",
+    "905cfed4f0fc46679e8df8890cca4141": "sigma3_seed0",
+    "91c071bcc1ad4fa1b555399e1cfbab79": "sigma3_seed0",
+    "931c5c57011944459bba3825ab8777a9": "sigma1_seed1",
+    "a2b005c4dd654af48194ada18662c8ca": "sigma1_seed1",
+    "aacd6706a091407fb1b0e5343d27da7e": "sigma3_seed1",
+    "afbc2583cc324938b2e8931d42c83e6b": "sigma3_seed0",
+    "afd73f70ff7d46d6b772d341c08e31a5": "sigma5_seed0",
+    "bd338b912ce9434995b29b6dac9fbf1d": "sigma1_seed1",
+    "c92fdd793fbb4401b12782a9b8d4a499": "sigma5_seed1",
+    "cb3e964697d448b3bc04a9bc06c9e131": "sigma5_seed0",
+    "d01e7279da2649ef896dc42f6b9ee7ab": "sigma5_seed1",
+    "d29527ec841045d18d04a933e7a0afd2": "sigma5_seed1",
+    "e036014a715945aa965f4ec24e8639c9": "sigma5_seed0",
+    "e60ef590e3614187b7800db3e5284e1a": "sigma5_seed1",
+    "e7ef871f77f44331aefdebc24ec034b7": "sigma3_seed1",
+    "ec7b7459461e4da1a236ba23e22377c9": "sigma1_seed0",
+    "f97bf749746c4c3a8ad9f1c11eab6444": "sigma1_seed1"
+  },
+  "observation_key": [
+    "dataset",
+    "scene",
+    "camera",
+    "token"
+  ],
+  "previous_output_root": "/workspace/results/ocamo/2026-11-26-conditional-ocamo-gt-centered-v1",
+  "probe_loss_tie": {
+    "absolute": 1e-07,
+    "relative": 1e-08
+  },
+  "radii_deg": [
+    0.005,
+    0.01,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "solvers": {
+    "conic_primal_gap_tolerances": 1e-09,
+    "epsilon_gamma": "2e-6 times fixed per-frame curvature coefficient scale",
+    "independent_near_optimal_gap_tolerance": 2e-06,
+    "independent_normalized_primal_tolerance": 2e-07,
+    "lp_feasibility_tolerance": 1e-09,
+    "positive_strength": "gamma_scaled greater than 4e-6",
+    "primary_analytical": "Clarabel 0.11.1 PSD and SOC",
+    "primary_numerical": "SciPy HiGHS LP",
+    "secondary": "Clarabel 0.11.1 minimum mean squared weights under original constraints"
+  },
+  "statistical_units": "nuScenes scene; descriptive for the single CARLA sequence",
+  "sum_weights": "number of original features",
+  "weight_bounds": [
+    0,
+    4
+  ],
+  "weight_key": [
+    "dataset",
+    "scene",
+    "camera",
+    "token",
+    "feature_id",
+    "method",
+    "delta_deg"
+  ]
+}

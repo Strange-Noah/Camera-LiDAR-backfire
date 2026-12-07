@@ -6,11 +6,26 @@ Keep large sensor data, CARLA archives and checkpoints remote. No local bulk dow
 
 ## Cloud-only architecture
 
-Follow [the branch's cloud architecture](docs/CLOUD_ARCHITECTURE.md). Use GitHub for source and scientific records, and authorized persistent Runpod storage for large data, models and outputs. Run normal development, validation and experiments in the cloud. Keep only selected final deliverables and human-authored materials on the Mac. Use verified reversible quarantine moves for local cleanup. Continue to honor scientific, permissions and spending boundaries.
-## GitHub First · 科研归档与验收
+Follow [the branch's cloud architecture](docs/CLOUD_ARCHITECTURE.md). Use GitHub for source and scientific records, and authorized Cloudflare R2 storage for large data, models and outputs. Run normal development, validation and experiments in the cloud. Keep only selected final deliverables and human-authored materials on the Mac. Use verified reversible quarantine moves for local cleanup. Continue to honor scientific, permissions and spending boundaries.
 
-GitHub 是项目唯一权威科研入口。正式归档顺序为 **实验完成 → 完整性核验 → 科研分支发布 → 从确切 GitHub commit 独立回读 → 选择性本地归档**。发布包须包含可复查的数学与物理推导、研究假设、设计、完整科研代码及配置、环境、原始和派生统计、完整实验矩阵、逐轨迹与逐帧结果、图表、正负结果、失败及未完成事项、资源和交接记录。结论必须能追溯到具体数据和统计过程。
+## Mandatory Research Delivery
 
-受访问控制的原始数据、权重、checkpoint 和不适合 Git 的大资产保存在获准的持久云端存储。GitHub 必须有版本、完整 manifest、逐件 SHA-256、访问条件和可执行的恢复入口。公开仓库只发布获准公开的科研数值和脱敏记录。凭据、账户信息、受限制原件、数据访问标识、临时 Pod 和个人绝对路径不得成为权威入口。Mac 保留精选报告、图表和必要备份。采用原分支及原卷，执行与付费边界照旧。
+A formal research task reaches `COMPLETE` only after all seven requirements pass.
 
-只有从 GitHub 精确 commit 独立回读并通过完整性核验、可追溯审查和必要资产恢复核验，才能正式结项。挂卷尚未核验、没有保存和从未执行是不同状态，按证据逐项标注。冻结开发选择、Test 和策略选择间的隔离持续有效。Phase II 的 A Test 只进入 Line A 封存与评价，不提供给 B 的选择流程。只在用户指定的科研分支归档，不修改 main、其他分支或历史。
+1. **Research Execution.** Execute the frozen tasks and required statistics.
+2. **Scientific Acceptance.** Verify population, experiment matrix, source and input identities, metrics and result coverage. Preserve negative results, failures and unresolved bounds.
+3. **R2 Archival.** Persist raw artifacts, execution state, outputs and receipts. Update the authoritative asset registry with R2 object identity, version, size, content SHA-256, access conditions and recovery instructions.
+4. **GitHub Delivery.** Commit complete reports, reviewable statistics, figures, protocols, reproducible code and environment specifications, and the R2 raw-asset index to the existing research branch.
+5. **Independent Readback.** Read R2 and the exact remote GitHub commit independently. Verify content hashes, version identities, reviewable links and recovery. Record public derivations and pseudonymization explicitly.
+6. **Resource Closure.** Confirm provider termination, remove task-scoped temporary authorizations and expendable execution assets when authorized, stop related schedules and account for residual billing. Record any independently inaccessible invoice.
+7. **Final Handoff.** Provide the scientific findings, pinned GitHub links, the authoritative R2 entry, acceptance evidence and remaining limitations.
+
+Use `SCIENCE_ACCEPTED / DELIVERY_PENDING` while publication or independent readback is pending. Use `DELIVERY_BLOCKED` when a required delivery or verification step faces a real access or technical block. Completion requires independently verified R2 and GitHub delivery and closed compute.
+
+### Default Authorization
+
+The owner grants standing authorization within the established OCaMo project for R2 research archival, GitHub research delivery, project navigation and documentation maintenance, and ordinary commits and fast-forward pushes to the existing designated research branch. Routine deliveries require no new approval. This authorization preserves dataset licensing, privacy, repository visibility, access and spending boundaries. New paid compute, permission changes, protected-branch merges, history rewrites, force pushes and deletion of historical assets require separate explicit authorization. The default branch and teammate branches stay protected.
+
+### R2-First & GitHub-Complete
+
+R2 is authoritative for complete research assets and recoverable execution state. GitHub is authoritative for versioned research methods, reproducible source and environment, complete public research reports, reviewable results and navigation. Keep reciprocal versioned references and independent acceptance evidence. Restrict sensitive and licensed inputs to their approved R2 scope and publish their authorized object references and hashes. Use the [cross-phase research index](docs/ocamo/RESEARCH_INDEX.md) as the review entry point.

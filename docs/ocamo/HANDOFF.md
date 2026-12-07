@@ -1,3 +1,5 @@
+> For the current formal delivery and prior-stage evidence, see the [OCaMo research index](RESEARCH_INDEX.md). The historical handoff below remains available.
+
 # OCaMo handoff — 2026-11-09 executed checkpoint
 
 ## Current research handoff · OCaMo Ceiling Phase II

@@ -1,0 +1,97 @@
+{
+  "scope": "Representative accepted worker receipts; omitted fields were not recorded in the sampled receipt. The R2 trajectory ledger supplies all worker receipts.",
+  "samples": [
+    {
+      "module": "I",
+      "track": 0,
+      "packages": null,
+      "cpu_model": null,
+      "threads": null,
+      "worker_receipt": {
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-i/track-000/FORMAL_BATCH_RECEIPT.json",
+        "sha256": "2dcafc6c2aca6700cbb6ce53156e18c50d8280fdf97e806e2564bd124d63371e"
+      }
+    },
+    {
+      "module": "I",
+      "track": 106,
+      "packages": null,
+      "cpu_model": null,
+      "threads": null,
+      "worker_receipt": {
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-i/track-106/attempt-02/FORMAL_BATCH_RECEIPT.json",
+        "sha256": "f2c35e344c35fa3b9a9ad6eacf5f9e49c08dc663c1d30451617671669d4aa83a"
+      }
+    },
+    {
+      "module": "II",
+      "track": 0,
+      "packages": {
+        "Py-BOBYQA": "1.5.0",
+        "numpy": "2.1.3",
+        "scipy": "1.16.3",
+        "torch": "2.11.0+cpu"
+      },
+      "cpu_model": null,
+      "threads": null,
+      "worker_receipt": {
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-ii/track-000/attempt-02/FORMAL_BATCH_RECEIPT.json",
+        "sha256": "ec54568e90e35a64ac7152b7d997bede03d77ca2f08b13731ec6c2fdc5f31bf5"
+      }
+    },
+    {
+      "module": "II",
+      "track": 106,
+      "packages": {
+        "Py-BOBYQA": "1.5.0",
+        "numpy": "2.1.3",
+        "scipy": "1.16.3",
+        "torch": "2.11.0+cpu"
+      },
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "threads": {
+        "MKL_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1"
+      },
+      "worker_receipt": {
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-ii/track-106/FORMAL_BATCH_RECEIPT.json",
+        "sha256": "7cee1e19ad8ead7133b3c2a5f13757534f46df19af983c74055bb7233415a4b9"
+      }
+    },
+    {
+      "module": "III",
+      "track": 0,
+      "packages": {
+        "numpy": "2.1.3",
+        "scipy": "1.16.3",
+        "torch": "2.11.0+cpu"
+      },
+      "cpu_model": null,
+      "threads": null,
+      "worker_receipt": {
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-iii/track-000/FORMAL_BATCH_RECEIPT.json",
+        "sha256": "784418ecfc4d7b09296b0107d6a1af28636ce51b608d3d83a62d938110fb751e"
+      }
+    },
+    {
+      "module": "III",
+      "track": 106,
+      "packages": {
+        "numpy": "2.1.3",
+        "scipy": "1.16.3",
+        "torch": "2.11.0+cpu"
+      },
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "threads": {
+        "MKL_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1"
+      },
+      "worker_receipt": {
+        "key": "projects/ocamo/phase-iv/formal/91c368e622ba63c91d0047201b3e3aa9f84b2003389f8f8377721ce022ba2bbf/module-iii/track-106/FORMAL_BATCH_RECEIPT.json",
+        "sha256": "aca3cca9c2d8ff8aa5d6d4f9d7d315cac631f54eb28a0668f22c3e0cf45f8383"
+      }
+    }
+  ]
+}
