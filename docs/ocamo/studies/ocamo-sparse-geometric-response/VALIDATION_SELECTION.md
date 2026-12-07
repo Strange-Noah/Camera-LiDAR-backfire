@@ -1,0 +1,9 @@
+# SGR Train/Validation selector admission
+
+This rule is fixed before reviewing any SGR Validation selector comparisons. Stage 0 parity observations establish implementation correctness. Selector selection may use the complete frozen Validation cohort after Stage 0 passes.
+
+- Use all 24 Validation trajectories and the frozen scene pairing. Report natural-size visibility selectors against matched random controls. In the Top 10% selection ranking compare only conditions with the same retained cardinality. Evaluate other budgets and all prescribed controls independently.
+- Use the 0.90 MassRecall target from the protocol for the low-cost slot. Require a 95% scene-paired interval with positive MassRecall gain over the mean of the five nested random controls. Rank qualifying selectors by median measured selection time, then by descending MassRecall, then by stable selector identifier. If none qualifies, preserve a reference and label the target unmet.
+- Construct the deployment shortlist using Top 10% MassRecall and the matched end-to-end P95. Report nondominated candidates separately for 23.165933 ms, 2%, and 5% physical inter-frame resources, with full valid-output coverage. Within each actual resource condition, prioritize higher MassRecall, then lower P95, then stable identifier. If all miss the real slot, record this and retain the best observed Pareto reference without a deployment claim.
+- On an empty eligible set, preserve the EMPTY result, retain the last valid online output, and permit an original full-population Uniform update only when the current residual slot can support it under the validated timing policy.
+- Fix random seeds 20261130 through 20261134. Use the protocol's scene bootstrap seed 20261130 with 2,000 draws. Use Train-only scales and keep Historical Test locked until every required gate and the complete SGR PRETEST_FREEZE have passed independent R2 readback.
