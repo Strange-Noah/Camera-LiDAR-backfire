@@ -1,6 +1,7 @@
 """Train-only selector controls and held-back GT scores on four legal pose streams."""
 from collections import defaultdict
 import json
+import os
 from time import perf_counter
 import numpy as np
 from scipy.stats import spearmanr
@@ -31,13 +32,14 @@ def training(runtime,check):
         return float(np.quantile(values[np.isfinite(values)&(values>0)],.95))
     scales=(nonzero_p95(gn),nonzero_p95(hn))
     strength=np.linalg.norm(ref['truth'],axis=1)
+    workers=min(4,len(os.sched_getaffinity(0))) if hasattr(os,'sched_getaffinity') else 1
     models={}
     for name,modules in VARIANTS.items():
         check()
         widths=[2*ref[m].shape[1] for m in modules]
         z=module_balanced(descriptors(ref,name,norms),widths)
         masks=np.column_stack([~np.isfinite(ref[m]) for m in modules])
-        models[name]=(StrengthIndex(z,masks,strength,identities),widths,modules)
+        models[name]=(StrengthIndex(z,masks,strength,identities,workers=workers),widths,modules)
     return norms,scales,files,models
 
 
@@ -123,6 +125,7 @@ def pilot(track,check,commit,frames,causal,predictor,runtime,frozen_data,edge_ra
             values={'X0':frozen_data.inputs(sensed.static_x0,dynamic=extra)[0],
                     **physical_descriptors(dict(sensed.sensors,points_camera=points),conservative_certificate,b1_certificates=True)}
             coverage={}
+            knn_started=perf_counter()
             for model,(reference,widths,modules) in index.items():
                 x=module_balanced(descriptors(values,model,norms),widths)
                 masks=np.column_stack([~np.isfinite(values[m]) for m in modules])
@@ -133,6 +136,7 @@ def pilot(track,check,commit,frames,causal,predictor,runtime,frozen_data,edge_ra
                     coverage[key]=int(mask.sum())
                     if mask.all():
                         ranked[key]=order(ids,scalar); scores[key]=scalar
+            timing['descriptor_knn_s']=perf_counter()-knn_started
             timing['causal_and_dynamic_descriptor_knn_s']=perf_counter()-started
             masks={'current_visibility':visible,**{f'visibility_{k}':m for k,m in visibility_envelopes(frame,pose).items()}}
             selected=matched_recall(ids,ranked,masks,truth,SEEDS)
@@ -164,4 +168,5 @@ def pilot(track,check,commit,frames,causal,predictor,runtime,frozen_data,edge_ra
         commit('sgr-e2-'+{'initial':'initial','Original OCaMo':'original','Conditional v1':'conditional','N2':'n2'}[name],
                {'partition':'validation','track':gated_ordinal,'pose_stream':name,'frames':group_results,
                 'train_input_index':references,'train_gradient_hessian_p95':scales,
+                'offline_exact_knn_workers':next(iter(index.values()))[0].workers,
                 'scope':'one lawful pose stream; no selector freeze or Historical Test'})
