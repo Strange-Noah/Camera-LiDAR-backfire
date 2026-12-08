@@ -7696,6 +7696,68 @@
       "stage": "FINAL"
     }
   ],
+  "task_family_coverage": {
+    "e1.response": {
+      "scope": "84 Train and 24 Validation including prior track zero; legal-state and global branches pending",
+      "status": "ARCHIVE_BRANCH_ACCEPTED"
+    },
+    "e2.selection": {
+      "scope": "four legal pose streams on track 1 accepted; 23 remaining queued; paired deployment timing pending",
+      "status": "RUNNING"
+    },
+    "e2.train-scales": {
+      "scope": "14 Train scene reference; scale and input provenance confirmed on Validation track 1",
+      "status": "COMPONENT_ACCEPTED"
+    },
+    "e3.bank": {
+      "scope": "120 shared Banks available; five subset witness/extension bank results on track 0; full comparisons pending",
+      "status": "COMPONENT_ACCEPTED"
+    },
+    "e3.bank-f4": {
+      "scope": "subset F4 weights and selector admission required",
+      "status": "WAITING_DEPENDENCY"
+    },
+    "e3.cumulative": {
+      "scope": "one Validation trajectory at prefixes 1/5/10/20/40, both scaling conventions",
+      "status": "COMPONENT_ACCEPTED"
+    },
+    "e3.full-parity": {
+      "scope": "24 trajectories, 4,800 numerical cells, 120 shared Banks",
+      "status": "SCIENTIFIC_ACCEPTED"
+    },
+    "e3.local-f4": {
+      "scope": "native and scale-matched GT-Top-K queue after F4 admission; background and other selections pending",
+      "status": "RUNNING"
+    },
+    "e3.local-independent": {
+      "scope": "23 Validation trajectories complete for the GT-Top-K LP/QP component; other selectors and conditions pending",
+      "status": "COMPONENT_ACCEPTED"
+    },
+    "e3.online": {
+      "scope": "full matched online policies and optimizer matrix pending",
+      "status": "WAITING_DEPENDENCY"
+    },
+    "e4.benchmark": {
+      "scope": "one isolated Validation trajectory, 9 cells at 2%; full timing matrix pending",
+      "status": "COMPONENT_ACCEPTED"
+    },
+    "sgr.attribution": {
+      "scope": "full Historical Test and independent acceptance required",
+      "status": "WAITING_DEPENDENCY"
+    },
+    "sgr.historical-test": {
+      "scope": "108 trajectories not materialized",
+      "status": "LOCKED"
+    },
+    "sgr.pretest-freeze": {
+      "scope": "final acceptance for all pretest families required",
+      "status": "WAITING_DEPENDENCY"
+    },
+    "validation.selection": {
+      "scope": "full matched Validation quality and end-to-end timing required",
+      "status": "WAITING_DEPENDENCY"
+    }
+  },
   "unique_instance_coordinates": [
     "module",
     "split",

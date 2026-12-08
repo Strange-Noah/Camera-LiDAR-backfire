@@ -49,6 +49,7 @@ def execute(track, inputs, restore, check, scales):
             assert e<=bound+1e-9*max(1.,bound)
             diagnostics[str(ratio)]={'retained':m,'net_error_absolute':float(e),'omitted_mass_bound':float(bound)}
         rows.append({'frame':i,'features':n,'structural_zero_count':int(np.sum(strength==0)),
+                     'zero_response_semantics':'GT_CONSTRUCTION_NUMERICAL_ZERO_ONLY',
                      'source_hashes':[ref['meta']['sha256'],ref['npz']['sha256']],
                      'gt_centered_numerical_concentration':score_tables,
                      'cancellation_ratio':float(np.linalg.norm(net)/strength_sum) if strength_sum else None,
