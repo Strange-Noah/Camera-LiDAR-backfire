@@ -25,11 +25,82 @@ def sha256(document):
                                      separators=(',',':'))+'\n').encode()).hexdigest()
 
 
-def reconcile(graph,receipts,verify,active):
+COORDINATE_KEYS=frozenset(('family','split','scene','track','frame','selector','retention_ratio',
+    'oracle_formulation','delta_deg','candidate_bank','optimizer','resource_condition','timing_mode',
+    'seed','phase','reference','scope','prefix','pose','condition','pipeline','descriptor','method',
+    'comparison','control','tolerance','variant','evaluation'))
+OUTCOMES={'ACCEPTED','INFEASIBLE_ACCEPTED','NONRECOVERY_ACCEPTED','NEGATIVE_ACCEPTED'}
+NONSTANDARD=OUTCOMES-{'ACCEPTED'}
+
+
+def index_matrix(conditions, *, family=None):
+    if not isinstance(conditions,list) or not conditions:
+        raise ValueError('Expected a nonempty concrete condition ledger')
+    registry={}
+    for row in conditions:
+        coords=row['coordinates']
+        if (not isinstance(coords,dict) or set(coords)-COORDINATE_KEYS
+                or not isinstance(coords.get('family'),str)
+                or family is not None and coords['family']!=family):
+            raise ValueError('Invalid experiment coordinates')
+        if (not isinstance(row.get('input_sha256'),str) or len(row['input_sha256'])!=64
+                or not isinstance(row.get('adapter_sha256'),str) or len(row['adapter_sha256'])!=64):
+            raise ValueError('Every condition requires pinned inputs and adapter')
+        key=sha256(coords)
+        if row['condition_id']!=key or key in registry:
+            raise ValueError('Duplicated or incorrectly identified condition')
+        registry[key]=row
+    return registry
+
+
+def verify_exact_coverage(expected, observed, verify):
+    """Check the independently committed denominator and each result's provenance."""
+    planned=index_matrix(expected)
+    accepted={}
+    for row in observed:
+        result=verify(row['artifact'])
+        key=row['condition_id']
+        if key in accepted or key not in planned:
+            raise ValueError('Duplicate or unauthorized execution condition')
+        job=planned[key]
+        if (result['condition_id']!=key or result['coordinates']!=job['coordinates']
+                or result['input_sha256']!=job['input_sha256']
+                or result['adapter_sha256']!=job['adapter_sha256']):
+            raise ValueError('Accepted artifact does not match the frozen execution condition')
+        outcome=result['status']
+        if outcome not in OUTCOMES:
+            raise ValueError('Unaccepted or incomplete scientific execution condition')
+        if outcome in NONSTANDARD:
+            evidence=verify(result['independent_outcome_evidence'])
+            if evidence['condition_id']!=key or evidence['outcome']!=outcome:
+                raise ValueError('Missing matched acceptance evidence for exceptional outcome')
+        accepted[key]=row['artifact']
+    if set(planned)!=set(accepted):
+        raise ValueError(f'Missing {len(planned.keys()-accepted.keys())} frozen conditions')
+    return accepted
+
+
+def scoped_coverage(graph, verify, plan_reference):
+    """Load the immutable, reviewed explicit matrix. An incomplete DAG may not supply it."""
+    digest=graph['configuration'].get('approved_development_condition_plan_sha256')
+    if not digest or not plan_reference or digest!=plan_reference.get('sha256'):
+        raise ValueError('No immutable approved Development condition plan')
+    plan=verify(plan_reference)
+    if (plan['protocol_sha256']!=graph['configuration']['protocol_sha256']
+            or plan['status']!='DECLARED_CONDITION_MATRIX_FROZEN'
+            or set(plan['families'])!=set(REQUIRED)):
+        raise ValueError('Condition plan is incomplete or belongs to a different protocol')
+    for family,conditions in plan['families'].items():
+        index_matrix(conditions,family=family)
+    return plan
+
+
+def reconcile(graph,receipts,verify,active,plan_reference=None):
     """Distinguish artifact progress from final scientific and delivery states."""
     families={x['id'] for x in graph['task_families']}
     if families!=set(REQUIRED)|POST_FREEZE:
         raise ValueError('Unexpected SGR task family set')
+    plan=scoped_coverage(graph,verify,plan_reference) if plan_reference else None
     family_state={}
     accepted={}
     for family,required in REQUIRED.items():
@@ -42,6 +113,14 @@ def reconcile(graph,receipts,verify,active):
             family_state[family]='PROJECT_BLOCKED'
         elif (readback['status']==required and readback.get('historical_test_used') is False
               and readback['family']==family and readback['protocol_sha256']==graph['configuration']['protocol_sha256']):
+            if plan is None or readback.get('expected_conditions_sha256')!=sha256(plan['families'][family]):
+                family_state[family]='COMPONENT_ACCEPTED_MATRIX_PENDING'
+                continue
+            try:
+                verify_exact_coverage(plan['families'][family],readback.get('condition_results',[]),verify)
+            except (KeyError,ValueError):
+                family_state[family]='WAITING_CONDITION_ACCEPTANCE'
+                continue
             family_state[family]='ACCEPTED'
             accepted[family]=item
         else:
@@ -53,7 +132,7 @@ def reconcile(graph,receipts,verify,active):
                       'PRETEST_READY' if truth else 'WAITING_DEPENDENCY')}
 
 
-def instantiate_verified(readback,expected_hash,population):
+def instantiate_verified(readback,expected_hash,population,*,expected_conditions_sha256):
     """Instantiate only a content-verified freeze with the approved per-family matrix."""
     if sha256(readback)!=expected_hash or readback.get('status')!='SGR_PRETEST_FROZEN':
         raise ValueError('The independently read-back PRETEST_FREEZE is required')
@@ -63,6 +142,11 @@ def instantiate_verified(readback,expected_hash,population):
         raise ValueError('Expected the full 108 distinct Historical Test trajectories')
     if any(tr['split']!='Historical Test' or len(tr['frames'])!=40 for tr in population):
         raise ValueError('Invalid Historical Test split or observation population')
+    if (readback.get('formal_conditions_sha256')!=expected_conditions_sha256
+            or sha256(readback['frozen_conditions'])!=expected_conditions_sha256):
+        raise ValueError('Formal conditions differ from the separately frozen matrix')
+    if any(tuple(tr['bank_frames'])!=(0,9,19,29,39) for tr in population):
+        raise ValueError('Incomplete formal shared and extension Bank frame population')
     families=Counter(condition['family'] for condition in readback['frozen_conditions'])
     needed={'e1.response','e2.selection','e3.local-independent','e3.local-f4',
             'e3.bank','e3.bank-f4','e3.cumulative','e3.online','e4.benchmark'}
