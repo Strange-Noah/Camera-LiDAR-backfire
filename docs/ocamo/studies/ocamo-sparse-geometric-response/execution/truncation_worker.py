@@ -128,7 +128,8 @@ def execute(track,inputs,restore,check,scales,prior):
                                 score=loss[:,idx]@values
                             scale=float(values.sum()/local.sum()) if local.sum()>0 and mode in ('mass_m','mass_n') else 1.
                             tol=base_tol*n*scale
-                            summary['bank']=bank_scores(loss,errs,full,score,tol,raw=mode=='raw')
+                            deleted=loss[:,omitted]@w[omitted] if mode=='raw' else None
+                            summary['bank']=bank_scores(loss,errs,full,score,tol,raw=mode=='raw',deleted_scores=deleted)
                         block['variants'][mode]=summary
                     dedup[key]=block
                 targets.append({'selector':label,'retention':rho,'subset_sha256':key})

@@ -54,13 +54,19 @@ def margin_certificate(full,kept,a,c,radius):
     assert np.all(actual>=lower-1e-8*np.maximum(1,abs(old_m)+abs(d_c)+2*abs(d_a)/radius))
     return {'old_a':old_a,'old_c':old_c,'margin':actual,'old_margin':old_m,'lower':lower,'abs_lower':conservative}
 
-def bank_scores(matrix,err,full_scores,local_scores,tolerance, *, raw):
+def bank_scores(matrix,err,full_scores,local_scores,tolerance, *, raw, deleted_scores=None):
     index=int(np.argmin(local_scores))
     result={'winner':index,'error_deg':float(err[index]),'flat':bool(np.ptp(local_scores)<=tolerance),
             'tie_worst_deg':float(err[local_scores<=local_scores[index]+tolerance].max()),
             'score_sha256':sha256(np.asarray(local_scores,dtype='<f8').tobytes()).hexdigest(),
             'thresholds':{}}
-    deleted=full_scores-local_scores if raw else None
+    deleted=None
+    if raw:
+        if deleted_scores is None:
+            raise ValueError('Raw truncation requires independently scored deleted features')
+        deleted=np.asarray(deleted_scores,dtype=float)
+        np.testing.assert_allclose(full_scores,local_scores+deleted,rtol=1e-10,atol=1e-8)
+        result['decomposition_max_absolute_error']=float(np.max(abs(full_scores-local_scores-deleted)))
     for epsilon in (.5,1.,2.):
         near=err<=epsilon
         if not near.any() or near.all(): continue
