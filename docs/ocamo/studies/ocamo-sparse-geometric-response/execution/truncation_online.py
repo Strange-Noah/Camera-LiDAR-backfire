@@ -8,6 +8,7 @@ from instrumented_arm import Arm
 from observation_source import exact_original_loss
 from online_ablation import ARMS, INITIAL_PERIOD, REFERENCE_SECONDS, ReplayClock
 from phase_ii.line_b.realtime import DeadlineReached
+from phase_ii.line_b.search import _tracker_step
 from supplement_clock import causal_replay
 from truncation import variants
 
@@ -33,29 +34,42 @@ def original_replay(timestamps, load_current, policy, tracker_factory, check):
     tracker=tracker_factory()
     trace=[]
     previous_finish=0.
+    timestamps=np.asarray(timestamps,dtype=np.float64)
+    if timestamps.ndim != 1 or not len(timestamps) or not np.all(np.isfinite(timestamps)):
+        raise ValueError('Expected physical camera timestamps')
+    if not np.all(np.diff(timestamps)>0.):
+        raise ValueError('Camera timestamps must be strictly chronological')
     for i,timestamp in enumerate(timestamps):
         check()
         start,cpu=monotonic(),process_time()
         before=np.asarray(tracker.theta).copy()
         frame,details=policy(load_current(i),before,i)
         calls=0
-        newest=None
-        state='ZERO_MASS'
+        decision={'status':'ZERO_MASS'}
+        fresh=None
         if frame is not None:
             def objective(theta):
                 nonlocal calls
                 calls+=1
-                if calls>7: raise ValueError('Frozen stencil exceeded seven evaluations')
+                if calls>7:
+                    raise ValueError('Frozen stencil exceeded seven evaluations')
                 return exact_original_loss(frame,theta)
-            state=tracker.update(objective)
-            newest=np.asarray(tracker.theta).tolist()
+            decisions=[]
+            accepted=_tracker_step(tracker,objective,decisions)
+            decision=decisions[-1]
+            if decision['status']=='UPDATED' and np.linalg.norm(accepted-before)>1e-8:
+                fresh=accepted.tolist()
         wall=monotonic()-start
         arrival=float(timestamp-timestamps[0])
-        available=max(previous_finish,arrival)
-        previous_finish=available+wall
-        trace.append({'observation':i+1,'theta_before':before.tolist(),'theta':newest,
-                      'optimizer_status':str(state),'calls':calls,'cpu_s':process_time()-cpu,
-                      'wall_s':wall,'arrival_s':arrival,'finish_s':previous_finish,
+        previous_finish=max(previous_finish,arrival)+wall
+        next_arrival=float(timestamps[i+1]-timestamps[0]) if i+1<len(timestamps) else None
+        trace.append({'observation':i+1,'theta_before':before.tolist(),
+                      'theta':np.asarray(tracker.theta).tolist(),'candidate':fresh,
+                      'fresh_output':fresh is not None,
+                      'optimizer_status':decision['status'],'calls':calls,
+                      'cpu_s':process_time()-cpu,'wall_s':wall,
+                      'arrival_s':arrival,'finish_s':previous_finish,
+                      'next_observation_overrun':next_arrival is not None and previous_finish>next_arrival,
                       'privileged_oracle':True,**details})
     return trace
 
