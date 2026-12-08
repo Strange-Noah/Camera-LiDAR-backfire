@@ -90,6 +90,15 @@ def scoped_coverage(graph, verify, plan_reference):
             or plan['status']!='DECLARED_CONDITION_MATRIX_FROZEN'
             or set(plan['families'])!=set(REQUIRED)):
         raise ValueError('Condition plan is incomplete or belongs to a different protocol')
+    supplements=graph['configuration'].get('supplement_protocols',{})
+    if plan.get('supplement_protocols',{})!=supplements:
+        raise ValueError('Development plan omits an applicable frozen supplement')
+    if 'E3-T' in supplements:
+        needs={'e3.local-independent','e3.bank','e3.cumulative','e3.online','e4.benchmark'}
+        for family in needs:
+            if not any(row.get('coordinates',{}).get('scope')=='E3-T'
+                       for row in plan['families'][family]):
+                raise ValueError('Expected roster omits the E3-T conditions of '+family)
     for family,conditions in plan['families'].items():
         index_matrix(conditions,family=family)
     return plan

@@ -2,6 +2,9 @@
   "blocking_non_executable": "Remaining task families require implementation and coverage acceptance before execution.",
   "configuration": {
     "protocol_sha256": "6580b6695438399b301728f1f22f3d174795db89e2159f45ac88d69eef130f1c",
+    "supplement_protocols": {
+      "E3-T": "045f6cd917c28246f4e36427e9c87b1ca9082e03f54efdb7b901386cc6feb86d"
+    },
     "validation_selection_sha256": "bd1212dea1b0a93ecfe2c1a69f6483c2b8fead40608c927ee0dee23fb9fac09b"
   },
   "development_population": {
@@ -7134,6 +7137,42 @@
     "RETRYABLE",
     "BLOCKED"
   ],
+  "supplement_coverage": {
+    "E3-T": {
+      "formal_families": [
+        "e3.local-independent",
+        "e3.bank",
+        "e3.cumulative",
+        "e3.online",
+        "e4.benchmark"
+      ],
+      "historical_test": "LOCKED",
+      "independent_extension_and_cumulative": "FULL_SUPPLEMENT_NOT_YET_ACCEPTED",
+      "t7": "WAITING_FOR_VALIDATION_SELECTION",
+      "timed_replay": "ADAPTER_IMPLEMENTED_REAL_ACCEPTANCE_PENDING",
+      "validation_local_shared_bank": {
+        "retentions": [
+          0.01,
+          0.05,
+          0.1,
+          0.2,
+          0.5,
+          1.0
+        ],
+        "selectors": [
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6"
+        ],
+        "shared_banks": 120,
+        "status": "READY_WHEN_RESERVED_CPU_FREE",
+        "trajectories": 24
+      }
+    }
+  },
   "task_families": [
     {
       "acceptance": "signed response, structural zeros, net response, directional coverage and pairing",
