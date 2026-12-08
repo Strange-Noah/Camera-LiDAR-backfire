@@ -63,3 +63,21 @@ T2 at 5% retains almost all weighted response by the median and reaches 118/120 
 
 - R2 `s3://ocamo-research/projects/ocamo/sparse-geometric-response/SGR_E3_T_VALIDATION_POPULATION_3846867f791f.json`
 - SHA-256 `3846867f791fa622005a06b56938288328b28f5d9a3409b0f12fde84233c38ed`
+
+
+## First exact T2 reoptimization check
+
+A separate 40-frame replay checks the archived T2 index set and the stable feature IDs before solving the unchanged native F4 problem. Validation trajectory 000 produced accepted weights on 199/200 conditions. At 1% there were 39/40 accepted frame solutions. The remaining condition returned LP status 4 and is retained as an unresolved solver outcome. It is outside the five shared Bank frames.
+
+| T2 population | Accepted F4 weights | Raw hits ≤0.5° | F4 hits ≤0.5° | Raw median error | F4 median error |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1% | 39/40 | 5/5 | 5/5 | 0.14846° | 0.010° |
+| 5% | 40/40 | 5/5 | 5/5 | 0.010° | 0.005° |
+| 10% | 40/40 | 5/5 | 5/5 | 0.005° | 0.005° |
+| 20% | 40/40 | 5/5 | 5/5 | 0.005° | 0.010° |
+| 50% | 40/40 | 5/5 | 5/5 | 0.005° | 0.005° |
+
+The same-subset experiment continues across the frozen population. The 1% unresolved frame is excluded only from calculations that require a recovered native weight vector. Its solver evidence remains in the per-condition result.
+
+- R2 `s3://ocamo-research/projects/ocamo/sparse-geometric-response/SGR_T2_MATCHED_F4_FIRST_TRAJECTORY_SUMMARY_1b5e9c94bc33.json`
+- SHA-256 `1b5e9c94bc33f2693204444be271073ef7312aac24aaaa24d47a9fa52db3a246`
