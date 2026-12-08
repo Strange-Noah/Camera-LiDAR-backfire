@@ -81,3 +81,17 @@ The same-subset experiment continues across the frozen population. The 1% unreso
 
 - R2 `s3://ocamo-research/projects/ocamo/sparse-geometric-response/SGR_T2_MATCHED_F4_FIRST_TRAJECTORY_SUMMARY_1b5e9c94bc33.json`
 - SHA-256 `1b5e9c94bc33f2693204444be271073ef7312aac24aaaa24d47a9fa52db3a246`
+
+
+## First physical cumulative replay
+
+Validation 000 used one fixed physical Bank of 1,693 candidates on all 40 observations. The maximum absolute full-minus-raw-minus-deleted Loss residual was 2.10 × 10⁻¹¹. Held-out response counts aggregate across observations at each prefix. The full per-condition record also preserves undefined prefix states when a matched re-solved vector is unavailable.
+
+| Condition | Held-out correct at observations 1 / 5 / 10 / 20 / 40 (each out of 128) | Winner SO(3) at 40 |
+| --- | --- | ---: |
+| Full Oracle | 123 / 128 / 128 / 128 / 128 | 0.000° |
+| T2 5% raw | 113 / 123 / 123 / 127 / 126 | 0.005° |
+| T2 10% raw | 123 / 128 / 128 / 128 / 128 | 0.000° |
+
+- R2 `s3://ocamo-research/projects/ocamo/sparse-geometric-response/SGR_E3_T_FIRST_PHYSICAL_PREFIX_SUMMARY_d78ad67dbab0.json`
+- SHA-256 `d78ad67dbab04aca4c222ac4c35b08c0270868f4e7784067b729f7b5f69f37c3`
