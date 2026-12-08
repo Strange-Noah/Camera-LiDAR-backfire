@@ -9,6 +9,24 @@ def execute(track,inputs,restore,check,scales,prior):
     radii=np.repeat(np.deg2rad([.01,.1,.5]),13)
     held_radii=np.repeat(np.deg2rad([.005,.05,.25,1.]),16)
     ties=scales['probe_loss_tie']
+    axis=np.asarray(scales['construction_axes'],dtype=float)
+    assert axis.shape==(13,3)
+    x,y,z=axis.T
+    design=np.column_stack((x*x,y*y,z*z,2*x*y,2*x*z,2*y*z))
+    assert np.linalg.matrix_rank(design)==6
+    inverse=np.linalg.pinv(design)
+
+    def spectra(directional):
+        out=[]
+        for row in np.asarray(directional).reshape(3,13):
+            xx,yy,zz,xy,xz,yz=inverse@row
+            eigen=np.linalg.eigvalsh([[xx,xy,xz],[xy,yy,yz],[xz,yz,zz]])
+            fitted=design@np.asarray([xx,yy,zz,xy,xz,yz])
+            out.append({'eigenvalues':eigen.tolist(),
+                        'fit_residual_l2':float(np.linalg.norm(row-fitted)),
+                        'relative_effective_rank':float(abs(eigen).sum()**2/(eigen@eigen)) if np.any(eigen) else 0.})
+        return out
+
     out=[]
     for i,unit in enumerate(inputs):
         check()
@@ -86,6 +104,15 @@ def execute(track,inputs,restore,check,scales,prior):
                                  'positive_certified':int(np.sum((measured['old_margin']>probe_threshold)&(measured['lower']>probe_threshold))) if mode=='raw' else None,
                                  'positive_retained':int(np.sum((measured['old_margin']>probe_threshold)&(margins>probe_threshold))),
                                  'odd':(a.T@cut/n).tolist(),'even':(c.T@cut/n).tolist()}
+                        average_a=(a.T@cut)/n
+                        average_c=(c.T@cut)/n
+                        gamma=float(average_c.min())
+                        summary['finite_radius_hessian_fit']=spectra(average_c)
+                        summary['full_f4_constraint_diagnostic']={
+                            'mass_residual':float(abs(cut.sum()-n)),
+                            'cap_excess':float(max(0.,cut.max()-4.)),
+                            'gamma_upper':gamma,
+                            'bias_residual_at_gamma_upper':float(max(0.,abs(average_a).max()-np.deg2rad(.01)*gamma))}
                         if bank is not None:
                             loss,errs,full=bank
                             if mode=='raw' and j==n:
