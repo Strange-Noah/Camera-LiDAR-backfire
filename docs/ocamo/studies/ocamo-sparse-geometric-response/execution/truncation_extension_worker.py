@@ -11,7 +11,7 @@ from scipy.spatial.transform import Rotation
 from exact import RAEE
 from extension import extend
 from sgr_pilot import order
-from truncation import ranked_conditions, variants as truncation_variants
+from truncation import bank_scores, ranked_conditions, variants as truncation_variants
 
 
 def verified_truncation_weights(ids, q, oracle, gt_loss, accepted_frame):
@@ -54,7 +54,8 @@ def execute(track,inputs,restore,check,scales,prior,camera):
         with tarfile.open(prior[f'sgr-bank-{i:02}']) as bundle:
             original=json.load(bundle.extractfile('result.json'))
             raw=bundle.extractfile('matrix.npz').read()
-        assert hashlib.sha256(raw).hexdigest()==original['bank_matrix_sha256']
+        shared_sha=original.get('bank_matrix_sha256') or original['bank']['matrix']['sha256']
+        assert hashlib.sha256(raw).hexdigest()==shared_sha
         with np.load(io.BytesIO(raw),allow_pickle=False) as bank:
             np.testing.assert_array_equal(bank['feature_ids'],ids)
             rotations=bank['rotations_rad']; losses=bank['feature_losses']
@@ -114,6 +115,26 @@ def execute(track,inputs,restore,check,scales,prior,camera):
             ties={(label,eps):(float(w.sum())*thresholds['absolute'],thresholds['relative'])
                   for label,eps,_,w in witnesses}
         report,_,_=extend(rotations,losses,truth.as_rotvec(),evaluate,witnesses,ties)
-        out.append({'frame':i,'bank_sha256':original['bank_matrix_sha256'],
-                    'conditions':len(variants),'extensions':report})
+        result={'frame':i,'bank_sha256':shared_sha,'conditions':len(variants),'extensions':report}
+        archive_key=f'extension-{i:02}'
+        if archive_key in prior:
+            with tarfile.open(prior[archive_key]) as bundle:
+                meta=json.load(bundle.extractfile('result.json'))
+                archived=bundle.extractfile('extension.npz').read()
+            assert meta['frame']==i and meta['split']=='validation' and meta['original_matrix_sha256']==shared_sha
+            with np.load(io.BytesIO(archived),allow_pickle=False) as source:
+                np.testing.assert_array_equal(source['feature_ids'],ids)
+                new=np.asarray(source['feature_losses'])
+                rotations_ext=source['candidates_rad']
+            all_losses=np.concatenate((losses,new))
+            all_rotations=np.concatenate((rotations,rotations_ext))
+            all_errors=(truth.inv()*Rotation.from_rotvec(all_rotations)).magnitude()*180/np.pi
+            full=all_losses@oracle
+            result['phase_iv_archive_extension']={
+                'matrix_sha256':hashlib.sha256(archived).hexdigest(),'prior_candidates':len(rotations),
+                'archive_extra_candidates':len(rotations_ext),'repeated_physical_evaluations':0,
+                'conditions':[{'rho':rho,'name':mode,'scores':bank_scores(
+                        all_losses,all_errors,full,all_losses@w,full_tolerance,raw=False)}
+                    for (rho,mode),w in variants.items()]}
+        out.append(result)
     return out
