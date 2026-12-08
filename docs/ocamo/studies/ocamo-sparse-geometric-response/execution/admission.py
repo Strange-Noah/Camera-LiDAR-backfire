@@ -99,7 +99,7 @@ def scoped_coverage(graph, verify, plan_reference):
             if not any(row.get('coordinates',{}).get('scope')=='E3-T'
                        for row in plan['families'][family]):
                 raise ValueError('Expected roster omits the E3-T conditions of '+family)
-        from e3_t_condition_roster import verify_static_denominator
+        from e3_t_condition_roster import required_dynamic_core, verify_static_denominator
         roster=plan.get('validation_track_ids')
         selectors=plan.get('e3_t_observable_selectors')
         if not roster or not selectors:
@@ -107,6 +107,17 @@ def scoped_coverage(graph, verify, plan_reference):
         verify_static_denominator(
             (row['coordinates'] for family in ('e3.local-independent','e3.bank') for row in plan['families'][family]),
             'Validation',roster,selectors)
+        for family in ('e3.cumulative', 'e3.online', 'e4.benchmark'):
+            declared=[row['coordinates'] for row in plan['families'][family]
+                      if row['coordinates'].get('scope')=='E3-T']
+            expected=[cell for cell in required_dynamic_core('Validation',roster,selectors)
+                      if cell['family']==family]
+            projections={tuple(sorted(cell)) for cell in expected}
+            declared_keys={tuple((key,cell[key]) for key in fields)
+                           for cell in declared for fields in projections if set(fields)<=cell.keys()}
+            missing=sum(tuple(sorted(cell.items())) not in declared_keys for cell in expected)
+            if missing:
+                raise ValueError(f'E3-T {family} omits {missing} mandatory dynamic cells')
     for family,conditions in plan['families'].items():
         index_matrix(conditions,family=family)
     return plan

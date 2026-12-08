@@ -33,3 +33,35 @@ def prefix_views(rows,errors,prefix_preference,tolerance):
     for n in PREFIXES:
         np.testing.assert_allclose(full_avg[n-1]/n,(raw_avg[n-1]+deletion_avg[n-1])/n,rtol=1e-11,atol=1e-9)
     return output
+
+
+def archived_construction_prefixes(frames, selector, retention, mode, radii):
+    """Reconstruct summed construction responses from verified per-frame rows.
+
+    Each archived odd/even row used the original feature count as denominator.
+    Undo that normalization before taking the mean across physical frames.
+    """
+    if [f['frame'] for f in frames] != list(range(40)):
+        raise ValueError('The archived trajectory must contain all frames in order')
+    radii = np.asarray(radii, dtype=float)
+    if radii.shape != (39,) or not np.all(np.isfinite(radii) & (radii > 0.)):
+        raise ValueError('Expected the 39 frozen positive construction radii')
+    odd_total = np.zeros(39)
+    even_total = np.zeros(39)
+    result = []
+    for observation, frame in enumerate(frames, 1):
+        cell = next(c for c in frame['conditions']
+                    if c['selector'] == selector and c['retention'] == retention)
+        series = frame['unique_subsets'][cell['subset_sha256']]['variants'].get(mode)
+        if series is None:
+            return {'defined_prefixes': result, 'first_undefined_observation': observation}
+        odd_total += frame['features'] * np.asarray(series['odd'])
+        even_total += frame['features'] * np.asarray(series['even'])
+        if observation in PREFIXES:
+            odd = odd_total / observation
+            even = even_total / observation
+            margin = even - 2 * np.abs(odd) / radii
+            result.append({'observations': observation, 'odd': odd.tolist(), 'even': even.tolist(),
+                           'minimum_margin': float(margin.min()),
+                           'positive_directions': int(np.count_nonzero(margin > 0))})
+    return {'defined_prefixes': result, 'first_undefined_observation': None}

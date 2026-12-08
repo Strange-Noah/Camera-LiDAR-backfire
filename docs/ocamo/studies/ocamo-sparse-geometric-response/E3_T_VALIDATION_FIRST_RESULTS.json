@@ -4,7 +4,7 @@
     "1": 5006
   },
   "historical_test_locked": true,
-  "matched_native_scope": "Track 001, T1, five existing shared banks only",
+  "matched_native_scope": "Track 001, T1 and T2 only on the exact original T1 subset identity",
   "rows": [
     {
       "bank_errors_deg": [
@@ -204,6 +204,13 @@
         null,
         null
       ],
+      "matched_native_subset_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
       "median_frame_min_margin": -26375.336074804276,
       "ratio": 0.01,
       "selector": "T1",
@@ -228,6 +235,13 @@
         0.004999999999998991,
         0.004999999999997889,
         0.004999999999999004
+      ],
+      "matched_native_subset_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
       ],
       "median_frame_min_margin": -11610.230877556089,
       "ratio": 0.05,
@@ -254,6 +268,13 @@
         0.005000000000000188,
         0.0050000000000002135
       ],
+      "matched_native_subset_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
       "median_frame_min_margin": 50.12183098523633,
       "ratio": 0.1,
       "selector": "T1",
@@ -279,6 +300,13 @@
         0.0050000000000002135,
         0.0050000000000002135
       ],
+      "matched_native_subset_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
       "median_frame_min_margin": -47.78517656771055,
       "ratio": 0.2,
       "selector": "T1",
@@ -304,6 +332,13 @@
         0.0050000000000002135,
         0.0050000000000002135
       ],
+      "matched_native_subset_frames": [
+        0,
+        9,
+        19,
+        29,
+        39
+      ],
       "median_frame_min_margin": -47.78517656771055,
       "ratio": 0.5,
       "selector": "T1",
@@ -322,6 +357,8 @@
       "bank_hits_0_5_deg": 5,
       "held_correct": 3976,
       "held_total": 5120,
+      "matched_f4_bank_errors_deg": [],
+      "matched_native_subset_frames": [],
       "median_frame_min_margin": -29532.48179284988,
       "ratio": 0.01,
       "selector": "T2",
@@ -340,6 +377,8 @@
       "bank_hits_0_5_deg": 5,
       "held_correct": 4960,
       "held_total": 5120,
+      "matched_f4_bank_errors_deg": [],
+      "matched_native_subset_frames": [],
       "median_frame_min_margin": -82.55251459868589,
       "ratio": 0.05,
       "selector": "T2",
@@ -358,6 +397,14 @@
       "bank_hits_0_5_deg": 5,
       "held_correct": 5006,
       "held_total": 5120,
+      "matched_f4_bank_errors_deg": [
+        0.005000000000000188,
+        0.0050000000000002135
+      ],
+      "matched_native_subset_frames": [
+        29,
+        39
+      ],
       "median_frame_min_margin": -47.785176567670305,
       "ratio": 0.1,
       "selector": "T2",
@@ -376,6 +423,18 @@
       "bank_hits_0_5_deg": 5,
       "held_correct": 5006,
       "held_total": 5120,
+      "matched_f4_bank_errors_deg": [
+        8.889920592384517e-16,
+        0.0050000000000002135,
+        0.0050000000000002135,
+        0.0050000000000002135
+      ],
+      "matched_native_subset_frames": [
+        0,
+        19,
+        29,
+        39
+      ],
       "median_frame_min_margin": -47.78517656771055,
       "ratio": 0.2,
       "selector": "T2",
@@ -394,6 +453,18 @@
       "bank_hits_0_5_deg": 5,
       "held_correct": 5006,
       "held_total": 5120,
+      "matched_f4_bank_errors_deg": [
+        8.889920592384517e-16,
+        8.889920592384517e-16,
+        0.0050000000000002135,
+        0.0050000000000002135
+      ],
+      "matched_native_subset_frames": [
+        0,
+        19,
+        29,
+        39
+      ],
       "median_frame_min_margin": -47.78517656771055,
       "ratio": 0.5,
       "selector": "T2",

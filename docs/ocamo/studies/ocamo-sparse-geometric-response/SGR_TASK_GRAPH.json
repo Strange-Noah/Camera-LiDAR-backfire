@@ -7147,9 +7147,11 @@
         "e4.benchmark"
       ],
       "historical_test": "LOCKED",
-      "independent_extension_and_cumulative": "FULL_SUPPLEMENT_NOT_YET_ACCEPTED",
+      "independent_extension_and_cumulative": "ARCHIVED_CONSTRUCTION_PREFIXES_ACCEPTED_FOR_TWO_TRACKS; PHYSICAL_BANK_AND_HELD_OUT_PENDING",
+      "latest_static_stage_report": "E3_T_VALIDATION_FIRST_RESULTS.md",
+      "mandatory_dynamic_condition_roster": "execution/e3_t_condition_roster.py",
       "t7": "WAITING_FOR_VALIDATION_SELECTION",
-      "timed_replay": "ADAPTER_IMPLEMENTED_REAL_ACCEPTANCE_PENDING",
+      "timed_replay": "E3_T_ADAPTER_IMPLEMENTED_MATCHED_END_TO_END_NOT_ACCEPTED",
       "validation_local_shared_bank": {
         "retentions": [
           0.01,
@@ -7168,7 +7170,7 @@
           "T6"
         ],
         "shared_banks": 120,
-        "status": "READY_WHEN_RESERVED_CPU_FREE",
+        "status": "QUEUE_ACTIVE",
         "trajectories": 24
       }
     }

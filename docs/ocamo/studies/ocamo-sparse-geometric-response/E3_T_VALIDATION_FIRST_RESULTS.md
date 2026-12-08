@@ -23,7 +23,7 @@ The full Oracle achieves 95.04% held-out correctness. At 1%, T2 retains more Ora
 
 ## Direct comparison with the re-solved native F4 Oracle
 
-Trajectory 001 is the first independently available exact-subset comparison for T1. The raw truncated and re-solved variants use the same feature identities and five shared Banks. Trajectory 000 has no matched native F4 receipt. This comparison does not use T1 re-solved weights as a proxy for T2.
+Trajectory 001 is the first independently available exact-subset comparison for T1. The raw truncated and re-solved variants use the same feature identities and five shared Banks. Trajectory 000 has no matched native F4 receipt. For T2, an existing re-solved model is reused only on frames where the ordered feature-set hash exactly matches T1.
 
 | Retention | T1 raw Bank hits | Native F4 Bank hits | Median SO(3) error, raw | Median SO(3) error, F4 |
 | ---: | ---: | ---: | ---: | ---: |
@@ -33,7 +33,7 @@ Trajectory 001 is the first independently available exact-subset comparison for 
 | 20% | 5/5 | 5/5 | 0.005° | 0.005° |
 | 50% | 5/5 | 5/5 | 0.005° | 0.000° |
 
-At 1% there is no accepted same-subset native F4 weight vector on these five Bank frames. Best candidates from the relaxed LP/QP variants are separate controls. Cross-trajectory conclusions, same-subset T2 re-solving, paired population statistics, and online deployment performance remain pending.
+At 1% there is no accepted same-subset native F4 weight vector on these five Bank frames. Best candidates from the relaxed LP/QP variants are separate controls. For T2, the exact subset comparison is available on 2/5 Bank frames at 10% (29 and 39) and on 4/5 frames at 20% and 50% (0, 19, 29 and 39). Raw T2 and re-solved F4 hit all of those matched Banks in each case. At 1% and 5%, none of the feature sets match. New solves on the unmatched T2 subsets, population-level paired statistics, and online deployment performance remain pending.
 
 ## Numerical conventions
 
@@ -42,3 +42,8 @@ Positive scalar multiplication preserves exact signs and candidate ordering. Und
 Weight-domain reports record the sum residual and bound violations independently for the full target mass N and subset target mass M. Satisfying one sum constraint does not certify the other or the F4 bias and geometry constraints.
 
 [Machine-readable data](E3_T_VALIDATION_FIRST_RESULTS.json) includes exact fractions, errors, and identities of the verified raw R2 objects. Direct matched Bank data are indexed in the R2 continuation.
+
+
+## Construction response under accumulation
+
+[Construction prefix results](E3_T_CUMULATIVE_CONSTRUCTION.json) retain the first two trajectories, the full Oracle, T1/T2, five retention ratios and four truncation weight treatments. The reducer recovers the original summed loss response before averaging over observations 1, 5, 10, 20 and 40. This preserves the original cross-frame mass convention. The signed construction trajectories do not establish cumulative held-out accuracy, best cumulative Bank candidates or online recovery.
