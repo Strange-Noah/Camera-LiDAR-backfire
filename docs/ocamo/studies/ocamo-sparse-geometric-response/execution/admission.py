@@ -99,6 +99,14 @@ def scoped_coverage(graph, verify, plan_reference):
             if not any(row.get('coordinates',{}).get('scope')=='E3-T'
                        for row in plan['families'][family]):
                 raise ValueError('Expected roster omits the E3-T conditions of '+family)
+        from e3_t_condition_roster import verify_static_denominator
+        roster=plan.get('validation_track_ids')
+        selectors=plan.get('e3_t_observable_selectors')
+        if not roster or not selectors:
+            raise ValueError('E3-T requires the Validation roster and frozen T7 selector identities')
+        verify_static_denominator(
+            (row['coordinates'] for family in ('e3.local-independent','e3.bank') for row in plan['families'][family]),
+            'Validation',roster,selectors)
     for family,conditions in plan['families'].items():
         index_matrix(conditions,family=family)
     return plan

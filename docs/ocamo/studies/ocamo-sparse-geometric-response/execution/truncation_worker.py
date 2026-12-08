@@ -88,7 +88,17 @@ def execute(track,inputs,restore,check,scales,prior):
                                  'odd':(a.T@cut/n).tolist(),'even':(c.T@cut/n).tolist()}
                         if bank is not None:
                             loss,errs,full=bank
-                            score=loss[:,idx]@values
+                            if mode=='raw' and j==n:
+                                score=full
+                            elif label=='T1' and mode=='raw' and 't1_reference' in prior:
+                                accepted=next(x for x in prior['t1_reference']['frames'] if x['frame']==i)
+                                assert accepted['bank_matrix_sha256']==expected
+                                row=next(x for x in accepted['frontier'] if x['fraction']==rho)
+                                score=np.asarray(row['results']['archive_truncated']['loss'],dtype=float)
+                                assert row['retained']==j and score.shape==full.shape
+                                summary['raw_bank_scoring_source']='accepted archive_truncated receipt'
+                            else:
+                                score=loss[:,idx]@values
                             scale=float(values.sum()/local.sum()) if local.sum()>0 and mode in ('mass_m','mass_n') else 1.
                             tol=base_tol*n*scale
                             summary['bank']=bank_scores(loss,errs,full,score,tol,raw=mode=='raw')
