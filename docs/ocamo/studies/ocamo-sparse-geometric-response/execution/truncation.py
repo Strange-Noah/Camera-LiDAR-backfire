@@ -43,6 +43,20 @@ def signed_metrics(raw,n,tolerance):
     return {'correct':int(correct.sum()),'wrong':int(wrong.sum()),'unresolved':int((~(correct|wrong)).sum()),
             'total':len(change)}
 
+def weight_domain(values, target_mass, tolerance_per_feature=2e-7):
+    """Test the specified sum and cap, independent of any F4 geometry."""
+    values = np.asarray(values, dtype=np.float64)
+    mass_residual = float(values.sum() - target_mass)
+    lower_excess = max(0., -float(values.min(initial=0.)))
+    upper_excess = max(0., float(values.max(initial=0.)) - 4.)
+    mass_tolerance = tolerance_per_feature * target_mass
+    return {'target_mass': target_mass, 'signed_mass_residual': mass_residual,
+            'mass_tolerance': mass_tolerance, 'bound_tolerance': tolerance_per_feature,
+            'lower_excess': lower_excess, 'upper_excess': upper_excess,
+            'feasible': abs(mass_residual) <= mass_tolerance
+            and max(lower_excess, upper_excess) <= tolerance_per_feature}
+
+
 def margin_certificate(full,kept,a,c,radius):
     old_a=a.T@full; old_c=c.T@full
     cut_a=a.T@kept; cut_c=c.T@kept

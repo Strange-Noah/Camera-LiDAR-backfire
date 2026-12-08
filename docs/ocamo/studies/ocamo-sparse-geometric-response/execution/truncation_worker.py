@@ -2,7 +2,7 @@
 import gzip,hashlib,io,json,tarfile
 import numpy as np
 from scipy.spatial.transform import Rotation
-from truncation import RATIOS,ranked_conditions,variants,signed_metrics,margin_certificate,bank_scores
+from truncation import RATIOS,ranked_conditions,variants,signed_metrics,margin_certificate,bank_scores,weight_domain
 
 
 def execute(track,inputs,restore,check,scales,prior):
@@ -104,6 +104,22 @@ def execute(track,inputs,restore,check,scales,prior):
                                  'positive_certified':int(np.sum((measured['old_margin']>probe_threshold)&(measured['lower']>probe_threshold))) if mode=='raw' else None,
                                  'positive_retained':int(np.sum((measured['old_margin']>probe_threshold)&(margins>probe_threshold))),
                                  'odd':(a.T@cut/n).tolist(),'even':(c.T@cut/n).tolist()}
+                        # Fixed tolerance is in the original per-feature loss units.
+                        # Rescale the tolerance only for positive scalar multiples of raw weights.
+                        summary['fixed_physical_tolerance'] = base_tol
+                        if mode == 'projected':
+                            summary['signed_scale_equivalent'] = {'status': 'NOT_APPLICABLE_PROJECTED'}
+                        else:
+                            multiplier = float(values.sum() / local.sum()) if mode != 'raw' else 1.
+                            scaled_tolerance = base_tol * multiplier
+                            summary['signed_scale_equivalent'] = {
+                                'status': 'DEFINED', 'multiplier': multiplier,
+                                'tolerance': scaled_tolerance,
+                                'construction': signed_metrics(cm, n, scaled_tolerance),
+                                'held_out': signed_metrics(hm, n, scaled_tolerance)}
+                        summary['weight_domains'] = {
+                            'full_population': weight_domain(cut, n),
+                            'subset': weight_domain(values, j)}
                         average_a=(a.T@cut)/n
                         average_c=(c.T@cut)/n
                         gamma=float(average_c.min())
@@ -135,5 +151,6 @@ def execute(track,inputs,restore,check,scales,prior):
                 targets.append({'selector':label,'retention':rho,'subset_sha256':key})
         out.append({'frame':i,'features':n,'full_construction':signed_metrics(full_con,n,base_tol),
                     'full_held':signed_metrics(full_held,n,base_tol),'full_min_margin':float(geo_full['margin'].min()),
+                    'oracle_weight_domain':weight_domain(w, n),
                     'conditions':targets,'unique_subsets':dedup,'historical_test_opened':False})
     return out
