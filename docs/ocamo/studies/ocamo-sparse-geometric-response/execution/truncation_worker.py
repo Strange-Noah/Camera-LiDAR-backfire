@@ -5,6 +5,27 @@ from scipy.spatial.transform import Rotation
 from truncation import RATIOS,ranked_conditions,variants,signed_metrics,margin_certificate,bank_scores,weight_domain
 
 
+def frozen_t7_rankings(ids, frame, selectors):
+    """Reuse a legal pose's rank prefixes under independently frozen selector names."""
+    digest=hashlib.sha256(json.dumps(list(map(str,ids))).encode()).hexdigest()
+    if digest!=frame['ordered_feature_identity_sha256']:
+        raise ValueError('T7 frame feature identity differs from the E2 receipt')
+    n=len(ids)
+    target=int(np.ceil(.5*n))
+    result={}
+    for name in selectors:
+        rank=np.asarray(frame['t7_candidate_rank_prefixes'][name])
+        if (not np.issubdtype(rank.dtype,np.integer) or rank.shape!=(target,)
+                or np.unique(rank).size!=target or np.any(rank<0) or np.any(rank>=n)):
+            raise ValueError('T7 rank prefix is incomplete or invalid')
+        # The only frozen row above 50% includes all features, so suffix order
+        # has no effect on any condition.
+        rest=np.ones(n,dtype=bool)
+        rest[rank]=False
+        result['T7-'+name]=np.r_[rank,np.flatnonzero(rest)]
+    return result
+
+
 def execute(track,inputs,restore,check,scales,prior):
     radii=np.repeat(np.deg2rad([.01,.1,.5]),13)
     held_radii=np.repeat(np.deg2rad([.005,.05,.25,1.]),16)
@@ -51,7 +72,18 @@ def execute(track,inputs,restore,check,scales,prior):
         norm=float(np.linalg.norm(full_q))
         full_con=np.tensordot(w,con,axes=1).ravel()
         full_held=np.tensordot(w,held,axes=1).ravel()
-        priority=ranked_conditions(ids,q,w,gt_loss)
+        if 't7_selection' in prior:
+            selection=prior['t7_selection']
+            e2=prior['t7_e2_receipt']
+            assert selection['status']=='VALIDATION_SELECTION_FROZEN'
+            assert selection['historical_test_used'] is False and e2['partition']=='validation'
+            labels=selection['observable_selectors']
+            assert labels and len(labels)==len(set(labels))
+            matched=e2['frames'][i]
+            assert matched['frame']==i
+            priority=frozen_t7_rankings(ids,matched,labels)
+        else:
+            priority=ranked_conditions(ids,q,w,gt_loss)
         bank=None
         if f'sgr-bank-{i:02}' in prior:
             with tarfile.open(prior[f'sgr-bank-{i:02}']) as bundle:

@@ -1,5 +1,6 @@
 """Train-only selector controls and held-back GT scores on four legal pose streams."""
 from collections import defaultdict
+from hashlib import sha256
 import json
 import os
 from time import perf_counter
@@ -158,7 +159,13 @@ def pilot(track,check,commit,frames,causal,predictor,runtime,frozen_data,edge_ra
                 geometry[str(rho)]={'absolute_gradient_axis_mass':abs(gradient[keep]).sum(axis=0).tolist(),
                     'net_gradient_cosine':float((g0@gs)/denom) if denom else None,
                     'signed_hessian_eigenvalues':np.linalg.eigvalsh(hessian[keep].sum(axis=0)).tolist()}
-            group_results.append({'frame':i,'feature_count':len(ids),'visibility_count':int(visible.sum()),
+            # Retain only the potentially reused T7 prefix. The integer positions
+            # are meaningful only after the ordered feature identity is verified.
+            keep_count=int(np.ceil(.50*len(ids)))
+            identity=sha256(json.dumps(list(map(str,ids))).encode()).hexdigest()
+            prefixes={key:r[:keep_count].tolist() for key,r in ranked.items()}
+            group_results.append({'t7_candidate_rank_prefixes':prefixes,
+                    'ordered_feature_identity_sha256':identity,'frame':i,'feature_count':len(ids),'visibility_count':int(visible.sum()),
                     'e1_observable_concentration':concentration_rows,'e1_analytic_coverage':geometry,
                     'gt_construction_response_zero_count':int(np.sum(truth==0)),
                     'visibility_domain_unobservable_counts':{k:int((~v).sum()) for k,v in masks.items()
