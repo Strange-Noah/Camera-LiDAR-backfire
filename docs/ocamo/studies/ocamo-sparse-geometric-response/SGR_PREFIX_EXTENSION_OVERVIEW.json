@@ -1,0 +1,120 @@
+{
+  "extension": {
+    "T2_raw:0.05": {
+      "banks": 120,
+      "common_extension_strict_near": 116,
+      "lost_positive_witness_on_common_extension": 2,
+      "original_strict_near": 118,
+      "own_extension_strict_near": 116
+    },
+    "T2_raw:0.1": {
+      "banks": 120,
+      "common_extension_strict_near": 114,
+      "lost_positive_witness_on_common_extension": 1,
+      "original_strict_near": 115,
+      "own_extension_strict_near": 114
+    }
+  },
+  "extension_source": {
+    "bytes": 10606,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_TRUNCATED_EXTENSION_QUEUE_83054a6a184e.json",
+    "sha256": "83054a6a184e4d56c1818d7bcd4c74d1bed80fec6ba56a0eba72691aac3ab913"
+  },
+  "prefix": {
+    "T2:0.05:1": {
+      "held_correct": 2957,
+      "held_total": 3072,
+      "shared_bank_hit": 24,
+      "tracks": 24
+    },
+    "T2:0.05:10": {
+      "held_correct": 3058,
+      "held_total": 3072,
+      "shared_bank_hit": 24,
+      "tracks": 24
+    },
+    "T2:0.05:20": {
+      "held_correct": 3066,
+      "held_total": 3072,
+      "shared_bank_hit": 24,
+      "tracks": 24
+    },
+    "T2:0.05:40": {
+      "held_correct": 3066,
+      "held_total": 3072,
+      "shared_bank_hit": 24,
+      "tracks": 24
+    },
+    "T2:0.05:5": {
+      "held_correct": 3059,
+      "held_total": 3072,
+      "shared_bank_hit": 24,
+      "tracks": 24
+    },
+    "T2:0.1:1": {
+      "held_correct": 2978,
+      "held_total": 3072,
+      "shared_bank_hit": 23,
+      "tracks": 24
+    },
+    "T2:0.1:10": {
+      "held_correct": 3068,
+      "held_total": 3072,
+      "shared_bank_hit": 24,
+      "tracks": 24
+    },
+    "T2:0.1:20": {
+      "held_correct": 3071,
+      "held_total": 3072,
+      "shared_bank_hit": 24,
+      "tracks": 24
+    },
+    "T2:0.1:40": {
+      "held_correct": 3071,
+      "held_total": 3072,
+      "shared_bank_hit": 24,
+      "tracks": 24
+    },
+    "T2:0.1:5": {
+      "held_correct": 3064,
+      "held_total": 3072,
+      "shared_bank_hit": 24,
+      "tracks": 24
+    },
+    "full:1:1": {
+      "held_correct": 2978,
+      "held_total": 3072,
+      "shared_bank_hit": 23,
+      "tracks": 24
+    },
+    "full:1:10": {
+      "held_correct": 3068,
+      "held_total": 3072,
+      "shared_bank_hit": 24,
+      "tracks": 24
+    },
+    "full:1:20": {
+      "held_correct": 3071,
+      "held_total": 3072,
+      "shared_bank_hit": 24,
+      "tracks": 24
+    },
+    "full:1:40": {
+      "held_correct": 3071,
+      "held_total": 3072,
+      "shared_bank_hit": 24,
+      "tracks": 24
+    },
+    "full:1:5": {
+      "held_correct": 3064,
+      "held_total": 3072,
+      "shared_bank_hit": 23,
+      "tracks": 24
+    }
+  },
+  "prefix_source": {
+    "bytes": 11147,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_E3_T_PHYSICAL_PREFIX_QUEUE_cbf2ffa00701.json",
+    "sha256": "cbf2ffa007018387681748273e4600db662e6a6eb788ad3ecaa10f17d953dd6b"
+  }
+}
