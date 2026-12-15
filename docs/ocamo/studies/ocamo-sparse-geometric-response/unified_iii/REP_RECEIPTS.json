@@ -1,0 +1,32 @@
+{
+  "status": "REPRESENTATIVE_VALIDATION_ONLY",
+  "test_locked": true,
+  "source": "1ec795466cf25333dcd4292e8364b04d43b56e35",
+  "accepted": {
+    "key": "projects/ocamo/sparse-geometric-response/SGR_UIII_REPRESENTATIVES_ACCEPTANCE_24621add4710.json",
+    "bytes": 2474,
+    "sha256": "24621add471029e801f9b9d433ea2ec69fcd5d4cfc8d85227597c47949d6ef12"
+  },
+  "private_r2_snapshot": {
+    "key": "projects/ocamo/sparse-geometric-response/SGR_UIII_CONTINUATION_3c3cb055f555.json",
+    "bytes": 12914,
+    "sha256": "3c3cb055f555b671a59d586fa81cbff0846f5a6194fc8d44e946555bc9afbed7"
+  },
+  "bucket": "ocamo-research",
+  "restore": "Authorized account only. Verify bytes and sha256 of accepted before parsing. Each results entry links a batch manifest. See private_r2_snapshot refs.latest for per-track hashes. Verify each gzip before decoding. No Test assets.",
+  "sha256": {
+    "rep_matrix.csv": "6c071291f4cd34d615a627c6502da6fe95075296503aafccd43ef3e9a9b42af7",
+    "rep_000.csv": "c11218ff56a284d4b142be63b0d87e3275fbd58e26d4c8de5a0d5e0c657c83aa",
+    "rep_006.csv": "0a082558d941a2fc25a5ed99707ffa6a392c6fc812ffb835048a386faed78a6c",
+    "rep_012.csv": "3e19c1f5ea330eff5b45a85736a5ae9087fbb536f5e7c6c6515be54592d4dd4f",
+    "rep_018.csv": "f00c53d6060c59c1aebafbb9bc75b1546d65753bd2e20a49fac35407b567c3d0",
+    "D_matched.csv": "50aff14ae2dcc1ce214a1f373b466971e08b60f1a29cd743d898baeb2ce9e33b",
+    "D_by_track.csv": "44cf3d0524b3184b65d6f1f8d0fa71a2451b5e85d5642b5d3023cc542102bb11",
+    "III_interactions.csv": "4a0a61a46b60e5c9a10008bf4116a1c96105db8db2944dd95646cc457b534338",
+    "rep_head_identity.csv": "a0984df0b0a323aa4c2fc2ac4dca859dcb5d88a6542e373132bfa3dffc396151",
+    "aux_curves.csv": "274912b8bcd809e0b1f87b25ab357a19f1bafeb8ef09979d0376fb2eea5479cb",
+    "REPRESENTATIVE_READBACK.md": "5a01b4dbbc5924a60ca71cbaf745b5b1e35071dac9e52fc9bb7dfad128cab4cf",
+    "rep_configs.json": "7b79fa7873a2bffacbf0224669d9b25498e6ed0cf6c96c61722f99aa780e6d6f",
+    "representatives.py": "d29648ed1148dc25526c4a0379910b93a16d2fa1ad426a090df878717978d024"
+  }
+}
