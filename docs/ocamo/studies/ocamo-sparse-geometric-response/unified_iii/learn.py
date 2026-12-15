@@ -98,7 +98,7 @@ def train(data,name,seed,save,gate=None):
  rng=np.random.default_rng(seed+1);best=np.inf;history=[]
  for epoch in range(4):
   train_loss=[];dev=[];info=[];t0=time.monotonic();grad=[]
-  for i in [*rng.permutation(72),*range(72,84)]:
+  for i in [*rng.permutation(72).tolist(),*range(72,84)]:
    opt.zero_grad(set_to_none=True);total=0.
    with torch.set_grad_enabled(i<72):
     for j,item in enumerate(data[i]):

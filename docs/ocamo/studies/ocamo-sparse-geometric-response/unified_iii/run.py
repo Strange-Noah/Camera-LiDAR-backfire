@@ -56,15 +56,18 @@ def replay(frames,a,nets,norm,teacher=None):
  for j,f0 in enumerate(frames):
   shift={'jump':3.*(j>=20),'drift':.1*j,'repeat':3.*(j>=14)-5.*(j>=28)}.get(stress,0.)
   obs=f0.x if shift==0 else R.from_rotvec(np.deg2rad([0,shift,0])).apply(f0.x)
+  tree_origin=a.get('origin')=='tree_ready'
+  if tree_origin:cache=cKDTree(f0.edge)
   tick=now();b=a['clock'];credit=a['state']!='fixed'
   if credit:
    balance=min(.05,balance+.023165933)
    budget=max(0,min(balance,{'flat':.023165933,'period':.05 if j%4==3 else .01422,'dynamic':.05 if not rows or rows[-1]['motion']>a['trigger'] or not rows[-1]['fresh'] else .01422}.get(a['state'],0)))
   else:budget=np.inf if b=='calls' else b/1000
   dispatched=now();start=tick;cpu0=time.process_time();end=start+budget;old=state.copy()
-  f=NS(x=obs,K=f0.K,size=f0.size,tree=cKDTree(f0.edge),ids=f0.ids)
+  f=NS(x=obs,K=f0.K,size=f0.size,tree=cache if tree_origin else cKDTree(f0.edge),ids=f0.ids)
   built=now()
-  if built+a.get('reserve_select',0)<end:
+  reserve=a.get('reserve_select',0) if a['model'] not in ('full','visible','original','random') else 0
+  if built+reserve<end:
    sp=select(f,old,a,nets,norm,teacher[j] if teacher is not None else None)
    if stress=='weak' and 12<=j<20:
     ix,w,c,x,r=sp;sp=ix[::10],w[::10],c,x[::10],r
@@ -76,7 +79,7 @@ def replay(frames,a,nets,norm,teacher=None):
   if fresh:state=win
   finished=now();cpu=time.process_time()-cpu0
   if credit:balance-=finished-start
-  r.update(acceptances=[q[5]+prepared-start for q in r['trials'] if q[6]],first_candidate=(r['trials'][0][5]+prepared-start if r['trials'] else None),reissued=bool(fresh and np.array_equal(old,state)),policy_time=dispatched-tick,deadline=('credit' if credit else 'strict' if b!='calls' else 'calls'),j=j,shift=shift,before=old,theta=state.copy(),fresh=fresh,motion=np.rad2deg(np.linalg.norm(state-old)),arrival=f0.time,tree=built-start,prepared=prepared-start,setup=prepared-built,publication=pub-start if fresh else None,returned=finished-start,cpu_total=cpu,budget=budget if np.isfinite(budget) else None,over=finished>end,debt=balance,tree_ready=finished-built)
+  r.update(edge_clock=not tree_origin,acceptances=[q[5]+prepared-start for q in r['trials'] if q[6]],first_candidate=(r['trials'][0][5]+prepared-start if r['trials'] else None),reissued=bool(fresh and np.array_equal(old,state)),policy_time=dispatched-tick,deadline=('credit' if credit else 'strict' if b!='calls' else 'calls'),j=j,shift=shift,before=old,theta=state.copy(),fresh=fresh,motion=np.rad2deg(np.linalg.norm(state-old)),arrival=f0.time,tree=built-start,prepared=prepared-start,setup=prepared-built,publication=pub-start if fresh else None,returned=finished-start,cpu_total=cpu,budget=budget if np.isfinite(budget) else None,over=finished>end,debt=balance,tree_ready=finished-built)
   rows.append(r)
  return rows
 def run(job,paths):
@@ -124,6 +127,11 @@ def run(job,paths):
   if a['model']!='T2':continue
   t=replay(frames,a,nets,norm,ts if a['model']=='T2' else None)
   result['cases'].append(dict(a=a,trace=t))
+ if job['stage']=='switch':
+  from switch_check import diagnose
+  prior=json.loads(gzip.decompress(paths['trace'].read_bytes()))
+  assert prior['input']==result['input'] and prior['i']==job['i']
+  result['switch']=diagnose(frames,nets,norm,ts,prior,truth)
  if job['stage']=='B':
   from bench_joint import paired
   result['paired'],result['bank']=paired(frames,nets,norm,ts,ww,qref,truth)

@@ -1,0 +1,133 @@
+{
+  "access": "OCaMo private R2 access only. Verify SHA-256 of raw bytes before parsing. CSV files here use LF. See VALIDATION_ABC.md.",
+  "entry": {
+    "uri": "s3://ocamo-research/projects/ocamo/sparse-geometric-response/SGR_UIII_CONTINUATION_ccf54743cd45.json",
+    "key": "projects/ocamo/sparse-geometric-response/SGR_UIII_CONTINUATION_ccf54743cd45.json",
+    "bytes": 7469,
+    "sha256": "ccf54743cd4537fce92421902c6fbe3f5b89e590a46e698113ad25fdc51a9020"
+  },
+  "status": "VALIDATION_PARTIAL",
+  "Historical_Test": "locked",
+  "batches": {
+    "frames": {
+      "accepted": 84,
+      "complete": true,
+      "temporary_grant_removed": true,
+      "code": {
+        "core.py": "b8a8d56e73546ceb61c0f5af0277230fc757c2fbec13d95c6ff71296b1bf45c8",
+        "isolate.py": "38b2479687f4c7197cd5808d290de79329e50bdc76ee3c79147ff63ac1a058ca",
+        "original.py": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b",
+        "physical.py": "134a8b6e1eac250be66e6cca2779eb0b9ec710fa17965e5bb1192e02a735abb4",
+        "run.py": "71b24fd92dfb7d98afff80b4d93abd15488738a4ec0a3fbfd17f18d41948354b",
+        "sgr_pilot.py": "8112f96dcfa774da77501d15547c2356c095297bc5c83274ace6cc5f8d2a3a48",
+        "spec.py": "199b53d9a489b40ce322b7217260daabae673e5b09127e55542bcc2e77611bdf",
+        "trainset.py": "5d8acb888a294ffc53adc93df51694c96e92c72e42faddb6b77fc511e3197938",
+        "truncation.py": "4139010de49327586a25a20ebedfb895ad70b77b4d11d35a8656dd6bb99d29d3"
+      },
+      "private_batch_sha256": "548e63ea3053b94ca3a92ed26800695dbe341e6363763e7c54259ef673cbbfb2"
+    },
+    "repa": {
+      "accepted": 4,
+      "complete": true,
+      "temporary_grant_removed": true,
+      "code": {
+        "core.py": "90323a5b7140637135904cafa417278b67eb19bb499f9ab6a92d79d9cdcc42ff",
+        "isolate.py": "38b2479687f4c7197cd5808d290de79329e50bdc76ee3c79147ff63ac1a058ca",
+        "original.py": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b",
+        "physical.py": "134a8b6e1eac250be66e6cca2779eb0b9ec710fa17965e5bb1192e02a735abb4",
+        "run.py": "6f314e319ca93ede5c2ea26faeee07996ed34d66d78ccfa2d413b01396ca2711",
+        "sgr_pilot.py": "8112f96dcfa774da77501d15547c2356c095297bc5c83274ace6cc5f8d2a3a48",
+        "spec.py": "440075776822e7eba46ad17becf928bb2f9bf06f4ba78d5a85c830b36f242f18",
+        "truncation.py": "4139010de49327586a25a20ebedfb895ad70b77b4d11d35a8656dd6bb99d29d3"
+      },
+      "private_batch_sha256": "1d5cf97405710dde30e12c14122665e8a36129a3ff4d1e32b051e44924dce179"
+    },
+    "exta": {
+      "accepted": 20,
+      "complete": true,
+      "temporary_grant_removed": true,
+      "code": {
+        "core.py": "90323a5b7140637135904cafa417278b67eb19bb499f9ab6a92d79d9cdcc42ff",
+        "isolate.py": "38b2479687f4c7197cd5808d290de79329e50bdc76ee3c79147ff63ac1a058ca",
+        "original.py": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b",
+        "physical.py": "134a8b6e1eac250be66e6cca2779eb0b9ec710fa17965e5bb1192e02a735abb4",
+        "run.py": "6f314e319ca93ede5c2ea26faeee07996ed34d66d78ccfa2d413b01396ca2711",
+        "sgr_pilot.py": "8112f96dcfa774da77501d15547c2356c095297bc5c83274ace6cc5f8d2a3a48",
+        "spec.py": "440075776822e7eba46ad17becf928bb2f9bf06f4ba78d5a85c830b36f242f18",
+        "truncation.py": "4139010de49327586a25a20ebedfb895ad70b77b4d11d35a8656dd6bb99d29d3"
+      },
+      "private_batch_sha256": "f3e30152be14dfc89400ba9dc4eacdd9154e5109edaf45dee3d878d1f88d0817"
+    },
+    "repb": {
+      "accepted": 4,
+      "complete": true,
+      "temporary_grant_removed": true,
+      "code": {
+        "bench_joint.py": "6a7021fc2471bbba0baaaa79a9097aa9ce42230d5ddfee57bb9eca95f1ecaf95",
+        "core.py": "b8a8d56e73546ceb61c0f5af0277230fc757c2fbec13d95c6ff71296b1bf45c8",
+        "isolate.py": "38b2479687f4c7197cd5808d290de79329e50bdc76ee3c79147ff63ac1a058ca",
+        "original.py": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b",
+        "physical.py": "134a8b6e1eac250be66e6cca2779eb0b9ec710fa17965e5bb1192e02a735abb4",
+        "run.py": "71b24fd92dfb7d98afff80b4d93abd15488738a4ec0a3fbfd17f18d41948354b",
+        "sgr_pilot.py": "8112f96dcfa774da77501d15547c2356c095297bc5c83274ace6cc5f8d2a3a48",
+        "spec.py": "199b53d9a489b40ce322b7217260daabae673e5b09127e55542bcc2e77611bdf",
+        "truncation.py": "4139010de49327586a25a20ebedfb895ad70b77b4d11d35a8656dd6bb99d29d3"
+      },
+      "private_batch_sha256": "e9b6905dbde9064bd5aee8e685b69c3fe4fca627eadddd33abce058bd41685d4"
+    },
+    "repc": {
+      "accepted": 4,
+      "complete": true,
+      "temporary_grant_removed": true,
+      "code": {
+        "core.py": "4867187835935690668514599ca118022bb51e5439fcfc77cd841004ba11a186",
+        "isolate.py": "38b2479687f4c7197cd5808d290de79329e50bdc76ee3c79147ff63ac1a058ca",
+        "original.py": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b",
+        "physical.py": "134a8b6e1eac250be66e6cca2779eb0b9ec710fa17965e5bb1192e02a735abb4",
+        "run.py": "5cc51135d5c03a2be49e3e80e5ff5daed4b6a630778bb3b3137221aa616901cd",
+        "sgr_pilot.py": "8112f96dcfa774da77501d15547c2356c095297bc5c83274ace6cc5f8d2a3a48",
+        "spec.py": "30ab6c625fe4b95d5ca229d35a37b66926801e148ca82f68e781405c4b75615d",
+        "truncation.py": "4139010de49327586a25a20ebedfb895ad70b77b4d11d35a8656dd6bb99d29d3"
+      },
+      "private_batch_sha256": "f09beaf5d8347828e07ba686226fb419ca02c770d127a4231285b19789fce44f"
+    },
+    "switch": {
+      "accepted": 4,
+      "complete": true,
+      "temporary_grant_removed": true,
+      "code": {
+        "core.py": "4867187835935690668514599ca118022bb51e5439fcfc77cd841004ba11a186",
+        "isolate.py": "38b2479687f4c7197cd5808d290de79329e50bdc76ee3c79147ff63ac1a058ca",
+        "original.py": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b",
+        "physical.py": "134a8b6e1eac250be66e6cca2779eb0b9ec710fa17965e5bb1192e02a735abb4",
+        "run.py": "92b6d3743ba556117b1c539757ca6219441e0cc80c69fc447164f22796928185",
+        "sgr_pilot.py": "8112f96dcfa774da77501d15547c2356c095297bc5c83274ace6cc5f8d2a3a48",
+        "spec.py": "30ab6c625fe4b95d5ca229d35a37b66926801e148ca82f68e781405c4b75615d",
+        "switch_check.py": "025a6cab092c0d99faec598574e0656b78a8e1aa3ace339f4a9023c9cfdda430",
+        "truncation.py": "4139010de49327586a25a20ebedfb895ad70b77b4d11d35a8656dd6bb99d29d3"
+      },
+      "private_batch_sha256": "1fa7a73e70f1ca7dbc366c490006186f6d6dd5337022ec086662582f46fab6ec"
+    }
+  },
+  "sha256": {
+    "abc.py": "8d991e135644da78f92d2546f422ee02104d86c769d6d40dfb185d584d8fcf32",
+    "finalstage.py": "c7737fc29f77b4f6114e51b4febf1793246673ca487dee8cee6685f1f67adbf3",
+    "learn.py": "2d4f34621e3c4e9e118f463c3978df20e1e87f18f777890fc0e60c315abc4c12",
+    "run.py": "92b6d3743ba556117b1c539757ca6219441e0cc80c69fc447164f22796928185",
+    "switch_check.py": "025a6cab092c0d99faec598574e0656b78a8e1aa3ace339f4a9023c9cfdda430",
+    "ABC_population.csv": "b7d76bd7ed518adacc33299551ba085e66d838303f537c01e87099f015aa7ce3",
+    "ABC_operators.csv": "83d71d8e1f3596c3e8507fd5008514cc6702faf675a7199a66daf552f65b8d0b",
+    "ABC_anchors.csv": "258c68f92e774fc1a14f559d4226bbd53ed407d7e6d0edb5b93005e01f4085f5",
+    "ABC_scenes.csv": "1a58efe5cc8a229df8329082483a879e246ac0bb876ac2a12684b54e8895d7a5",
+    "ABC_held.csv": "4c81d08761a419064651b1843631e8bd3e2c7d53a6a2742526e159f6bc77e4eb",
+    "NI.csv": "a67e05949ad9963208e3ed5e437df09168d59df6fdc7aa698b0b18e3a99ba19e",
+    "micro.csv": "aecc32571fae39602d9e0c8288d5cc29df0ad7b9db40040fb96eea3a25ee07e7",
+    "parity.csv": "898a7dc05a80f6a2a100b2f2451b1adf6875d6264e583f5956b2c02686e2484d",
+    "fixed_bank.csv": "92c378cb37b38bc5c134f30739256ce841be643415f2e9df5f6018ecead17a9e",
+    "paired_calls.csv": "f71430b5391844592c0c7c9e961d1fe6f8bccf281ba44c156d45e3dafbdf36ac",
+    "paired_23.165933.csv": "0a58e8f57429b08ba7b892a738dd510c6f2a30f76bbc4a6faf7debfa2c269596",
+    "paired_50.csv": "7dcf57e93ea6c86beb98177f8baa71897607decd92b186a61e20bc1f4f34ccbb",
+    "switch_summary.csv": "663432c03389d63210c6c61122c54f958a0933b21a33aa7a926de19c68d491bf",
+    "VALIDATION_ABC.md": "f607b2c49fbee5d79b2a4b02c2f059a7faf8abf4f2978b368732c01bb5b177d2"
+  }
+}
