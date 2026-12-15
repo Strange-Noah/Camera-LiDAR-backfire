@@ -1,0 +1,82 @@
+{
+  "test_locked": true,
+  "phase_iii_frozen": false,
+  "stage": "D Train only",
+  "checkpoint_index": {
+    "key": "projects/ocamo/sparse-geometric-response/SGR_UII_CHECKPOINT_VERIFIED_efcab2f681a9.json",
+    "bytes": 17880,
+    "sha256": "efcab2f681a92efd9f349c772539b5d96a7033e6c4d232ac652457ac4dd46b10"
+  },
+  "fit": {
+    "key": "projects/ocamo/sparse-geometric-response/runs/ocamo-sgr-ii-train-1797349479/0.json.gz",
+    "bytes": 42142,
+    "sha256": "7c69af62ad819e1979038427486059e9836187254de178ae46561f61d5989b9c"
+  },
+  "trial_identity": "44345ceb3fb14cf19285aba57ee6a6894684808f3b1f782f2002ac0152332edc",
+  "registered": {
+    "key": "projects/ocamo/sparse-geometric-response/SGR_UII_REGISTRATION_4f0ac2a90f42.json",
+    "bytes": 428634,
+    "sha256": "4f0ac2a90f42e69f929a6d34fb414d536a938f1f5616a267dd40177bcce70b9c"
+  },
+  "actual_code": {
+    "spec.py": "30ab6c625fe4b95d5ca229d35a37b66926801e148ca82f68e781405c4b75615d",
+    "core.py": "4867187835935690668514599ca118022bb51e5439fcfc77cd841004ba11a186",
+    "run.py": "5cc51135d5c03a2be49e3e80e5ff5daed4b6a630778bb3b3137221aa616901cd",
+    "original.py": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b",
+    "physical.py": "134a8b6e1eac250be66e6cca2779eb0b9ec710fa17965e5bb1192e02a735abb4",
+    "sgr_pilot.py": "8112f96dcfa774da77501d15547c2356c095297bc5c83274ace6cc5f8d2a3a48",
+    "truncation.py": "4139010de49327586a25a20ebedfb895ad70b77b4d11d35a8656dd6bb99d29d3",
+    "isolate.py": "38b2479687f4c7197cd5808d290de79329e50bdc76ee3c79147ff63ac1a058ca",
+    "learn.py": "2d4f34621e3c4e9e118f463c3978df20e1e87f18f777890fc0e60c315abc4c12",
+    "fit.py": "4ed0c07218b4003cdf47fd18287162ef8bf62350017268cfb2fcf8adaf3ffe10",
+    "metrics.py": "2fd22132c4e1b0d84a8a7c1b3fcbe4eaa382143252c2b067c396b0279425e90c",
+    "architecture.py": "9d05ca19178b2eaad39ce74cbd432ffa4c6102368f230a8b4a64940599f136ac"
+  },
+  "recovery": "Private R2 approval required. SHA-256 the index before parsing. checkpoints holds each digest, key and byte count. Fit links the selected model state and per-epoch loss. No Validation metrics are in this file.",
+  "pilot": [
+    [
+      0.7280380129814148,
+      0.34255656599998474,
+      0.06410921365022659
+    ],
+    [
+      0.6860103011131287,
+      0.3111931085586548,
+      0.05557306855916977
+    ]
+  ],
+  "input_isolation_fixture": {
+    "conditions": 45,
+    "frames": 3,
+    "same": "e5f2035f58b7abdb77f8299141bddfed3c6911c2bfbd16e4514e5640c5f9b46a",
+    "changed_offline": true,
+    "source": "synthetic array test only"
+  },
+  "sha256": {
+    "development.py": "f7e1cb8783cd50b7787950520c95cf89898151cb08e3f6b42469500064c4b89d",
+    "finalstage.py": "4898a12754e394500e0d54b83e31faeed36a8d49152f566e3777e12d3cb075c9",
+    "check_reporting.py": "41335858334c4c96f9fbe8169863465770b506ff077de3fda56a3584029624aa",
+    "label_check.py": "37c128ff82f02ac90e7757a4ed45080d917fc1ac7ab59a724fa6300181fd1c6e",
+    "training_review.py": "c63f47a819c9f46ca632f66c12bc1c0db534995f94c135da64f42ab5ec43f540",
+    "train_curves.csv": "aa8df441c6443a1313722f3a03f948c6a5ef7d8999bccd267717e854a8979409",
+    "held_report.py": "b043a309c5211a9b69f30cb83a77b2f827442e795cb4bb8c44b9289f8af76582",
+    "response_check.py": "a382e914aec47afe34d2e504c04775ba609b47489cde92a3eab199d16ab3b5eb",
+    "response_held.csv": "0163836f1827948a842434fd1bd3754fcc65a499ffab036bfe1b3bc17685bf68",
+    "response_scenes.csv": "c2df826181120b33371707476841df519c605a452f9a884e55c07f2e5469d4c9"
+  },
+  "response_complete": true,
+  "response_temporary_grant_cleared": true,
+  "response_batch": {
+    "key": "projects/ocamo/sparse-geometric-response/SGR_UII_BATCH_4e59f2f77994.json",
+    "bytes": 4926,
+    "sha256": "4e59f2f779943e2a6b4b6cca53d236360b38688f3d7a6ed269da701bab75039c"
+  },
+  "response_trial_sha": "a382e914aec47afe34d2e504c04775ba609b47489cde92a3eab199d16ab3b5eb",
+  "response_n": 12,
+  "response_frames": 480,
+  "verified": {
+    "key": "projects/ocamo/sparse-geometric-response/SGR_UII_RUN_STATE_e66edb33b2f6.json",
+    "bytes": 50298,
+    "sha256": "e66edb33b2f64e777dadf218f37b038a50043a33e9ade3d98b63aa0042a68fb2"
+  }
+}

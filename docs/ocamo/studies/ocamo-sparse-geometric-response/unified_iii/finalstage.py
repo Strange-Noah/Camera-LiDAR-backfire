@@ -30,4 +30,7 @@ def derive():
  vals=s[['R','H','A','E','ms']].to_numpy()*[-1,-1,1,1,1]
  s['pareto']=[bool(s.complete.iloc[j] and not (np.all(vals<=x,axis=1)&np.any(vals<x,axis=1)&s.complete&(s.origin==s.origin.iloc[j])).any()) for j,x in enumerate(vals)]
  s.to_csv(base/'curve_front.csv',index=False)
-if __name__=='__main__':derive()
+if __name__=='__main__':
+ derive()
+ from development import review
+ review(base)
