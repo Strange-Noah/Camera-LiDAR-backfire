@@ -1,5 +1,7 @@
 # SGR context C0–C5 and native O
 
+[Final Validation readback, original timing, context effects and paired results](results/RESULTS.md)
+
 Development only. The existing UII solver study keeps its identifiers. The new context models have a separate namespace. Historical Test stays locked. No Phase III decision.
 
 ## UIII readback before the new measurements
@@ -27,4 +29,4 @@ The corrected F2 hard control had no zero response on the 480 inner Train frames
 
 The native worker calibrates B_O before matched runs. Within each subsequent track the method list is shuffled, with separate track resets and cold front ends. Fixed-call mechanism runs, 23.165933 and 50 ms, and 5/10/15/20 ms finalist runs use independent rollouts. Each ratio's Train finalist receives three timed repetitions. These other sessions have their own worker strata. No claims about the shortest strict slot until timing and scientific checks pass.
 
-[Private artifact index](index.json) · [matrix](matrix.py) · [online clock](clocks.py) · [training](contextnet.py) · [regional geometry](features.py) · [offline scoring](tables.py). Use the existing authenticated OCaMo profile to read the index references from the private project bucket, verify byte sizes and SHA-256 before parsing, then follow batch source and task references. Keep capability grants private and regenerate them only in the authorized controller. All conditional measurements remain pending until verified. The controller depends on the authorized control host for cross-session submissions. Submitted workers do not depend on an open chat.
+[Private artifact index](index.json) · [matrix](matrix.py) · [online clock](clocks.py) · [training](contextnet.py) · [regional geometry](features.py) · [offline scoring](tables.py). Use the existing authenticated OCaMo profile to read the index references from the private project bucket, verify byte sizes and SHA-256 before parsing, then follow batch source and task references. Keep capability grants private and regenerate them only in the authorized controller. The registered conditional measurements were independently read back on 2026-12-16. See the linked review for limitations. The controller depends on the authorized control host for cross-session submissions. Submitted workers do not depend on an open chat.

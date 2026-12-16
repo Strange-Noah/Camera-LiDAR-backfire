@@ -1,5 +1,6 @@
 """Scoring happens after the worker has closed. Keep duplicate timings within track."""
 from matrix import *
+from store15 import r as storage
 from metrics import evaluate,paired
 import pandas as pd,numpy as np
 def score():
@@ -51,8 +52,8 @@ def score():
  assets={}
  for f in sorted(base.glob('*.csv')):
   b=gzip.compress(f.read_bytes(),mtime=0);v=dict(key=root+'context/tables/'+sha(b)+'-'+f.name+'.gz',bytes=len(b),sha256=sha(b))
-  try:r.put_object(Bucket=bucket,Key=v['key'],Body=b,IfNoneMatch='*')
-  except r.exceptions.ClientError as e:
+  try:storage.put_object(Bucket=bucket,Key=v['key'],Body=b,IfNoneMatch='*')
+  except storage.exceptions.ClientError as e:
    if e.response['ResponseMetadata']['HTTPStatusCode']!=412:raise
   assert read(v)==b;assets[f.name]=v
  dump(base/'tables.ref',persist('SGR_CONTEXT_TABLES',dict(inputs=sources,B_O_ms=native,worker_only=True,assets=assets)))

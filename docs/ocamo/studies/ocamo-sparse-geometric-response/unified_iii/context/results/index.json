@@ -1,0 +1,195 @@
+{
+  "access": "Private OCaMo R2, use scoped project authentication. Keep data and checkpoints private. Verify byte lengths and SHA-256 of objects before opening. No Historical Test.",
+  "assets": {
+    "detail_private.csv": {
+      "bytes": 380095,
+      "key": "projects/ocamo/sparse-geometric-response/context/tables/b446b13b3a650da7239040eb19b224c05f1947cb23c7969e9d0727a3fb11d646-detail_private.csv.gz",
+      "sha256": "b446b13b3a650da7239040eb19b224c05f1947cb23c7969e9d0727a3fb11d646"
+    },
+    "frames_private.csv": {
+      "bytes": 7638724,
+      "key": "projects/ocamo/sparse-geometric-response/context/tables/20959e53f89791fdba0c9dc4affb1c5881142441dd2f47a610c96d2c66c76c06-frames_private.csv.gz",
+      "sha256": "20959e53f89791fdba0c9dc4affb1c5881142441dd2f47a610c96d2c66c76c06"
+    }
+  },
+  "bucket": "ocamo-research",
+  "jobs": {
+    "fit": {
+      "batch": {
+        "bytes": 4306,
+        "key": "projects/ocamo/sparse-geometric-response/SGR_CTX_BATCH_6049e16296e2.json",
+        "sha256": "6049e16296e25646baf9ebd32692de33a9746d52f4e9ca357f926eec20eb8570"
+      },
+      "checked": 1,
+      "elapsed_s": 509.1095139980316,
+      "expires": 1797377447,
+      "source": {
+        "bytes": 103335,
+        "key": "projects/ocamo/sparse-geometric-response/SGR_CTX_EXECUTION_509b8535037e.json",
+        "sha256": "509b8535037e967104ac9733d71f7e203aef052a5709da36eaf85ca88cbc4f8b"
+      },
+      "stage": {
+        "fit": 1
+      }
+    },
+    "fixed": {
+      "batch": {
+        "bytes": 8926,
+        "key": "projects/ocamo/sparse-geometric-response/SGR_CTX_BATCH_93895cda09e4.json",
+        "sha256": "93895cda09e4377e3bc53c746bab8b288e7bd9f52fccd57503769a8c27bbe4f1"
+      },
+      "checked": 24,
+      "elapsed_s": 9679.810287952423,
+      "expires": 1797401039,
+      "source": {
+        "bytes": 5898904,
+        "key": "projects/ocamo/sparse-geometric-response/SGR_CTX_EXECUTION_2e7412ffe075.json",
+        "sha256": "2e7412ffe075811378201c9da33a8276126f59e9e6bc9926dd238cc1b72e6c57"
+      },
+      "stage": {
+        "fixed": 24
+      }
+    },
+    "motion": {
+      "batch": {
+        "bytes": 1839,
+        "key": "projects/ocamo/sparse-geometric-response/SGR_CTX_BATCH_ed41917fd958.json",
+        "sha256": "ed41917fd95824788270eaaa5276ddb723caaf31322e015d95d4f283d892b8c7"
+      },
+      "checked": 1,
+      "elapsed_s": 55.87811875343323,
+      "expires": 1797377296,
+      "source": {
+        "bytes": 224319,
+        "key": "projects/ocamo/sparse-geometric-response/SGR_CTX_EXECUTION_e81251db1869.json",
+        "sha256": "e81251db18690738ead5a3bc1a9d8a41911f5f34fe5100a98b255bfc16de2a5f"
+      },
+      "stage": {
+        "motion": 1
+      }
+    },
+    "natural": {
+      "batch": {
+        "bytes": 16586,
+        "key": "projects/ocamo/sparse-geometric-response/SGR_CTX_BATCH_6a61f8562822.json",
+        "sha256": "6a61f856282280fecdb7573d834309c5f37684cded1eacd136d2ee264a1c4d04"
+      },
+      "checked": 48,
+      "elapsed_s": 4466.033349752426,
+      "expires": 1797401016,
+      "source": {
+        "bytes": 6870910,
+        "key": "projects/ocamo/sparse-geometric-response/SGR_CTX_EXECUTION_b6157d0dc2c9.json",
+        "sha256": "b6157d0dc2c9a41684903acc36d9d1a139f81207b7a27d84a253012f0adbb258"
+      },
+      "stage": {
+        "matched": 24,
+        "native": 24
+      }
+    },
+    "prep": {
+      "batch": {
+        "bytes": 32911,
+        "key": "projects/ocamo/sparse-geometric-response/SGR_CTX_BATCH_bfc47877b674.json",
+        "sha256": "bfc47877b674ac71924ed2c4ae69ae97a95591a3cae6e32d43ae0eed2aabd123"
+      },
+      "checked": 84,
+      "elapsed_s": 828.9663844108582,
+      "expires": 1797376320,
+      "source": {
+        "bytes": 1419790,
+        "key": "projects/ocamo/sparse-geometric-response/SGR_CTX_EXECUTION_1101b3ecd555.json",
+        "sha256": "1101b3ecd5559a488b485a24fe78ea89f18ce17c431a59c6f900f9152fabe246"
+      },
+      "stage": {
+        "prep": 84
+      }
+    },
+    "short": {
+      "batch": {
+        "bytes": 8926,
+        "key": "projects/ocamo/sparse-geometric-response/SGR_CTX_BATCH_553ecaada320.json",
+        "sha256": "553ecaada3207de4e0617295edcaf546df5dd88128d5ff8a5785936f64706fab"
+      },
+      "checked": 24,
+      "elapsed_s": 2814.0017743110657,
+      "expires": 1797401061,
+      "source": {
+        "bytes": 5401816,
+        "key": "projects/ocamo/sparse-geometric-response/SGR_CTX_EXECUTION_f6dc31359a62.json",
+        "sha256": "f6dc31359a6243572c9fbccf72d2c34a97674a255bbb9be11366939a987b75a5"
+      },
+      "stage": {
+        "short": 24
+      }
+    }
+  },
+  "machine": {
+    "bytes": 240403,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_CONTEXT_CONTINUATION_b1db50599d65.json",
+    "sha256": "b1db50599d65d48210017ef9276c037d4b3c646f14bf1f2d7a789fc585fd17d1"
+  },
+  "native": {
+    "bytes": 5351,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_O_NATIVE_ACCEPTANCE_73d71d42d810.json",
+    "sha256": "73d71d42d8102091978cb6e3e83a461d8c53147c959c6c718a09e037c57dc3d6"
+  },
+  "prior": "5aba0efa00e37ef6fb1e3fefe56ba3256ebe3483",
+  "prior_handoff": {
+    "bytes": 2356,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_UIII_NATIVE_C_HANDOFF_2962d84a3cc5.json",
+    "sha256": "2962d84a3cc5ef3d3e6f5c3df73c5eaaa90086b2aa13143991d75f92cdddbd39"
+  },
+  "repair": {
+    "bytes": 20088,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_CONTEXT_TABLES_REPAIR_b4baa2b8e2a7.json",
+    "sha256": "b4baa2b8e2a75c06f4b7755ed3f3bf1a904afecb15241ec9231ced3c37ff0e11"
+  },
+  "restore": [
+    "Read machine manifest. Resolve source and source_repair. Overlay tables.py for the corrected publisher only. The six actual workers are immutable in work > entry > sources.",
+    "Recreate authorized temporary layout with ctx, joint and closure16. Restore ctx/<label>/receipt from entry plus its own entry reference, end and released from work. Restore ctx/<label>/<key>.verified with accepted[key] and exact bytes as <key>.gz. Use the referenced control environment for joint inputs, no training or dispatch.",
+    "Resolve tables.inputs for offline truth using pilot for tracks 0,6,12,18 and more otherwise. Verify original outputs before decompression. The training job contains the SHA-256 for each of 24 model checkpoints under checks with object names in the fit batch keys.",
+    "For review alone read extras and tables.assets, validate hashes, decompress gzip. frames_private.csv is derived. For original timestamps t0, t_done and every optimizer trial use work > accepted. No access to the source computing environment is needed.",
+    "In the restored environment use PYTHONPATH=ctx:.:joint:joint/deps. Run the read-only verify.py then analyze.py and figure.py from the control root. Do not run the dispatcher."
+  ],
+  "sha256": {
+    "context/REVIEW.md": "55b38f10d7688267db4883e6c305a6b5f341e0a0eaf96ef104782839f7b65f46",
+    "context/results/RESULTS.md": "bcca5d60117c6227f333c24abeda003c89ae98fddd20e9ff32c22807d3451bb1",
+    "context/results/analyze.py": "de8fa1d6ad256ad84fdbda2efd0611fe73faf61e53020d45de68275dedab0cdb",
+    "context/results/archive.py": "a106ada665e04a024de61da7dc2551d4ef164d609bef1e18c81c33558ec18b92",
+    "context/results/clock.csv": "b3ad66fbfd67524cbcc048e1800c277f3e394c836b071bf4238e44879470186d",
+    "context/results/confirmations.csv": "9324bdbfe99a2535916fe75dbd7f0b7cdf10cc77cf531c7d424b207235f1ca2f",
+    "context/results/context.svg": "c6740ff2f412a34a97195414810b416e4701d91c202b10d37d04191496176e69",
+    "context/results/figure.py": "3e88bef198b4d4ead7b0f638e5a93032cdffaf45510ff18a6d1d2f87e5dd4d08",
+    "context/results/paired.csv": "643b08e9c886460b9888a6fc42f1fee15a93d67d1f4ac83d7a8a16cbcc41bdc2",
+    "context/results/strata.csv": "0ff957fc813c63bb9385ff8ba3e8e5ca365fc81f0cd6033560f927cfdc042221",
+    "context/results/summary.csv": "5954a9b40ff90252619f05ef89080f81a74e2f8d18936ec338e52d416bc2f36b",
+    "context/results/track_10.csv": "5bb0db32f720033cba7ce6710476053348c708e9452b651dacb355421021989e",
+    "context/results/track_15.csv": "472988870da9b68ec318400583bffe03b382c8167677d03557886b570bb8345d",
+    "context/results/track_20.csv": "f36df32485642bdd12d288bf5bb16561956289a2a4ff3fa679dc7daf1e4ea825",
+    "context/results/track_23.165933.csv": "541988298bf2180b83c9c6328b1fb71d553cb9b61042f48923e5ff865944f853",
+    "context/results/track_5.csv": "6806818f6cfef778f48575d3c572876acdd28d0a0dd82e7650d23cb21d42184f",
+    "context/results/track_50.csv": "d47baf58260e156237eb277a8dd7b41b71e1f92fe53737a2ec6565e56810c69a",
+    "context/results/track_B_O.csv": "e0930a0fbb04e5e69ee22b8ac65911780b097fc531db66e3837ff349e178c9d8",
+    "context/results/track_calls.csv": "643a3db5aaf18c2d4dfab52b27541341d647ef7bdfee793f99b1699c67142769",
+    "context/results/track_natural.csv": "e6d1865d75bedc071e493ec5ac1a169f731fbb28b58996ea84503819c149fb8e",
+    "context/results/verify.py": "ca5f6187a616f8df94146d1f83357c693be1271e31ca5cb41c739fd05e85ad3d",
+    "context/results/workers.csv": "2e942d27dca210e04b7c4ac69b54d46c0f5179c24a059f2589a936b75c11c090",
+    "context/tables.py": "13e1a48c3a9bc884798db00d9bf26c5107c3f3997d621a5bac5a5c9304dc6a2d"
+  },
+  "source": {
+    "bytes": 762729,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_CONTEXT_EXECUTION_SOURCE_49f8ae3354f2.json",
+    "sha256": "49f8ae3354f2ae0e23a2862bb8abddc825a0e7943afe1dd00b3af278eb1a74c1"
+  },
+  "summary": {
+    "bytes": 7211,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_CONTEXT_TABLES_5310462dc07b.json",
+    "sha256": "5310462dc07b7e21ea65cdaa731fa0174433dc8fb01ba5abe04caf3abd8c9f0d"
+  },
+  "uiii": {
+    "bytes": 14503,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_UIII_CONTINUATION_a45ae488e800.json",
+    "sha256": "a45ae488e8000967cc03770932ef52e82ab07398ac81d8471c83936401b003a7"
+  }
+}
