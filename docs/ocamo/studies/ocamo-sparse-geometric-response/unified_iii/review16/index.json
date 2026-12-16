@@ -1,0 +1,96 @@
+{
+  "access": "Private OCaMo R2. Read signed-in objects by key and verify length and SHA-256 before decoding or decompressing. Follow runs, batch, sources and checks for raw task receipts. No Test authorization. The public collector reads KAGGLE_USERNAME in place of the private account name. Executed versions are in the private source snapshot.",
+  "bucket": "ocamo-research",
+  "context_snapshot": {
+    "bytes": 210985,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_CONTEXT_CONTINUATION_fef2ee3f6daa.json",
+    "sha256": "fef2ee3f6daa9b0285884a0d240f839d31369081cc2b08a593a3733bb0fbf610"
+  },
+  "files": {
+    "../context/collect_ctx.py": "859addab1742eca54617019630bcb31002907f6789ba0f162f2ef099f181c5d6",
+    "../context/drive.py": "016830e818bd9182b09d8c2b265ef86391abd7e1f4dff51c1b8cc5ed24e026eb",
+    "ABC_held.csv": "4c81d08761a419064651b1843631e8bd3e2c7d53a6a2742526e159f6bc77e4eb",
+    "ABC_operators.csv": "83d71d8e1f3596c3e8507fd5008514cc6702faf675a7199a66daf552f65b8d0b",
+    "ABC_population.csv": "b7d76bd7ed518adacc33299551ba085e66d838303f537c01e87099f015aa7ce3",
+    "ABC_scenes.csv": "1a58efe5cc8a229df8329082483a879e246ac0bb876ac2a12684b54e8895d7a5",
+    "D_by_track.csv": "44cf3d0524b3184b65d6f1f8d0fa71a2451b5e85d5642b5d3023cc542102bb11",
+    "D_matched.csv": "50aff14ae2dcc1ce214a1f373b466971e08b60f1a29cd743d898baeb2ce9e33b",
+    "III_events.csv": "50bab8f142534d7d3c3fe273bc84497dd0c435a06d24e14275bc42e7c0b0ba83",
+    "III_interactions.csv": "4a0a61a46b60e5c9a10008bf4116a1c96105db8db2944dd95646cc457b534338",
+    "NI.csv": "a67e05949ad9963208e3ed5e437df09168d59df6fdc7aa698b0b18e3a99ba19e",
+    "REVIEW.md": "d4a99c687088e94602b8e41e0b7a3a49abf285195db28fc86def7689bd14943e",
+    "architecture.csv": "ce626df49c77da4887171933f870c179995a66635589399a7d7fce1b9e3bfae9",
+    "budget.svg": "808044c12be7c94ed37f673414172aa1b849a2df48418993cc53af274a240012",
+    "contrasts.csv": "7a38ed2e2ffff18fd16cd9c65264d06b1dcb4c9a689e2643965e24e383f8c61f",
+    "curves.csv": "3649bc1199fd1b9dddd1e68e91c370bb6270277a04005f458a970553399cd76c",
+    "derive.py": "efa75f90f10083054f793f658d2d0006d25bfb2055cc12da823b296a04385ee7",
+    "development.py": "f7e1cb8783cd50b7787950520c95cf89898151cb08e3f6b42469500064c4b89d",
+    "execution.csv": "f43510983b3b6af3fb0779c2e6ed8f18e19978083108d43bfdae8fb11520e257",
+    "failures.csv": "9397644660f51cb97b25378871cf3d7ef04544bedda5624e82f1d6ba418d6680",
+    "figure.py": "3474fab972e3593fb3a27a3f503154456cb3f67ea21a97d1b16f300544fa8cce",
+    "finalstage.py": "4898a12754e394500e0d54b83e31faeed36a8d49152f566e3777e12d3cb075c9",
+    "fit.csv": "a87b636d101482cc645faaca91a3b930d16ccfc19a430803fa4d69efd770073f",
+    "inner.csv": "0b6130b99d295b79b3f6bcf20b731377007ed2e769a194e24472f5eac233abe5",
+    "metrics.py": "2fd22132c4e1b0d84a8a7c1b3fcbe4eaa382143252c2b067c396b0279425e90c",
+    "micro.csv": "aecc32571fae39602d9e0c8288d5cc29df0ad7b9db40040fb96eea3a25ee07e7",
+    "native.csv": "0957de9ea8256f1eac9fbebd879a37d07f3de875477a1a0b33524c317ca35ad4",
+    "native.py": "ad47dc2aed6a369d753b31b14ac08bdab999c698048aacd328d5b820bd5aaeac",
+    "native_review.md": "2590f2d0255f2fabb033fa61acdce3a074c5c7e104f5827d8bfe652cb2f3f6e1",
+    "native_rows.csv": "fbf60a6bdc87ec8163277133d8bc1a743ae5cc0391160835e7590021325b82c5",
+    "paired_23.165933.csv": "0a58e8f57429b08ba7b892a738dd510c6f2a30f76bbc4a6faf7debfa2c269596",
+    "paired_50.csv": "7dcf57e93ea6c86beb98177f8baa71897607decd92b186a61e20bc1f4f34ccbb",
+    "paired_calls.csv": "f71430b5391844592c0c7c9e961d1fe6f8bccf281ba44c156d45e3dafbdf36ac",
+    "paired_cold_edges.csv": "db89451013050ca3c2473031261e2813982645a82b54e234cd883a06f80836ac",
+    "paired_tree_ready.csv": "e2f3538628dba7b1229e904f0199f161a867deee2c4340d3190d8bde5c24c55d",
+    "response_held.csv": "0163836f1827948a842434fd1bd3754fcc65a499ffab036bfe1b3bc17685bf68",
+    "scenes_cold_edges.csv": "0b47458ba80de23a0b03448ce120680cc0812a8023ee7bc329dd25a54b5fd073",
+    "scenes_tree_ready.csv": "7e0351c3019e599c155dd4038b29c508c79b87d1dad0c0a42194bc406b2fe1b4",
+    "strata_cold_edges.csv": "1ce5d5c0db1af508c7c3fbb41011e8852d8378e7676f479f62e34716d42c5926",
+    "strata_tree_ready.csv": "7ebbd0ef79ea45da0fe9e462a5822780414097a85c3fe689563ac4ab47945f2e",
+    "traces_cold_edges_10.csv": "712a7b6716573b2676ed13d86673e33c0e0b71e27967ce7b4e12741107ab3ab3",
+    "traces_cold_edges_15.csv": "e433c9e4398d6706ac552c11f7472c911d15ed0624ffa8c6017fea1f87302559",
+    "traces_cold_edges_20.csv": "c42babeb19bbcc7fefde1a99ed037872b615c04708cc4721eac20e835b0526c3",
+    "traces_cold_edges_23.165933.csv": "08f5dd523648c032ae0d2a8224e113c21340eca1d7dd151ad3ad32c0b64dbefa",
+    "traces_cold_edges_5.csv": "4132de662616ac6b94e49d00a3b9214de333a1756a7d6103d2cdf3a9861c1662",
+    "traces_cold_edges_50.csv": "a53f7e32d12e4f2b833a529e64f65e394ff2b3db25a08c99c7f7bad6b8a577b8",
+    "traces_tree_ready_10.csv": "d9aa8a765ee45826d440f667916f52a1a7b354baf343b7e180d41c273b8f1071",
+    "traces_tree_ready_15.csv": "97d03d478c6c1704c457d3c291941233e56fec4550db692e47f7c83a1eaa4479",
+    "traces_tree_ready_20.csv": "14251fef09c29bd5113d2a9251c6d3845a2c531cb7e36d4e72da6531c86fde0e",
+    "traces_tree_ready_23.165933.csv": "01ad64363307150ccce587b44aa72ba2bd913b8132cd66ca8624243392564e2b",
+    "traces_tree_ready_5.csv": "2be64dd6e153bff7241d7a03c99c4821d5f64fe7f9fe9e6e617b72cfa1b57ab1",
+    "traces_tree_ready_50.csv": "d5edc69bf0fcc837828da295028ba9195bda5680c3918da99690089a14ffc1c6",
+    "verify.py": "6a04191e55488d440cc7c8cf5062a6d2ce41c3a1edb2128d35bc78ec22eecd5a"
+  },
+  "fit_fix": {
+    "bytes": 6438,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_CONTEXT_FIT_RECONCILED_28f9b6c814e5.json",
+    "sha256": "28f9b6c814e5515a81f4f80ed5330bfeff547030bd9af0bcc08b382765e2db71"
+  },
+  "native": {
+    "bytes": 5351,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_O_NATIVE_ACCEPTANCE_73d71d42d810.json",
+    "sha256": "73d71d42d8102091978cb6e3e83a461d8c53147c959c6c718a09e037c57dc3d6"
+  },
+  "prep": {
+    "bytes": 5027,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_CONTEXT_PREP_ACCEPTANCE_b88379fdc6de.json",
+    "sha256": "b88379fdc6dee2d1452907db16c8b613203947f86efb84ebb1f01c61a7a8b4a1"
+  },
+  "prior": "775979d7e2dcaa885052b0053d205bb3e125e0db",
+  "run_index": {
+    "bytes": 92622,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_UII_RUN_STATE_96d9d8a0b154.json",
+    "sha256": "96d9d8a0b1540ae27d1024afaea16fe0dbf1065323c3e8c6bfdce808a93f423b"
+  },
+  "source": {
+    "bytes": 762729,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_CONTEXT_EXECUTION_SOURCE_49f8ae3354f2.json",
+    "sha256": "49f8ae3354f2ae0e23a2862bb8abddc825a0e7943afe1dd00b3af278eb1a74c1"
+  },
+  "tables": null,
+  "uiii": {
+    "bytes": 14503,
+    "key": "projects/ocamo/sparse-geometric-response/SGR_UIII_CONTINUATION_a45ae488e800.json",
+    "sha256": "a45ae488e8000967cc03770932ef52e82ab07398ac81d8471c83936401b003a7"
+  }
+}

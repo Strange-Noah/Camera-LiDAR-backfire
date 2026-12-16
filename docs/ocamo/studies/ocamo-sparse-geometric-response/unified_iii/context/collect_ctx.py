@@ -2,7 +2,7 @@ from control import *
 import numpy as np
 def recover(label):
  folder=Path('ctx')/label;d=load(folder/'receipt')
- try:status=cli('kernels','status','mathewzhou/'+d['id']).splitlines()[-1]
+ try:status=cli('kernels','status',(os.environ['KAGGLE_USERNAME']+'/')+d['id']).splitlines()[-1]
  except Exception:status='unknown'
  keys=d['keys'];exists={x['Key'] for x in listing('runs/'+d['id']+'/')}
  print(label,status,len(exists),flush=True)
@@ -25,7 +25,7 @@ def recover(label):
    assert len(x['scores'])==6 and all(len(scores)==36 for scores in x['scores'].values())
    assert all(np.isfinite(z['final']) and np.isfinite(z['mean']) for rows in x['scores'].values() for z in rows)
    for k,v in x['checks'].items():
-    ref=dict(key=keys[k],bytes=v['bytes'],sha256=v['sha256']);assert read(ref)[:2]==b'PK'
+    checkpoint_ref=dict(key=keys[k],bytes=v['bytes'],sha256=v['sha256']);assert read(checkpoint_ref)[:2]==b'PK'
   elif a['stage']=='motion':
    assert x['maximum']<1e-5 and len(x['errors'])==960 and len(x['packets'])==24
   elif a['stage']=='prep':
@@ -54,11 +54,12 @@ def recover(label):
     if not z['fresh']:assert z['before']==z['theta']
   if a['stage']=='switch':assert len(x['switch'])==160 and all(np.isfinite(v['lossmax']) and v['saved']<=v['queries'] for v in x['switch'])
   if a.get('audit'):assert len(x['audit'])==80
+  assert ref['key']==keys[i] and sha(b)==ref['sha256']
   (folder/(i+'.gz')).write_bytes(b);dump(folder/(i+'.verified'),ref)
   print(i,len(x['cases']),round(x['elapsed'],2),flush=True)
  list(ThreadPoolExecutor(3).map(work,source['jobs']))
  if any('WorkerStatus.'+k in status for k in ['COMPLETE','ERROR','CANCEL']) and (folder/'end').exists() and not (folder/'released').exists():
-  assert d['ds']=='mathewzhou/'+d['id']+'-grant' and d['id'].startswith('ocamo-sgr-ct-')
+  assert d['ds']==(os.environ['KAGGLE_USERNAME']+'/')+d['id']+'-grant' and d['id'].startswith('ocamo-sgr-ct-')
   if all((folder/(i+'.verified')).exists() for i in rec['done']):
    ans=cli('datasets','delete','-y',d['ds']);dump(folder/'released',dict(terminal=status,removed=ans.splitlines()[-1]));print('grant removed')
 if __name__=='__main__':

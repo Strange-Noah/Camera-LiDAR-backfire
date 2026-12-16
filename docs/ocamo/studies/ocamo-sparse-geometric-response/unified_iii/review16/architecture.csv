@@ -1,0 +1,14 @@
+arch,model,p,solver,weight,pool,engine,base,id
+310e5f460b73dbaf04052bdde99cdbb40e85933249380997f38500f791c3da3d,full,1,O0,uniform,all,3,,V00
+3d1ab8445b2141944bf8daa1848c91f5f33d7f6592354da529082a1c63db20ad,geom,0.05,O0,.1,visible,3,D4,V01
+6a81089f55f7d693e8336ce4a1603df9fd69aeefc85baa85d096a1ff58d81e79,visible,1,O0,uniform,visible,2,,V02
+79a8b81c1cbef88e479fef86d7c6b1d0cafe7d7e5117a240f87fc737bf6be33b,visible,1,O0,uniform,visible,3,,V03
+8b5f9b194fddd6b4b35f3037a79456ec7243dd2ff944f6be735fbd442e658c35,geom,0.05,O3,.1,visible,4,D4,V04
+a400a991fdf47042d3e55f5b8d45917f7b6e48cef26b95359e3459495f01ddc2,geom,0.025,O0,positive,visible,3,D4,V05
+abd17097e9819a90d186784314e2f0b2dff391907bfda2d2bde547508f21d0b9,geom,0.025,O3,positive,visible,4,D4,V06
+c58fa35f264f73f9789944e0baf9c80dbfb0dc5630682f3a0f04b793972d6f0d,geom,0.05,O0,uniform,visible,3,D4,V07
+d45be1169125bf95741ee6b3860354d23fe72fc9ab7b3845e90a8f8ce08dc0d3,geom,0.05,O3,uniform,visible,4,D4,V08
+d46705574bbfda30d2a8cc6877eb655e2a64a379ac4a393ee686d6a3ed50c534,geom,0.025,O3,uniform,visible,4,D4,V09
+e5836c9664f0c17074537e8d715b2d05006d6c07b288076fa181784bfa811699,original,1,paper,uniform,all,4,,V10
+f6ca979aa17a391d564c80649de14c035a3e942a546caa06f51296c576f97e48,dense,1,O3,positive,visible,4,D4,V11
+f9e394fde94ebed0dee63bd7d74c1f90632815c76f7608c83f76138aea01dcda,geom,0.025,O0,uniform,visible,3,D4,V12

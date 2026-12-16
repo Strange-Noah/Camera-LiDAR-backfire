@@ -1,4 +1,4 @@
-"""One lane alongside the existing UIII 3-slot runner. No resubmission on ambiguous state."""
+"""After UIII terminal readback, three disjoint worker slots. No resubmission on ambiguous state."""
 from matrix import *
 from collect_ctx import recover
 import fcntl,datetime
@@ -13,20 +13,21 @@ def stamp(status):
   accepted={x.stem:load(x) for x in folder.glob('*.verified')}
   end=load(folder/'end') if (folder/'end').exists() else None
   jobs[label]=dict(entry=receipt['entry'],accepted=accepted,pending=sorted(set(receipt['keymap'])-set(accepted)),end=end,release=load(folder/'released') if finished(label) else None,complete=complete(label))
- ref=persist('SGR_CONTEXT_CONTINUATION',dict(registration=registration(),state=status,work=jobs,source=load(base/'source.ref'),original_uiii=load('joint/latest'),github=load('joint/github_ctx.json')['sha'] if Path('joint/github_ctx.json').exists() else None,locked=True))
+ ref=persist('SGR_CONTEXT_CONTINUATION',dict(registration=registration(),reconcile=load(base/'fit.corrected'),tables=load(base/'tables.ref') if (base/'tables.ref').exists() else None,state=status,work=jobs,source=load(base/'source.ref'),original_uiii=load('joint/latest'),github=load('joint/github_ctx.json')['sha'] if Path('joint/github_ctx.json').exists() else None,locked=True))
  dump(base/'latest',ref);print(datetime.datetime.now().isoformat(),status,ref['sha256'])
 def cycle():
  for x in base.glob('*/receipt'):
   if not finished(x.parent.name):recover(x.parent.name)
  active=[p.parent.name for p in base.glob('*/receipt') if not finished(p.parent.name)]
- if active:stamp('AWAITING_READBACK '+','.join(active));return True
+ if active:stamp('AWAITING_READBACK '+','.join(active))
  deps={'motion':[],'fit':['prep'],'natural':['fit','motion'],'fixed':['fit','motion'],'short':['fit','motion']}
  for label,need in deps.items():
   if (base/label).exists():
    if not (base/label/'receipt').exists():raise RuntimeError('partial generation, require identity review')
    continue
   if all(complete(t) for t in need):
-   stage,items=schedule(label);send(stage,items,label);stamp('SUBMITTED '+label);return True
+   stage,items=schedule(label);send(stage,items,label);stamp('SUBMITTED '+label);active.append(label)
+ if active:return True
  if not all(complete(t) for t in ['prep',*deps]):stamp('BLOCKED');return False
  subprocess.run([sys.executable,'ctx/tables.py'],check=True)
  stamp('MACHINE_READBACK_DONE');return False
