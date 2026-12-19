@@ -23,7 +23,7 @@ def verify(x,a):
   assert len(d['history'])==r*(120 if r==3 else 90) and len(d['earlier'])==r-1
   assert all(row[0]==2880 for row in d['counts'])
  elif tag=='negative':
-  exact(((z['method'],z['e'],z['j']) for z in x['rows']),itertools.product(B[::2],range(14),range(40)))
+  exact(((z['method'],z['e'],z['j']) for z in x['rows']),itertools.product([f"B1.{s}" for s in SEEDS],range(14),range(40)))
  elif tag=='summary':assert x['matched']==check_plan()['event_cells']
  else:
   timed=tag in ('original','controlled')
