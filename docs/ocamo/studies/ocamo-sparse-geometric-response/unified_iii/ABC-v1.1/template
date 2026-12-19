@@ -1,0 +1,58 @@
+import traceback,subprocess,gzip,shutil
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+Path('/kaggle/temp').mkdir(parents=True,exist_ok=True)
+out=dict(id=BATCH_ID,started=time.time(),done={},errors={},code=g['code'])
+def retry(ref,item):
+ for attempt in range(3):
+  check()
+  try:return restore(ref,item)
+  except Exception:
+   if attempt==2:raise
+   time.sleep([60,300][attempt])
+def error(e):
+ return [type(e).__name__,[[Path(f.filename).name,f.name,f.lineno] for f in traceback.extract_tb(e.__traceback__)[-8:]]]
+try:
+ with tempfile.TemporaryDirectory(dir='/kaggle/temp') as d:
+  tmp=Path(d)
+  for name,data in CODE.items():
+   assert digest(data.encode())==g['code'][name]
+   (tmp/name).write_text(data)
+  subprocess.run([sys.executable,'-m','pip','install','-q','--no-deps','--disable-pip-version-check','--target',str(tmp/'deps'),'Py-BOBYQA==1.5.0'],check=True,timeout=90)
+  sys.path[:0]=[str(tmp),str(tmp/'deps')]
+  import run
+  for job in g['jobs']:
+   key=str(job.get('index',job['i']));check()
+   try:
+    with tempfile.TemporaryDirectory(dir=d) as work:
+     refs=job.pop('refs');paths={k:Path(work)/k for k in refs}
+     with ThreadPoolExecutor(5) as pool:stats=list(pool.map(lambda k:retry(refs[k],paths[k]),refs))
+     import worker11,verify11
+     result=worker11.execute(job,paths)
+     pending=gzip.compress(encode(result),compresslevel=1,mtime=0)
+     verify11.verify(json.loads(gzip.decompress(pending)),job)
+     del pending
+     result.update(code=g['code'],batch=g['id'],reads=stats)
+     out['done'][key]=put(key,gzip.compress(encode(result),compresslevel=1,mtime=0))
+     put(key+'ok',encode(dict(id=BATCH_ID,key=job['key'],ref=out['done'][key],elapsed=result['elapsed'])))
+     dst=Path(work)/'independent.gz'
+     retry(dict(url=g['readbacks'][key],headers={},**out['done'][key]),dst)
+     recovered=json.loads(gzip.decompress(dst.read_bytes()))
+     assert recovered['batch']==BATCH_ID and recovered['code']==g['code']
+     verify11.verify(recovered,job)
+     summary={k:recovered[k] for k in ['stage','part','elapsed','rss_kib','cpu','versions','parity','generation','points','states','matched','sequence','reference','initial','images','times'] if k in recovered}
+     if 'events' in recovered:
+      summary['events']=[{k:v[k] for k in ('e','method','repeat','score')} for v in recovered['events']]
+     if 'result' in recovered:
+      summary['model']={k:recovered['result'][k] for k in ('family','seed','counts','adapted','hard_size')}
+     put(key+'read',encode(dict(id=BATCH_ID,key=job['key'],ref=out['done'][key],proof=summary)))
+     del recovered
+     print('completed' ,key,len(result.get('cases',[])),result['elapsed'],flush=True)
+     del result
+   except Exception as e:
+    out['errors'][key]=error(e)
+    break
+except Exception as e:out['errors']['bootstrap']=error(e)
+finally:
+ out['end']=time.time();put('receipt',encode(out))
+if out['errors']:raise RuntimeError(str(out['errors']))

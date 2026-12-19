@@ -1,0 +1,11 @@
+# OExCa / SGR ABC-v1.1
+
+**Registered development study.** No results or scientific acceptance are claimed by this registration. Historical Test stays sealed. [Protocol](PROTOCOL.md) · [Configuration](config.json) · [Dependency graph](task_manifest.json) · [Expected coverage](coverage_expected.json) · [Worker environment](environment.lock.json).
+
+The only applicable protocol has SHA-256 `8ae2937a3eb661b7c26e574bcb3dab14599feee3960c46b578ca011d177dd044`. The previous file name carries no version authority. The baseline is [e63a9e6](https://github.com/Strange-Noah/Camera-LiDAR-backfire/commit/e63a9e632d045d989d7e458dbb19742c3c63ae0d). The registration stores the exact source bundle, including the original contextnet support, core objective and the image-preserving front end. The sensor inputs and all private identities remain restricted.
+
+## Private recovery
+
+Use the approved read-only client to retrieve `s3://ocamo-research/projects/ocamo/sparse-geometric-response/ABC-v1.1/REGISTRATION_502ab189f9b4.json`. Check the 4,022,445 bytes against SHA-256 `502ab189f9b4050420a9f389a68d5537d67b3999586239c27356bbc85e57cf42` before parsing. Verify each member against code_sha256 and files_sha256. Restore inputs, scenes and code as inputs, scenes and workers in the private abc11 control directory, preserve registration and the independently verified publication receipt, and bind the approved owner’s private host template. The entry point is `python3 abc11/src/control11.py start` in the existing control environment. Verify live sessions and reconcile the latest CONTINUATION plus batch records before restarting. A clean installation must never resubmit a previously claimed task. The host requires the existing r2-ocamo profile, OCAMO_ENDPOINT, Kaggle CLI, and the approved control cache. No secret belongs in Git or the worker source. Expiring single-object grants are restricted to private CPU sessions.
+
+Execution depends on availability of the control host for batch transitions. A submitted worker runs independently. Each successful task writes a unique object, downloads it, rechecks the expansion and emits verification evidence. The control plane checks its hash before accepting it. The controller stops for identity or correctness exceptions. No gate depends on favorable scientific outcomes. Only a final independent review can close this study.

@@ -1,0 +1,34 @@
+{
+  "container": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "provider": "private Kaggle CPU",
+  "threads": 1,
+  "affinity": "first available CPU",
+  "solver": "Py-BOBYQA==1.5.0",
+  "cli": "2.2.4",
+  "version_order": [
+    "python",
+    "numpy",
+    "scipy",
+    "opencv",
+    "torch",
+    "pybobyqa"
+  ],
+  "per_task_environment": "versions",
+  "inherited": {
+    "clocks.py": "a38fca949aba4845ad31b33c707e45e46aec0f3c70d987b5f05b1ce975932961",
+    "contextnet.py": "845a4e9c71eb72783d1bf06f9ec3187660dfce3fc2835d8c1dfce3412152a95c",
+    "core.py": "4867187835935690668514599ca118022bb51e5439fcfc77cd841004ba11a186",
+    "features.py": "06d4a154668796eb2e2d7d6ab06bd8157110cc2a6646f2cbd64849ecc800f2b3",
+    "isolate.py": "38b2479687f4c7197cd5808d290de79329e50bdc76ee3c79147ff63ac1a058ca",
+    "metrics.py": "2fd22132c4e1b0d84a8a7c1b3fcbe4eaa382143252c2b067c396b0279425e90c",
+    "motion.py": "28edc409758446db30b83d19f35c5624370b7336d9400e70aaa4940ec55c4842",
+    "original.py": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b",
+    "physical.py": "134a8b6e1eac250be66e6cca2779eb0b9ec710fa17965e5bb1192e02a735abb4",
+    "preselection.py": "8d0f4ecec978623d86e78a19eb8feb064ae42bffe462cb8ebea73e04aa503996",
+    "run.py": "92b6d3743ba556117b1c539757ca6219441e0cc80c69fc447164f22796928185",
+    "sgr_pilot.py": "8112f96dcfa774da77501d15547c2356c095297bc5c83274ace6cc5f8d2a3a48",
+    "spec.py": "30ab6c625fe4b95d5ca229d35a37b66926801e148ca82f68e781405c4b75615d",
+    "truncation.py": "4139010de49327586a25a20ebedfb895ad70b77b4d11d35a8656dd6bb99d29d3",
+    "lsclock.py": "b7f590b046dd1737d03cff271162fbe4bd619de392b25f2e58b68298c57e16f0"
+  }
+}

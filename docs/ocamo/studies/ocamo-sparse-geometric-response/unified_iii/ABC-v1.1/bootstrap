@@ -1,0 +1,47 @@
+import hashlib,io,json,os,pathlib,sys,tarfile,tempfile,time,urllib.request
+from urllib.error import HTTPError
+from importlib.metadata import version
+
+def digest(b):return hashlib.sha256(b).hexdigest()
+secret=list(pathlib.Path('/kaggle/input').rglob('ocamo-grants.json'))
+assert len(secret)==1
+raw=secret[0].read_bytes()
+assert digest(raw)==GRANT_SHA
+g=json.loads(raw)
+assert g['id']==BATCH_ID and g['split'] in ('train','validation') and time.time()+14400+180<g['expiry']
+assert not pathlib.Path('/dev/nvidia0').exists()
+for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS'):os.environ[k]='1'
+limit=time.time()+14400
+def check():
+ if time.time()>limit-600:raise TimeoutError('Kaggle execution buffer reached')
+def restore(ref,target):
+ target.parent.mkdir(parents=True,exist_ok=True)
+ h=hashlib.sha256();n=0; t=time.monotonic()
+ try:
+    with urllib.request.urlopen(urllib.request.Request(ref['url'],headers=ref['headers']),timeout=45) as r,target.open('wb') as f:
+       while chunk:=r.read(1024**2):
+          check(); n+=len(chunk);assert n<=ref['bytes'];h.update(chunk);f.write(chunk)
+ except TimeoutError: raise
+ except Exception:raise RuntimeError('Authorized object restore failed for '+target.name) from None
+ assert n==ref['bytes'] and h.hexdigest()==ref['sha256'],target.name
+ return n,time.monotonic()-t
+def put(key,data):
+ try:
+    req=urllib.request.Request(g['outputs'][key],data=data,headers={'If-None-Match':'*'},method='PUT')
+    with urllib.request.urlopen(req,timeout=60) as r: assert r.status==200
+ except Exception: raise RuntimeError('Conditional R2 write failed for '+key) from None
+ return {'bytes':len(data),'sha256':digest(data)}
+def json_scalar(x):
+    import numpy as np
+    if isinstance(x,np.ndarray):return x.tolist()
+    if isinstance(x,np.generic): return x.item()
+    raise TypeError('Unsupported scientific receipt value: '+type(x).__name__)
+def encode(x):
+    return (json.dumps(x,allow_nan=False,sort_keys=True,default=json_scalar)+'\n').encode()
+def pack(files):
+ data=io.BytesIO()
+ with tarfile.open(fileobj=data,mode='w:') as archive:
+    for name,b in sorted(files.items()):
+       header=tarfile.TarInfo(name);header.size=len(b);archive.addfile(header,io.BytesIO(b))
+ return data.getvalue()
+

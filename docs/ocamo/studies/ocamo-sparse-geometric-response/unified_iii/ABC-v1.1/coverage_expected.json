@@ -1,0 +1,33 @@
+{
+  "frame_count": 40,
+  "event_cells": 30768,
+  "inner": 4032,
+  "timed": 26400,
+  "hold": 336,
+  "base": 14400,
+  "mine": 360,
+  "negative": 1680,
+  "training": {
+    "trainB": [
+      5,
+      8,
+      90,
+      32,
+      5
+    ],
+    "adapt_max": [
+      5,
+      3,
+      120,
+      24,
+      5
+    ],
+    "trainC": [
+      5,
+      8,
+      90,
+      32,
+      5
+    ]
+  }
+}
