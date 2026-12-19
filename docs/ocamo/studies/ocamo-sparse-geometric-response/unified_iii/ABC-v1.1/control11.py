@@ -94,16 +94,24 @@ def reconcile_ambiguous(path,d):
  if not (path/'uncertain').exists() or (path/'push').exists():return False
  q=load(path/'uncertain')
  if time.time()-q['time']<360:return False
- if any(t in q['reason'] for t in ('quota','limit','429','concurrent','exceeded','too many','maximum')):return False
+ if 'quota' in q['reason']:return False
+ # A 429 alone is not proof of either admission or absence. Wait both backoffs,
+ # check this account's runs, object prefix and the exact kernel before release.
+ if '429' not in q['reason'] and any(t in q['reason'] for t in ('limit','concurrent','exceeded','too many','maximum')):return False
  recent=cli('kernels','list','--mine','--page-size','100','--sort-by','dateRun')
  old=[x for x in sorted(D.glob('*/receipt'),reverse=True) if (x.parent/'push').exists()]
  if not any(load(x)['id'] in recent for x in old) or d['id'] in recent:return False
+ if '429' in q['reason']:
+  previous=sorted((load(x)['id'] for x in old),key=lambda v:int(v.rsplit('-',1)[1]))
+  if not previous or previous[-1] not in recent:return False
+  if get(d['entry'])['keymap']!=d['keymap']:return False
  if listing(PREFIX+'runs/'+d['id']+'/'):return False
  if cli('datasets','status',d['ds']).splitlines()[-1]!='ready':return False
  try:cli('kernels','files',d['ds'][:-6])
  except RuntimeError as e:
   if not any(i in str(e) for i in ('403','404','Permission')):return False
  else:return False
+ if listing(PREFIX+'runs/'+d['id']+'/'):return False
  info=dict(status='NO_RUN_EVIDENCE',entry=d['entry'],end=None,accepted={},failed=list(d['keymap']),stage=d['stage'],at=time.time(),cause=q,listing_digest=sha(recent.encode()))
  ref=persist(PREFIX+'READBACK',info)
  assert 'deleted successfully' in cli('datasets','delete','-y',d['ds'])
@@ -152,6 +160,12 @@ def report(status):
   sessions={k:v['entry'] for k,v in active.items()},closed={k:v['receipt'] for k,v in hist.items()},
   accepted={k:v['ref'] for k,v in records.items()},locked=True,control_host_required=True)
  ref=persist(PREFIX+'CONTINUATION',obj);atomic(D/'latest',ref);print(status,len(records),ref['sha256'],flush=True)
+def admission_limit(history,limit):
+ # Keep collecting all earlier sessions, reduce parallelism after reconciled throttles.
+ throttles=[v for v in history.values() if v['status']=='NO_RUN_EVIDENCE'
+            and isinstance(v.get('cause'),dict) and '429' in v['cause'].get('reason',[])]
+ return min(limit,max(1,CFG['provider_parallel_limit']-len(throttles)))
+
 def advance():
  records,active,hist=states()
  changed=False
@@ -216,6 +230,13 @@ def advance():
   if times:capacity=min(capacity,max(1,int(11000/(max(times)*1.5+60))))
   limit=1 if k in ('check','summary') or k=='identity' and not hist else 4
   if k=='mine':limit=2
+  limit=admission_limit(hist,limit)
+  # Never replace other tasks while waiting to retry the throttled block.
+  cooling=[v for v in hist.values() if v['stage']==k and isinstance(v.get('cause'),dict) and '429' in v['cause'].get('reason',[])]
+  if cooling:
+   last=max(cooling,key=lambda v:v['at'])
+   n=max(sum(v['stage']==k and part in v['failed'] for v in hist.values()) for part in last['failed'])
+   if time.time()-last['at']<CFG['retry_wait_s'][min(n,2)-1]:return True
   for _ in range(max(0,limit-len(active))):
    if not ready:break
    subset=ready[:capacity];ready=ready[capacity:]
