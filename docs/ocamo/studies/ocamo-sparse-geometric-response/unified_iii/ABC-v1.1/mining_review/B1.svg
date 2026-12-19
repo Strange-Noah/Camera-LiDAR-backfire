@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="350" viewBox="0 0 880 350" font-family="sans-serif" fill="#1f3647"><rect width="100%" height="100%" fill="#f6f9fb"/><text x="30" y="38" font-size="22" font-weight="bold">B1 before adaptation  /  Train-fit</text><text x="30" y="64" font-size="15">Original starts, 72 tracks, five paired seeds. Different endpoints for the two initial states.</text>
+<text x="30" y="132" font-size="15">20261219</text>
+<text x="142" y="100" font-weight="bold">Stable recovery</text>
+<rect x="142" y="118" width="252" height="18" fill="#dce6ea"/><rect x="142" y="118" width="8.262295081967213" height="18" fill="#126866"/><text x="403" y="132">2/61</text>
+<text x="497" y="100" font-weight="bold">Active preservation</text>
+<rect x="497" y="118" width="252" height="18" fill="#dce6ea"/><rect x="497" y="118" width="229.0909090909091" height="18" fill="#874c82"/><text x="758" y="132">10/11</text>
+<text x="30" y="168" font-size="15">20261220</text>
+<rect x="142" y="154" width="252" height="18" fill="#dce6ea"/><rect x="142" y="154" width="28.918032786885245" height="18" fill="#126866"/><text x="403" y="168">7/61</text>
+<rect x="497" y="154" width="252" height="18" fill="#dce6ea"/><rect x="497" y="154" width="229.0909090909091" height="18" fill="#874c82"/><text x="758" y="168">10/11</text>
+<text x="30" y="204" font-size="15">20261221</text>
+<rect x="142" y="190" width="252" height="18" fill="#dce6ea"/><rect x="142" y="190" width="33.049180327868854" height="18" fill="#126866"/><text x="403" y="204">8/61</text>
+<rect x="497" y="190" width="252" height="18" fill="#dce6ea"/><rect x="497" y="190" width="206.1818181818182" height="18" fill="#874c82"/><text x="758" y="204">9/11</text>
+<text x="30" y="240" font-size="15">20261222</text>
+<rect x="142" y="226" width="252" height="18" fill="#dce6ea"/><rect x="142" y="226" width="24.78688524590164" height="18" fill="#126866"/><text x="403" y="240">6/61</text>
+<rect x="497" y="226" width="252" height="18" fill="#dce6ea"/><rect x="497" y="226" width="160.36363636363637" height="18" fill="#874c82"/><text x="758" y="240">7/11</text>
+<text x="30" y="276" font-size="15">20261223</text>
+<rect x="142" y="262" width="252" height="18" fill="#dce6ea"/><rect x="142" y="262" width="24.78688524590164" height="18" fill="#126866"/><text x="403" y="276">6/61</text>
+<rect x="497" y="262" width="252" height="18" fill="#dce6ea"/><rect x="497" y="262" width="206.1818181818182" height="18" fill="#874c82"/><text x="758" y="276">9/11</text>
+<text x="30" y="321" font-size="15">43 of 45 preserved track runs had no motion. Every run delivered 40 fresh decisions.</text></svg>

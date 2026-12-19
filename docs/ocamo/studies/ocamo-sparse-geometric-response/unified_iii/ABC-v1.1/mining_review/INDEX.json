@@ -1,0 +1,100 @@
+{
+  "archive": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/MINING_ADAPT_READBACK_ef7855a67b89.json",
+    "bytes": 3696,
+    "sha256": "ef7855a67b894c06b6848f36bf0e52404764de62a89eda549bfbc122e1831445"
+  },
+  "version": "ABC-v1.1",
+  "protocol": "8ae2937a3eb661b7c26e574bcb3dab14599feee3960c46b578ca011d177dd044",
+  "scope": "Train-fit mining and B adaptation",
+  "status": "PARTIAL_NOT_FINAL",
+  "snapshot": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/CONTINUATION_d8f06d7e2c60.json",
+    "bytes": 140416,
+    "sha256": "d8f06d7e2c60573c6481b9f750ba8eff4eb69196bbe9e506195fe5c93985f25e"
+  },
+  "stages": {
+    "mine": {
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/STAGE_mine_a51a17b2d636.json",
+      "bytes": 2576591,
+      "sha256": "a51a17b2d636257e4894797e92a275ef7cbaa1575a3ef16e8e5ff539958129a0"
+    },
+    "adapt": {
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/STAGE_adapt_e118e12f2a95.json",
+      "bytes": 2256,
+      "sha256": "e118e12f2a95dd24c56de8f3a6c4693fe76dcde88b5ceabf05af3e8c4389ef7f"
+    }
+  },
+  "files": {
+    "B1.svg": {
+      "bytes": 2658,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/fitB/f77c3c0f514da2f7/B1.svg",
+      "sha256": "f77c3c0f514da2f75cd8f5723f3539316857cf7985ff31cb011598ffeb445332"
+    },
+    "REPORT.md": {
+      "bytes": 7531,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/fitB/8ed3b4b44d83f981/REPORT.md",
+      "sha256": "8ed3b4b44d83f9813b8160ab72ba78b0930a2ecd609f7aa3c710d6dca2ffde95"
+    },
+    "adaptation.py": {
+      "bytes": 1885,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/fitB/9b79afe3088829d2/adaptation.py",
+      "sha256": "9b79afe3088829d24d70ca1541d2b982c5143e229043a0dc3e3b8ddd91b115db"
+    },
+    "adaptation_epochs.csv": {
+      "bytes": 3197,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/fitB/1444fe432b21b425/adaptation_epochs.csv",
+      "sha256": "1444fe432b21b4254fbd7ce27ea85918725f3934c97d4ee5cbd8f23cb80f8fd8"
+    },
+    "lineage.csv": {
+      "bytes": 5155,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/fitB/ce785970f2ca3217/lineage.csv",
+      "sha256": "ce785970f2ca32170110cfa4b6ec6888ee146cb6268ce5d4048b3401f4a3c38d"
+    },
+    "mining_review.py": {
+      "bytes": 4729,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/fitB/ac7cb28e5373af80/mining_review.py",
+      "sha256": "ac7cb28e5373af803cd3518be8e0664af461c55058c559a4363621d184e1cf1d"
+    },
+    "movement.csv": {
+      "bytes": 558,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/fitB/281312e4324cf1fe/movement.csv",
+      "sha256": "281312e4324cf1feb56b1ffe450618811c3b5e2b2930a2bc423d066e9315ccb9"
+    },
+    "per_track.csv": {
+      "bytes": 70344,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/fitB/f36756a9ee30c65e/per_track.csv",
+      "sha256": "f36756a9ee30c65eee08f6c9b19f8d4d02c8ed53195135ee4a8cd88beb1667f0"
+    },
+    "scene_counts.csv": {
+      "bytes": 3024,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/fitB/5320a45a6a28c116/scene_counts.csv",
+      "sha256": "5320a45a6a28c116c9c5b34312c09739bf87a98df65d5852b117354e3f2ee595"
+    },
+    "seeds.csv": {
+      "bytes": 966,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/fitB/8d334a65f852a012/seeds.csv",
+      "sha256": "8d334a65f852a012e81df1782fba396f83b64883e28d8276e9dfb6b9c037ed4b"
+    },
+    "summarize.py": {
+      "bytes": 3576,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/fitB/7fc952f5776f36e5/summarize.py",
+      "sha256": "7fc952f5776f36e5b2420aa8bb093edc4913a99098b130d7fadc4f092547777a"
+    },
+    "tracks_equal_seed.csv": {
+      "bytes": 7246,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/fitB/4edf6fc9ce175f30/tracks_equal_seed.csv",
+      "sha256": "4edf6fc9ce175f3035a9a4b207ce9f205bfb2fc7204842a1e99edb6f6aad1bd5"
+    }
+  },
+  "test_locked": true,
+  "accepted": {
+    "mining": 360,
+    "mining_frames": 14400,
+    "training_seeds": 5,
+    "epochs_per_seed": 3,
+    "hard_pool": 11072
+  },
+  "grants_removed": 21,
+  "conditions": "Restricted OCaMo R2 access. Verify the snapshot SHA-256 then each accepted compressed object by its own hash before decompressing."
+}

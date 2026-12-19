@@ -1,5 +1,7 @@
 # OExCa / SGR ABC-v1.1
 
+[Train-fit B1 mining and adaptation](mining_review/REPORT.md) · [Recovery manifest](mining_review/INDEX.json) · Training diagnostics only.
+
 [Train-inner A results and B base fits](inner_review/REPORT.md) · [Private archive index](inner_review/INDEX.json) · Development evidence only. Full-clock Validation pending.
 
 **Registered development study.** No results or scientific acceptance are claimed by this registration. Historical Test stays sealed. [Protocol](PROTOCOL.md) · [Configuration](config.json) · [Dependency graph](task_manifest.json) · [Expected coverage](coverage_expected.json) · [Worker environment](environment.lock.json).
