@@ -74,7 +74,7 @@ def perform(a,paths):
   rows,elapsed=generate(i,frames,star,norm,nets)
   return data|dict(parity=parity,generation=elapsed,points=sum(q['nC'] for q in rows),states=len(rows))
  if tag=='identity':
-  return data|dict(initial=[start_pose(star,e) for e in range(14)] if i>=72 else [np.zeros(3)])
+  return data|dict(initial=[start_pose(star,e) for e in range(14)] if i>=72 or a['track']['partition']=='validation' else [np.zeros(3)])
  if tag=='base':
   rows,t=generate(i,frames,star,norm,nets)
   return data|dict(rows=rows,generation=t)

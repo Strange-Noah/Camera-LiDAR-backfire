@@ -160,7 +160,7 @@ def advance():
     atomic(mark,persist(PREFIX+'STAGE_'+k,dict(proof=results)))
     report('QUEUE_COMPLETE '+k)
    continue
-  if active and any(d['stage']!=k for d in active.values()):return True
+  if active and (any(d['stage']!=k for d in active.values()) or k=='identity' and not any(v['stage']=='identity' for v in hist.values())):return True
   reserved=[i for d in active.values() for i in d['keymap']];assert len(reserved)==len(set(reserved))
   if k=='controlled':
    phase=lambda p:(int(p.split('_')[2]),int(p.split('_')[1]))

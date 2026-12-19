@@ -86,7 +86,7 @@ def unique(t,rows):
 def search(f,t,sup,cap=12,radius=.05,until=np.inf,side=False):
  ix,w,_,pts,_=sup;rows=[];memo={};stop='empty';tic=now()
  def fn(x):
-  if len(rows)>=cap or now()>=until:raise End
+  if len(rows)>=cap or now()+(CFG['guard'] if cap==100000 else 0.)>=until:raise End
   q=np.asarray(x,dtype=float);key=q.tobytes()
   assert np.isfinite(q).all() and np.max(abs(q))<=LIMIT+1e-12
   hit=key in memo

@@ -18,11 +18,11 @@ def send(stage,items,label):
  g['readbacks']={j['index']:r.generate_presigned_url('get_object',Params=dict(Bucket=bucket,Key=keys[j['index']]),ExpiresIn=ttl) for j in g['jobs']}
  g['outputs']={k:r.generate_presigned_url('put_object',Params=dict(Bucket=bucket,Key=v,IfNoneMatch='*'),ExpiresIn=ttl) for k,v in keys.items()}
  grant=(folder/'grant/ocamo-grants.json');dump(grant,g)
- n=dict(nbformat=4,nbformat_minor=5,metadata={},cells=[]);m=load(D/'host')
+ n=dict(nbformat=4,nbformat_minor=5,metadata={'kernelspec':{'display_name':'Python 3','name':'python3'},'language_info':{'name':'python'}},cells=[]);m=load(D/'host')
  boot=(D/'src/bootstrap').read_text()+(D/'src/template').read_text()
  body='BATCH_ID='+repr(slug)+'\nGRANT_SHA='+repr(sha(grant.read_bytes()))+'\nCODE='+repr(code)+'\n'+boot
  compile(body,'job','exec')
- n['cells']=[dict(cell_type='code',execution_count=None,metadata={},outputs=[],source=body)]
+ n['cells']=[dict(id='abc11-cpu',cell_type='code',execution_count=None,metadata={},outputs=[],source=body)]
  m.pop('id_no',None);m.update(id=owner+'/'+slug,title=slug,code_file=slug+'.ipynb',dataset_sources=[ds])
  assert m['is_private'] and not m['enable_gpu'] and not m['enable_tpu']
  dump(folder/'kernel'/m['code_file'],n);dump(folder/'kernel/kernel-metadata.json',m)

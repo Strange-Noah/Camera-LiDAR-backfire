@@ -12,7 +12,7 @@ def verify(x,a):
  if tag=='check':
   assert x['states']==10 and len(x['parity'])==2 and all(v['loss_diff']==v['coord_diff']==0 for v in x['parity'])
  elif tag=='identity':
-  assert len(x['initial'])==(14 if a['i']>=72 else 1)
+  assert len(x['initial'])==(14 if a['i']>=72 or a['track']['partition']=='validation' else 1)
  elif tag=='base':
   exact(((s['j'],s['k']) for s in x['rows']),itertools.product(range(40),range(5)))
   for s in x['rows']:
