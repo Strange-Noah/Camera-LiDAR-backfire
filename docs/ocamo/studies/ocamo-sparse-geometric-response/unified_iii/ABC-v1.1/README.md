@@ -1,5 +1,7 @@
 # OExCa / SGR ABC-v1.1
 
+[Train-inner B1/B2 paired results and offline controls](B_review/REPORT.md) · [Archive index](B_review/INDEX.json) · Fixed-work comparisons, full-clock Validation pending.
+
 [Train-fit B1 mining and adaptation](mining_review/REPORT.md) · [Recovery manifest](mining_review/INDEX.json) · Training diagnostics only.
 
 [Train-inner A results and B base fits](inner_review/REPORT.md) · [Private archive index](inner_review/INDEX.json) · Development evidence only. Full-clock Validation pending.
