@@ -45,6 +45,12 @@ def send(stage,items,label):
  else:raise RuntimeError('private grant not verified, no push')
  assert time.time()+15000<g['expiry']
  grant.unlink()
- res=cli('kernels','push','-p',str(folder/'kernel'),'--timeout','14400')
+ try:res=cli('kernels','push','-p',str(folder/'kernel'),'--timeout','14400')
+ except (RuntimeError,subprocess.TimeoutExpired) as error:
+  hints=('quota','limit','429','403','400','401','502','503','504','timeout','EOF','concurrent','exceeded','invalid','too many','maximum')
+  kind=[s for s in hints if s.lower() in str(error).lower()]
+  dump(folder/'uncertain',dict(time=time.time(),reason=kind,kind=type(error).__name__))
+  print('push unresolved',label,kind,flush=True)
+  raise
  dump(folder/'push',dict(digest=sha(res.encode()),time=time.time()))
  print(label,'push returned',flush=True)

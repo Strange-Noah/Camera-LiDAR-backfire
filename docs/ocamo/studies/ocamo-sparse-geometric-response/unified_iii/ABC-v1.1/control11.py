@@ -89,10 +89,34 @@ def states():
    for k,v in info['accepted'].items():
     assert k not in records;records[k]=v
  return records,active,history
+def reconcile_ambiguous(path,d):
+ # Only a failed push, after the original backoff. No replay when identity is unclear.
+ if not (path/'uncertain').exists() or (path/'push').exists():return False
+ q=load(path/'uncertain')
+ if time.time()-q['time']<360:return False
+ if any(t in q['reason'] for t in ('quota','limit','429','concurrent','exceeded','too many','maximum')):return False
+ recent=cli('kernels','list','--mine','--page-size','100','--sort-by','dateRun')
+ old=[x for x in sorted(D.glob('*/receipt'),reverse=True) if (x.parent/'push').exists()]
+ if not any(load(x)['id'] in recent for x in old) or d['id'] in recent:return False
+ if listing(PREFIX+'runs/'+d['id']+'/'):return False
+ if cli('datasets','status',d['ds']).splitlines()[-1]!='ready':return False
+ try:cli('kernels','files',d['ds'][:-6])
+ except RuntimeError as e:
+  if not any(i in str(e) for i in ('403','404','Permission')):return False
+ else:return False
+ info=dict(status='NO_RUN_EVIDENCE',entry=d['entry'],end=None,accepted={},failed=list(d['keymap']),stage=d['stage'],at=time.time(),cause=q,listing_digest=sha(recent.encode()))
+ ref=persist(PREFIX+'READBACK',info)
+ assert 'deleted successfully' in cli('datasets','delete','-y',d['ds'])
+ atomic(path/'removed',dict(time=iso(),verified=True))
+ atomic(path/'release',info|dict(receipt=ref,removed=True))
+ return True
 def collect(label,d):
  assert d['id'].startswith('ocamo-sgr-abc11-') and d['ds']==owner+'/'+d['id']+'-grant'
  path=D/label
- status=cli('kernels','status',d['ds'][:-6]).splitlines()[-1].split('.')[-1].strip('"')
+ try:status=cli('kernels','status',d['ds'][:-6]).splitlines()[-1].split('.')[-1].strip(chr(34))
+ except RuntimeError as e:
+  if any(t in str(e) for t in ('403','404','Permission')) and reconcile_ambiguous(path,d):return True
+  raise
  if status not in ('ERROR','CANCELLED','COMPLETE'):
   print(label,status,flush=True);return False
  exists={x['Key'] for x in listing(PREFIX+'runs/'+d['id']+'/')};keys=d['keys']
@@ -131,7 +155,13 @@ def report(status):
 def advance():
  records,active,hist=states()
  changed=False
- for label,d in active.items():changed=collect(label,d) or changed
+ issues=[]
+ for label,d in active.items():
+  try:changed=collect(label,d) or changed
+  except (RuntimeError,subprocess.TimeoutExpired) as e:issues.append(e)
+ if issues:
+  if changed:report('PARTIAL READBACK')
+  raise issues[0]
  if changed:report('READBACK')
  records,active,hist=states()
  for k,g in graph().items():
@@ -185,6 +215,7 @@ def advance():
    if k=='base':capacity=min(capacity,max(1,int(11000/(pilot['generation']*32+90))))
   if times:capacity=min(capacity,max(1,int(11000/(max(times)*1.5+60))))
   limit=1 if k in ('check','summary') or k=='identity' and not hist else 4
+  if k=='mine':limit=2
   for _ in range(max(0,limit-len(active))):
    if not ready:break
    subset=ready[:capacity];ready=ready[capacity:]

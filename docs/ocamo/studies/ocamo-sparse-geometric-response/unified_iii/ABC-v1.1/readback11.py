@@ -12,7 +12,8 @@ def check(ref):
  seen=set();errors=[];ended={};obs=[];released=[]
  for alias,entry in snapshot['closed'].items():
   batch=get(entry)
-  assert batch['status'] in ('COMPLETE','ERROR','CANCELLED')
+  assert batch['status'] in ('COMPLETE','ERROR','CANCELLED','NO_RUN_EVIDENCE')
+  if batch['status']=='NO_RUN_EVIDENCE':assert not batch['accepted'] and not batch['end'] and batch['failed'] and batch['listing_digest']
   ended[alias]=batch['status']
   if batch['failed']:errors.append([alias,batch['failed']])
   for name,record in batch['accepted'].items():
