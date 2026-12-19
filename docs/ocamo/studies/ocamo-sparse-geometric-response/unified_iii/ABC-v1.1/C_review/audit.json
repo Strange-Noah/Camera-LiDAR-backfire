@@ -1,0 +1,90 @@
+{
+  "snapshot": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/CONTINUATION_66a2ef56cc1a.json",
+    "bytes": 157052,
+    "sha256": "66a2ef56cc1a611271b5bdec1b19decca160247e1049c4867e434dae65a6a572"
+  },
+  "registration": {
+    "bytes": 4035876,
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/REGISTRATION_e461f907eea6.json",
+    "sha256": "e461f907eea6035276d369e93f285b867cd4c501f7201b4a0c573a0d6605ee93"
+  },
+  "status": "PARTIAL",
+  "locked": true,
+  "accepted_units": 616,
+  "remaining_units": 1045,
+  "observed": 4344,
+  "coverage_diff": {
+    "missing": 26424,
+    "unexpected": 0,
+    "duplicate": 0
+  },
+  "verified_traces": [
+    "C/72",
+    "C/73",
+    "C/74",
+    "C/75",
+    "C/76",
+    "C/77",
+    "C/78",
+    "C/79",
+    "C/80",
+    "C/81",
+    "C/82",
+    "C/83",
+    "original/0_0_0",
+    "original/10_0_0",
+    "original/11_0_0",
+    "original/1_0_0",
+    "original/2_0_0",
+    "original/3_0_0",
+    "original/4_0_0",
+    "original/5_0_0",
+    "original/6_0_0",
+    "original/7_0_0",
+    "original/8_0_0",
+    "original/9_0_0"
+  ],
+  "attempts": {
+    "COMPLETE": 58,
+    "NO_RUN_EVIDENCE": 4,
+    "ERROR": 1
+  },
+  "batches": {
+    "c-0058": {
+      "bytes": 185872,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/READBACK_f28850c0fb4b.json",
+      "sha256": "f28850c0fb4bf4b5b25b3e6b2eb45e8048e791a702087a230450249a4f71fc12"
+    },
+    "c-0059": {
+      "bytes": 186446,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/READBACK_52528350296b.json",
+      "sha256": "52528350296bd1e4a0fb2177e5cf4815349bb343bf9319ac0d050a566c6664c6"
+    },
+    "c-0060": {
+      "bytes": 185121,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/READBACK_a7de39ab2ee3.json",
+      "sha256": "a7de39ab2ee3d0e6280a67872af11e278db926d60228387658877c0457efdcc8"
+    },
+    "c-0061": {
+      "bytes": 185859,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/READBACK_37d9aa870bb3.json",
+      "sha256": "37d9aa870bb3036d32540f4c1b097dacf555be1174b80111a518d6fa91a49d05"
+    },
+    "original-0062": {
+      "bytes": 340351,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/READBACK_155b29bf7dc4.json",
+      "sha256": "155b29bf7dc46dccd7269b1d184be12f4cc8e28824ea64f98e7b0a921d16c100"
+    },
+    "trainc-0056": {
+      "bytes": 3326,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/READBACK_a0cefc698a57.json",
+      "sha256": "a0cefc698a573354754dfc28d39bb66613bb4c0b0067b88bd7fa029239814cfe"
+    },
+    "trainc-0057": {
+      "bytes": 3321,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/READBACK_bfbca2b0d4bd.json",
+      "sha256": "bfbca2b0d4bd8a89c2912ad9f593e9bd6c16c566609f2fcd3a5059c22567ef5f"
+    }
+  }
+}

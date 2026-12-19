@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="484" font-family="Arial,sans-serif" fill="#18364a"><rect width="100%" height="100%" fill="#f6f9fc"/>
+<text x="24" y="33" font-size="20" font-weight="bold">Train-inner  |  12 tracks, fixed work</text>
+<text x="135" y="68" font-size="15">Stable, original</text>
+<text x="390" y="68" font-size="15">Active preservation, 0 deg</text>
+<text x="645" y="68" font-size="15">Active preservation, 0.5 deg</text>
+<text x="24" y="95" font-size="15">C0-A0</text>
+<rect x="135" y="82" width="165" height="14" fill="#e0e7ee"/><rect x="135" y="82" width="0.000" height="14" fill="#0c716a"/><text x="309" y="95" font-size="14">0.00%</text>
+<rect x="390" y="82" width="165" height="14" fill="#e0e7ee"/><rect x="390" y="82" width="0.000" height="14" fill="#456694"/><text x="564" y="95" font-size="14">0.00%</text>
+<rect x="645" y="82" width="165" height="14" fill="#e0e7ee"/><rect x="645" y="82" width="0.000" height="14" fill="#a84b21"/><text x="819" y="95" font-size="14">0.00%</text>
+<text x="24" y="129" font-size="15">C0-A1</text>
+<rect x="135" y="116" width="165" height="14" fill="#e0e7ee"/><rect x="135" y="116" width="0.000" height="14" fill="#0c716a"/><text x="309" y="129" font-size="14">0.00%</text>
+<rect x="390" y="116" width="165" height="14" fill="#e0e7ee"/><rect x="390" y="116" width="0.000" height="14" fill="#456694"/><text x="564" y="129" font-size="14">0.00%</text>
+<rect x="645" y="116" width="165" height="14" fill="#e0e7ee"/><rect x="645" y="116" width="0.000" height="14" fill="#a84b21"/><text x="819" y="129" font-size="14">0.00%</text>
+<text x="24" y="163" font-size="15">C0-A2</text>
+<rect x="135" y="150" width="165" height="14" fill="#e0e7ee"/><rect x="135" y="150" width="27.500" height="14" fill="#0c716a"/><text x="309" y="163" font-size="14">16.67%</text>
+<rect x="390" y="150" width="165" height="14" fill="#e0e7ee"/><rect x="390" y="150" width="13.750" height="14" fill="#456694"/><text x="564" y="163" font-size="14">8.33%</text>
+<rect x="645" y="150" width="165" height="14" fill="#e0e7ee"/><rect x="645" y="150" width="13.750" height="14" fill="#a84b21"/><text x="819" y="163" font-size="14">8.33%</text>
+<text x="24" y="197" font-size="15">C0-A3</text>
+<rect x="135" y="184" width="165" height="14" fill="#e0e7ee"/><rect x="135" y="184" width="13.750" height="14" fill="#0c716a"/><text x="309" y="197" font-size="14">8.33%</text>
+<rect x="390" y="184" width="165" height="14" fill="#e0e7ee"/><rect x="390" y="184" width="13.750" height="14" fill="#456694"/><text x="564" y="197" font-size="14">8.33%</text>
+<rect x="645" y="184" width="165" height="14" fill="#e0e7ee"/><rect x="645" y="184" width="18.333" height="14" fill="#a84b21"/><text x="819" y="197" font-size="14">11.11%</text>
+<text x="24" y="231" font-size="15">C2-A0</text>
+<rect x="135" y="218" width="165" height="14" fill="#e0e7ee"/><rect x="135" y="218" width="27.500" height="14" fill="#0c716a"/><text x="309" y="231" font-size="14">16.67%</text>
+<rect x="390" y="218" width="165" height="14" fill="#e0e7ee"/><rect x="390" y="218" width="13.750" height="14" fill="#456694"/><text x="564" y="231" font-size="14">8.33%</text>
+<rect x="645" y="218" width="165" height="14" fill="#e0e7ee"/><rect x="645" y="218" width="18.333" height="14" fill="#a84b21"/><text x="819" y="231" font-size="14">11.11%</text>
+<text x="24" y="265" font-size="15">C2-A1</text>
+<rect x="135" y="252" width="165" height="14" fill="#e0e7ee"/><rect x="135" y="252" width="27.500" height="14" fill="#0c716a"/><text x="309" y="265" font-size="14">16.67%</text>
+<rect x="390" y="252" width="165" height="14" fill="#e0e7ee"/><rect x="390" y="252" width="41.250" height="14" fill="#456694"/><text x="564" y="265" font-size="14">25.00%</text>
+<rect x="645" y="252" width="165" height="14" fill="#e0e7ee"/><rect x="645" y="252" width="41.250" height="14" fill="#a84b21"/><text x="819" y="265" font-size="14">25.00%</text>
+<text x="24" y="299" font-size="15">C2-A2</text>
+<rect x="135" y="286" width="165" height="14" fill="#e0e7ee"/><rect x="135" y="286" width="55.000" height="14" fill="#0c716a"/><text x="309" y="299" font-size="14">33.33%</text>
+<rect x="390" y="286" width="165" height="14" fill="#e0e7ee"/><rect x="390" y="286" width="82.500" height="14" fill="#456694"/><text x="564" y="299" font-size="14">50.00%</text>
+<rect x="645" y="286" width="165" height="14" fill="#e0e7ee"/><rect x="645" y="286" width="57.292" height="14" fill="#a84b21"/><text x="819" y="299" font-size="14">34.72%</text>
+<text x="24" y="333" font-size="15">C2-A3</text>
+<rect x="135" y="320" width="165" height="14" fill="#e0e7ee"/><rect x="135" y="320" width="41.250" height="14" fill="#0c716a"/><text x="309" y="333" font-size="14">25.00%</text>
+<rect x="390" y="320" width="165" height="14" fill="#e0e7ee"/><rect x="390" y="320" width="96.250" height="14" fill="#456694"/><text x="564" y="333" font-size="14">58.33%</text>
+<rect x="645" y="320" width="165" height="14" fill="#e0e7ee"/><rect x="645" y="320" width="32.083" height="14" fill="#a84b21"/><text x="819" y="333" font-size="14">19.44%</text>
+<text x="24" y="367" font-size="15">B1</text>
+<rect x="135" y="354" width="165" height="14" fill="#e0e7ee"/><rect x="135" y="354" width="30.250" height="14" fill="#0c716a"/><text x="309" y="367" font-size="14">18.33%</text>
+<rect x="390" y="354" width="165" height="14" fill="#e0e7ee"/><rect x="390" y="354" width="154.000" height="14" fill="#456694"/><text x="564" y="367" font-size="14">93.33%</text>
+<rect x="645" y="354" width="165" height="14" fill="#e0e7ee"/><rect x="645" y="354" width="143.458" height="14" fill="#a84b21"/><text x="819" y="367" font-size="14">86.94%</text>
+<text x="24" y="401" font-size="15">B2</text>
+<rect x="135" y="388" width="165" height="14" fill="#e0e7ee"/><rect x="135" y="388" width="22.000" height="14" fill="#0c716a"/><text x="309" y="401" font-size="14">13.33%</text>
+<rect x="390" y="388" width="165" height="14" fill="#e0e7ee"/><rect x="390" y="388" width="154.000" height="14" fill="#456694"/><text x="564" y="401" font-size="14">93.33%</text>
+<rect x="645" y="388" width="165" height="14" fill="#e0e7ee"/><rect x="645" y="388" width="143.458" height="14" fill="#a84b21"/><text x="819" y="401" font-size="14">86.94%</text>
+<text x="24" y="435" font-size="15">C-N</text>
+<rect x="135" y="422" width="165" height="14" fill="#e0e7ee"/><rect x="135" y="422" width="0.000" height="14" fill="#0c716a"/><text x="309" y="435" font-size="14">0.00%</text>
+<rect x="390" y="422" width="165" height="14" fill="#e0e7ee"/><rect x="390" y="422" width="0.000" height="14" fill="#456694"/><text x="564" y="435" font-size="14">0.00%</text>
+<rect x="645" y="422" width="165" height="14" fill="#e0e7ee"/><rect x="645" y="422" width="0.000" height="14" fill="#a84b21"/><text x="819" y="435" font-size="14">0.00%</text>
+</svg>

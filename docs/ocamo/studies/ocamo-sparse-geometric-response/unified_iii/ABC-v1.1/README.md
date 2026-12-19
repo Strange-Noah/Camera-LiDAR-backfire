@@ -1,5 +1,7 @@
 # OExCa / SGR ABC-v1.1
 
+[ABC-v1.1 · complete Train-inner results and first Validation clock block series](C_review/REPORT.md) · [Readback](C_review/audit.json) · [Archive](C_review/INDEX.json). Validation 000–011, original start, repeat 0 only. Full study in progress.
+
 [Train-inner B1/B2 paired results and offline controls](B_review/REPORT.md) · [Archive index](B_review/INDEX.json) · Fixed-work comparisons, full-clock Validation pending.
 
 [Train-fit B1 mining and adaptation](mining_review/REPORT.md) · [Recovery manifest](mining_review/INDEX.json) · Training diagnostics only.

@@ -1,0 +1,250 @@
+{
+  "archive": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/INNER_C_READBACK_f1590c3d6449.json",
+    "bytes": 10717,
+    "sha256": "f1590c3d644977c5a1b7bc4dfe478dbdf450438fa084bad3042052686e32ed8a"
+  },
+  "version": "ABC-v1.1",
+  "protocol": "8ae2937a3eb661b7c26e574bcb3dab14599feee3960c46b578ca011d177dd044",
+  "scope": "Train-inner A/B/C. Validation original tracks 000-011, repeat 0 only",
+  "status": "PARTIAL_NOT_FINAL",
+  "snapshot": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/CONTINUATION_66a2ef56cc1a.json",
+    "bytes": 157052,
+    "sha256": "66a2ef56cc1a611271b5bdec1b19decca160247e1049c4867e434dae65a6a572"
+  },
+  "files": {
+    "C_counts.csv": {
+      "bytes": 297,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/9bc773d11e160c7b/C_counts.csv",
+      "sha256": "9bc773d11e160c7b6cb8869e11724aeca151c4c99e6fd138fe23232cdb56c757"
+    },
+    "C_diagnosis.csv": {
+      "bytes": 1311,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/b9b35f8e8dd3e5c3/C_diagnosis.csv",
+      "sha256": "b9b35f8e8dd3e5c32dcb3f06117aa886ed28d2d3f072626e5e035b5db04101f3"
+    },
+    "C_epochs.csv": {
+      "bytes": 7648,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/f8cd9d4a7a34ad6e/C_epochs.csv",
+      "sha256": "f8cd9d4a7a34ad6e86ffa8b3d5f1fa215e49d9e51b6b3de8cde556bdd2aa4c17"
+    },
+    "C_labels.csv": {
+      "bytes": 287,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/0f3ec4ad94273523/C_labels.csv",
+      "sha256": "0f3ec4ad942735238c46b6268b40ba295146195a1c61aa9db759d571df7dbdba"
+    },
+    "REPORT.md": {
+      "bytes": 9611,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/12f5b2e0a24a768d/REPORT.md",
+      "sha256": "12f5b2e0a24a768d87ee984c968f60411c1640bcc135c044b307e12d5bacab77"
+    },
+    "STAGE_A.json": {
+      "bytes": 182,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/8bf855b42f296b86/STAGE_A.json",
+      "sha256": "8bf855b42f296b865bc509a8527c58c980ff8bdb65e6436e02a1367adbd79d17"
+    },
+    "STAGE_B.json": {
+      "bytes": 182,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/b470fbe87c0b3d56/STAGE_B.json",
+      "sha256": "b470fbe87c0b3d56be6e2b7a2552e8d7db60e1ab502c43e26d7254a1ec39af57"
+    },
+    "STAGE_C.json": {
+      "bytes": 181,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/42ea313281c9b611/STAGE_C.json",
+      "sha256": "42ea313281c9b6114b69372d1204ba812dfff3f1786e20abbaff39b66f45e354"
+    },
+    "STAGE_negative.json": {
+      "bytes": 187,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/60855d30f375c314/STAGE_negative.json",
+      "sha256": "60855d30f375c31453dcd9472bde6c526727ee63da51bdd18446829d7c9cfc71"
+    },
+    "audit.json": {
+      "bytes": 2750,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/5243df14864a1fc3/audit.json",
+      "sha256": "5243df14864a1fc3cfef27013cdae08775323a468955165266c63d22215f6230"
+    },
+    "clock.svg": {
+      "bytes": 8015,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/d6ab50428c5fcf2e/clock.svg",
+      "sha256": "d6ab50428c5fcf2e7ba46484b9c1a8450e670808b7f00a907f1dc0a8e6631e87"
+    },
+    "coverage_missing.csv": {
+      "bytes": 727392,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/610dadb14961f319/coverage_missing.csv",
+      "sha256": "610dadb14961f31994414cbef78650c6b0dd4fab7b6ae0786f01efc820635ec7"
+    },
+    "delta.csv": {
+      "bytes": 5156,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/ee9a0f717cd983d5/delta.csv",
+      "sha256": "ee9a0f717cd983d592e5bb9c0594ca8c08e0ee11b1f3d6490ea439640c5bbd21"
+    },
+    "delta_scenes.csv": {
+      "bytes": 9764,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/f0c1e9dd5f78944b/delta_scenes.csv",
+      "sha256": "f0c1e9dd5f78944be4bdb2af67c80461801de9850addd5f585334a6da9ed9aad"
+    },
+    "delta_seed_track.csv": {
+      "bytes": 214301,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/1193549b73a88a2b/delta_seed_track.csv",
+      "sha256": "1193549b73a88a2b7e13732830655a3aa5ded482a3bed66c219c009385715f0f"
+    },
+    "delta_seeds.csv": {
+      "bytes": 24218,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/e8bb12382d541f0a/delta_seeds.csv",
+      "sha256": "e8bb12382d541f0a252f016c61d2bcce82973b202bd7cd95f0f3cb8880a2a600"
+    },
+    "delta_tracks.csv": {
+      "bytes": 42674,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/f2f2082efbc02e7d/delta_tracks.csv",
+      "sha256": "f2f2082efbc02e7d4ac3c68ee7e8ffc7c00de7ad464f1b59c4a6c954f51f5bb5"
+    },
+    "delta_variation.csv": {
+      "bytes": 36553,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/b0df25dba0e06c88/delta_variation.csv",
+      "sha256": "b0df25dba0e06c887e060de1d50b2de434f82e8df1ed931dfb566c987b176637"
+    },
+    "event_metrics.csv": {
+      "bytes": 1138310,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/9f122d03210bdfd0/event_metrics.csv",
+      "sha256": "9f122d03210bdfd0c106e289f9b13189f6a665287d4a46ebd9043fe917b36552"
+    },
+    "evidence.py": {
+      "bytes": 2050,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/ec98ffe8d452ffe3/evidence.py",
+      "sha256": "ec98ffe8d452ffe31e0b03488f680e65f976c2d4cd4b29ab037d90d8fb436075"
+    },
+    "fit_C.py": {
+      "bytes": 1862,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/e36116a2770fcd0b/fit_C.py",
+      "sha256": "e36116a2770fcd0b3c3f9b7f573289ad6f0e02e48698b1845422ff56722ff1b2"
+    },
+    "frames.py": {
+      "bytes": 5034,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/e800d07351c0c9ab/frames.py",
+      "sha256": "e800d07351c0c9abc77a1d66788b8fcd2280ac77530523555c9ba8f858e522ec"
+    },
+    "inner.svg": {
+      "bytes": 6845,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/27a2266da07b7013/inner.svg",
+      "sha256": "27a2266da07b7013b839ddce2949685e3d620fcc31512b82d8b7a8b99d951948"
+    },
+    "main.csv": {
+      "bytes": 7729,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/935d1b66f5ef61c0/main.csv",
+      "sha256": "935d1b66f5ef61c0858311fba4fe5aa9d829f91225a550ea1b41ac0b1462a48b"
+    },
+    "main_scenes.csv": {
+      "bytes": 15013,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/458722148d46bae0/main_scenes.csv",
+      "sha256": "458722148d46bae0eed01aabf4c434eca001f1d331548e1f024b5b6c58cfb5d9"
+    },
+    "main_seed_track.csv": {
+      "bytes": 134607,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/b20ecdeb595b3168/main_seed_track.csv",
+      "sha256": "b20ecdeb595b31683267799a2cbce9174d43d9e55908c8c4abbfc17dfef734bf"
+    },
+    "main_seeds.csv": {
+      "bytes": 14765,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/9958a8a32aedb20b/main_seeds.csv",
+      "sha256": "9958a8a32aedb20bd0b67bf67c66861beb6e04e1fd55a997ec7c4c4fc914a5ec"
+    },
+    "main_tracks.csv": {
+      "bytes": 71107,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/32045621b5b7be7b/main_tracks.csv",
+      "sha256": "32045621b5b7be7b4f8c44b9a2d0604036a8cf83a3f06cd1a9ffca0f21c2a11a"
+    },
+    "main_variation.csv": {
+      "bytes": 52594,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/418004a2ef7dcd7f/main_variation.csv",
+      "sha256": "418004a2ef7dcd7ff11d46021aea49f8cebfaa506cca79595799367ef01bb012"
+    },
+    "negative.csv": {
+      "bytes": 791,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/b15c5daa11e84bd5/negative.csv",
+      "sha256": "b15c5daa11e84bd5a2bbbcceafa9f2390a9e0ca68e59a4deced49642f52bc28e"
+    },
+    "negative_events.csv": {
+      "bytes": 106450,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/5de12525ed2a4d7d/negative_events.csv",
+      "sha256": "5de12525ed2a4d7d8bef2fb41481ad9ff3f21e3034945670f1a0459f75ff8ec2"
+    },
+    "negative_seeds.csv": {
+      "bytes": 3549,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/addafbff32227a43/negative_seeds.csv",
+      "sha256": "addafbff32227a43964c239c0eceab061530378fa970065b3731b903738b7189"
+    },
+    "readback.csv": {
+      "bytes": 4758,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/3b59f990d9411c99/readback.csv",
+      "sha256": "3b59f990d9411c99eb0fbde548bca21e8913345b8dcbb0c92b4ab7bd52da2708"
+    },
+    "reasons.csv": {
+      "bytes": 2129,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/ac4d2c4ca9833064/reasons.csv",
+      "sha256": "ac4d2c4ca9833064c131c43b271440c842e242f6a78d9b4a2b25259233b001ec"
+    },
+    "recover_C.py": {
+      "bytes": 5917,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/b34b84522aa0af1a/recover_C.py",
+      "sha256": "b34b84522aa0af1a0231424f5e041fbda90307fdfa36ce12a86032dca488a78e"
+    },
+    "seed_counts.csv": {
+      "bytes": 14525,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/dd43dfe4d4ba986e/seed_counts.csv",
+      "sha256": "dd43dfe4d4ba986edced33a67cee98aad6588bff31f134dd3d0110871ebcd221"
+    },
+    "snapshot.json": {
+      "bytes": 186,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/faaafbc63c942389/snapshot.json",
+      "sha256": "faaafbc63c942389f386c6ff9d0a20fc0107f20448260f81da6d6042482e11ac"
+    },
+    "tables.py": {
+      "bytes": 10215,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/a389e0371f6cea10/tables.py",
+      "sha256": "a389e0371f6cea10b0fbe6e4462d00ba6739927c9b88da6a28f0d4da3ea32f9a"
+    },
+    "timing.csv": {
+      "bytes": 5228,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/f009d776a39a8703/timing.csv",
+      "sha256": "f009d776a39a8703c0793f8d57bd5659d695be7a3acdd2cce5eadc6ea87189da"
+    },
+    "timing_descriptive.csv": {
+      "bytes": 2694,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/38e97c36417c082b/timing_descriptive.csv",
+      "sha256": "38e97c36417c082b7fbd5025de75728697d50d4fd359e3f35020cae6dec71ae3"
+    },
+    "traces.csv": {
+      "bytes": 11520285,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/002ed0af9b86f3df/traces.csv",
+      "sha256": "002ed0af9b86f3df2a97a0c80e4a60e0856dfba51edac6e5bd649a3fee4fe854"
+    },
+    "validation_delta.csv": {
+      "bytes": 2680,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/de2a9c5ca5fab821/validation_delta.csv",
+      "sha256": "de2a9c5ca5fab821b3f39c3e54b145015f5dc23ad05fdf057a08b6031505e10d"
+    },
+    "validation_events.csv": {
+      "bytes": 93555,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/7e4d2c9d0aa112ba/validation_events.csv",
+      "sha256": "7e4d2c9d0aa112bafec46a958cdfb563afe1cb23829e7f54d30d88c0743ec468"
+    },
+    "validation_main.csv": {
+      "bytes": 2425,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/9ccad37ca73dd519/validation_main.csv",
+      "sha256": "9ccad37ca73dd5194966c9a016192b697348905fd8942765e7cde9276293e705"
+    },
+    "validation_pairs.csv": {
+      "bytes": 60151,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/7c9a0b31088abd7f/validation_pairs.csv",
+      "sha256": "7c9a0b31088abd7f7f755ef5e475ef4bedd0a918e6f2f03cdf5be63624588543"
+    },
+    "validation_seeds.csv": {
+      "bytes": 531,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/innerC/825baabd70fdb8b1/validation_seeds.csv",
+      "sha256": "825baabd70fdb8b125800f91626e3e81f5b144c636a70398a7faec420e18a0e2"
+    }
+  },
+  "test_locked": true,
+  "conditions": "Private OCaMo. Check the snapshot then the compressed bytes referenced by each accepted task."
+}
