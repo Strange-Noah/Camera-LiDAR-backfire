@@ -1,5 +1,7 @@
 # OExCa / SGR ABC-v1.1
 
+[Train-inner A results and B base fits](inner_review/REPORT.md) · [Private archive index](inner_review/INDEX.json) · Development evidence only. Full-clock Validation pending.
+
 **Registered development study.** No results or scientific acceptance are claimed by this registration. Historical Test stays sealed. [Protocol](PROTOCOL.md) · [Configuration](config.json) · [Dependency graph](task_manifest.json) · [Expected coverage](coverage_expected.json) · [Worker environment](environment.lock.json).
 
 The only applicable protocol has SHA-256 `8ae2937a3eb661b7c26e574bcb3dab14599feee3960c46b578ca011d177dd044`. The previous file name carries no version authority. The baseline is [e63a9e6](https://github.com/Strange-Noah/Camera-LiDAR-backfire/commit/e63a9e632d045d989d7e458dbb19742c3c63ae0d). The registration stores the exact source bundle, including the original contextnet support, core objective and the image-preserving front end. The sensor inputs and all private identities remain restricted.
