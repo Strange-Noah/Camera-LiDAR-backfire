@@ -1,0 +1,35 @@
+import gzip,traceback,subprocess
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+out=dict(start=time.time(),parts={},id=BATCH_ID)
+try:
+ with tempfile.TemporaryDirectory(dir='/kaggle/temp') as work:
+  d=Path(work)
+  for k,v in CODE.items():
+   assert digest(v.encode())==g['code'][k]
+   (d/k).write_text(v)
+  subprocess.run([sys.executable,'-m','pip','install','-q','--no-deps','--disable-pip-version-check','--target',str(d/'deps'),'Py-BOBYQA==1.5.0'],check=True,timeout=90)
+  sys.path[:0]=[str(d),str(d/'deps')]
+  import run,pilot
+  def save(k,x):
+   check()
+   v=put(k,gzip.compress(encode(x),compresslevel=1,mtime=0));out['parts'][k]=v
+   restore(dict(url=g['readbacks'][k],headers={},**v),d/'readback')
+  save('device',dict(gpu=pilot.torch.cuda.get_device_name(0) if pilot.torch.cuda.is_available() else 'UNAVAILABLE',cuda=pilot.torch.version.cuda,torch=pilot.torch.__version__))
+  assert pilot.torch.cuda.is_available()
+  paths={k:d/k for k in g['refs']}
+  def fetch(k):
+   for attempt in range(3):
+    try:return restore(g['refs'][k],paths[k])
+    except Exception:
+     if attempt==2:raise
+     time.sleep([15,40][attempt])
+  with ThreadPoolExecutor(5) as pool:stats=list(pool.map(fetch,paths))
+  save('input',dict(count=len(paths),total=sum(z[0] for z in stats),elapsed=time.time()-out['start']))
+  out['result']=pilot.run(g['job'],paths,save,check)
+except Exception as exc:
+ out['error']=[type(exc).__name__,[(Path(x.filename).name,x.name,x.lineno) for x in traceback.extract_tb(exc.__traceback__)[-9:]]]
+finally:
+ out['end']=time.time()
+ put('receipt',encode(out))
+if 'error' in out:raise RuntimeError(str(out['error']))

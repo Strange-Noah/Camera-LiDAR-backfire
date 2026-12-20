@@ -1,0 +1,121 @@
+{
+  "admission": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/CPU_ADMISSION_a5c531cb23a1.json",
+    "sha256": "a5c531cb23a18e7c52bcc1b8a829f3f48dcb66257ff44574f2a3ea16ce473ea0"
+  },
+  "registration": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/REGISTRATION_e461f907eea6.json",
+    "bytes": 4035876,
+    "sha256": "e461f907eea6035276d369e93f285b867cd4c501f7201b4a0c573a0d6605ee93"
+  },
+  "worker_commit": "872d19fc64ff5298ef3e4ddce13e03cadb598fec",
+  "failed_boot": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/GPU_PILOT_RELEASE_ec208531803b.json",
+    "bytes": 301,
+    "sha256": "ec208531803bdd0bc32f4320ba52e6cc2dc45ed7fe02fdcd6056d7ee9167c07d"
+  },
+  "release": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/GPU_PILOT_RELEASE_30b9f13c8422.json",
+    "bytes": 305,
+    "sha256": "30b9f13c8422c76e73e700f799fe1293001a5f306d622d5493449ef890136ec8"
+  },
+  "readback": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/GPU_PILOT_READBACK_4892f2dfee87.json",
+    "bytes": 4080,
+    "sha256": "4892f2dfee87c02267dca5871cbc7e1954b4a26099f46e4f0d48d61c341675ff"
+  },
+  "spec": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/TRAIN_GPU_PILOT_455b6e3abc18.json",
+    "bytes": 169622,
+    "sha256": "455b6e3abc1855f891bba4eefdd7863390e76520d7b793d7d54abb5ad6822634"
+  },
+  "launch": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/PILOT_LAUNCH_5ebc0860b5d5.json",
+    "bytes": 2379,
+    "sha256": "5ebc0860b5d59ad9f9f99b89c682f46d27a7f382dd05ae059a29820096e56bda"
+  },
+  "locked": true,
+  "raw_files": {
+    "device": {
+      "bytes": 74,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/device.json.gz",
+      "sha256": "71cafb952a7dbb837bb9008c966e280b9f0adf8db1a53ce04003b6bc80b6a3ae"
+    },
+    "fixed_B1": {
+      "bytes": 68723,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/fixed_B1.json.gz",
+      "sha256": "0571e9e24b6ba4429d0f9081ba3c70c1e3ca1332b758679813277162bb97d55e"
+    },
+    "fixed_B2": {
+      "bytes": 69767,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/fixed_B2.json.gz",
+      "sha256": "6d0374a67937171f41b06988dda7b6bedd34ee03a3eb37c77343930f9ad9f33f"
+    },
+    "fixed_C-N": {
+      "bytes": 7731,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/fixed_C-N.json.gz",
+      "sha256": "66b8bcf52217c1741ffcf70e337b29c04511937a760b83bc5e5797b547ef68e5"
+    },
+    "fixed_C2-A0": {
+      "bytes": 73440,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/fixed_C2-A0.json.gz",
+      "sha256": "89a26f3267b18180582ff97db179a500ff23e4d3bc53f8ce12399cc4769a0f11"
+    },
+    "fixed_C2-A2": {
+      "bytes": 78438,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/fixed_C2-A2.json.gz",
+      "sha256": "aa15854484aba407c4c78b950f82653fb1b8f693269af232703192572a9467fe"
+    },
+    "fixed_O": {
+      "bytes": 9511,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/fixed_O.json.gz",
+      "sha256": "2434dd4da046519301038cc8afa5d9a3811e49da093b321e0c9f454b5d086c17"
+    },
+    "input": {
+      "bytes": 81,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/input.json.gz",
+      "sha256": "5c35acd9fe5d608423bf435db3aa9dcef557c668b786a068b62baf7b54004987"
+    },
+    "micro": {
+      "bytes": 1717,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/micro.json.gz",
+      "sha256": "50094231a6284419e06a0be7aff6f8002c2148d6ae12b07c6170610a54939fdb"
+    },
+    "receipt": {
+      "bytes": 2384,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/end.json",
+      "sha256": "d72fa82f81853164c3e77dc53241754dc4c740564e3e7d7fbcbaf1637cebea2b"
+    },
+    "timed_B1": {
+      "bytes": 68490,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/timed_B1.json.gz",
+      "sha256": "d536d6c0c77527f3c75326c6491a562c98f13deafca45a7442653fc14e9a0495"
+    },
+    "timed_B2": {
+      "bytes": 69716,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/timed_B2.json.gz",
+      "sha256": "b04ec866e5f7331c1c3bf5724ac1c618f4c2f4d0882f683e328e851a5c19ecf6"
+    },
+    "timed_C-N": {
+      "bytes": 7815,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/timed_C-N.json.gz",
+      "sha256": "b35c5ad10e0c3c82d6560b86328d5b3bcc3dc43d804e4a78574417eaf97c195a"
+    },
+    "timed_C2-A0": {
+      "bytes": 73272,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/timed_C2-A0.json.gz",
+      "sha256": "1a72dfc849cb11feb0778ec116ea9e9e73af006a3f8f13d4d34463b4ce7be7eb"
+    },
+    "timed_C2-A2": {
+      "bytes": 78245,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/timed_C2-A2.json.gz",
+      "sha256": "426ca7f953f4c06dc892f43c26dc25eaf3ea18692a807a4455f6c864230f01fd"
+    },
+    "timed_O": {
+      "bytes": 9597,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/pilot/ocamo-abc11-train-gpu-1797759548/timed_O.json.gz",
+      "sha256": "d9810b0ddafa218ef9aa6e989a78bab58ea529f5a666cc1065ef05bfeefd97a8"
+    }
+  },
+  "elastic_start": 1797759084.562369
+}

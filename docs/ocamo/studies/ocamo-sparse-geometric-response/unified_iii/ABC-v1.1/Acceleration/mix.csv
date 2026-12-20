@@ -1,0 +1,7 @@
+mode,level,scope,mean_ms,fresh
+fixed,0,six_methods_equal_weight,163.6041964375014,0.6791666666666667
+fixed,1,six_methods_equal_weight,103.18383812500092,0.6791666666666667
+fixed,3,six_methods_equal_weight,95.90721153749917,0.6791666666666667
+timed,0,six_methods_equal_weight,161.145825416664,0.6749999999999999
+timed,1,six_methods_equal_weight,102.00766635416585,0.6791666666666667
+timed,3,six_methods_equal_weight,94.60850045833217,0.6791666666666667

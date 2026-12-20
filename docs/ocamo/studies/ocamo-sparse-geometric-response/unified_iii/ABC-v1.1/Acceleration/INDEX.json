@@ -1,0 +1,115 @@
+{
+  "archive": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/DEVICE_READBACK_61c4a50a6e17.json",
+    "bytes": 4783,
+    "sha256": "61c4a50a6e17a7677175d8ecd10e7e4832b738aa9325da2e045b24dac3bc661a"
+  },
+  "version": "ABC-v1.1",
+  "protocol": "8ae2937a3eb661b7c26e574bcb3dab14599feee3960c46b578ca011d177dd044",
+  "scope": "Train-inner 72 matched device pilot and CPU queue admission. Validation running separately.",
+  "status": "PILOT_ACCEPTED_MIGRATION_REJECTED",
+  "snapshot": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/CONTINUATION_09cc70719692.json",
+    "bytes": 209019,
+    "sha256": "09cc70719692bbc0e723dfc93cd8633d6ee26ac837e0152433afed49c3d80a0c"
+  },
+  "files": {
+    "REPORT.md": {
+      "bytes": 8718,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/16abe69c4fa5e1a5/REPORT.md",
+      "sha256": "16abe69c4fa5e1a51bc008b0ee13d366e1c28ef4f60e53fd462ea001dc818775"
+    },
+    "analyze_device.py": {
+      "bytes": 4325,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/5ba7685eddb1ee16/analyze_device.py",
+      "sha256": "5ba7685eddb1ee16386858db350e63b570a1f4467c681649cd8436c4adef125a"
+    },
+    "check_ops.py": {
+      "bytes": 602,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/b366f29418a5cb1b/check_ops.py",
+      "sha256": "b366f29418a5cb1bb0c4c4f328a52689e6fdc0cf19d677d1dfa13f7cd07628c0"
+    },
+    "collect_pilot.py": {
+      "bytes": 2924,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/ef4dbcd0a5260093/collect_pilot.py",
+      "sha256": "ef4dbcd0a5260093491dab27362d3881b30349c8cd5956e1eea81424befaf8ba"
+    },
+    "cpu_history.csv": {
+      "bytes": 2966,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/59cb777e76587ed1/cpu_history.csv",
+      "sha256": "59cb777e76587ed126b792dfa0c5f7684bc78d04e8751cd2fc5d2835a19ea9ec"
+    },
+    "device_boot": {
+      "bytes": 1658,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/c672f2205824b8d5/device_boot",
+      "sha256": "c672f2205824b8d5b61d3c5d42eefc5acfccada7bc62e41419ea99780ef28e02"
+    },
+    "elastic.py": {
+      "bytes": 1540,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/32722f8c6cf69a58/elastic.py",
+      "sha256": "32722f8c6cf69a5846eecd7883c2bee75c70771f3d15a93d8fc93b6033b89aa8"
+    },
+    "forecast.csv": {
+      "bytes": 358,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/85ea94b8ed1bcf4b/forecast.csv",
+      "sha256": "85ea94b8ed1bcf4bb6f44997db45f6e3dae3a3518f32179975a413431583d214"
+    },
+    "forecast.py": {
+      "bytes": 2636,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/406408233811e1b3/forecast.py",
+      "sha256": "406408233811e1b3c5baf900fd7e6f3ef1428fab78a414f5736dca553cbb2437"
+    },
+    "frames.csv": {
+      "bytes": 173505,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/b0e4837fe4e5163e/frames.csv",
+      "sha256": "b0e4837fe4e5163e2476f827a39f700f0a6a835218f295a54315beec6a2c9dc3"
+    },
+    "gpu_ops.py": {
+      "bytes": 4180,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/f6a8de3736afcf0d/gpu_ops.py",
+      "sha256": "f6a8de3736afcf0d6f1eb02f381164f1f5d70594e801e1176cc05e4acb8cc797"
+    },
+    "launch_pilot.py": {
+      "bytes": 4858,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/c49ac24898f7e42b/launch_pilot.py",
+      "sha256": "c49ac24898f7e42b9f93ef07fb32ed9eaa4be340716743c4941722066536f61b"
+    },
+    "micro.csv": {
+      "bytes": 3935,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/86cde393fa7ef1f5/micro.csv",
+      "sha256": "86cde393fa7ef1f5e5c68522175f1a05ec91ff75e2ce19bbdaeb4c12423c5507"
+    },
+    "mix.csv": {
+      "bytes": 452,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/446d2a456993fcca/mix.csv",
+      "sha256": "446d2a456993fccac8ae9a8444f11f9fc590bf7cb8b5ba9b464ea9d6c83ee34c"
+    },
+    "pilot.py": {
+      "bytes": 6655,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/e6a07db1922cdbcf/pilot.py",
+      "sha256": "e6a07db1922cdbcf2fb4a858744168b714785ac3bd2f1e34e52eaef7b65f73ce"
+    },
+    "pilot_refs.json": {
+      "bytes": 5679,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/16c03eb714d6a0a2/pilot_refs.json",
+      "sha256": "16c03eb714d6a0a28624a05ecc45c9ca645f3797096f49dc36af10e3c6ca64ec"
+    },
+    "rollouts.csv": {
+      "bytes": 6388,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/b510f497a3250c82/rollouts.csv",
+      "sha256": "b510f497a3250c8204870acc58f5b039b261c381d598f00499210b9ce555c688"
+    },
+    "snapshot.json": {
+      "bytes": 186,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/780757138120ae02/snapshot.json",
+      "sha256": "780757138120ae0258e2f6a92aede4dc2c2c040d81cb41bf5c9b9e21c1ed81d3"
+    },
+    "train.py": {
+      "bytes": 1341,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/device/1362dd1c30c31dbf/train.py",
+      "sha256": "1362dd1c30c31dbfe157f3fa484b308f049b8566c75bae3501643f4e437682e8"
+    }
+  },
+  "test_locked": true,
+  "conditions": "Private OCaMo. Check byte length and SHA-256 under s3://ocamo-research/ before opening. Resolve pilot_refs.json through release, readback and files. Do not import pilot outputs into Validation."
+}
