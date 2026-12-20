@@ -1,5 +1,7 @@
 # OExCa / SGR ABC-v1.1
 
+[Validation · complete original starts (24 × 5) and partial controlled clocks](Validation_review/REPORT.md) · [Coverage](Validation_review/audit.json) · [Verified R2 registry](Validation_review/INDEX.json). 66 of 936 controlled blocks at this snapshot. Study remains active.
+
 [ABC-v1.1 · complete Train-inner results and first Validation clock block series](C_review/REPORT.md) · [Readback](C_review/audit.json) · [Archive](C_review/INDEX.json). Validation 000–011, original start, repeat 0 only. Full study in progress.
 
 [Train-inner B1/B2 paired results and offline controls](B_review/REPORT.md) · [Archive index](B_review/INDEX.json) · Fixed-work comparisons, full-clock Validation pending.

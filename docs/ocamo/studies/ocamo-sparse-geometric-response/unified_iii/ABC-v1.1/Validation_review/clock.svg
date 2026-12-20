@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="562" font-family="Arial,sans-serif" fill="#182f42"><rect width="100%" height="100%" fill="#f7f9fa"/>
+<text x="24" y="34" font-size="20" font-weight="bold">Natural starts   /   Accuracy and end-to-end time</text>
+<text x="141" y="72" font-size="15">Final error (degrees)</text>
+<text x="415" y="72" font-size="15">P95 (ms)</text>
+<text x="689" y="72" font-size="15">Over 174.775165 ms (%)</text>
+<text x="24" y="103" font-size="15">O</text>
+<rect x="141" y="90" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="90" width="102.553" height="14" fill="#08756a"/><text x="326" y="103" font-size="14">4.66</text>
+<rect x="415" y="90" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="90" width="138.978" height="14" fill="#355d96"/><text x="600" y="103" font-size="14">244.79</text>
+<rect x="689" y="90" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="90" width="86.937" height="14" fill="#ad501b"/><text x="874" y="103" font-size="14">49.40</text>
+<text x="24" y="137" font-size="15">C2-Open</text>
+<rect x="141" y="124" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="124" width="175.391" height="14" fill="#08756a"/><text x="326" y="137" font-size="14">7.97</text>
+<rect x="415" y="124" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="124" width="114.737" height="14" fill="#355d96"/><text x="600" y="137" font-size="14">202.09</text>
+<rect x="689" y="124" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="124" width="22.440" height="14" fill="#ad501b"/><text x="874" y="137" font-size="14">12.75</text>
+<text x="24" y="171" font-size="15">C0-A0</text>
+<rect x="141" y="158" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="158" width="150.320" height="14" fill="#08756a"/><text x="326" y="171" font-size="14">6.83</text>
+<rect x="415" y="158" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="158" width="114.834" height="14" fill="#355d96"/><text x="600" y="171" font-size="14">202.26</text>
+<rect x="689" y="158" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="158" width="22.403" height="14" fill="#ad501b"/><text x="874" y="171" font-size="14">12.73</text>
+<text x="24" y="205" font-size="15">C0-A1</text>
+<rect x="141" y="192" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="192" width="82.248" height="14" fill="#08756a"/><text x="326" y="205" font-size="14">3.74</text>
+<rect x="415" y="192" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="192" width="115.349" height="14" fill="#355d96"/><text x="600" y="205" font-size="14">203.17</text>
+<rect x="689" y="192" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="192" width="22.110" height="14" fill="#ad501b"/><text x="874" y="205" font-size="14">12.56</text>
+<text x="24" y="239" font-size="15">C0-A2</text>
+<rect x="141" y="226" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="226" width="100.214" height="14" fill="#08756a"/><text x="326" y="239" font-size="14">4.56</text>
+<rect x="415" y="226" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="226" width="114.977" height="14" fill="#355d96"/><text x="600" y="239" font-size="14">202.52</text>
+<rect x="689" y="226" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="226" width="23.467" height="14" fill="#ad501b"/><text x="874" y="239" font-size="14">13.33</text>
+<text x="24" y="273" font-size="15">C0-A3</text>
+<rect x="141" y="260" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="260" width="105.671" height="14" fill="#08756a"/><text x="326" y="273" font-size="14">4.80</text>
+<rect x="415" y="260" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="260" width="115.114" height="14" fill="#355d96"/><text x="600" y="273" font-size="14">202.76</text>
+<rect x="689" y="260" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="260" width="21.890" height="14" fill="#ad501b"/><text x="874" y="273" font-size="14">12.44</text>
+<text x="24" y="307" font-size="15">C2-A0</text>
+<rect x="141" y="294" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="294" width="169.346" height="14" fill="#08756a"/><text x="326" y="307" font-size="14">7.70</text>
+<rect x="415" y="294" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="294" width="114.606" height="14" fill="#355d96"/><text x="600" y="307" font-size="14">201.86</text>
+<rect x="689" y="294" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="294" width="21.817" height="14" fill="#ad501b"/><text x="874" y="307" font-size="14">12.40</text>
+<text x="24" y="341" font-size="15">C2-A1</text>
+<rect x="141" y="328" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="328" width="81.129" height="14" fill="#08756a"/><text x="326" y="341" font-size="14">3.69</text>
+<rect x="415" y="328" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="328" width="115.077" height="14" fill="#355d96"/><text x="600" y="341" font-size="14">202.69</text>
+<rect x="689" y="328" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="328" width="22.183" height="14" fill="#ad501b"/><text x="874" y="341" font-size="14">12.60</text>
+<text x="24" y="375" font-size="15">C2-A2</text>
+<rect x="141" y="362" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="362" width="97.142" height="14" fill="#08756a"/><text x="326" y="375" font-size="14">4.42</text>
+<rect x="415" y="362" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="362" width="114.325" height="14" fill="#355d96"/><text x="600" y="375" font-size="14">201.37</text>
+<rect x="689" y="362" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="362" width="21.633" height="14" fill="#ad501b"/><text x="874" y="375" font-size="14">12.29</text>
+<text x="24" y="409" font-size="15">C2-A3</text>
+<rect x="141" y="396" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="396" width="111.046" height="14" fill="#08756a"/><text x="326" y="409" font-size="14">5.05</text>
+<rect x="415" y="396" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="396" width="114.881" height="14" fill="#355d96"/><text x="600" y="409" font-size="14">202.35</text>
+<rect x="689" y="396" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="396" width="22.220" height="14" fill="#ad501b"/><text x="874" y="409" font-size="14">12.62</text>
+<text x="24" y="443" font-size="15">B1</text>
+<rect x="141" y="430" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="430" width="56.998" height="14" fill="#08756a"/><text x="326" y="443" font-size="14">2.59</text>
+<rect x="415" y="430" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="430" width="115.166" height="14" fill="#355d96"/><text x="600" y="443" font-size="14">202.85</text>
+<rect x="689" y="430" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="430" width="31.042" height="14" fill="#ad501b"/><text x="874" y="443" font-size="14">17.64</text>
+<text x="24" y="477" font-size="15">B2</text>
+<rect x="141" y="464" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="464" width="56.279" height="14" fill="#08756a"/><text x="326" y="477" font-size="14">2.56</text>
+<rect x="415" y="464" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="464" width="114.943" height="14" fill="#355d96"/><text x="600" y="477" font-size="14">202.46</text>
+<rect x="689" y="464" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="464" width="31.247" height="14" fill="#ad501b"/><text x="874" y="477" font-size="14">17.75</text>
+<text x="24" y="511" font-size="15">C-N</text>
+<rect x="141" y="498" width="176" height="14" fill="#e1e6ec"/><rect x="141" y="498" width="107.181" height="14" fill="#08756a"/><text x="326" y="511" font-size="14">4.87</text>
+<rect x="415" y="498" width="176" height="14" fill="#e1e6ec"/><rect x="415" y="498" width="166.818" height="14" fill="#355d96"/><text x="600" y="511" font-size="14">293.83</text>
+<rect x="689" y="498" width="176" height="14" fill="#e1e6ec"/><rect x="689" y="498" width="168.527" height="14" fill="#ad501b"/><text x="874" y="511" font-size="14">95.75</text>
+<text x="24" y="549" font-size="13">Validation only · 24 tracks · 5 clock repeats · 5 seeds per learned method · O runs to completion</text></svg>

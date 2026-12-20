@@ -1,0 +1,49 @@
+{
+  "snapshot": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/CONTINUATION_095c5d008385.json",
+    "bytes": 202460,
+    "sha256": "095c5d00838579cb6d65d4c4e35584c369d20607cebc0f271ab9327720b2b4e5"
+  },
+  "registration": {
+    "bytes": 4035876,
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/REGISTRATION_e461f907eea6.json",
+    "sha256": "e461f907eea6035276d369e93f285b867cd4c501f7201b4a0c573a0d6605ee93"
+  },
+  "test_locked": true,
+  "execution_commit": "872d19fc64ff5298ef3e4ddce13e03cadb598fec",
+  "units": 790,
+  "pending": 871,
+  "accepted_by_stage": {
+    "A": 12,
+    "adapt": 5,
+    "B": 12,
+    "base": 72,
+    "C": 12,
+    "check": 1,
+    "controlled": 66,
+    "identity": 108,
+    "mine": 360,
+    "negative": 12,
+    "original": 120,
+    "trainB": 5,
+    "trainC": 5
+  },
+  "closed": {
+    "COMPLETE": 78,
+    "NO_RUN_EVIDENCE": 4,
+    "ERROR": 1
+  },
+  "active": [
+    "controlled-0083"
+  ],
+  "expected": 30768,
+  "observed": 8772,
+  "missing": 21996,
+  "unexpected": 0,
+  "duplicate": 0,
+  "validation": {
+    "hold": 90,
+    "controlled": 1650,
+    "original": 3000
+  }
+}
