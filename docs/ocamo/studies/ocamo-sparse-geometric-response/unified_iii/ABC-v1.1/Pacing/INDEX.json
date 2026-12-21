@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/PACING_READBACK_369979700851.json",
+    "bytes": 2376,
+    "sha256": "36997970085185d6c9c82884ba74afdda4f5a69d2b8cf4892db6d78f097a73f6"
+  },
+  "version": "ABC-v1.1",
+  "protocol": "8ae2937a3eb661b7c26e574bcb3dab14599feee3960c46b578ca011d177dd044",
+  "scope": "CPU launch pacing, snapshot through controlled-0202",
+  "status": "SCHEDULER_ACTIVE_VALIDATION_RUNNING",
+  "snapshot": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/CONTINUATION_d98a6fd13757.json",
+    "bytes": 328971,
+    "sha256": "d98a6fd137570ef1db7bfd33a9350fd220f1019cf23bbe96686d87a448cc2841"
+  },
+  "admission": {
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/PACED_ADMISSION_105cd4da6ef1.json",
+    "bytes": 7427,
+    "sha256": "105cd4da6ef1ab9a2e487594196f3a14a0fddfe9634736c187dc366b14443960"
+  },
+  "files": {
+    "REPORT.md": {
+      "bytes": 6176,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/pacing/542a3e168cf8c11e/REPORT.md",
+      "sha256": "542a3e168cf8c11ea0c1c778228069fc7d114df72cafdca61fdeae54c6ef1e6b"
+    },
+    "admissions.csv": {
+      "bytes": 8139,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/pacing/a558e8e80827c997/admissions.csv",
+      "sha256": "a558e8e80827c997be17fff4b5bf5eec6180b0793e126b617b4af682c6598535"
+    },
+    "forecast_pacing.py": {
+      "bytes": 3771,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/pacing/b5ef5a4a1e039f72/forecast_pacing.py",
+      "sha256": "b5ef5a4a1e039f72142ad5bbfb93e86fa6b195273b7887d66ea465dfe7cab75c"
+    },
+    "paced.py": {
+      "bytes": 6492,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/pacing/dfd419719fe77394/paced.py",
+      "sha256": "dfd419719fe77394dd54fc7f4451a20399a5a035d50fb5bfacaa2c673e65e06f"
+    },
+    "scenarios.csv": {
+      "bytes": 960,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/pacing/93bff06d68aa7534/scenarios.csv",
+      "sha256": "93bff06d68aa7534a4eebcca715cad5b6eebc20099dc098dc07a0e806aa6d291"
+    },
+    "test_pacing.py": {
+      "bytes": 2785,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/pacing/6ead42ac40d385b7/test_pacing.py",
+      "sha256": "6ead42ac40d385b7c5e4f9d23ad850be1ebfea510bb19d4ba532f85df312b50d"
+    },
+    "worker_times.csv": {
+      "bytes": 9950,
+      "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/reviews/pacing/edfa635dc0d3b365/worker_times.csv",
+      "sha256": "edfa635dc0d3b365d52fec365685eccf81ab420189541d11e6593406bfb35351"
+    }
+  },
+  "test_locked": true,
+  "worker": "872d19fc64ff5298ef3e4ddce13e03cadb598fec",
+  "conditions": "Private OCaMo. Check byte length and SHA-256 under s3://ocamo-research/ before opening. Reconcile newer claims before recovery."
+}
