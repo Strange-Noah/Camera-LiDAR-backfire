@@ -1,0 +1,347 @@
+cpu,band,arm,kind,reason,n
+AMD EPYC 7B12,five,B1,KEEP,gated,2525
+AMD EPYC 7B12,five,B1,MOVE,selected,142
+AMD EPYC 7B12,five,B1,NO_RESULT,front,180
+AMD EPYC 7B12,five,B1,NO_RESULT,late,121
+AMD EPYC 7B12,five,B1,NO_RESULT,no_trial,232
+AMD EPYC 7B12,five,B2,KEEP,gated,2527
+AMD EPYC 7B12,five,B2,MOVE,selected,144
+AMD EPYC 7B12,five,B2,NO_RESULT,front,174
+AMD EPYC 7B12,five,B2,NO_RESULT,late,112
+AMD EPYC 7B12,five,B2,NO_RESULT,no_trial,243
+AMD EPYC 7B12,five,C-N,NO_RESULT,front,170
+AMD EPYC 7B12,five,C-N,NO_RESULT,late,3030
+AMD EPYC 7B12,five,C0-A0,KEEP,minimum,104
+AMD EPYC 7B12,five,C0-A0,MOVE,minimum,440
+AMD EPYC 7B12,five,C0-A0,NO_RESULT,front,35
+AMD EPYC 7B12,five,C0-A0,NO_RESULT,late,28
+AMD EPYC 7B12,five,C0-A0,NO_RESULT,no_trial,33
+AMD EPYC 7B12,five,C0-A1,KEEP,minimum,59
+AMD EPYC 7B12,five,C0-A1,MOVE,minimum,474
+AMD EPYC 7B12,five,C0-A1,NO_RESULT,front,41
+AMD EPYC 7B12,five,C0-A1,NO_RESULT,late,24
+AMD EPYC 7B12,five,C0-A1,NO_RESULT,no_trial,42
+AMD EPYC 7B12,five,C0-A2,KEEP,minimum,25
+AMD EPYC 7B12,five,C0-A2,MOVE,minimum,526
+AMD EPYC 7B12,five,C0-A2,NO_RESULT,front,35
+AMD EPYC 7B12,five,C0-A2,NO_RESULT,late,21
+AMD EPYC 7B12,five,C0-A2,NO_RESULT,no_trial,33
+AMD EPYC 7B12,five,C0-A3,KEEP,minimum,171
+AMD EPYC 7B12,five,C0-A3,KEEP,veto,177
+AMD EPYC 7B12,five,C0-A3,MOVE,accepted,103
+AMD EPYC 7B12,five,C0-A3,NO_RESULT,front,33
+AMD EPYC 7B12,five,C0-A3,NO_RESULT,late,27
+AMD EPYC 7B12,five,C0-A3,NO_RESULT,no_trial,129
+AMD EPYC 7B12,five,C2-A0,KEEP,minimum,102
+AMD EPYC 7B12,five,C2-A0,MOVE,minimum,434
+AMD EPYC 7B12,five,C2-A0,NO_RESULT,front,32
+AMD EPYC 7B12,five,C2-A0,NO_RESULT,late,33
+AMD EPYC 7B12,five,C2-A0,NO_RESULT,no_trial,39
+AMD EPYC 7B12,five,C2-A1,KEEP,minimum,68
+AMD EPYC 7B12,five,C2-A1,MOVE,minimum,471
+AMD EPYC 7B12,five,C2-A1,NO_RESULT,front,25
+AMD EPYC 7B12,five,C2-A1,NO_RESULT,late,31
+AMD EPYC 7B12,five,C2-A1,NO_RESULT,no_trial,45
+AMD EPYC 7B12,five,C2-A2,KEEP,minimum,27
+AMD EPYC 7B12,five,C2-A2,MOVE,minimum,501
+AMD EPYC 7B12,five,C2-A2,NO_RESULT,front,36
+AMD EPYC 7B12,five,C2-A2,NO_RESULT,late,24
+AMD EPYC 7B12,five,C2-A2,NO_RESULT,no_trial,52
+AMD EPYC 7B12,five,C2-A3,KEEP,minimum,184
+AMD EPYC 7B12,five,C2-A3,KEEP,veto,163
+AMD EPYC 7B12,five,C2-A3,MOVE,accepted,98
+AMD EPYC 7B12,five,C2-A3,NO_RESULT,front,37
+AMD EPYC 7B12,five,C2-A3,NO_RESULT,late,26
+AMD EPYC 7B12,five,C2-A3,NO_RESULT,no_trial,132
+AMD EPYC 7B12,five,C2-Open,KEEP,minimum,76
+AMD EPYC 7B12,five,C2-Open,MOVE,minimum,484
+AMD EPYC 7B12,five,C2-Open,NO_RESULT,front,36
+AMD EPYC 7B12,five,C2-Open,NO_RESULT,late,24
+AMD EPYC 7B12,five,C2-Open,NO_RESULT,no_trial,20
+AMD EPYC 7B12,five,O,MOVE,UPDATED,50
+AMD EPYC 7B12,five,O,NO_RESULT,BURN_IN,132
+AMD EPYC 7B12,five,O,NO_RESULT,REJECTED,458
+AMD EPYC 7B12,half,B1,KEEP,gated,3555
+AMD EPYC 7B12,half,B1,MOVE,selected,43
+AMD EPYC 7B12,half,B1,NO_RESULT,late,2
+AMD EPYC 7B12,half,B2,KEEP,gated,3560
+AMD EPYC 7B12,half,B2,MOVE,selected,40
+AMD EPYC 7B12,half,C-N,NO_RESULT,degenerate,167
+AMD EPYC 7B12,half,C-N,NO_RESULT,late,3433
+AMD EPYC 7B12,half,C0-A0,KEEP,minimum,59
+AMD EPYC 7B12,half,C0-A0,MOVE,minimum,661
+AMD EPYC 7B12,half,C0-A1,KEEP,minimum,63
+AMD EPYC 7B12,half,C0-A1,MOVE,minimum,657
+AMD EPYC 7B12,half,C0-A2,KEEP,minimum,6
+AMD EPYC 7B12,half,C0-A2,MOVE,minimum,714
+AMD EPYC 7B12,half,C0-A3,KEEP,minimum,378
+AMD EPYC 7B12,half,C0-A3,KEEP,veto,232
+AMD EPYC 7B12,half,C0-A3,MOVE,accepted,109
+AMD EPYC 7B12,half,C0-A3,NO_RESULT,no_trial,1
+AMD EPYC 7B12,half,C2-A0,KEEP,minimum,79
+AMD EPYC 7B12,half,C2-A0,MOVE,minimum,641
+AMD EPYC 7B12,half,C2-A1,KEEP,minimum,84
+AMD EPYC 7B12,half,C2-A1,MOVE,minimum,636
+AMD EPYC 7B12,half,C2-A2,KEEP,minimum,11
+AMD EPYC 7B12,half,C2-A2,MOVE,minimum,709
+AMD EPYC 7B12,half,C2-A3,KEEP,minimum,416
+AMD EPYC 7B12,half,C2-A3,KEEP,veto,194
+AMD EPYC 7B12,half,C2-A3,MOVE,accepted,109
+AMD EPYC 7B12,half,C2-A3,NO_RESULT,no_trial,1
+AMD EPYC 7B12,half,C2-Open,KEEP,minimum,2
+AMD EPYC 7B12,half,C2-Open,MOVE,minimum,718
+AMD EPYC 7B12,half,O,MOVE,UPDATED,111
+AMD EPYC 7B12,half,O,NO_RESULT,BURN_IN,169
+AMD EPYC 7B12,half,O,NO_RESULT,REJECTED,440
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,B1,KEEP,gated,52578
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,B1,MOVE,selected,3376
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,B1,NO_RESULT,front,4349
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,B1,NO_RESULT,late,14683
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,B1,NO_RESULT,no_trial,8214
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,B2,KEEP,gated,52400
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,B2,MOVE,selected,3303
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,B2,NO_RESULT,front,4527
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,B2,NO_RESULT,late,14723
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,B2,NO_RESULT,no_trial,8247
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C-N,NO_RESULT,front,4578
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C-N,NO_RESULT,late,78622
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A0,KEEP,minimum,3626
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A0,MOVE,minimum,8512
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A0,NO_RESULT,front,894
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A0,NO_RESULT,late,2271
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A0,NO_RESULT,no_trial,1337
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A1,KEEP,minimum,2774
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A1,MOVE,minimum,9414
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A1,NO_RESULT,front,889
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A1,NO_RESULT,late,2200
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A1,NO_RESULT,no_trial,1363
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A2,KEEP,minimum,952
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A2,MOVE,minimum,11262
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A2,NO_RESULT,bounds,3
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A2,NO_RESULT,front,875
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A2,NO_RESULT,late,2252
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A2,NO_RESULT,no_trial,1296
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A3,KEEP,minimum,4734
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A3,KEEP,veto,2234
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A3,MOVE,accepted,1703
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A3,NO_RESULT,front,854
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A3,NO_RESULT,late,2270
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C0-A3,NO_RESULT,no_trial,4845
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A0,KEEP,minimum,3794
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A0,MOVE,minimum,8067
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A0,NO_RESULT,front,919
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A0,NO_RESULT,late,2243
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A0,NO_RESULT,no_trial,1617
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A1,KEEP,minimum,3046
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A1,MOVE,minimum,8801
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A1,NO_RESULT,front,914
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A1,NO_RESULT,late,2261
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A1,NO_RESULT,no_trial,1618
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A2,KEEP,minimum,997
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A2,MOVE,minimum,10853
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A2,NO_RESULT,front,945
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A2,NO_RESULT,late,2283
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A2,NO_RESULT,no_trial,1562
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A3,KEEP,minimum,4367
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A3,KEEP,veto,2178
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A3,MOVE,accepted,1639
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A3,NO_RESULT,front,911
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A3,NO_RESULT,late,2189
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-A3,NO_RESULT,no_trial,5356
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-Open,KEEP,minimum,3178
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-Open,MOVE,minimum,9664
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-Open,NO_RESULT,front,862
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-Open,NO_RESULT,late,2190
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,C2-Open,NO_RESULT,no_trial,746
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,O,MOVE,UPDATED,2434
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,O,NO_RESULT,BURN_IN,3756
+Intel(R) Xeon(R) CPU @ 2.20GHz,five,O,NO_RESULT,REJECTED,10450
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,B1,KEEP,gated,57386
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,B1,MOVE,selected,1137
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,B1,NO_RESULT,front,3099
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,B1,NO_RESULT,late,15801
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,B1,NO_RESULT,no_trial,5377
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,B2,KEEP,gated,57437
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,B2,MOVE,selected,1010
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,B2,NO_RESULT,front,3176
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,B2,NO_RESULT,late,15736
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,B2,NO_RESULT,no_trial,5441
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C-N,NO_RESULT,front,3240
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C-N,NO_RESULT,late,79560
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A0,KEEP,minimum,3188
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A0,MOVE,minimum,9500
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A0,NO_RESULT,front,650
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A0,NO_RESULT,late,2338
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A0,NO_RESULT,no_trial,884
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A1,KEEP,minimum,3065
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A1,MOVE,minimum,9641
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A1,NO_RESULT,front,637
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A1,NO_RESULT,late,2361
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A1,NO_RESULT,no_trial,856
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A2,KEEP,minimum,790
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A2,MOVE,minimum,11861
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A2,NO_RESULT,front,634
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A2,NO_RESULT,late,2371
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A2,NO_RESULT,no_trial,904
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A3,KEEP,minimum,6166
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A3,KEEP,veto,2329
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A3,MOVE,accepted,1585
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A3,NO_RESULT,front,643
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A3,NO_RESULT,late,2377
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C0-A3,NO_RESULT,no_trial,3460
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A0,KEEP,minimum,3462
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A0,MOVE,minimum,9068
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A0,NO_RESULT,front,639
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A0,NO_RESULT,late,2344
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A0,NO_RESULT,no_trial,1047
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A1,KEEP,minimum,3588
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A1,MOVE,minimum,8918
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A1,NO_RESULT,front,624
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A1,NO_RESULT,late,2357
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A1,NO_RESULT,no_trial,1073
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A2,KEEP,minimum,949
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A2,MOVE,minimum,11571
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A2,NO_RESULT,bounds,8
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A2,NO_RESULT,front,606
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A2,NO_RESULT,late,2342
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A2,NO_RESULT,no_trial,1084
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A3,KEEP,minimum,6294
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A3,KEEP,veto,2172
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A3,MOVE,accepted,1435
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A3,NO_RESULT,front,634
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A3,NO_RESULT,late,2339
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-A3,NO_RESULT,no_trial,3686
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-Open,KEEP,minimum,2497
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-Open,MOVE,minimum,10533
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-Open,NO_RESULT,front,619
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-Open,NO_RESULT,late,2388
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,C2-Open,NO_RESULT,no_trial,523
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,O,MOVE,UPDATED,2373
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,O,NO_RESULT,BURN_IN,3719
+Intel(R) Xeon(R) CPU @ 2.20GHz,half,O,NO_RESULT,REJECTED,10468
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,B1,KEEP,gated,15677
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,B1,MOVE,selected,1343
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,B1,NO_RESULT,front,973
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,B1,NO_RESULT,late,4228
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,B1,NO_RESULT,no_trial,1779
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,B2,KEEP,gated,15406
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,B2,MOVE,selected,1439
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,B2,NO_RESULT,front,1029
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,B2,NO_RESULT,late,4256
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,B2,NO_RESULT,no_trial,1870
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C-N,NO_RESULT,front,1019
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C-N,NO_RESULT,late,22981
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A0,KEEP,minimum,846
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A0,MOVE,minimum,2827
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A0,NO_RESULT,front,205
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A0,NO_RESULT,late,611
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A0,NO_RESULT,no_trial,311
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A1,KEEP,minimum,592
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A1,MOVE,minimum,3098
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A1,NO_RESULT,front,213
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A1,NO_RESULT,late,603
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A1,NO_RESULT,no_trial,294
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A2,KEEP,minimum,202
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A2,MOVE,minimum,3469
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A2,NO_RESULT,bounds,1
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A2,NO_RESULT,front,200
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A2,NO_RESULT,late,640
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A2,NO_RESULT,no_trial,288
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A3,KEEP,minimum,1351
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A3,KEEP,veto,763
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A3,MOVE,accepted,682
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A3,NO_RESULT,front,215
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A3,NO_RESULT,late,597
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C0-A3,NO_RESULT,no_trial,1192
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A0,KEEP,minimum,914
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A0,MOVE,minimum,2757
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A0,NO_RESULT,front,206
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A0,NO_RESULT,late,595
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A0,NO_RESULT,no_trial,328
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A1,KEEP,minimum,660
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A1,MOVE,minimum,2960
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A1,NO_RESULT,front,225
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A1,NO_RESULT,late,605
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A1,NO_RESULT,no_trial,350
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A2,KEEP,minimum,237
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A2,MOVE,minimum,3438
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A2,NO_RESULT,front,209
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A2,NO_RESULT,late,590
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A2,NO_RESULT,no_trial,326
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A3,KEEP,minimum,1290
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A3,KEEP,veto,729
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A3,MOVE,accepted,654
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A3,NO_RESULT,front,177
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A3,NO_RESULT,late,605
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-A3,NO_RESULT,no_trial,1345
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-Open,KEEP,minimum,688
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-Open,MOVE,minimum,3129
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-Open,NO_RESULT,front,209
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-Open,NO_RESULT,late,612
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,C2-Open,NO_RESULT,no_trial,162
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,O,MOVE,UPDATED,690
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,O,NO_RESULT,BURN_IN,1080
+Intel(R) Xeon(R) CPU @ 2.20GHz,original,O,NO_RESULT,REJECTED,3030
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,B1,KEEP,gated,9858
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,B1,MOVE,selected,123
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,B1,NO_RESULT,front,693
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,B1,NO_RESULT,late,2432
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,B1,NO_RESULT,no_trial,1294
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,B2,KEEP,gated,9878
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,B2,MOVE,selected,104
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,B2,NO_RESULT,front,690
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,B2,NO_RESULT,late,2408
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,B2,NO_RESULT,no_trial,1320
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C-N,NO_RESULT,front,731
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C-N,NO_RESULT,late,13669
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A0,KEEP,minimum,717
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A0,MOVE,minimum,1397
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A0,NO_RESULT,front,146
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A0,NO_RESULT,late,390
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A0,NO_RESULT,no_trial,230
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A1,KEEP,minimum,727
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A1,MOVE,minimum,1406
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A1,NO_RESULT,front,144
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A1,NO_RESULT,late,381
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A1,NO_RESULT,no_trial,222
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A2,KEEP,minimum,188
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A2,MOVE,minimum,1948
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A2,NO_RESULT,bounds,4
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A2,NO_RESULT,front,133
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A2,NO_RESULT,late,387
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A2,NO_RESULT,no_trial,220
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A3,KEEP,minimum,976
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A3,KEEP,veto,282
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A3,MOVE,accepted,202
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A3,NO_RESULT,front,132
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A3,NO_RESULT,late,384
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C0-A3,NO_RESULT,no_trial,904
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A0,KEEP,minimum,819
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A0,MOVE,minimum,1279
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A0,NO_RESULT,front,132
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A0,NO_RESULT,late,393
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A0,NO_RESULT,no_trial,257
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A1,KEEP,minimum,850
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A1,MOVE,minimum,1260
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A1,NO_RESULT,front,136
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A1,NO_RESULT,late,385
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A1,NO_RESULT,no_trial,249
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A2,KEEP,minimum,226
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A2,MOVE,minimum,1876
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A2,NO_RESULT,front,137
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A2,NO_RESULT,late,379
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A2,NO_RESULT,no_trial,262
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A3,KEEP,minimum,1024
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A3,KEEP,veto,241
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A3,MOVE,accepted,161
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A3,NO_RESULT,front,134
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A3,NO_RESULT,late,379
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-A3,NO_RESULT,no_trial,941
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-Open,KEEP,minimum,622
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-Open,MOVE,minimum,1570
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-Open,NO_RESULT,front,137
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-Open,NO_RESULT,late,414
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,C2-Open,NO_RESULT,no_trial,137
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,O,MOVE,UPDATED,414
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,O,NO_RESULT,BURN_IN,648
+Intel(R) Xeon(R) CPU @ 2.20GHz,zero,O,NO_RESULT,REJECTED,1818

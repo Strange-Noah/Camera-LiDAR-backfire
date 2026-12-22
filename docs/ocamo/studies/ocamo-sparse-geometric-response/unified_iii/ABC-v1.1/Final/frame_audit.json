@@ -1,0 +1,1 @@
+{"frames": 1056000, "all_cross": 0, "max_queue": 0.0, "budgeted": 1013760, "budget_over": 326440, "budget_late": 0, "budget_latency_over": 0, "budget_delivered_over": 68, "native_late": 3486, "normal_frames": 211200, "normal_with_confidence": 205, "normal_sampled": 173253, "normal_valid_mean": 445.6723115905641, "normal_reason": {"late": 201295, "front": 9738, "degenerate": 167}}

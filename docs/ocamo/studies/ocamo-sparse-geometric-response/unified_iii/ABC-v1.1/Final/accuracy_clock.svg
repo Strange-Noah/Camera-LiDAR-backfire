@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="33" font-size="14" font-weight="700" fill="#007a6c">ABC-v1.1    /    VALIDATION    +    24 TRACKS</text>
+<text x="24" y="70" font-size="27" font-weight="700" fill="#183347">Terminal error and end-to-end time</text>
+<text x="24" y="98" font-size="16" font-weight="400" fill="#506779">Original starts. Intel Xeon 2.20 GHz only. Timing range spans per-repeat, per-seed frame P95 values.</text>
+<text x="145" y="132" font-size="16" font-weight="700" fill="#183347">Mean terminal error (°)   /   lower is better</text>
+<text x="555" y="132" font-size="16" font-weight="700" fill="#183347">Frame P95 (ms)   /   min to max</text>
+<rect x="16" y="150" width="964.000" height="36" rx="3" fill="#f2f6f9"/>
+<text x="25" y="174" font-size="16" font-weight="600" fill="#183347">O</text>
+<rect x="145" y="164" width="163.153" height="10" rx="3" fill="#226793"/>
+<text x="445" y="174" font-size="15" font-weight="400" fill="#183347">4.662</text>
+<rect x="681.2220620319999" y="164" width="61.757" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="174" font-size="15" font-weight="400" fill="#183347">226.7–261.8</text>
+<text x="25" y="211" font-size="16" font-weight="600" fill="#183347">C2-Open</text>
+<rect x="145" y="201" width="279.031" height="10" rx="3" fill="#226793"/>
+<text x="445" y="211" font-size="15" font-weight="400" fill="#183347">7.972</text>
+<rect x="618.411739424" y="201" width="54.926" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="211" font-size="15" font-weight="400" fill="#183347">191.0–222.2</text>
+<rect x="16" y="224" width="964.000" height="36" rx="3" fill="#f2f6f9"/>
+<text x="25" y="248" font-size="16" font-weight="600" fill="#183347">C0-A0</text>
+<rect x="145" y="238" width="239.146" height="10" rx="3" fill="#226793"/>
+<text x="445" y="248" font-size="15" font-weight="400" fill="#183347">6.833</text>
+<rect x="616.871190304" y="238" width="61.651" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="248" font-size="15" font-weight="400" fill="#183347">190.2–225.2</text>
+<text x="25" y="285" font-size="16" font-weight="600" fill="#183347">C0-A1</text>
+<rect x="145" y="275" width="130.850" height="10" rx="3" fill="#226793"/>
+<text x="445" y="285" font-size="15" font-weight="400" fill="#183347">3.739</text>
+<rect x="620.674521088" y="275" width="48.993" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="285" font-size="15" font-weight="400" fill="#183347">192.3–220.2</text>
+<rect x="16" y="298" width="964.000" height="36" rx="3" fill="#f2f6f9"/>
+<text x="25" y="322" font-size="16" font-weight="600" fill="#183347">C0-A2</text>
+<rect x="145" y="312" width="159.432" height="10" rx="3" fill="#226793"/>
+<text x="445" y="322" font-size="15" font-weight="400" fill="#183347">4.555</text>
+<rect x="616.26397728" y="312" width="55.636" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="322" font-size="15" font-weight="400" fill="#183347">189.8–221.4</text>
+<text x="25" y="359" font-size="16" font-weight="600" fill="#183347">C0-A3</text>
+<rect x="145" y="349" width="168.113" height="10" rx="3" fill="#226793"/>
+<text x="445" y="359" font-size="15" font-weight="400" fill="#183347">4.803</text>
+<rect x="620.738165328" y="349" width="54.717" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="359" font-size="15" font-weight="400" fill="#183347">192.4–223.4</text>
+<rect x="16" y="372" width="964.000" height="36" rx="3" fill="#f2f6f9"/>
+<text x="25" y="396" font-size="16" font-weight="600" fill="#183347">C2-A0</text>
+<rect x="145" y="386" width="269.415" height="10" rx="3" fill="#226793"/>
+<text x="445" y="396" font-size="15" font-weight="400" fill="#183347">7.698</text>
+<rect x="616.2472437280001" y="386" width="58.386" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="396" font-size="15" font-weight="400" fill="#183347">189.8–223.0</text>
+<text x="25" y="433" font-size="16" font-weight="600" fill="#183347">C2-A1</text>
+<rect x="145" y="423" width="129.069" height="10" rx="3" fill="#226793"/>
+<text x="445" y="433" font-size="15" font-weight="400" fill="#183347">3.688</text>
+<rect x="619.532726192" y="423" width="56.236" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="433" font-size="15" font-weight="400" fill="#183347">191.7–223.6</text>
+<rect x="16" y="446" width="964.000" height="36" rx="3" fill="#f2f6f9"/>
+<text x="25" y="470" font-size="16" font-weight="600" fill="#183347">C2-A2</text>
+<rect x="145" y="460" width="154.544" height="10" rx="3" fill="#226793"/>
+<text x="445" y="470" font-size="15" font-weight="400" fill="#183347">4.416</text>
+<rect x="619.875537584" y="460" width="55.468" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="470" font-size="15" font-weight="400" fill="#183347">191.9–223.4</text>
+<text x="25" y="507" font-size="16" font-weight="600" fill="#183347">C2-A3</text>
+<rect x="145" y="497" width="176.664" height="10" rx="3" fill="#226793"/>
+<text x="445" y="507" font-size="15" font-weight="400" fill="#183347">5.048</text>
+<rect x="621.12177704" y="497" width="56.568" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="507" font-size="15" font-weight="400" fill="#183347">192.6–224.7</text>
+<rect x="16" y="520" width="964.000" height="36" rx="3" fill="#f2f6f9"/>
+<text x="25" y="544" font-size="16" font-weight="600" fill="#183347">B1</text>
+<rect x="145" y="534" width="90.678" height="10" rx="3" fill="#226793"/>
+<text x="445" y="544" font-size="15" font-weight="400" fill="#183347">2.591</text>
+<rect x="617.513965888" y="534" width="55.591" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="544" font-size="15" font-weight="400" fill="#183347">190.5–222.1</text>
+<text x="25" y="581" font-size="16" font-weight="600" fill="#183347">B2</text>
+<rect x="145" y="571" width="89.535" height="10" rx="3" fill="#226793"/>
+<text x="445" y="581" font-size="15" font-weight="400" fill="#183347">2.558</text>
+<rect x="617.455185056" y="571" width="60.036" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="581" font-size="15" font-weight="400" fill="#183347">190.5–224.6</text>
+<rect x="16" y="594" width="964.000" height="36" rx="3" fill="#f2f6f9"/>
+<text x="25" y="618" font-size="16" font-weight="600" fill="#183347">C-N</text>
+<rect x="145" y="608" width="170.516" height="10" rx="3" fill="#226793"/>
+<text x="445" y="618" font-size="15" font-weight="400" fill="#183347">4.872</text>
+<rect x="781.833214256" y="608" width="36.325" height="10" rx="3" fill="#007a6c"/>
+<text x="835" y="618" font-size="15" font-weight="400" fill="#183347">283.9–304.5</text>
+<rect x="589.8042904" y="145" width="2.000" height="487" rx="3" fill="#b84f24"/>
+<text x="25" y="662" font-size="15" font-weight="400" fill="#b84f24">Orange line at 174.775165 ms. Native O ran without a deadline. No online arm had zero overruns.</text>
+<text x="25" y="684" font-size="15" font-weight="400" fill="#506779">All 24 tracks contribute to error. C-N produced no fresh estimate. Offline Hold has no measured clock.</text>
+</svg>
