@@ -13,6 +13,7 @@ def trial():
         return dict(release='trainval',approved_dev=True,log=str(i),frames=40,streams=7,split=g)
     base={str(i):row(i%10,'fit' if i<12 else 'inner' if i<14 else 'validation') for i in range(18)}
     pool={str(i):row(i%57,'candidate') for i in range(20,400)}
+    print("SIMULATION ONLY: no sensor inputs, real predictions or network")
     pop=select(base,pool);m=matrix(pop)
     inputs={s:dict(index=i,anchors=dict(sha256=key(s,'anchors')),truth=dict(sha256=key(s,'truth')),tasks={}) for i,s in enumerate(pop)}
     for u,(s,c,j,n) in m.items():inputs[s]['tasks'][u]=CAM.index(c)

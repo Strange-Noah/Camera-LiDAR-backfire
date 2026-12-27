@@ -117,29 +117,32 @@ def submit(tag,job,seconds,execute):
         code=digest(Path(__file__).read_bytes()),parent=os.environ['OCAMO_REVISION'],tag=tag)
     job['spec']=digest(enc(spec))
     grant=zlib.compress(enc(job),9)
-    bundle=base64.b64encode(zlib.compress(enc(src),9))
+    bundle=zlib.compress(enc(src),9)
     prog="""import base64,zlib,json,sys,tempfile,os
 from pathlib import Path
 for key in ['OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','OMP_NUM_THREADS','NUMEXPR_NUM_THREADS']:
  os.environ[key]='1'
 sys.dont_write_bytecode=True
 with tempfile.TemporaryDirectory() as d:
- for name,v in json.loads(zlib.decompress(base64.b64decode(%r))).items():
-  Path(d,name).write_text(v)
+ Path(d,'cloudio.py').write_text(%r)
  sys.path.insert(0,d)
  import cloudio
+ src=json.loads(zlib.decompress(cloudio.fetch(%r)))
+ for name,v in src.items():
+  cloudio.ensure(Path(name).name==name,'module basename')
+  Path(d,name).write_text(v)
  job=json.loads(zlib.decompress(cloudio.fetch(%r)))
  for n,h in job['modules'].items():cloudio.ensure(cloudio.digest(Path(d,n).read_bytes())==h,'module')
  import private_worker
  private_worker.run(job)
-"""%(bundle,sign(prefix+'temporary.grant',sha=digest(grant)))
+"""%(src['cloudio.py'],sign(prefix+'source.json.z',sha=digest(bundle)),sign(prefix+'temporary.grant',sha=digest(grant)))
     compile(prog,'bootstrap.py','exec')
     print('staging',tag,len(prog),len(grant),job['spec'],flush=True)
     if not execute:return
     ensure(not s.list_objects_v2(Bucket=B,Prefix=prefix,MaxKeys=1)['KeyCount'],'claim exists')
     put(prefix+'spec.json',enc(spec))
     put(prefix+'expected.json',expected)
-    put(prefix+'source.json.z',zlib.compress(enc(src)))
+    put(prefix+'source.json.z',bundle)
     put(prefix+'temporary.grant',grant)
     res=subprocess.run([os.environ['KAGGLE_PYTHON'],str(root/'send_cpu.py'),tag,str(seconds)],input=prog.encode(),capture_output=True)
     if res.returncode:raise RuntimeError('check exact remote slug before retry: '+str(res.returncode))
