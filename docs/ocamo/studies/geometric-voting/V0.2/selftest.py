@@ -98,3 +98,22 @@ def test_engine():
     assert len(v['tree']) and len(v['point'])
     print('R compatibility, eight-arm replay, empty support, weak-only, cluster, real extraction code OK')
 if __name__=='__main__':test_engine()
+
+def test_deployment():
+    from private_worker import pack,unpack,records,encode_record
+    from bench import encode
+    import gateway as g,os
+    from unittest.mock import patch
+    buf={'a':np.ones((4,3)), 'b':[np.zeros(0),11], 'c':np.empty((0,2,3))}
+    assert encode(buf)==encode(unpack(pack(buf)))
+    assert len(list(records(encode_record(buf)*40)))==40
+    try:list(records(encode_record(buf)[:-1]))
+    except ValueError:pass
+    else:raise AssertionError('truncation')
+    for i in (0,1):
+        for j in range(84):assert g.history('v01-cpu%d-1228a'%i,'episodes/%03d.parquet'%j)['bytes']>0
+    g.prefix=g.ref('v02-probe-unit')
+    with patch.object(g,'sign',return_value=['local-only','','']),patch.dict(os.environ,{'OCAMO_REVISION':'0'*40}):
+        g.submit('v02-probe-unit',dict(mode='probe'),900,False)
+    print('offline bootstrap compile, archive headers and truncation OK')
+if __name__=='__main__' and __import__('pathlib').Path(__file__).with_name('gateway.py').exists():test_deployment()
