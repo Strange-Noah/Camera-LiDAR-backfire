@@ -135,6 +135,7 @@ def work(job):
         ensure(digest(b)==rec['sha256'] and audit(records(b),job['n'])==rec['states'],'readback')
         proof[t['uid']]=rec['sha256']
     return dict(version=version(),reports=reports,proof=proof,wall=monotonic()-wall,
+                inputs=digest(enc({t['uid']:dict(camera=t['camera'],anchor=t['anchor'],observation=t['observation']) for t in tasks})),
                 compiler=subprocess.check_output(['c++','--version'],text=True).splitlines()[0])
 def run(job):
     from cloudio import fault

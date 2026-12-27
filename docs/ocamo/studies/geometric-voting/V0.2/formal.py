@@ -91,6 +91,7 @@ def approved_reuse(meta,suffix):
         ensure(r['proof']==v['proof'] and len(v['proof'])==84,'cross session')
         match=[s for s,x in meta['inputs'].items() if set(x['tasks'])==set(v['proof'])]
         ensure(len(match)==1 and meta['population'][match[0]]['split']=='fit','fit only')
+        ensure(r['inputs']==v['inputs']==meta['inputs'][match[0]]['anchors']['sha256'],'anchor equality')
         checked[match[0]]=(p,r)
     ensure(len(checked)==2,'independent')
     return checked

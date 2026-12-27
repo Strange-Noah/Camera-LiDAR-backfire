@@ -1,0 +1,64 @@
+"""No cloud APIs, SDK credentials, or real scene identities are used by these tests."""
+from unittest.mock import patch
+from contextlib import ExitStack
+import formal as f
+import gateway as g
+import os
+from panel import key,select,matrix
+from prepare_v import CAM
+from cloudio import enc,digest,ensure
+
+def trial():
+    def row(i,g):
+        return dict(release='trainval',approved_dev=True,log=str(i),frames=40,streams=7,split=g)
+    base={str(i):row(i%10,'fit' if i<12 else 'inner' if i<14 else 'validation') for i in range(18)}
+    pool={str(i):row(i%57,'candidate') for i in range(20,400)}
+    pop=select(base,pool);m=matrix(pop)
+    inputs={s:dict(index=i,anchors=dict(sha256=key(s,'anchors')),truth=dict(sha256=key(s,'truth')),tasks={}) for i,s in enumerate(pop)}
+    for u,(s,c,j,n) in m.items():inputs[s]['tasks'][u]=CAM.index(c)
+    routes={'01':dict(ids=list(pop),sha256=key('route'))}
+    meta=dict(population=pop,events=len(m),inputs=inputs,new_logs=47,routes=routes)
+    artifacts={};history={};submitted=set();finished=set();receipts={}
+    def sign(k,w=False,interval='',sha=''):return [k,sha,interval]
+    def verified(tag):return history[tag]
+    for i in (0,1):
+        v=inputs[str(i)]
+        for mode in ('pressure','replay'):
+            history[f'v02-{mode}{i}-zz']=dict(inputs=v['anchors']['sha256'],reports=[dict(wall=200.) for u in v['tasks']],
+                                         proof={u:key('verified',u) for u in v['tasks']})
+        submitted.update(v['tasks'])
+    def step(tag,seconds,build):
+        g.prefix=g.ref(tag)
+        if tag in receipts:return receipts[tag]
+        if tag.startswith('v02-meta'):return meta
+        job=build()
+        if job['mode']=='archive':
+            out=dict(scenes={s:[dict(blob=dict(sha256=key('cam',s,c)),frames=40) for c in CAM+('LIDAR_TOP',)] for s in job['keep']})
+        elif job['mode']=='run':
+            ids={t['uid'] for t in job['tasks']}
+            ensure(not ids&submitted and 'truth' not in job and len(ids)==len(job['tasks']),'unique')
+            submitted.update(ids)
+            out=dict(proof={u:key('pred',u) for u in ids})
+        else:
+            ensure(submitted==set(m) and g.ref('v02-plan-zz')+'predictions.json' in artifacts,'lock first')
+            ensure(job['mode']=='score','scoring')
+            ids={t['uid'] for t in job['tasks']}
+            ensure(not ids&finished and set(job['prediction_lock'])==ids,'scoring duplicate')
+            finished.update(ids)
+            out=dict(results=[dict(uid=u,sha256=key('result',u)) for u in ids])
+        receipts[tag]=out
+        return out
+    with ExitStack() as e:
+        e.enter_context(patch.dict(os.environ,{'OCAMO_REVISION':'0'*40}))
+        for k,v in {'exists':lambda k:k in artifacts,'get':artifacts.__getitem__,'put':artifacts.__setitem__,
+                   'connect':lambda:None,'accepted':verified,'sign':sign}.items():
+            e.enter_context(patch.object(g,k,v))
+        e.enter_context(patch.object(f,'parts',lambda:{'01':dict(parts=[],sha256=key('test'))}))
+        e.enter_context(patch.object(f,'step',step))
+        f.dispatch('zz','1'*64)
+        ensure(len(finished)==len(submitted)==10872,'population')
+        old=dict(artifacts);n=len(receipts)
+        f.dispatch('zz','1'*64)
+        assert artifacts==old and len(receipts)==n
+        print('synthetic 138-scene scheduling and idempotent second traversal OK',len(finished))
+if __name__=='__main__':trial()
