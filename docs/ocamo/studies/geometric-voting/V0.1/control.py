@@ -31,7 +31,7 @@ def ref(tag):
     ensure(re.fullmatch(r'v01-[a-z0-9-]{2,34}',tag),'tag')
     return base+tag+'/'
 def sign(key,w=False,interval='',sha=''):
-    ensure(key.startswith(prefix) or (not w and key.startswith(archive)),'link scope')
+    ensure(key.startswith(prefix) or (not w and (key.startswith(archive) or (len(sha)==64 and re.fullmatch(re.escape(ref('v01-front-1228a'))+r'front/[01]/[0-6]\.npz\.zst',key)))),'link scope')
     args=dict(Bucket=B,Key=key)
     if interval:args['Range']=interval
     return [s.generate_presigned_url('put_object' if w else 'get_object',Params=args,ExpiresIn=ttl),sha,interval]
@@ -130,6 +130,14 @@ def main(args):
         s.delete_object(Bucket=B,Key=prefix+'temporary.grant')
         ensure(s.list_objects_v2(Bucket=B,Prefix=prefix+'temporary.grant')['KeyCount']==0,'retire')
         print('grant removed')
+    elif command in ('press','verify'):
+        import pressure_host as ph
+        c=sys.modules[__name__]
+        if command=='verify':
+            ph.verify(c,tag)
+        else:
+            ttl=12600
+            submit(tag,ph.compile_tasks(c,tag,int(args[2])),10800,ph.FILES,'--launch' in args)
     elif command=='front':
         ttl=6900
         submit(tag,front_job(args[2]),6000,['frontjob.py','features.py','cloudio.py'],'--launch' in args)
