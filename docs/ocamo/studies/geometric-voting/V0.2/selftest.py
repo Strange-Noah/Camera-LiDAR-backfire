@@ -78,7 +78,7 @@ def test_engine():
         if not weak:assert all(not s['moved'] for s in v['states'].values())
         if not n and weak:assert len(v['pools']['B'])==1 and len(v['weak'])>0
         if n:
-            old=qa.toy()()
+            old=engine.View(0,l,pic,K,I,I)
             U,k,_,_=engine.hypotheses([old]);st=engine.decide([old],U,k,[engine.obs(old,U)])['V3']
             assert np.array_equal(v['states']['R']['choice'],st['choice'])
             f=Frame(0,l,pic,K,I,I,'unit')
