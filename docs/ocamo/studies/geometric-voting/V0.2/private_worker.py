@@ -4,7 +4,7 @@ from bench import encode,decode
 from time import monotonic
 import numpy as np
 import pyarrow as pa
-import resource,tempfile,os,sys,platform,subprocess
+import json,resource,tempfile,os,sys,platform,subprocess
 from concurrent.futures import ProcessPoolExecutor,as_completed
 import multiprocessing as mp
 from functools import lru_cache
@@ -101,6 +101,11 @@ def solve(item):
 
 def work(job):
     engine.setup();queries.setup()
+    if job['mode']=='run':
+        info=json.loads(fetch(job['anchors']))
+        for t in job['tasks']:
+            ensure(t['camera']==info[t['uid']]['camera'],'camera')
+            t.update(info[t['uid']])
     tasks=job['tasks'];wall=monotonic();reports=[]
     ensure(len({x['uid'] for x in tasks})==len(tasks)>0,'duplicate')
     with tempfile.TemporaryDirectory() as d:
@@ -142,6 +147,9 @@ def run(job):
             import selftest,panel
             panel.test();selftest.geometry();selftest.matching();selftest.test_engine()
             r=dict(version=version(),smoke=True)
+        elif job['mode']=='archive':
+            import archive_cpu
+            r=archive_cpu.prepare(job)
         elif job['mode']=='metadata':
             import population
             r=population.prepare(job)

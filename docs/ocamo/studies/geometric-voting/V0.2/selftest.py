@@ -75,6 +75,11 @@ def test_engine():
         data=run();assert data==run()
         assert audit(map(decode,data),count)==count*8
         v=decode(data[0])
+        from private_worker import encode_record
+        from judge import score as eval_score
+        result=eval_score(b''.join(encode_record(decode(r)) for r in data),np.eye(3),count)
+        assert len(result['frames'])==count and result['summary']['hold']['terminal']==0.
+        if not weak:assert all(v['idle'] for v in result['summary'].values())
         if not weak:assert all(not s['moved'] for s in v['states'].values())
         if not n and weak:assert len(v['pools']['B'])==1 and len(v['weak'])>0
         if n:
@@ -117,3 +122,39 @@ def test_deployment():
         g.submit('v02-probe-unit',dict(mode='probe'),900,False)
     print('offline bootstrap compile, archive headers and truncation OK')
 if __name__=='__main__' and __import__('pathlib').Path(__file__).with_name('gateway.py').exists():test_deployment()
+
+def test_job():
+    import private_worker as w, tempfile,os
+    from bench import encode
+    from pathlib import Path
+    from cloudio import digest
+    from solver import audit
+    import cv2
+    from panel import blind
+    from unittest.mock import patch
+    from prepare_v import CAM
+    I=np.eye(4)
+    im=np.zeros((900,1600),np.uint8)
+    image=w.extract((0,cv2.imencode('.png',im)[1].tobytes()))
+    raw=np.array([[1.,0.,1.,1.,i] for i in range(32)],'<f4')
+    laser=w.extract((6,raw.tobytes()))
+    with tempfile.TemporaryDirectory() as d:
+        paths=[]
+        for label,b in [('L',w.pack([laser]*39)),('I',w.pack([image]*39))]:
+            p=Path(d,label);p.write_bytes(b);paths.append((str(p),digest(b)))
+        K=np.array([[1000.,0,800],[0,1000,450],[0,0,1]])
+        a=blind(I,[(K.tolist(),I.tolist(),i,i) for i in range(39)],np.eye(3))
+        job=dict(uid='u',anchor=a,observation='obs',out='fake')
+        saved={}
+        def save(k,b):
+            saved[k]=b
+            return dict(bytes=len(b),sha256=digest(b))
+        with patch.object(w,'persist',side_effect=save):
+            r=w.solve((job,paths,'run'))
+        assert r['states']==312
+        job.update(blob=['fake',r['sha256'],''],trace=r['trace'])
+        with patch.object(w,'fetch',return_value=saved['fake']):
+            r2=w.solve((job,paths,'replay'))
+        assert r['trace']==r2['trace'] and r['sha256']==r2['sha256']
+        print('synthetic 39-frame persisted episode replay',r['states'])
+if __name__=='__main__':test_job()
