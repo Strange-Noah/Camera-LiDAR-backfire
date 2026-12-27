@@ -1,0 +1,274 @@
+{
+  "version": "OExCa/V0.2",
+  "stage": "proposal_and_synthetic_math_checks",
+  "launch_authorized": false,
+  "study_date": "2026-12-28",
+  "source": {
+    "design_snapshot": "9af2ae6bdec026906e6aad00aa48a0169f5331e6",
+    "legacy_solver": "de6d5743d924daff3b538ba91d8b0ba8cd893185",
+    "legacy_configuration": "../V0.1/config.json",
+    "legacy_slots": "unchanged in old pool; add T source and short-LSD detector classes in expanded pool"
+  },
+  "population": {
+    "split": [
+      "fit",
+      "inner",
+      "validation"
+    ],
+    "scenes": [
+      12,
+      2,
+      4
+    ],
+    "all_cameras": true,
+    "camera_count": 6,
+    "common_scans_per_scene": 40,
+    "initializations_per_camera": 14,
+    "episodes": 1512,
+    "frame_events": 60480,
+    "arm_rows": 483840,
+    "original": true,
+    "zero": true,
+    "controlled_deg": [
+      0.5,
+      5
+    ],
+    "axes": [
+      "+x",
+      "-x",
+      "+y",
+      "-y",
+      "+z",
+      "-z"
+    ],
+    "test": false,
+    "historical_test": false,
+    "online_ground_truth": false,
+    "shared_camera_state": false,
+    "pose": "fixed_anchor_absolute_rotation_about_camera_center",
+    "window": 5
+  },
+  "arithmetic": {
+    "angle_unit": "deg in specification, rad in calculation",
+    "precision": "float64",
+    "rank_rel_tol_lstsq": 1e-10,
+    "trace_min": 1e-12,
+    "search_deg": 18
+  },
+  "proposal": {
+    "base": "identity + original V3 + expanded V3",
+    "weak_inputs": [
+      "T_midpoint",
+      "E_dir",
+      "E_unknown"
+    ],
+    "weak_target": "Canny_only",
+    "weak_slots": [
+      8,
+      12,
+      4
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "reserve_hash_mod": 5,
+    "reserve_hash_value": 0,
+    "reserve_fallback": "lowest_hash",
+    "steps_deg": [
+      2,
+      0.6666666666666666,
+      0.2222222222222222
+    ],
+    "coarse_cube_half_indices": 9,
+    "children_offsets": [
+      -1,
+      0,
+      1
+    ],
+    "proposal_limit_per_level": 48,
+    "initial_nms_step_fraction": 0.5,
+    "final_nms_deg": 0.5,
+    "sigma_floor_deg": 0.25,
+    "cutoff_sigma": 3,
+    "negative_control": {
+      "rule": "conjugate_whole_incremental_pool",
+      "axis_priority": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          2
+        ]
+      ],
+      "angle_deg": 137.5
+    }
+  },
+  "source_weights": {
+    "S": 1,
+    "T": 0.65,
+    "E_dir": 0.25,
+    "E_unknown": 0.1
+  },
+  "target_weights": {
+    "L": 1,
+    "H": 1,
+    "short_LSD": 0.6,
+    "Canny": 0.5
+  },
+  "class_mass_cap": {
+    "S": 8,
+    "T": 6,
+    "E_dir": 4,
+    "E_unknown": 1
+  },
+  "geometry": {
+    "angle_deg": 0.25,
+    "line_orientation_deg": 12,
+    "point_orientation_deg": 15,
+    "min_overlap": 0.25,
+    "min_full_deg": 1.5,
+    "min_visible_deg": 1,
+    "weak_dir_energy_factor": 4,
+    "canny_half_length_px": 1,
+    "merge_canny_px": 2,
+    "merge_canny_angle_deg": 12,
+    "temporal_center_deg": 1,
+    "temporal_normal_deg": 5,
+    "temporal_relative_depth": 0.1,
+    "tau": 2
+  },
+  "common_gate": {
+    "clusters": 3,
+    "min_spectral_ratio": 0.0001,
+    "margin": 0.05,
+    "nms_deg": 0.5,
+    "gn_iterations": 3,
+    "step_deg": 0.5,
+    "fallback": "hold_previous",
+    "time_drop": false
+  },
+  "arms": [
+    [
+      "R",
+      "P0",
+      "legacy",
+      "legacy",
+      "V3"
+    ],
+    [
+      "A",
+      "PL",
+      "line",
+      "tiered",
+      "trace"
+    ],
+    [
+      "B",
+      "PL",
+      "all",
+      "tiered",
+      "trace"
+    ],
+    [
+      "W",
+      "I+PW",
+      "weak_to_Canny",
+      "tiered",
+      "trace"
+    ],
+    [
+      "N",
+      "PL+rotated_delta",
+      "all",
+      "tiered",
+      "trace"
+    ],
+    [
+      "U",
+      "PL+PW",
+      "all",
+      "uniform",
+      "trace"
+    ],
+    [
+      "C",
+      "PL+PW",
+      "all",
+      "tiered",
+      "trace"
+    ],
+    [
+      "G",
+      "PL+PW",
+      "all",
+      "tiered",
+      "spectral"
+    ]
+  ],
+  "comparisons": [
+    [
+      "C",
+      "B"
+    ],
+    [
+      "C",
+      "N"
+    ],
+    [
+      "C",
+      "U"
+    ],
+    [
+      "G",
+      "C"
+    ],
+    [
+      "B",
+      "A"
+    ],
+    [
+      "C",
+      "R"
+    ],
+    [
+      "G",
+      "R"
+    ]
+  ],
+  "evaluation": {
+    "primary_far_deg": 5,
+    "recovery_deg": 1,
+    "tail": 5,
+    "near_zero_max_deg": 1,
+    "near_half_target_deg": 0.25,
+    "bootstrap_cluster": "log",
+    "bootstrap_reps": 10000,
+    "seed": 20261228,
+    "checkpoints": [
+      1,
+      5,
+      10,
+      20,
+      40
+    ]
+  },
+  "deployment": {
+    "suggested": "private CPU after verification",
+    "initial_processes": 3,
+    "initial_sessions": 1,
+    "gpu": false,
+    "paid": false,
+    "all_eligible_ballots": true,
+    "requires_new_frontend": true
+  }
+}
