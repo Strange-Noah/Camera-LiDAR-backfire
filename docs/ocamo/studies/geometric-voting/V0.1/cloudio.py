@@ -49,6 +49,9 @@ def run(job):
         elif job['mode']=='front':
             import frontjob
             results=frontjob.generate(job)
+        elif job['mode']=='extraction_flow':
+            import extraction_flow
+            results=extraction_flow.execute(job)
         elif job['mode']=='sensor_join':
             import sensor_join
             results=sensor_join.execute(job)
