@@ -49,6 +49,9 @@ def run(job):
         elif job['mode']=='front':
             import frontjob
             results=frontjob.generate(job)
+        elif job['mode']=='audit':
+            import audit
+            results=audit.execute(job)
         else:
             import bench
             results=bench.execute(job)
