@@ -1,0 +1,124 @@
+{
+  "prefix": "projects/ocamo/projfusion/PF-v1.4/",
+  "development": true,
+  "formal_started": false,
+  "leases": [
+    {
+      "root": "projects/ocamo/projfusion/PF-v1.4/dev27a/",
+      "done_sha256": "0f260c76decc5cf57cb8d116e871730e9adcf1bba582d3ad4890986e5a079aa7",
+      "done_bytes": 3044,
+      "spec_sha256": "e40950829ab7b6cf6d2e010c134e85d2acf1fb3f48dba6e1a8e8dab43b6c5d44",
+      "stage": "verified",
+      "instance_terminated": true,
+      "runtime_s": 1013.8643701319816,
+      "price_USD_per_hour": 0.28,
+      "disk_GB": 80,
+      "started_at_utc": "2026-12-27T14:41:12.467Z",
+      "mounts": 0,
+      "billing_status": "not posted"
+    },
+    {
+      "root": "projects/ocamo/projfusion/PF-v1.4/verify27a/",
+      "done_sha256": "e7f713966f73e8eb71ef28a739f22a1f485d66977af5ffbe99607e3cd333b53e",
+      "done_bytes": 1025,
+      "spec_sha256": "8c42bde1cdb839cdbcd01df27d5046405e25e2d4c52c3b233b27adc0e8f07f56",
+      "stage": "verified",
+      "instance_terminated": true,
+      "runtime_s": 215.02735842601396,
+      "price_USD_per_hour": 0.28,
+      "disk_GB": 80,
+      "started_at_utc": "2026-12-27T15:00:31.058Z",
+      "mounts": 0,
+      "billing_status": "not posted"
+    },
+    {
+      "root": "projects/ocamo/projfusion/PF-v1.4/fallback27a/",
+      "done_sha256": "478e063489c910057c5ed41518d3672517b2fef9b4de6b172e53885d593adc03",
+      "done_bytes": 4222,
+      "spec_sha256": "6006e5b1e2ff11955279a47470f33be6299d39fbc24fe0cc9a019123c50325dd",
+      "stage": "error",
+      "instance_terminated": true,
+      "runtime_s": 317.460894620046,
+      "price_USD_per_hour": 0.28,
+      "disk_GB": 80,
+      "started_at_utc": "2026-12-27T15:07:27.112Z",
+      "mounts": 0,
+      "billing_status": "not posted"
+    },
+    {
+      "root": "projects/ocamo/projfusion/PF-v1.4/single27a/",
+      "done_sha256": "9f8282a48e4dd20dfe9c0aabbf957e5832bc58e264db1c855c65ca2e8939d484",
+      "done_bytes": 3316,
+      "spec_sha256": "b514c710c08b572ffdae85a00ebf49d1c403bcb91c6d675e7389f40a94b59902",
+      "stage": "verified",
+      "instance_terminated": true,
+      "runtime_s": 451.69707274402026,
+      "price_USD_per_hour": 0.28,
+      "disk_GB": 80,
+      "started_at_utc": "2026-12-27T15:16:06.635Z",
+      "mounts": 0,
+      "billing_status": "not posted"
+    }
+  ],
+  "transient_launch_objects_remaining": 0,
+  "pack_manifest": {
+    "key": "projects/ocamo/projfusion/PF-v1.4/pack-27a/report",
+    "sha256": "3f032f397e42f878b9f5dea40dc8b3a11de156b003b6d7853a8a54faaf6e049a",
+    "bytes": 649
+  },
+  "inputs": [
+    {
+      "bytes": 65146880,
+      "frames": 40,
+      "jobs": 264,
+      "score": {
+        "bytes": 149457,
+        "sha256": "8e23b6bd2e67293a3bff951bb228595253c91a2ef585a91fe4523d19cf170496"
+      },
+      "sha256": "986404a38c765e5bd914ddab749184b9d34f8588139a57b22c5ae5c0a0468c78"
+    },
+    {
+      "bytes": 66447360,
+      "frames": 40,
+      "jobs": 264,
+      "score": {
+        "bytes": 149457,
+        "sha256": "6c31ea7c4fec03f38269b44e28e60d976f09d6ecab69ce17549167b4713b3b21"
+      },
+      "sha256": "c055c2aae3655bc1ed645a860a83f27e61fb030a7109e14c97f3c63d19e36375"
+    }
+  ],
+  "outputs": [
+    {
+      "data": {
+        "bytes": 16536136,
+        "sha256": "0c7d11f2b13f7b4c1d6dbce0784d2fc0eadb7983d0ec9a51bdecd932f6aeed7b"
+      },
+      "receipt": {
+        "bytes": 35680,
+        "sha256": "79fb6c4326d0dc0d6d4546e7002a79d312464eeb38205467d895d2166e348ae0"
+      }
+    },
+    {
+      "data": {
+        "bytes": 16535217,
+        "sha256": "961689e3306e0d9dc1c6da802d6b3335c40e49e969159e09d83e66d0c21d94dd"
+      },
+      "receipt": {
+        "bytes": 35680,
+        "sha256": "5dbb5da5e94a9cf87e3cfd999c3db7752cc4b095c03b87c01334aacaaae26a4b"
+      }
+    }
+  ],
+  "telemetry": {
+    "bytes": 8636,
+    "sha256": "12ad926bad3003f5d4cf947769dfd76f65f361c31d1061cdaf7199573ac98c1c"
+  },
+  "storage": "Private R2. Input and score tables remain access restricted. No images or weights in Git.",
+  "recovery": "pack-27a/input{0,1} and score{0,1}. dev27a/rows{0,1}.gz with receipt{0,1}. Verify every SHA and gzip line hash. Preserve the original dev27a negative gate. Read verify27a/done, fallback27a/done and single27a/done in order.",
+  "receipt": {
+    "key": "projects/ocamo/projfusion/PF-v1.4/delivery/inventory-76a384cec49476d9.json",
+    "sha256": "76a384cec49476d92b236af044dfe185d1c44fc40b219fdb60b0ffa182e39142",
+    "bytes": 3359
+  }
+}

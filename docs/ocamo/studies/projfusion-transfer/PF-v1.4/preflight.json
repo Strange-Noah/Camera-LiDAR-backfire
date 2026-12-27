@@ -1,0 +1,132 @@
+{
+  "stage": "DEVELOPMENT_ONLY",
+  "test_launched": false,
+  "original_all_updated_gate": false,
+  "replay_gate": false,
+  "zero_visibility_verified": 3,
+  "pressure": {
+    "center_drift_m": 1.881656081690141e-15,
+    "counts": {
+      "clouds": 15571,
+      "fusion": 62427,
+      "images": 480,
+      "rows": 21117
+    },
+    "device_MiB": 20019.4375,
+    "elapsed": 340.50554068299243,
+    "gpu_samples": 422,
+    "invalid": 0,
+    "memory_peak_MiB": 4895.30419921875,
+    "rate": 62.02542242818459,
+    "rows": 21120,
+    "tick_seconds": [
+      4.316638080985285,
+      8.684150238987058,
+      8.728709938994143,
+      8.696300263982266,
+      8.685327651037369,
+      8.643096813990269,
+      8.746272535005119,
+      8.643072587030474,
+      8.618936901038978,
+      8.571157123020384,
+      8.461047905031592,
+      8.524421582987998,
+      8.471025885955896,
+      8.594405700976495,
+      8.499770815949887,
+      8.469380534021184,
+      8.614996271033306,
+      8.693844509951305,
+      8.698519749043044,
+      8.618665484013036,
+      8.552291737985797,
+      8.632929272018373,
+      8.657808805000968,
+      8.783339654037263,
+      8.769350458984263,
+      8.656620112946257,
+      8.633511249965522,
+      8.618319817003794,
+      8.578758371004369,
+      8.599304255039897,
+      8.552566258993465,
+      8.61974051001016,
+      8.637816163012758,
+      8.658676345017739,
+      8.62292052299017,
+      8.674498199019581,
+      8.538911380979698,
+      8.46445196395507,
+      8.475489773030858,
+      8.515613018011209
+    ],
+    "util_avg": 83.56872037914692,
+    "util_median": 100.0,
+    "valid": 21117
+  },
+  "independent": {
+    "checks": [
+      {
+        "drift": 2.2864950720204863e-07,
+        "empty_reprojected": 3,
+        "first_fork": [],
+        "matched": 160,
+        "n": 40,
+        "passed": true,
+        "sample_forks": 0,
+        "scene": 0,
+        "status_mismatch": 0,
+        "valid": 10557
+      },
+      {
+        "drift": 1.3359280396049553,
+        "empty_reprojected": 0,
+        "first_fork": [
+          [
+            4,
+            4
+          ]
+        ],
+        "matched": 240,
+        "n": 40,
+        "passed": false,
+        "sample_forks": 49,
+        "scene": 1,
+        "status_mismatch": 0,
+        "valid": 10560
+      }
+    ],
+    "duplicate_skipped": 528,
+    "passed": false,
+    "recovered": 528
+  },
+  "admission": [
+    {
+      "batch": 96,
+      "cached_s": 0.5338289659994189,
+      "closed_loop": 2.1527025473311312e-07,
+      "expected": 160,
+      "pairs": 160,
+      "pass": true,
+      "reordered": 0.0,
+      "sample_mismatch": 0,
+      "scalar": 2.5828607386202407e-07,
+      "uncached": 2.1647232257004934e-06,
+      "uncached_s": 2.019412283494603
+    }
+  ],
+  "package_s": 482.91995915200096,
+  "pressure_session_s": 1013.8643701319816,
+  "verifier_session_s": 215.02735842601396,
+  "write_and_restore_s": 13.819683556968357,
+  "max_observed_device_mem_MiB": 9614.0,
+  "controls": {
+    "pressure": "e40950829ab7b6cf6d2e010c134e85d2acf1fb3f48dba6e1a8e8dab43b6c5d44",
+    "recovery": "8c42bde1cdb839cdbcd01df27d5046405e25e2d4c52c3b233b27adc0e8f07f56"
+  },
+  "private_receipts": {
+    "dev27a": "0f260c76decc5cf57cb8d116e871730e9adcf1bba582d3ad4890986e5a079aa7",
+    "verify27a": "e7f713966f73e8eb71ef28a739f22a1f485d66977af5ffbe99607e3cd333b53e"
+  }
+}

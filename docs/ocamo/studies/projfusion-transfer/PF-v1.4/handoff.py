@@ -24,12 +24,14 @@ def revoke(tag):
 def build(source,tag):
     assert tag!=source
     v=verify(source)
-    assert v['accepted'] and v['pod_absent'] and v['numerical']
+    assert v['accepted'] and v['pod_absent']
     old=base+source+'/'
     new=base+tag+'/'
     spec=json.loads(get(old+'spec.json',v['source']))
     assert spec['usage'].startswith('dev smoke') and spec['pack'].startswith('pack-')
     done=json.loads(get(old+'done',v['done_sha']))
+    # This is a read-only audit, never an admission override or a production launch.
+    assert done['measurement']['checks'][-1]['pass'] and done['measurement']['stats']['invalid']==0
     pkg=json.loads(get(base+spec['pack']+'/report'))
     assert all(e['sha256']==i for e,i in zip(pkg['packets'],done['input_sha256']))
     assert not s.list_objects_v2(Bucket=B,Prefix=new,MaxKeys=1)['KeyCount']

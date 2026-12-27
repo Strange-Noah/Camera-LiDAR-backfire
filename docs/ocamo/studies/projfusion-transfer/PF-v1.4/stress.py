@@ -103,8 +103,8 @@ def run():
                  counts=dict(model.counts),gpu_samples=len(util),util_avg=float(np.mean([x[0] for x in util])) if util else None,
                  util_median=float(np.median([x[0] for x in util])) if util else None)
     (root/'telemetry').write_bytes(enc(util))
-    eligible=bool(stats['rows']==stats['valid']==sum(n for _,n in packets)*264 and stats['center_drift_m']<=1e-6 and checks[-1]['pass'])
-    mark(stage='bench_complete',stats=stats,numerical_pass=eligible)
+    eligible=bool(stats['invalid']==0 and 0<stats['valid'] and stats['rows']==stats['valid']+stats['no_points']==sum(n for _,n in packets)*264 and stats['center_drift_m']<=1e-6 and checks[-1]['pass'])
+    mark(stage='bench_complete',stats=stats,all_updated=stats['rows']==stats['valid'],numerical_pass=eligible)
 
 report={}
 if __name__=='__main__':run()

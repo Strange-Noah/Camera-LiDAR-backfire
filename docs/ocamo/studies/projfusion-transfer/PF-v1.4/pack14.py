@@ -1,4 +1,4 @@
-"""Trusted cloud-only packer. Only PF training development images, no test scores."""
+"""Trusted cloud-only packer. Default development scope. Formal input requires an independent allowlist."""
 import hashlib,io,json,os,tarfile,time,traceback,tempfile,shutil,sys
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
@@ -65,11 +65,17 @@ class Reader:
         self.part=self.part[len(b):]
         return b.tobytes()
 
-def build(root):
+def build(root,admission=None):
     status('meta')
     read=read_meta(root)
     plan=env['plan']
-    assert env['split']=='trainval' and all(r['cohort']=='T565' for r in plan.values())
+    if admission is None:
+        assert env['split']=='trainval' and all(r['cohort']=='T565' for r in plan.values())
+        limit=2
+    else:
+        assert env['split']=='test' and set(plan)==set(admission) and len(admission)==150
+        assert all(r['cohort']=='TEST150' for r in plan.values())
+        limit=150
     names=fetch(env['names'])
     pool={names[i:i+16] for i in range(0,len(names),16)}
     scenes={s['token']:s for s in read('scene') if s['name'] in plan}
@@ -94,8 +100,8 @@ def build(root):
             chain.append(t);t=samples[t]['next']
         assert len(chain)==s['nbr_samples']==plan[s['name']]['frames'] and chain[-1]==s['last_sample_token']
         if all(len(rows_by[t])==7 for t in chain):ready.append((s['name'],chain))
-        if len(ready)==2:break
-    assert len(ready)==2
+        if len(ready)==limit:break
+    assert len(ready)==limit
     selected=[r for s,seq in ready for t in seq for r in rows_by[t].values()]
     need={r['ego_pose_token'] for r in selected}
     poses={r['token']:r for r in read('ego_pose') if r['token'] in need}
@@ -120,6 +126,10 @@ def build(root):
         A=rigid(rig(seq[0],'LIDAR_TOP'))
         B={c:rigid(rig(seq[0],c)) for c in CAM}
         jobs,score=tasks(s,plan[s],env['grid'],A,B,env['freeze'])
+        if admission is not None:
+            assert plan[s]['rank']==i
+            log=scenes[samples[seq[0]]['scene_token']]['log_token']
+            for h in score.values():h['log']=digest(log.encode())
         a=conditions(plan[s]['rank'])[0]
         rot=Q(env['grid'],task_names()[a],plan[s]['donors'][a])
         def observations():
@@ -142,6 +152,10 @@ def build(root):
             assert len(j)==264 and sum(1 for _ in it)==len(seq)
         rec=persist('input'+str(i),blob)
         rec.update(frames=len(seq),jobs=264,score=persist('score'+str(i),enc(score)))
+        if admission is not None:
+            rec['rank']=i
+            rec['commit']=persist('prepared'+str(i),enc(dict(rec,freeze=env['freeze'])))
+            if i%5==4:status('persisted',scenes=i+1)
         results.append(rec)
     return dict(verified=True,packets=results,freeze=env['freeze'],archive=env['archive'],seconds=time.monotonic()-start)
 def main(e):

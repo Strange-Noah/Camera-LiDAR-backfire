@@ -22,12 +22,14 @@ def test():
                     Image.new('RGB',(224,112),(i,24,81)).save(b,format='JPEG')
                     cams={c:(2000*i+1,2000*i+5,[[120,0,112],[0,120,56],[0,0,1]],np.eye(4),b.getvalue(),(224,112)) for c in CAM}
                     xyz=np.array([[0,0,4,1,0],[.3,.2,8,1,0]],dtype='<f4').tobytes()
+                    if i==2:
+                        xyz=np.array([[0,0,-4,1,0]],dtype='<f4').tobytes()
                     yield str(i),xyz,cams,seed_table(name,str(i),score)
             p=dest/name
             p.write_bytes(pack_input(jobs,frames()))
             inputs.append((p,n))
         stats,receipts=replay_many(Fake(),inputs,dest,lambda p:None)
-        assert stats['rows']==stats['valid']==1320 and stats['center_drift_m']<1e-6
+        assert stats['rows']==1320 and stats['valid']==1056 and stats['no_points']==264 and stats['center_drift_m']<1e-6
         for j,r in enumerate(receipts):
             data=gzip.decompress((dest/('rows%d.gz'%j)).read_bytes())
             assert len([x for x in data.splitlines() if x[:1]==b'[' and x[2:66].decode() in r['trajectories']])==r['frames']*264

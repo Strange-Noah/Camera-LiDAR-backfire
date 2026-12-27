@@ -56,7 +56,7 @@ class Writer:
 
 def replay_many(backend,packets,root,progress):
     tic=time.monotonic()
-    total=valid=invalid=0;peak_drift=0.;times=[]
+    total=valid=invalid=empty=0;peak_drift=0.;times=[]
     with ExitStack() as stack,ThreadPoolExecutor(3) as pre,ThreadPoolExecutor(2) as post:
         live=[];ids=set()
         for j,(file,n) in enumerate(packets):
@@ -83,6 +83,14 @@ def replay_many(backend,packets,root,progress):
             t2=time.monotonic()
             total+=len(results);valid+=sum(r['status']=='OK' for r in results)
             invalid+=sum(r['status']=='INVALID_UPDATE' for r in results)
+            for result in results:
+                if result['status']=='NO_POINTS':
+                    if not (result['visible']==0 and not result['steps'] and
+                            result['sample_hash']==hashlib.sha256(b'').hexdigest() and
+                            np.array_equal(result['before'],result['after'])):
+                        raise ArithmeticError('invalid empty observation')
+                    empty+=1
+            assert valid+invalid+empty==total
             ms=dict(input_s=t1-t0,advance_s=t2-t1)
             for j,l in enumerate(running):
                 part=results[j*264:(j+1)*264]
@@ -99,6 +107,6 @@ def replay_many(backend,packets,root,progress):
         for l in live:l['pending'].result()
         receipts=[l['writer'].finish(l['n']) for l in live]
     elapsed=time.monotonic()-tic
-    return dict(rows=total,valid=valid,invalid=invalid,center_drift_m=peak_drift,elapsed=elapsed,
+    return dict(rows=total,valid=valid,invalid=invalid,no_points=empty,center_drift_m=peak_drift,elapsed=elapsed,
                 rate=total/elapsed,tick_seconds=times),receipts
 

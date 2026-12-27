@@ -15,7 +15,13 @@ def verify(tag):
     assert done['readback'] and len(done['outputs'])==2
     packroot=base+sc['pack']+'/'
     info=json.loads(get(packroot+'report'))
-    assert info['verified'] and sha(get(packroot+'spec.json'))==info['freeze']==sha(enc(sc['inputs']))
+    # Verify original bytes first. Integer histogram keys are strings after JSON parsing.
+    packed=get(packroot+'spec.json',info['freeze'])
+    assert info['verified'] and json.loads(packed)==sc['inputs']
+    restored=json.loads(packed)
+    hist=restored['test_design']['effective_repeats']
+    restored['test_design']['effective_repeats']={int(k):v for k,v in hist.items()}
+    assert enc(restored)==packed
     def check(i):
         obj=done['outputs'][i]
         pack=info['packets'][i]
