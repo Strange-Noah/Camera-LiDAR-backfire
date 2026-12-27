@@ -1,0 +1,137 @@
+{
+  "absent_by": "2026-12-27T15:41:32.068626+00:00",
+  "billing": "not posted",
+  "bootstrap_sha256": "2a76f43df2764da552af43fd3fd361418abfa57b5fa5c290d2a837cdf7c62b01",
+  "bytes": 27216,
+  "cap_usd": 0.2,
+  "checks": {
+    "24": [
+      {
+        "forks": 247,
+        "maxangle": 175.17877199979912,
+        "maxerrdelta": 89.16092779961315,
+        "maxmat": 32.9546500161035,
+        "n": 1920
+      },
+      {
+        "forks": 0,
+        "maxangle": 1.2285635055167028e-05,
+        "maxerrdelta": 8.313843366358764e-06,
+        "maxmat": 2.5412519022438573e-07,
+        "n": 160
+      },
+      {
+        "forks": 35,
+        "maxangle": 63.23979690192739,
+        "maxerrdelta": 31.120514722671828,
+        "maxmat": 1.0374167846870848,
+        "n": 240
+      }
+    ],
+    "96": [
+      {
+        "forks": 258,
+        "maxangle": 178.1668013450483,
+        "maxerrdelta": 133.27665229920615,
+        "maxmat": 28.440432327288747,
+        "n": 1920
+      },
+      {
+        "forks": 0,
+        "maxangle": 1.4650269809757529e-05,
+        "maxerrdelta": 7.62022961753317e-06,
+        "maxmat": 2.2864950720204863e-07,
+        "n": 160
+      },
+      {
+        "forks": 49,
+        "maxangle": 96.06301604656777,
+        "maxerrdelta": 35.180235877426725,
+        "maxmat": 1.3359280396049553,
+        "n": 240
+      }
+    ]
+  },
+  "disk_gb": 80,
+  "done_bytes": 1702,
+  "done_sha256": "4237d3d73a753793d443d8d3d39d438032ffbe1671270ae7c28ff00c0d303b45",
+  "files": {
+    "README.md": "9d9f99b8c08346db0ca34ad303dbabca053ffeec54fa0442e8a54a79bc4f66d6",
+    "analysis.py": "b9d434a0da9348cc28d71d644796760c91752bec0b5642ec0b27795c5e6f7776",
+    "context.json": "922a32f27f1c22f62cdfc1e1858098ba05db9a427b7ab65ee13fa67833020e71",
+    "context.py": "597d9184a2720144a81558886299907fd923e4546fb9fab24cea943cac19d27c",
+    "findings.json": "f189cd4e6985445b9931c31f1533840c9b98c21e8bb1dc732701ecaebd396d5c",
+    "post_angle.py": "d3b2b0059bfb1025b8ff9285e12e8e5ed599db751737949beda0eaa766811da0",
+    "replay_angle.py": "0bfb38932f50619c4486305fa6cfc5b6fcfab99d952f8c3f79594cfc484fa9cf",
+    "submit_angle.py": "0e0042b18acb09e581cc37d8419afad363f0a53f540b686dc40277db7f011a3e",
+    "tracks.csv": "0a0e36ed0198286863774c7dc192e01b7f2f00dd6d79503cade03ca467e992cd"
+  },
+  "files_used": {
+    "artifacts.json": "871a35c3472ae19a6949fa440f0d58de57c860d675deea1225a78224909ce708",
+    "batch.py": "abd74bc7bf520584d6979efa1f7bc3ffe4bc1383ff7f7b5ab5da6f1651307cc8",
+    "check_gpu.py": "46f64295a1f0df1a2303764ee10a90eeb23f09386cdfb9404f41602337e529ba",
+    "environment.json": "39c9c43c246742b70172530db228ebeb33388e90a5b6dcf8a6e41536a28ee8e8",
+    "fast.py": "de1ea6a3c854751d5454b2440358b046769f24fffdd64edb5c5b8e22cbe5cefc",
+    "online13.py": "ef38d1e80343254d19533dc3ad395a100d2656a3d894c7012cfa203bfaefd96f",
+    "pf_backend.py": "b43878ef788e8afe3a933b8cc0095824111e2230636a7a8c1c4e69a12897c74e",
+    "pipeline.py": "ad1e9d9d4a808925cb83f57358a0b0c781bd57ed9b864018545d4e3a3c075370",
+    "post_angle.py": "d3b2b0059bfb1025b8ff9285e12e8e5ed599db751737949beda0eaa766811da0",
+    "prepare_offline.py": "9e6b396a6e3e6379ee441ef0b0d58eb2baed1269b4d508771e469e1642a2a1c5",
+    "replay_angle.py": "0bfb38932f50619c4486305fa6cfc5b6fcfab99d952f8c3f79594cfc484fa9cf",
+    "requirements-target.txt": "19d7aa2cc568ce13a65b8f7f07bd44bf8f9b82c0bca4cfcedfad5dd48de550d8",
+    "restore_runtime.py": "299743d7ce466cc5689ee73d3a5fb1332448f2fb7a744a8ba75e08a4abcc40a2",
+    "scene.py": "34323e4fcb30c58fc527b7beb1d5b318825426dfe01ff92f59fa7ea64df9a697",
+    "transport.py": "29e74d296d3afe5e53a9af8d1510202ccee05757af414da47093931b0cddf6d4"
+  },
+  "formal_started": false,
+  "gpu": "NVIDIA RTX 4000 Ada Generation, 8.9, 595.112.13",
+  "inputs": [
+    "986404a38c765e5bd914ddab749184b9d34f8588139a57b22c5ae5c0a0468c78",
+    "c055c2aae3655bc1ed645a860a83f27e61fb030a7109e14c97f3c63d19e36375"
+  ],
+  "instance_terminated": true,
+  "interval_estimate_usd": 0.029779,
+  "interval_to_absence_check_s": 368.46,
+  "key": "projects/ocamo/projfusion/PF-v1.4/delivery/angles-ae59d02c8fbc74cd.zip",
+  "outputs": {
+    "angles.json": {
+      "bytes": 2019314,
+      "sha256": "c72a42de5418048415947b11ff61aa38f9e06a7001a97ccb6743642597579496"
+    },
+    "batch24.gz": {
+      "bytes": 2959268,
+      "sha256": "1c2525d159bb24289a1d151e165984fb2c40c6054db050eb0e4e24ad3b4c7bfa"
+    },
+    "scalar.gz": {
+      "bytes": 2959561,
+      "sha256": "c96d2f84ff7dc28de705288e033f8974b17d1a27dc35c4f10ffcd5385c47ec58"
+    }
+  },
+  "parent": "fd811477b6b7e0438a026949240fa4d393c389e0",
+  "post": {
+    "rows0.gz": "0c7d11f2b13f7b4c1d6dbce0784d2fc0eadb7983d0ec9a51bdecd932f6aeed7b",
+    "rows1.gz": "961689e3306e0d9dc1c6da802d6b3335c40e49e969159e09d83e66d0c21d94dd",
+    "score0": "8e23b6bd2e67293a3bff951bb228595253c91a2ef585a91fe4523d19cf170496",
+    "score1": "6c31ea7c4fec03f38269b44e28e60d976f09d6ecab69ce17549167b4713b3b21"
+  },
+  "prefix": "projects/ocamo/projfusion/PF-v1.4/angles27a/",
+  "price_usd_per_hour": 0.28,
+  "prior_inventory_sha256": "77561f2fbdc444144e2f8c0696bd5093cc41c43d7acc76ccc5fc65e0d4c50a16",
+  "readback": true,
+  "sha256": "ae59d02c8fbc74cdcb6d9e1cb08782ef453815ca53d9be66f61d9599b7e12a0c",
+  "spec_bytes": 2049,
+  "spec_sha256": "c8a10b18e9a8a925581ca8078ea5e5d3841e8cb3dd6a8b5dbae9921205bcc283",
+  "started": "2026-12-27T15:35:23.612Z",
+  "submit_sha256": "0e0042b18acb09e581cc37d8419afad363f0a53f540b686dc40277db7f011a3e",
+  "timings": {
+    "check": 0.767,
+    "paired": 156.968,
+    "pip": 85.319,
+    "plugins": 0.216,
+    "prepare": 16.326,
+    "score": 12.667,
+    "smoke": 33.791
+  },
+  "transient_grant_revoked": true,
+  "worker_s": 337.26530465099495
+}
