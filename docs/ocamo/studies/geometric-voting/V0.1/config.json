@@ -1,0 +1,528 @@
+{
+  "name": "OExCa_Vote_v0.1",
+  "date": "2026-12-28",
+  "stage": "DESIGN_ONLY",
+  "launch_authorized": false,
+  "reference": {
+    "repo": "Strange-Noah/Camera-LiDAR-backfire",
+    "commit": "c108437cccea26f6ba7ac5549e2d4bf1e8ef153f",
+    "abc_sha256": "8ae2937a3eb661b7c26e574bcb3dab14599feee3960c46b578ca011d177dd044",
+    "registry_sha256": "4a2f0afe06b432f9176c1c3781f1b650ce4c307501ff1455fbfdedbab61620aa"
+  },
+  "design": {
+    "camera_channels": [
+      "CAM_FRONT",
+      "CAM_FRONT_RIGHT",
+      "CAM_FRONT_LEFT",
+      "CAM_BACK",
+      "CAM_BACK_LEFT",
+      "CAM_BACK_RIGHT"
+    ],
+    "events": [
+      "original",
+      "zero",
+      "0.5+x",
+      "0.5-x",
+      "0.5+y",
+      "0.5-y",
+      "0.5+z",
+      "0.5-z",
+      "5+x",
+      "5-x",
+      "5+y",
+      "5-y",
+      "5+z",
+      "5-z"
+    ],
+    "splits": {
+      "fit": {
+        "manifest": "ABC-v1.1",
+        "namespace": "train",
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "planned_scenes": 12,
+        "tracks": 72,
+        "frames_per_track": 40,
+        "episodes": 1008,
+        "frame_events": 40320
+      },
+      "inner": {
+        "manifest": "ABC-v1.1",
+        "namespace": "train",
+        "indices": [
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83
+        ],
+        "planned_scenes": 2,
+        "tracks": 12,
+        "frames_per_track": 40,
+        "episodes": 168,
+        "frame_events": 6720
+      },
+      "validation": {
+        "manifest": "ABC-v1.1",
+        "namespace": "validation",
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "planned_scenes": 4,
+        "tracks": 24,
+        "frames_per_track": 40,
+        "episodes": 336,
+        "frame_events": 13440
+      }
+    },
+    "allow_test": false,
+    "allow_online_ground_truth": false,
+    "carry_across_camera": false,
+    "deadline_drops": false,
+    "anchor": "fixed_perturbed_camera_extrinsic",
+    "phase_order": [
+      "fit_first_two_disjoint_shards",
+      "fit_remaining",
+      "inner",
+      "freeze_predictions_and_analysis",
+      "validation",
+      "readback"
+    ],
+    "planned_totals": {
+      "scenes": 18,
+      "tracks": 108,
+      "camera_frame_occurrences": 4320,
+      "episodes": 1512,
+      "frame_events": 60480,
+      "main_state_rows": 302400,
+      "shadow_rows": 120960
+    }
+  },
+  "frontends": {
+    "lidar": [
+      "D_range_break",
+      "P_plane_intersection",
+      "I_reflectance_break",
+      "E_orphan_edgelet"
+    ],
+    "image": [
+      "L_LSD_STD",
+      "H_Canny_HoughLines",
+      "C_Canny_chains_Sobel"
+    ],
+    "candidate_source": [
+      "D",
+      "P",
+      "I"
+    ],
+    "validator_only": [
+      "E"
+    ],
+    "paired_grid": [
+      "D-L",
+      "P-L",
+      "I-L",
+      "D-H",
+      "P-H",
+      "I-H"
+    ],
+    "common_sources": [
+      "lidar_ring_id",
+      "raw_row_id",
+      "image_edge_chain_id"
+    ],
+    "sensor_input": [
+      "x",
+      "y",
+      "z",
+      "intensity",
+      "ring"
+    ]
+  },
+  "fixed_defaults": {
+    "angular_search_deg": 18,
+    "source_slots_per_family": 8,
+    "target_slots_per_detector_per_source": 3,
+    "pair_invariant_tolerance_deg": 2,
+    "min_normal_separation_deg": 15,
+    "bin_rotvec_deg": 0.25,
+    "primary_bins": 64,
+    "window_extra_bins": 64,
+    "window_frames": 5,
+    "angle_tol_deg": 0.25,
+    "orientation_tol_deg": 12,
+    "min_overlap": 0.25,
+    "max_refine_iterations": 3,
+    "step_cap_deg": 0.5,
+    "observability_weight": 0.2,
+    "min_unique_sources": 3,
+    "peak_separation_deg": 0.5,
+    "minimum_relative_margin": 0.05,
+    "geometric_reserve_per_family": 2,
+    "primary_bins_note": "64 non-identity bins plus identity with precedence on collision"
+  },
+  "voters": {
+    "V0": {
+      "method": "fixed_nearest_single_target_fit",
+      "frames": 1
+    },
+    "V1": {
+      "method": "one_per_source_primitive",
+      "frames": 1
+    },
+    "V1G": {
+      "method": "one_per_independent_source_and_target",
+      "frames": 1
+    },
+    "V2": {
+      "method": "grouped_plus_weakest_direction",
+      "frames": 1
+    },
+    "V3": {
+      "method": "grouped_plus_weakest_direction",
+      "frames": 5
+    }
+  },
+  "preregistered_primary": [
+    [
+      "V2",
+      "V1G"
+    ],
+    [
+      "V3",
+      "V2"
+    ]
+  ],
+  "secondary": [
+    [
+      "V1",
+      "V0"
+    ],
+    [
+      "V1G",
+      "V1"
+    ]
+  ],
+  "abstention": "hold_previous_physical_estimate",
+  "metrics": {
+    "far_deg": 1,
+    "tail_frames": 5,
+    "near_deg": 0.5,
+    "checkpoints": [
+      1,
+      5,
+      10,
+      20,
+      40
+    ],
+    "bootstrap_unit": "acquisition_log",
+    "bootstrap_reps": 10000,
+    "seed": 20261228
+  },
+  "replay": {
+    "schema": "v0.1",
+    "storage": "private_r2_arrow_parquet_zstd",
+    "floating_point_decision": "float64",
+    "must_retain_all_eligible_votes": true,
+    "retain_nonwinners": true,
+    "store_missing_semantics": true,
+    "retain_candidate_generation_inputs": true,
+    "replay_topk_only": false,
+    "ground_truth_join": "separate_after_predictions_frozen",
+    "acceptance": {
+      "winner_support_and_status": "exact",
+      "max_geodesic_delta_deg": 0.000001,
+      "required_coverage": 1
+    },
+    "tables": {
+      "input": [
+        "split",
+        "opaque_track",
+        "opaque_frame",
+        "timestamp_camera",
+        "timestamp_lidar",
+        "hash_K_M",
+        "measurement_digest",
+        "rig_anchor_digest",
+        "data_status"
+      ],
+      "primitive": [
+        "frame",
+        "side",
+        "primitive_id",
+        "type",
+        "algorithm",
+        "geometry",
+        "endpoint_cov_if_present",
+        "source_row_refs",
+        "edge_chain_refs",
+        "quality",
+        "raw_detector_value",
+        "group_id",
+        "reject_mask"
+      ],
+      "association": [
+        "frame_event",
+        "src",
+        "dst",
+        "normal_angle",
+        "sign",
+        "anchor_distance",
+        "rank",
+        "admission_mask",
+        "proposal_flag",
+        "verification_flag"
+      ],
+      "hypothesis": [
+        "episode",
+        "window_end",
+        "candidate_id",
+        "rotation_f64",
+        "source_pair_ids",
+        "frame_origins",
+        "bin",
+        "bin_population",
+        "origin_channels",
+        "included",
+        "reason",
+        "proposal_cap_reason",
+        "voter_domain_hash"
+      ],
+      "response": [
+        "episode",
+        "observation_id",
+        "rotation_id",
+        "source_id",
+        "visibility",
+        "clip_range",
+        "ray_endpoints_or_reference",
+        "status",
+        "tested_target_count",
+        "nearest_target",
+        "best_excluded",
+        "support_bitset"
+      ],
+      "ballot": [
+        "response_id",
+        "target_id",
+        "signed_end_errors",
+        "angle_perp",
+        "angle_tangent",
+        "overlap",
+        "cost",
+        "admissible",
+        "reject_mask",
+        "jacobian_or_reconstruction_key",
+        "nearest_rank",
+        "promoter_vote",
+        "alternative_group_ids"
+      ],
+      "assignment": [
+        "event_frame",
+        "variant",
+        "candidate_id",
+        "observation_id",
+        "selected_edges",
+        "loser_reasons",
+        "matched_groups",
+        "reuse_counts",
+        "auxiliary_E",
+        "normal_matrix",
+        "family_contributions",
+        "delta_lambda_min_by_group",
+        "vote_unshared_fraction"
+      ],
+      "peak": [
+        "event_frame",
+        "variant",
+        "candidate_id",
+        "rank",
+        "peak_id",
+        "raw_votes",
+        "eligible",
+        "abstain",
+        "duplicates",
+        "group_votes",
+        "source_region_hist",
+        "target_region_hist",
+        "temporal_hist",
+        "sum_cost",
+        "eigvals",
+        "weak_projector",
+        "C",
+        "S",
+        "alternative_distance",
+        "support_intersection",
+        "support_union",
+        "proposal_self_support",
+        "current_frame_support_count",
+        "prior_frames_only",
+        "angle_to_independent_peaks"
+      ],
+      "state": [
+        "event_frame",
+        "variant",
+        "anchor_id",
+        "prior_rotation",
+        "pre_gate_id",
+        "runner_up_id",
+        "gate_bits",
+        "delta_trace",
+        "refined_rescore",
+        "output_rotation",
+        "fresh",
+        "is_hold",
+        "moved",
+        "stage_timings",
+        "output_hash",
+        "refinement_correspondence_hash",
+        "cost_and_counts_before_after"
+      ],
+      "evaluation_only": [
+        "episode",
+        "frame",
+        "variant",
+        "true_rotation_ref",
+        "initial_deg",
+        "pre_gate_deg",
+        "output_deg",
+        "true_neighborhood_rank",
+        "best_candidate_deg",
+        "first_hit",
+        "reexit",
+        "tail5",
+        "false_strong_peak"
+      ]
+    },
+    "keys_note": "Schema field groups, not a full storage implementation. Composite keys and omission semantics in protocol section 6."
+  },
+  "deployment": {
+    "preferred": "private_kaggle_cpu",
+    "enable_gpu": false,
+    "threads_per_process": 1,
+    "initial_processes_per_session": 3,
+    "initial_concurrent_sessions": 1,
+    "soft_session_target_hours": [
+      2,
+      4
+    ],
+    "allow_paid": false,
+    "allow_external_dispatch": false,
+    "controller": "approved_cloud_control_plane_required_for_unattended_jobs",
+    "checkpoint": "atomic scene x camera x event, 40 aligned frames; bundle 14 events, stream and independently verify",
+    "max_transient_retries": 2,
+    "first_two_fit": {
+      "scenes": 2,
+      "frame_events": 6720,
+      "scientific_selection": false
+    },
+    "keep_full_anchor_history": true,
+    "input_waiver_granted": false
+  },
+  "shadow": [
+    "NN-fixed",
+    "V3-current-pool"
+  ]
+}
