@@ -1,0 +1,26 @@
+# Proposed Linux x86_64 CPython 3.10 / CUDA 11.8 restoration target.
+# Check the actual resolved wheel list and any missing artifacts before use.
+torch==2.6.0+cu118
+torchvision==0.21.0+cu118
+xformers==0.0.29.post3
+easydict
+matplotlib
+numpy==1.26.4
+nuscenes-devkit==1.1.11
+open3d==0.19.0
+pandas
+Pillow
+pykitti
+pyquaternion
+PyYAML
+pyyaml-include>=2,<3
+scipy
+setuptools<81
+termcolor
+timm
+tqdm
+prodigyopt
+einops
+ninja
+wheel
+packaging

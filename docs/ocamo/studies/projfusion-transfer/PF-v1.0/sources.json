@@ -1,0 +1,30 @@
+{
+  "stage": "PF-v1.0",
+  "scope": "nuScenes-only, sources requested; no sensor assets included",
+  "sources": {
+    "projfusion.tar.gz": "https://codeload.github.com/gitouni/ProjFusion/tar.gz/30236d6b3cc339d2515a04357555633a231ae650",
+    "dinov2.tar.gz": "https://codeload.github.com/facebookresearch/dinov2/tar.gz/7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "pointnet2.tar.gz": "https://codeload.github.com/erikwijmans/Pointnet2_PyTorch/tar.gz/b5ceb6d9ca0467ea34beb81023f96ee82228f626",
+    "nusc_r10_t0.5.yml": "https://github.com/gitouni/ProjFusion/releases/download/pretrained-model/nusc_r10_t0.5.yml",
+    "model_nusc_r10_t0.5.pth": "https://github.com/gitouni/ProjFusion/releases/download/pretrained-model/model_nusc_r10_t0.5.pth",
+    "nusc_pointgpt_tiny.pth": "https://github.com/gitouni/ProjFusion/releases/download/pointgpt-weights/nusc_pointgpt_tiny.pth",
+    "kitti_pointgpt_tiny.pth": "https://github.com/gitouni/ProjFusion/releases/download/pointgpt-weights/kitti_pointgpt_tiny.pth",
+    "dinov2_vits14_pretrain.pth": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+    "KNN_CUDA-0.2-py3-none-any.whl": "https://github.com/unlimblue/KNN_CUDA/releases/download/0.2/KNN_CUDA-0.2-py3-none-any.whl",
+    "paper.pdf": "https://arxiv.org/pdf/2603.29414"
+  },
+  "upstream_config": "cfg/dataset/nusc_r10_t0.5.yml",
+  "license": "Upstream terms apply. For nuScenes obtain official access separately.",
+  "nuscenes": "https://www.nuscenes.org/download",
+  "official_test_inputs": [
+    "v1.0-test_meta.tgz",
+    "v1.0-test_blobs.tgz"
+  ],
+  "official_test_channels": [
+    "LIDAR_TOP",
+    "CAM_FRONT"
+  ],
+  "native_config": "nusc_r10_t0.5.yml",
+  "target": "linux-x86_64-cp310-cu118",
+  "dependency_spec": "requirements-target.txt"
+}
