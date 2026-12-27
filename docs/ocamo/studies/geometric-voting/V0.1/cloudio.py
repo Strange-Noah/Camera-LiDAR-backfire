@@ -49,6 +49,9 @@ def run(job):
         elif job['mode']=='front':
             import frontjob
             results=frontjob.generate(job)
+        elif job['mode']=='sensor_join':
+            import sensor_join
+            results=sensor_join.execute(job)
         elif job['mode']=='trace':
             import loss_trace
             results=loss_trace.execute(job)
