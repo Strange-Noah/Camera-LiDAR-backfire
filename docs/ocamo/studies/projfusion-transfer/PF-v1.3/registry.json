@@ -1,0 +1,48 @@
+{
+  "version": "PF-v1.3",
+  "state": "CANDIDATE_PLAN_NO_PAID_RUN",
+  "repo_parent": "a940475b0452c30a343fd8731c801954160fd400",
+  "public_data": "../../datasets/nuscenes-full-v1/archives.json",
+  "input_registry": "s3://ocamo-research/projects/ocamo/nuscenes/full-v1/registry/4a2f0afe06b432f9176c1c3781f1b650ce4c307501ff1455fbfdedbab61620aa.json",
+  "upstream_pinned": "30236d6b3cc339d2515a04357555633a231ae650",
+  "devkit_pinned": "b40adc467b919192899405d9b77871afee8efa07",
+  "config_sha256": "356a66249279d0235335c34b6318542b8a0183d04904fd4e81debac55743691d",
+  "model_sha256": "71b28d665da5c8d17f7c93850fd5096c70dce8aeff0830b1702fb6be8525a0c8",
+  "previous": "../PF-v1.2/registry.json",
+  "prefix": "s3://ocamo-research/projects/ocamo/projfusion/PF-v1.3/checks/",
+  "artifacts": {
+    "pf13-1227meta/population.json": {
+      "bytes": 15274,
+      "sha256": "80f91eb87b844c4df7938b953201930045600808f23fd9fb80462b1665798b7f"
+    },
+    "pf13-1227meta/scene_counts.json": {
+      "bytes": 62417,
+      "sha256": "d81be015ad8b833de59bca08160ed70422fad50569b16cce20b5f24e27b27a25"
+    },
+    "pf13-1227meta/rotations.json": {
+      "bytes": 51550,
+      "sha256": "58c16a4a05c5bf34e8c1d8533a3333f999843c5f08b58c2d628f6992187f2f17"
+    },
+    "pf13-1227meta/spec.json": {
+      "bytes": 1186,
+      "sha256": "d07fe8c51bd6cf577b88a3743cf998e5eecc08c309bfeae44054116f925d456b"
+    },
+    "pf13-1227plan/plan.json": {
+      "bytes": 335932,
+      "sha256": "ad66046cb94ff982a1e07f95a29f5c5e6762d1c74113c4152ad7f260d26e52fa"
+    },
+    "pf13-1227plan/summary.json": {
+      "bytes": 2971,
+      "sha256": "997aa21a5aa0354df6c214b0bef9f287fbcac2c8520f2adca80c44efb6362cf2"
+    },
+    "pf13-1227plan/spec.json": {
+      "bytes": 189,
+      "sha256": "c0f677d0093032baa8c48389212492546bbe0f1ec2ca26ba4e1be77bdb061388"
+    }
+  },
+  "actual_cpu_jobs": 2,
+  "cpu_jobs_complete": true,
+  "gpu_pods_created": 0,
+  "weights_executed": false,
+  "actual_raw_frames_inferred": 0
+}

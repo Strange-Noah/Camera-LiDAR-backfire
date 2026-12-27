@@ -1,0 +1,164 @@
+{
+  "observed_utc": "2026-12-27T10:42:41.785466Z",
+  "source": "RunPod GraphQL gpuTypes, securePrice and lowestPrice with gpuCount=1 and secureCloud=true",
+  "single_secure": [
+    [
+      "RTX 4000 Ada Generation",
+      20,
+      0.28,
+      null
+    ],
+    [
+      "RTX A4000",
+      16,
+      0.25,
+      "Low"
+    ],
+    [
+      "RTX 4090",
+      24,
+      0.89,
+      "High"
+    ],
+    [
+      "L4",
+      24,
+      0.69,
+      "Low"
+    ]
+  ],
+  "fields": [
+    "device",
+    "GiB",
+    "USD/h listed",
+    "stockStatus, null means no offer returned"
+  ],
+  "disk_GB": 100,
+  "disk_USD_gb_month": 0.1,
+  "hours_per_month_estimate": 730,
+  "throughput_range": [
+    24,
+    32
+  ],
+  "synthetic_b96_network_rows_per_second": 38.78555393868784,
+  "synthetic_integrated_updates_per_second": 33.21029846045574,
+  "setup_hours": 1.5,
+  "assumptions": "Continuous single secure on-demand pod. 1.5h overhead per profile including boot and staging, no idle wait, pricing may change. Repeated staging, retries, R2 and external costs excluded. L4/4090 figures assume equal throughput only; not measured predictions. A4000 needs CUDA extension rebuild.",
+  "cost": {
+    "coverage": {
+      "updates": 15708845,
+      "pure_model_hours": 112.5,
+      "synthetic_adapter_hours": 131.39,
+      "planning_hours": [
+        137.86,
+        183.32
+      ],
+      "usd": [
+        40.49,
+        53.84
+      ],
+      "slow17_6_hours": 249.43,
+      "slow17_6_usd": 73.26,
+      "L4_if_same_rate_only": [
+        97.01,
+        129
+      ],
+      "rtx4090_if_same_rate_only": [
+        124.59,
+        165.66
+      ]
+    },
+    "full": {
+      "updates": 28067468,
+      "pure_model_hours": 201.02,
+      "synthetic_adapter_hours": 234.76,
+      "planning_hours": [
+        245.14,
+        326.35
+      ],
+      "usd": [
+        72,
+        95.85
+      ],
+      "slow17_6_hours": 444.48,
+      "slow17_6_usd": 130.54,
+      "L4_if_same_rate_only": [
+        172.51,
+        229.66
+      ],
+      "rtx4090_if_same_rate_only": [
+        221.53,
+        294.93
+      ]
+    },
+    "outside": {
+      "updates": 8007792,
+      "pure_model_hours": 57.35,
+      "synthetic_adapter_hours": 66.98,
+      "planning_hours": [
+        71.01,
+        94.18
+      ],
+      "usd": [
+        20.86,
+        27.66
+      ],
+      "slow17_6_hours": 127.89,
+      "slow17_6_usd": 37.56,
+      "L4_if_same_rate_only": [
+        49.97,
+        66.28
+      ],
+      "rtx4090_if_same_rate_only": [
+        64.17,
+        85.11
+      ]
+    },
+    "test": {
+      "updates": 3748992,
+      "pure_model_hours": 26.85,
+      "synthetic_adapter_hours": 31.36,
+      "planning_hours": [
+        34.04,
+        44.89
+      ],
+      "usd": [
+        10,
+        13.18
+      ],
+      "slow17_6_hours": 60.67,
+      "slow17_6_usd": 17.82,
+      "L4_if_same_rate_only": [
+        23.96,
+        31.59
+      ],
+      "rtx4090_if_same_rate_only": [
+        30.76,
+        40.57
+      ]
+    },
+    "with_history": {
+      "updates": 11589304,
+      "pure_model_hours": 83,
+      "synthetic_adapter_hours": 96.94,
+      "planning_hours": [
+        102.1,
+        135.64
+      ],
+      "usd": [
+        29.99,
+        39.84
+      ],
+      "slow17_6_hours": 184.41,
+      "slow17_6_usd": 54.16,
+      "L4_if_same_rate_only": [
+        71.85,
+        95.45
+      ],
+      "rtx4090_if_same_rate_only": [
+        92.27,
+        122.57
+      ]
+    }
+  }
+}

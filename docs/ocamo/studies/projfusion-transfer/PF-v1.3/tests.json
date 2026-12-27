@@ -1,0 +1,29 @@
+[
+  {
+    "n_frames": 41,
+    "all_four_arms": true,
+    "views": 6,
+    "reference_rows": 984,
+    "matched_rows": 984,
+    "trajectories": 24,
+    "admission_rejection": true,
+    "missing_frame_rejection": true,
+    "no_points_rollback": true,
+    "source": "synthetic mock backend"
+  },
+  {
+    "n": 120,
+    "gaps": 12,
+    "expected_degrees": 0.3,
+    "logs": 2,
+    "missing_rejected": true
+  },
+  {
+    "transport": "synthetic in-memory",
+    "frames": 6,
+    "rows": 144,
+    "all_accepted_skip": true,
+    "one_accepted_skip": true,
+    "corruption_rejected": true
+  }
+]

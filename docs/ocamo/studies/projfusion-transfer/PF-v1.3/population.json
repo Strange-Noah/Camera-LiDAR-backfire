@@ -1,0 +1,1072 @@
+{
+  "M135": {
+    "bad_distinct_times": 0,
+    "file": {
+      "PFtrain": [
+        42,
+        135
+      ],
+      "PFval": [
+        42,
+        135
+      ],
+      "TEST150": [
+        0,
+        0
+      ],
+      "distinct": 42
+    },
+    "frames": 5419,
+    "front": {
+      "PFtrain": [
+        3,
+        135
+      ],
+      "PFval": [
+        3,
+        135
+      ],
+      "TEST150": [
+        2,
+        131
+      ],
+      "distinct": 3
+    },
+    "intrinsics": {
+      "PFtrain": [
+        3,
+        135
+      ],
+      "PFval": [
+        3,
+        135
+      ],
+      "TEST150": [
+        2,
+        131
+      ],
+      "distinct": 3
+    },
+    "locations": {
+      "boston-seaport": 71,
+      "singapore-hollandvillage": 15,
+      "singapore-onenorth": 38,
+      "singapore-queenstown": 11
+    },
+    "log": {
+      "PFtrain": [
+        42,
+        135
+      ],
+      "PFval": [
+        42,
+        135
+      ],
+      "TEST150": [
+        0,
+        0
+      ],
+      "distinct": 42
+    },
+    "max_scenes_per_log": 11,
+    "mounts": {
+      "PFtrain": [
+        3,
+        135
+      ],
+      "PFval": [
+        3,
+        135
+      ],
+      "TEST150": [
+        2,
+        131
+      ],
+      "distinct": 3
+    },
+    "n": 135,
+    "rig": {
+      "PFtrain": [
+        3,
+        135
+      ],
+      "PFval": [
+        3,
+        135
+      ],
+      "TEST150": [
+        2,
+        131
+      ],
+      "distinct": 3
+    },
+    "size_only_effective_logs": 30.02471169686985,
+    "unstable_mounts": 0,
+    "vehicle": {
+      "PFtrain": [
+        2,
+        135
+      ],
+      "PFval": [
+        2,
+        135
+      ],
+      "TEST150": [
+        2,
+        135
+      ],
+      "distinct": 2
+    }
+  },
+  "PFtrain": {
+    "bad_distinct_times": 0,
+    "file": {
+      "PFtrain": [
+        68,
+        680
+      ],
+      "PFval": [
+        55,
+        597
+      ],
+      "TEST150": [
+        0,
+        0
+      ],
+      "distinct": 68
+    },
+    "frames": 27324,
+    "front": {
+      "PFtrain": [
+        3,
+        680
+      ],
+      "PFval": [
+        3,
+        680
+      ],
+      "TEST150": [
+        2,
+        669
+      ],
+      "distinct": 3
+    },
+    "intrinsics": {
+      "PFtrain": [
+        3,
+        680
+      ],
+      "PFval": [
+        3,
+        680
+      ],
+      "TEST150": [
+        2,
+        669
+      ],
+      "distinct": 3
+    },
+    "locations": {
+      "boston-seaport": 373,
+      "singapore-hollandvillage": 66,
+      "singapore-onenorth": 143,
+      "singapore-queenstown": 98
+    },
+    "log": {
+      "PFtrain": [
+        68,
+        680
+      ],
+      "PFval": [
+        55,
+        597
+      ],
+      "TEST150": [
+        0,
+        0
+      ],
+      "distinct": 68
+    },
+    "max_scenes_per_log": 28,
+    "mounts": {
+      "PFtrain": [
+        3,
+        680
+      ],
+      "PFval": [
+        3,
+        680
+      ],
+      "TEST150": [
+        2,
+        669
+      ],
+      "distinct": 3
+    },
+    "n": 680,
+    "rig": {
+      "PFtrain": [
+        3,
+        680
+      ],
+      "PFval": [
+        3,
+        680
+      ],
+      "TEST150": [
+        2,
+        669
+      ],
+      "distinct": 3
+    },
+    "size_only_effective_logs": 50.054124269322365,
+    "unstable_mounts": 0,
+    "vehicle": {
+      "PFtrain": [
+        2,
+        680
+      ],
+      "PFval": [
+        2,
+        680
+      ],
+      "TEST150": [
+        2,
+        680
+      ],
+      "distinct": 2
+    }
+  },
+  "PFval": {
+    "bad_distinct_times": 0,
+    "file": {
+      "PFtrain": [
+        55,
+        170
+      ],
+      "PFval": [
+        55,
+        170
+      ],
+      "TEST150": [
+        0,
+        0
+      ],
+      "distinct": 55
+    },
+    "frames": 6825,
+    "front": {
+      "PFtrain": [
+        3,
+        170
+      ],
+      "PFval": [
+        3,
+        170
+      ],
+      "TEST150": [
+        2,
+        166
+      ],
+      "distinct": 3
+    },
+    "intrinsics": {
+      "PFtrain": [
+        3,
+        170
+      ],
+      "PFval": [
+        3,
+        170
+      ],
+      "TEST150": [
+        2,
+        166
+      ],
+      "distinct": 3
+    },
+    "locations": {
+      "boston-seaport": 94,
+      "singapore-hollandvillage": 19,
+      "singapore-onenorth": 40,
+      "singapore-queenstown": 17
+    },
+    "log": {
+      "PFtrain": [
+        55,
+        170
+      ],
+      "PFval": [
+        55,
+        170
+      ],
+      "TEST150": [
+        0,
+        0
+      ],
+      "distinct": 55
+    },
+    "max_scenes_per_log": 11,
+    "mounts": {
+      "PFtrain": [
+        3,
+        170
+      ],
+      "PFval": [
+        3,
+        170
+      ],
+      "TEST150": [
+        2,
+        166
+      ],
+      "distinct": 3
+    },
+    "n": 170,
+    "rig": {
+      "PFtrain": [
+        3,
+        170
+      ],
+      "PFval": [
+        3,
+        170
+      ],
+      "TEST150": [
+        2,
+        166
+      ],
+      "distinct": 3
+    },
+    "size_only_effective_logs": 39.6978021978022,
+    "unstable_mounts": 0,
+    "vehicle": {
+      "PFtrain": [
+        2,
+        170
+      ],
+      "PFval": [
+        2,
+        170
+      ],
+      "TEST150": [
+        2,
+        170
+      ],
+      "distinct": 2
+    }
+  },
+  "T115": {
+    "bad_distinct_times": 0,
+    "file": {
+      "PFtrain": [
+        18,
+        115
+      ],
+      "PFval": [
+        13,
+        87
+      ],
+      "TEST150": [
+        0,
+        0
+      ],
+      "distinct": 18
+    },
+    "frames": 4613,
+    "front": {
+      "PFtrain": [
+        2,
+        115
+      ],
+      "PFval": [
+        2,
+        115
+      ],
+      "TEST150": [
+        2,
+        115
+      ],
+      "distinct": 2
+    },
+    "intrinsics": {
+      "PFtrain": [
+        2,
+        115
+      ],
+      "PFval": [
+        2,
+        115
+      ],
+      "TEST150": [
+        2,
+        115
+      ],
+      "distinct": 2
+    },
+    "locations": {
+      "boston-seaport": 54,
+      "singapore-hollandvillage": 11,
+      "singapore-onenorth": 33,
+      "singapore-queenstown": 17
+    },
+    "log": {
+      "PFtrain": [
+        18,
+        115
+      ],
+      "PFval": [
+        13,
+        87
+      ],
+      "TEST150": [
+        0,
+        0
+      ],
+      "distinct": 18
+    },
+    "max_scenes_per_log": 13,
+    "mounts": {
+      "PFtrain": [
+        2,
+        115
+      ],
+      "PFval": [
+        2,
+        115
+      ],
+      "TEST150": [
+        2,
+        115
+      ],
+      "distinct": 2
+    },
+    "n": 115,
+    "rig": {
+      "PFtrain": [
+        2,
+        115
+      ],
+      "PFval": [
+        2,
+        115
+      ],
+      "TEST150": [
+        2,
+        115
+      ],
+      "distinct": 2
+    },
+    "size_only_effective_logs": 14.23573735199139,
+    "unstable_mounts": 0,
+    "vehicle": {
+      "PFtrain": [
+        2,
+        115
+      ],
+      "PFval": [
+        2,
+        115
+      ],
+      "TEST150": [
+        2,
+        115
+      ],
+      "distinct": 2
+    }
+  },
+  "T565": {
+    "bad_distinct_times": 0,
+    "file": {
+      "PFtrain": [
+        50,
+        565
+      ],
+      "PFval": [
+        42,
+        510
+      ],
+      "TEST150": [
+        0,
+        0
+      ],
+      "distinct": 50
+    },
+    "frames": 22711,
+    "front": {
+      "PFtrain": [
+        3,
+        565
+      ],
+      "PFval": [
+        3,
+        565
+      ],
+      "TEST150": [
+        2,
+        554
+      ],
+      "distinct": 3
+    },
+    "intrinsics": {
+      "PFtrain": [
+        3,
+        565
+      ],
+      "PFval": [
+        3,
+        565
+      ],
+      "TEST150": [
+        2,
+        554
+      ],
+      "distinct": 3
+    },
+    "locations": {
+      "boston-seaport": 319,
+      "singapore-hollandvillage": 55,
+      "singapore-onenorth": 110,
+      "singapore-queenstown": 81
+    },
+    "log": {
+      "PFtrain": [
+        50,
+        565
+      ],
+      "PFval": [
+        42,
+        510
+      ],
+      "TEST150": [
+        0,
+        0
+      ],
+      "distinct": 50
+    },
+    "max_scenes_per_log": 28,
+    "mounts": {
+      "PFtrain": [
+        3,
+        565
+      ],
+      "PFval": [
+        3,
+        565
+      ],
+      "TEST150": [
+        2,
+        554
+      ],
+      "distinct": 3
+    },
+    "n": 565,
+    "rig": {
+      "PFtrain": [
+        3,
+        565
+      ],
+      "PFval": [
+        3,
+        565
+      ],
+      "TEST150": [
+        2,
+        554
+      ],
+      "distinct": 3
+    },
+    "size_only_effective_logs": 38.41918401733061,
+    "unstable_mounts": 0,
+    "vehicle": {
+      "PFtrain": [
+        2,
+        565
+      ],
+      "PFval": [
+        2,
+        565
+      ],
+      "TEST150": [
+        2,
+        565
+      ],
+      "distinct": 2
+    }
+  },
+  "TEST150": {
+    "bad_distinct_times": 0,
+    "file": {
+      "PFtrain": [
+        0,
+        0
+      ],
+      "PFval": [
+        0,
+        0
+      ],
+      "TEST150": [
+        15,
+        150
+      ],
+      "distinct": 15
+    },
+    "frames": 6008,
+    "front": {
+      "PFtrain": [
+        2,
+        150
+      ],
+      "PFval": [
+        2,
+        150
+      ],
+      "TEST150": [
+        2,
+        150
+      ],
+      "distinct": 2
+    },
+    "intrinsics": {
+      "PFtrain": [
+        2,
+        150
+      ],
+      "PFval": [
+        2,
+        150
+      ],
+      "TEST150": [
+        2,
+        150
+      ],
+      "distinct": 2
+    },
+    "locations": {
+      "boston-seaport": 83,
+      "singapore-onenorth": 20,
+      "singapore-queenstown": 47
+    },
+    "log": {
+      "PFtrain": [
+        0,
+        0
+      ],
+      "PFval": [
+        0,
+        0
+      ],
+      "TEST150": [
+        15,
+        150
+      ],
+      "distinct": 15
+    },
+    "max_scenes_per_log": 23,
+    "mounts": {
+      "PFtrain": [
+        2,
+        150
+      ],
+      "PFval": [
+        2,
+        150
+      ],
+      "TEST150": [
+        2,
+        150
+      ],
+      "distinct": 2
+    },
+    "n": 150,
+    "rig": {
+      "PFtrain": [
+        2,
+        150
+      ],
+      "PFval": [
+        2,
+        150
+      ],
+      "TEST150": [
+        2,
+        150
+      ],
+      "distinct": 2
+    },
+    "size_only_effective_logs": 11.22754491017964,
+    "unstable_mounts": 0,
+    "vehicle": {
+      "PFtrain": [
+        2,
+        150
+      ],
+      "PFval": [
+        2,
+        150
+      ],
+      "TEST150": [
+        2,
+        150
+      ],
+      "distinct": 2
+    }
+  },
+  "V35": {
+    "bad_distinct_times": 0,
+    "file": {
+      "PFtrain": [
+        13,
+        35
+      ],
+      "PFval": [
+        13,
+        35
+      ],
+      "TEST150": [
+        0,
+        0
+      ],
+      "distinct": 13
+    },
+    "frames": 1406,
+    "front": {
+      "PFtrain": [
+        2,
+        35
+      ],
+      "PFval": [
+        2,
+        35
+      ],
+      "TEST150": [
+        2,
+        35
+      ],
+      "distinct": 2
+    },
+    "intrinsics": {
+      "PFtrain": [
+        2,
+        35
+      ],
+      "PFval": [
+        2,
+        35
+      ],
+      "TEST150": [
+        2,
+        35
+      ],
+      "distinct": 2
+    },
+    "locations": {
+      "boston-seaport": 23,
+      "singapore-hollandvillage": 4,
+      "singapore-onenorth": 2,
+      "singapore-queenstown": 6
+    },
+    "log": {
+      "PFtrain": [
+        13,
+        35
+      ],
+      "PFval": [
+        13,
+        35
+      ],
+      "TEST150": [
+        0,
+        0
+      ],
+      "distinct": 13
+    },
+    "max_scenes_per_log": 6,
+    "mounts": {
+      "PFtrain": [
+        2,
+        35
+      ],
+      "PFval": [
+        2,
+        35
+      ],
+      "TEST150": [
+        2,
+        35
+      ],
+      "distinct": 2
+    },
+    "n": 35,
+    "rig": {
+      "PFtrain": [
+        2,
+        35
+      ],
+      "PFval": [
+        2,
+        35
+      ],
+      "TEST150": [
+        2,
+        35
+      ],
+      "distinct": 2
+    },
+    "size_only_effective_logs": 10.12396694214876,
+    "unstable_mounts": 0,
+    "vehicle": {
+      "PFtrain": [
+        2,
+        35
+      ],
+      "PFval": [
+        2,
+        35
+      ],
+      "TEST150": [
+        2,
+        35
+      ],
+      "distinct": 2
+    }
+  },
+  "all": {
+    "bad_distinct_times": 0,
+    "file": {
+      "PFtrain": [
+        68,
+        850
+      ],
+      "PFval": [
+        55,
+        767
+      ],
+      "TEST150": [
+        15,
+        150
+      ],
+      "distinct": 83
+    },
+    "frames": 40157,
+    "front": {
+      "PFtrain": [
+        3,
+        1000
+      ],
+      "PFval": [
+        3,
+        1000
+      ],
+      "TEST150": [
+        2,
+        985
+      ],
+      "distinct": 3
+    },
+    "intrinsics": {
+      "PFtrain": [
+        3,
+        1000
+      ],
+      "PFval": [
+        3,
+        1000
+      ],
+      "TEST150": [
+        2,
+        985
+      ],
+      "distinct": 3
+    },
+    "locations": {
+      "boston-seaport": 550,
+      "singapore-hollandvillage": 85,
+      "singapore-onenorth": 203,
+      "singapore-queenstown": 162
+    },
+    "log": {
+      "PFtrain": [
+        68,
+        850
+      ],
+      "PFval": [
+        55,
+        767
+      ],
+      "TEST150": [
+        15,
+        150
+      ],
+      "distinct": 83
+    },
+    "max_scenes_per_log": 34,
+    "mounts": {
+      "PFtrain": [
+        3,
+        1000
+      ],
+      "PFval": [
+        3,
+        1000
+      ],
+      "TEST150": [
+        2,
+        985
+      ],
+      "distinct": 3
+    },
+    "n": 1000,
+    "rig": {
+      "PFtrain": [
+        3,
+        1000
+      ],
+      "PFval": [
+        3,
+        1000
+      ],
+      "TEST150": [
+        2,
+        985
+      ],
+      "distinct": 3
+    },
+    "size_only_effective_logs": 61.758893280632414,
+    "unstable_mounts": 0,
+    "vehicle": {
+      "PFtrain": [
+        2,
+        1000
+      ],
+      "PFval": [
+        2,
+        1000
+      ],
+      "TEST150": [
+        2,
+        1000
+      ],
+      "distinct": 2
+    }
+  },
+  "outside_train": {
+    "bad_distinct_times": 0,
+    "file": {
+      "PFtrain": [
+        55,
+        170
+      ],
+      "PFval": [
+        55,
+        170
+      ],
+      "TEST150": [
+        15,
+        150
+      ],
+      "distinct": 70
+    },
+    "frames": 12833,
+    "front": {
+      "PFtrain": [
+        3,
+        320
+      ],
+      "PFval": [
+        3,
+        320
+      ],
+      "TEST150": [
+        2,
+        316
+      ],
+      "distinct": 3
+    },
+    "intrinsics": {
+      "PFtrain": [
+        3,
+        320
+      ],
+      "PFval": [
+        3,
+        320
+      ],
+      "TEST150": [
+        2,
+        316
+      ],
+      "distinct": 3
+    },
+    "locations": {
+      "boston-seaport": 177,
+      "singapore-hollandvillage": 19,
+      "singapore-onenorth": 60,
+      "singapore-queenstown": 64
+    },
+    "log": {
+      "PFtrain": [
+        55,
+        170
+      ],
+      "PFval": [
+        55,
+        170
+      ],
+      "TEST150": [
+        15,
+        150
+      ],
+      "distinct": 70
+    },
+    "max_scenes_per_log": 23,
+    "mounts": {
+      "PFtrain": [
+        3,
+        320
+      ],
+      "PFval": [
+        3,
+        320
+      ],
+      "TEST150": [
+        2,
+        316
+      ],
+      "distinct": 3
+    },
+    "n": 320,
+    "rig": {
+      "PFtrain": [
+        3,
+        320
+      ],
+      "PFval": [
+        3,
+        320
+      ],
+      "TEST150": [
+        2,
+        316
+      ],
+      "distinct": 3
+    },
+    "size_only_effective_logs": 37.48169838945827,
+    "unstable_mounts": 0,
+    "vehicle": {
+      "PFtrain": [
+        2,
+        320
+      ],
+      "PFval": [
+        2,
+        320
+      ],
+      "TEST150": [
+        2,
+        320
+      ],
+      "distinct": 2
+    }
+  }
+}

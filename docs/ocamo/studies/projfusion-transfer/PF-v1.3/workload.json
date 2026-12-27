@@ -1,0 +1,129 @@
+{
+  "angles_deg": {
+    "gt1": 140,
+    "max": 15.509578547759288,
+    "mean": 4.577375020568932,
+    "min": 0.4832815025429101
+  },
+  "budgets": {
+    "coverage": {
+      "camera_updates": 15708845,
+      "planned_network_rows": 47126535,
+      "reused_updates": 317347,
+      "scenes": 1000,
+      "trajectories": 391455,
+      "trajectories_per_scene": {
+        "M135": 624,
+        "T115": 749,
+        "T565": 156,
+        "TEST150": 624,
+        "V35": 1124
+      }
+    },
+    "full": {
+      "camera_updates": 28067468,
+      "planned_network_rows": 84202404,
+      "reused_updates": 746356,
+      "scenes": 1000,
+      "trajectories": 699000,
+      "trajectories_per_scene": {
+        "M135": 624,
+        "T115": 1124,
+        "T565": 624,
+        "TEST150": 624,
+        "V35": 1124
+      }
+    },
+    "outside": {
+      "camera_updates": 8007792,
+      "planned_network_rows": 24023376,
+      "reused_updates": 0,
+      "scenes": 320,
+      "trajectories": 199680,
+      "trajectories_per_scene": {
+        "M135": 624,
+        "TEST150": 624,
+        "V35": 624
+      }
+    },
+    "test": {
+      "camera_updates": 3748992,
+      "planned_network_rows": 11246976,
+      "reused_updates": 0,
+      "scenes": 150,
+      "trajectories": 93600,
+      "trajectories_per_scene": {
+        "TEST150": 624
+      }
+    },
+    "with_history": {
+      "camera_updates": 11589304,
+      "planned_network_rows": 34767912,
+      "reused_updates": 174344,
+      "scenes": 435,
+      "trajectories": 288940,
+      "trajectories_per_scene": {
+        "M135": 624,
+        "T115": 624,
+        "TEST150": 624,
+        "V35": 1124
+      }
+    }
+  },
+  "candidate_sha256": "fb5c804ff44c77b43d07c5d9b4e964ac01c4995fee7ba66a8bc594068fe515d2",
+  "cohorts": {
+    "M135": {
+      "donor_range": [
+        22,
+        23
+      ],
+      "frames": 5419,
+      "paired_per_camera_0to1": 225,
+      "paired_per_camera_gt1": 3150,
+      "scenes": 135
+    },
+    "T115": {
+      "donor_range": [
+        19,
+        20
+      ],
+      "frames": 4613,
+      "paired_per_camera_0to1": 192,
+      "paired_per_camera_gt1": 2683,
+      "scenes": 115
+    },
+    "T565": {
+      "donor_range": [
+        94,
+        95
+      ],
+      "frames": 22711,
+      "paired_per_camera_0to1": 942,
+      "paired_per_camera_gt1": 13183,
+      "scenes": 565
+    },
+    "TEST150": {
+      "donor_range": [
+        25,
+        25
+      ],
+      "frames": 6008,
+      "paired_per_camera_0to1": 250,
+      "paired_per_camera_gt1": 3500,
+      "scenes": 150
+    },
+    "V35": {
+      "donor_range": [
+        5,
+        6
+      ],
+      "frames": 1406,
+      "paired_per_camera_0to1": 57,
+      "paired_per_camera_gt1": 818,
+      "scenes": 35
+    }
+  },
+  "counts_input": "d81be015ad8b833de59bca08160ed70422fad50569b16cce20b5f24e27b27a25",
+  "grid_sha256": "aa902bd4a957ae7a9e271667c660b384c8905a894c4fc6cf47e2758748f03c46",
+  "rotation_input": "58c16a4a05c5bf34e8c1d8533a3333f999843c5f08b58c2d628f6992187f2f17"
+}

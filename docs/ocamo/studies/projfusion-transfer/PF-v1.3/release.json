@@ -1,0 +1,7 @@
+{
+  "key": "projects/ocamo/projfusion/PF-v1.3/delivery/candidate-62450e31c2d2db59.zip",
+  "sha256": "62450e31c2d2db59cfd47dc87f9d803794f5da21ce741fc9e4898ba8c61a12d0",
+  "bytes": 34711,
+  "count": 19,
+  "verification": "R2 independent SHA-256 and archive CRC, Python syntax, population and candidate workload identities passed. This file is outside the release ZIP."
+}
