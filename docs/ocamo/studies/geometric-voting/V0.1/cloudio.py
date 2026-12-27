@@ -46,6 +46,9 @@ def run(job):
         if job['mode']=='prepare':
             import prepare_v
             results=prepare_v.prepare(job)
+        elif job['mode']=='front':
+            import frontjob
+            results=frontjob.generate(job)
         else:
             import bench
             results=bench.execute(job)

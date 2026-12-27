@@ -68,6 +68,17 @@ def receipt(tag):
     p=ref(tag);status=json.loads(get(p+'heartbeat.json'))
     ensure(status['phase']=='ok','not complete')
     return json.loads(get(p+'receipt.json',status['sha256']))
+def front_job(prep):
+    data=receipt(prep)
+    gs,_,images=development()
+    ensure(len(data['selected'])==2,'two fit')
+    inputs=[];outs=[]
+    for j,t in enumerate(data['selected']):
+        sources=[images[t['id'],ch] for ch in CAM]+[t['keys']]
+        ensure(all(len(items)==40 and all(o['offset']>=0 and 0<o['bytes']<2**21 and o['key'].endswith('.tar') for o in items) for items in sources),'sensor ranges')
+        inputs.append([[source(obj) for obj in items] for items in sources])
+        outs.append([out('front/%d/%d.npz.zst'%(j,k)) for k in range(7)])
+    return dict(mode='front',sources=inputs,dest=outs)
 def submit(tag,job,seconds,files,execute):
     ensure(prefix==ref(tag),'unique path')
     job.update(heartbeat=sign(prefix+'heartbeat.json',True),receipt=out('receipt.json'))
@@ -119,6 +130,9 @@ def main(args):
         s.delete_object(Bucket=B,Key=prefix+'temporary.grant')
         ensure(s.list_objects_v2(Bucket=B,Prefix=prefix+'temporary.grant')['KeyCount']==0,'retire')
         print('grant removed')
+    elif command=='front':
+        ttl=6900
+        submit(tag,front_job(args[2]),6000,['frontjob.py','features.py','cloudio.py'],'--launch' in args)
     elif command=='prepare':
         submit(tag,prepare_job(),1800,['prepare_v.py','cloudio.py'],'--launch' in args)
     elif command=='review-prep':
