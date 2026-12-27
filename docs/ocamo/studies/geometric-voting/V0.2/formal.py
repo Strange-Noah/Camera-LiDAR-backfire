@@ -1,0 +1,218 @@
+"""Deterministic serial coordinator. Use a previously approved always-on control host.
+No account credentials or Kaggle API calls in science workers. No paid resources.
+"""
+import os,sys,re,time,json,statistics
+from collections import Counter
+from itertools import islice
+from pathlib import Path
+from functools import lru_cache
+import gateway as g
+from panel import matrix,key
+from prepare_v import CAM
+from cloudio import enc,digest,ensure
+
+MANIFEST='4a2f0afe06b432f9176c1c3781f1b650ce4c307501ff1455fbfdedbab61620aa'
+@lru_cache(None)
+def archives():
+    a=json.loads(g.get('projects/ocamo/nuscenes/full-v1/registry/'+MANIFEST+'.json',MANIFEST))
+    rows={x['name']:x for x in a['archives'] if x['name'].startswith('v1.0-trainval')}
+    ensure(len(rows)==11,'inventory')
+    return rows
+def parts():
+    return {f'{i:02d}':archives()[f'v1.0-trainval{i:02d}_blobs.tgz'] for i in range(1,11)}
+def immutable(k,b):
+    if not g.exists(k):g.put(k,b)
+    ensure(g.get(k)==b,'run drift')
+def metadata(positive_sha):
+    ensure(re.fullmatch('[0-9a-f]{64}',positive_sha),'positive digest')
+    positive=g.base+'admission/'+positive_sha+'.json'
+    ensure(g.exists(positive),'approved manifest missing')
+    a=json.loads(g.get('projects/ocamo/sparse-geometric-response/ABC-v1.1/REGISTRATION_6ea8cb8933a1.json',g.abc))
+    legacy={};geometry={}
+    for i in range(108):
+        p,links=a['inputs'][str(i)];tr=p['track'];s=tr['scene'];c=tr['camera']
+        split='fit' if i<72 else 'inner' if i<84 else 'validation'
+        row=legacy.setdefault(s,dict(split=split,tokens=tr['tokens'],by_cam={}))
+        ensure(row['split']==split and tr['tokens']==row['tokens'] and c not in row['by_cam'],'registration')
+        o=links['geometry'];sha=o['sha256']
+        ensure(sha and len(sha)==64,'registered geometry digest')
+        if sha not in geometry:
+            if 'offset' in o:geometry[sha]=g.sign(o['key'],interval='bytes=%d-%d'%(o['offset'],o['offset']+o['bytes']-1),sha=sha)
+            else:geometry[sha]=g.read(o)
+        row['by_cam'][c]=dict(geo_id=sha,K=p['K'])
+    ensure(len(legacy)==18 and all(set(t['by_cam'])==set(CAM) for t in legacy.values()),'legacy')
+    m=archives()['v1.0-trainval_meta.tgz'];ensure(len(m['parts'])==1,'meta archive')
+    names={k:g.sign(a['receipt'][:-5]+'.names',sha=a['members']['sha256']) for k,a in parts().items()}
+    return dict(mode='metadata',positive=g.sign(positive,sha=positive_sha),legacy=legacy,geometry=geometry,names=names,
+               meta=g.read(m['parts'][0]),routes={k:g.out('routes/'+k+'.json') for k in names},
+               out=[{k:g.out(f'input/{i}/{k}.json') for k in ['anchors','truth']} for i in range(138)])
+def front(meta,mtag,part,keep):
+    p=parts()[part];route=meta['routes'][part]
+    ensure(set(keep)<=set(route['ids']),'routing')
+    return dict(mode='archive',archive=p['sha256'],parts=[g.read(v) for v in p['parts']],
+               route=g.sign(g.ref(mtag)+'routes/'+part+'.json',sha=route['sha256']),keep=keep,
+               dest={s:[g.out(f'front/{s}/{k}.bin') for k in range(7)] for s in keep},
+               journal={s:g.out('front/'+s+'.json') for s in keep})
+def input_ref(meta,mtag,s,field):
+    x=meta['inputs'][s]
+    return g.sign(g.ref(mtag)+f"input/{x['index']}/{field}.json",sha=x[field]['sha256'])
+def predict(meta,mtag,s,f_tag,front_row,ids):
+    samples=meta['inputs'][s]['tasks'];n=meta['population'][s]['frames']
+    ensure(len(front_row)==7 and all(r['frames']==n for r in front_row),'front coverage')
+    return dict(mode='run',n=n,anchors=input_ref(meta,mtag,s,'anchors'),
+        front={str(k):g.sign(g.ref(f_tag)+f'front/{s}/{k}.bin',sha=v['blob']['sha256']) for k,v in enumerate(front_row)},
+        tasks=[dict(uid=u,camera=samples[u],out=g.out('episodes/'+u+'.bin'),journal=g.out('journal/'+u+'.json')) for u in ids])
+def score(meta,mtag,s,lock):
+    items=meta['inputs'][s]['tasks']
+    return dict(mode='score',n=meta['population'][s]['frames'],truth=input_ref(meta,mtag,s,'truth'),
+            prediction_lock={u:lock[u]['sha256'] for u in items},
+            tasks=[dict(uid=u,blob=g.read(lock[u]),result=g.out('scores/'+u+'.json')) for u in sorted(items)])
+def step(tag,seconds,build):
+    g.prefix=g.ref(tag);g.ttl=seconds+1500
+    while True:
+        active=g.inspect(tag,True)
+        if active:return g.accepted(tag)
+        if active is None:g.submit(tag,build(),seconds,True)
+        time.sleep(55)
+def batches(tasks,size):
+    ordered=iter(sorted(tasks,key=lambda u:(tasks[u],u)))
+    while batch:=list(islice(ordered,size)):yield batch
+def capacity(stats):
+    # Per-task wall includes persistence. Reserve slack for readback and cold start.
+    slow=max(max(r['wall'] for r in x['reports']) for x in stats)
+    ensure(slow>0,'benchmark resources')
+    return min(84,3*max(1,int(27000/(2.5*slow))))
+def approved_reuse(meta,suffix):
+    """Only use the two compatible pressure sessions with independent full replay."""
+    checked={}
+    for i in range(2):
+        p='v02-pressure%d-'%i+suffix
+        r=g.accepted(p);v=g.accepted('v02-replay%d-'%i+suffix)
+        ensure(r['proof']==v['proof'] and len(v['proof'])==84,'cross session')
+        match=[s for s,x in meta['inputs'].items() if set(x['tasks'])==set(v['proof'])]
+        ensure(len(match)==1 and meta['population'][match[0]]['split']=='fit','fit only')
+        checked[match[0]]=(p,r)
+    ensure(len(checked)==2,'independent')
+    return checked
+def recover(tag,ids,n):
+    """Only for terminal infrastructure failures. Never infer success from object names."""
+    from handoff import terminal
+    p=g.ref(tag)
+    ensure(terminal(tag) in ('ERROR','CANCELLED','CANCELED'),'terminal exception')
+    spec=json.loads(g.get(p+'spec.json'))
+    ensure(spec['scope']=='run' and spec['parent']==os.environ['OCAMO_REVISION'],'scope')
+    expected=json.loads(g.get(p+'expected.json',spec['expected']))
+    ensure(set(expected['episodes'])==set(ids) and expected['n']==n,'frozen retry')
+    if g.exists(p+'heartbeat.json'):
+        last=json.loads(g.get(p+'heartbeat.json'))
+        if last.get('phase')=='failed':
+            ensure(last.get('kind') in ('OSError','TimeoutError','ConnectionError'),'scientific failure')
+    if g.exists(p+'temporary.grant'):
+        g.s.delete_object(Bucket=g.B,Key=p+'temporary.grant')
+        ensure(not g.exists(p+'temporary.grant'),'grant')
+    accepted={}
+    for u in ids:
+        path=p+'journal/'+u+'.json'
+        if not g.exists(path):continue
+        raw=g.get(path);j=json.loads(raw)
+        ensure(j['spec']==digest(enc(spec)) and j['uid']==u and j['states']==8*n,'partial journal')
+        obj=p+'episodes/'+u+'.bin'
+        ensure(g.s.head_object(Bucket=g.B,Key=obj)['ContentLength']==j['bytes'],'partial object')
+        # The child wrote its durable journal only after read-after-write and restore.
+        # Full reverse-order independent GET is required a second time before scoring.
+        accepted[u]=dict(key=obj,sha256=j['sha256'],trace=j['trace'],journal=digest(raw))
+    immutable(p+'partial.json',enc(accepted))
+    return accepted
+
+def run_batch(tag,ids,meta,mtag,s,ftag,front_row):
+    recovered={};n=meta['population'][s]['frames']
+    for attempt in range(3):
+        current=tag if not attempt else tag+f'-r{attempt}'
+        pending=[u for u in ids if u not in recovered]
+        if not pending:break
+        partial=g.ref(current)+'partial.json'
+        if g.exists(partial):
+            prev=json.loads(g.get(partial))
+            ensure(set(prev)<=set(pending),'partial mismatch')
+            recovered.update(prev);continue
+        try:
+            report=step(current,40500,lambda:predict(meta,mtag,s,ftag,front_row,pending))
+        except ValueError as e:
+            if str(e)!='terminal failure':raise
+            recovered.update(recover(current,pending,n))
+            time.sleep(15*(2**attempt))
+            continue
+        ensure(set(report['proof'])==set(pending),'missing predictions')
+        recovered.update({u:dict(key=g.ref(current)+'episodes/'+u+'.bin',sha256=h) for u,h in report['proof'].items()})
+        break
+    ensure(set(recovered)==set(ids),'expired retry budget')
+    # Scoring may see only validated data. Recover partial artifacts via a separate
+    # blind replay session; no extra optimizer jobs for complete batches.
+    partials={u:x for u,x in recovered.items() if 'journal' in x}
+    if partials:
+        def build():
+            job=predict(meta,mtag,s,ftag,front_row,list(partials))
+            job['mode']='replay';job['resume']=True
+            for t in job['tasks']:
+                prev=partials[t['uid']]
+                t.pop('out')
+                t.update(trace=prev['trace'],blob=g.read(prev))
+            return job
+        proof=step(tag+'-check',40500,build)['proof']
+        ensure(proof=={u:x['sha256'] for u,x in partials.items()},'partial replay')
+    return recovered
+
+def dispatch(suffix,positive_sha):
+    ensure(re.fullmatch('[a-z0-9]{2,10}',suffix),'run suffix')
+    ensure(re.fullmatch('[0-9a-f]{40}',os.environ['OCAMO_REVISION']),'revision')
+    g.connect()
+    signed=dict(revision=os.environ['OCAMO_REVISION'],positive_sha=positive_sha,registry=MANIFEST,abc=g.abc,
+                controller=digest(Path(__file__).read_bytes()),modules={k:digest(v.encode()) for k,v in g.modules().items()})
+    root=g.ref('v02-plan-'+suffix)
+    for i in range(2):g.accepted('v02-replay%d-'%i+suffix)
+    immutable(root+'registration.json',enc(signed))
+    mtag='v02-meta-'+suffix
+    meta=step(mtag,7200,lambda:metadata(positive_sha))
+    pop=meta['population'];plan=matrix(pop)
+    ensure(len(pop)==138 and len(plan)==meta['events']==10872,'size')
+    ensure(len({v['log'] for v in pop.values() if v['split']=='extension'})==meta['new_logs'],'logs')
+    for s in pop:
+        ensure(all(plan[u][:2]==(s,CAM[k]) for u,k in meta['inputs'][s]['tasks'].items()),'camera join')
+    checked=approved_reuse(meta,suffix)
+    size=capacity([r for p,r in checked.values()])
+    inventory={};lock={}
+    def add(tag,r,expected):
+        ensure(set(r['proof'])==set(expected) and not set(expected)&set(lock),'duplicate')
+        for u in expected:lock[u]=dict(key=g.ref(tag)+'episodes/'+u+'.bin',sha256=r['proof'][u])
+    for s,(p,r) in checked.items():add(p,r,meta['inputs'][s]['tasks'])
+    def priority(s):return (['fit','inner','validation','extension'].index(pop[s]['split']),s)
+    ordered=sorted(set(pop)-set(checked),key=priority)
+    immutable(root+'matrix.json',enc(dict(task_hash=digest(enc(plan)),frames=sum(v[-1] for v in plan.values()),
+          scenes=len(pop),logs=meta['new_logs'],batch=size,order=ordered,admission=positive_sha)))
+    for i,s in enumerate(ordered):
+        if s not in inventory:
+            part,=[k for k,v in meta['routes'].items() if s in v['ids']]
+            ids=sorted(set(meta['routes'][part]['ids'])-set(checked))
+            tag='v02-arc'+part+'-'+suffix
+            rows=step(tag,40500,lambda:front(meta,mtag,part,ids))
+            ensure(set(rows['scenes'])==set(ids),'archive output')
+            for u,values in rows['scenes'].items():inventory[u]=(tag,values)
+        ftag,front_row=inventory[s]
+        for b,ids in enumerate(batches(meta['inputs'][s]['tasks'],size)):
+            tag=f'v02-s{i:03d}b{b:02d}-'+suffix
+            ensure(not set(ids)&set(lock),'duplicate tasks')
+            lock.update(run_batch(tag,ids,meta,mtag,s,ftag,front_row))
+        immutable(root+f'checkpoints/{i:03d}.json',enc({u:lock[u] for u in meta['inputs'][s]['tasks']}))
+    ensure(set(lock)==set(plan),'all predictions')
+    immutable(root+'predictions.json',enc(lock))
+    scored={}
+    for i,s in enumerate(sorted(pop,key=priority)):
+        tag=f'v02-score{i:03d}-'+suffix
+        r=step(tag,40500,lambda:score(meta,mtag,s,lock))
+        ids=set(meta['inputs'][s]['tasks'])
+        ensure(len(r['results'])==len(ids) and {a['uid'] for a in r['results']}==ids,'scoring')
+        for x in r['results']:scored[x['uid']]=dict(key=g.ref(tag)+'scores/'+x['uid']+'.json',sha256=x['sha256'])
+    ensure(set(scored)==set(plan),'scored')
+    immutable(root+'scoring.json',enc(scored))
+    print('PREDICTIONS_AND_SCORES_PERSISTED',len(scored))
+if __name__=='__main__':dispatch(*sys.argv[1:])

@@ -158,3 +158,21 @@ def test_job():
         assert r['trace']==r2['trace'] and r['sha256']==r2['sha256']
         print('synthetic 39-frame persisted episode replay',r['states'])
 if __name__=='__main__':test_job()
+
+def test_recovery():
+    import formal as fc
+    from unittest.mock import patch
+    import gateway as g
+    from cloudio import enc
+    mock={'p':{'key':'private/one','sha256':'aa','trace':'tt','journal':'jj'}}
+    pop={'population':{'s':{'frames':39}}}
+    def step(tag,seconds,make):
+        if tag.endswith('check'):return {'proof':{'p':'aa'}}
+        assert tag.endswith('-r1')
+        return {'proof':{'q':'bb'}}
+    with patch.object(g,'exists',side_effect=lambda k:k.endswith('v02-zz/partial.json')),patch.object(g,'get',return_value=enc(mock)),patch.object(fc,'step',side_effect=step):
+        for i in range(2):
+            r=fc.run_batch('v02-zz',['p','q'],pop,'m','s','f',[])
+            assert set(r)=={'p','q'} and r['p']==mock['p'] and '-r1' in r['q']['key']
+    print('mock: journal accepted, missing UID only, repeat recovery OK')
+if __name__=='__main__' and __import__('pathlib').Path(__file__).with_name('formal.py').exists():test_recovery()

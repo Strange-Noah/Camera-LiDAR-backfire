@@ -101,7 +101,7 @@ def solve(item):
 
 def work(job):
     engine.setup();queries.setup()
-    if job['mode']=='run':
+    if job['mode']=='run' or job.get('resume'):
         info=json.loads(fetch(job['anchors']))
         for t in job['tasks']:
             ensure(t['camera']==info[t['uid']]['camera'],'camera')
