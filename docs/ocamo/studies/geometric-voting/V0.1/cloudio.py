@@ -49,6 +49,9 @@ def run(job):
         elif job['mode']=='front':
             import frontjob
             results=frontjob.generate(job)
+        elif job['mode']=='trace':
+            import loss_trace
+            results=loss_trace.execute(job)
         elif job['mode']=='audit':
             import audit
             results=audit.execute(job)
