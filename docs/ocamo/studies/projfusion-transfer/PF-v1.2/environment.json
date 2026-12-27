@@ -1,0 +1,92 @@
+{
+  "purpose": "PF-v1.2 environment check on synthetic inputs only",
+  "host_compiler": "11.4.0",
+  "gpu": "NVIDIA RTX 4000 Ada Generation, 595.112.13, 8.9",
+  "n_assets": 36,
+  "arch_patch": [
+    "4cca631077dedf998f80a6b3af1c377518325b5cec5ecb12d993030c2ac23f59",
+    "c557dd09d5c735f61cd33a7a47f39d878c4f7730e3e9942161e607a7d75272e6"
+  ],
+  "smoke": {
+    "center_drift_m": 1.1188630228279524e-16,
+    "first_delta": 0,
+    "keys": 426,
+    "peak_mib": 281.24609375,
+    "synthetic": true,
+    "three_step_both": true
+  },
+  "ok": true,
+  "steps": {
+    "chamfer": {
+      "code": 0,
+      "seconds": 60.38
+    },
+    "check": {
+      "code": 0,
+      "seconds": 0.73
+    },
+    "csrc": {
+      "code": 0,
+      "seconds": 45.81
+    },
+    "knn": {
+      "code": 0,
+      "seconds": 20.19
+    },
+    "nvcc": {
+      "code": 0,
+      "seconds": 0.01
+    },
+    "pip": {
+      "code": 0,
+      "seconds": 85.36
+    },
+    "pointnet": {
+      "code": 0,
+      "seconds": 45.98
+    },
+    "smoke": {
+      "code": 0,
+      "seconds": 15.01
+    },
+    "torch": {
+      "code": 0,
+      "seconds": 3.7
+    }
+  },
+  "runtime": {
+    "arch": "sm89",
+    "members": {
+      "ProjFusion/models/pointgpt/chamfer_dist/chamfer.cpython-310-x86_64-linux-gnu.so": "aa3f4391eca6da45dea322cd099444730f65f66806afff71b192e89b69ce8046",
+      "ProjFusion/models/tools/csrc/_correlation_cuda.cpython-310-x86_64-linux-gnu.so": "d25108d449e0a1f82562ed50b9fd04710b577691bfedab3efc238ed068c1d75b",
+      "ProjFusion/models/tools/csrc/_furthest_point_sampling_cuda.cpython-310-x86_64-linux-gnu.so": "77162de73969ea551f887000ef9a10ad369e215abd0e79fb0632a112d51c6461",
+      "ProjFusion/models/tools/csrc/_k_nearest_neighbor_cuda.cpython-310-x86_64-linux-gnu.so": "7c1c9eae2dc609e0987eb4fe2725e6df5ef524c47e4dfb9f22a61df40d11c5e2",
+      "pointnet2/pointnet2_ops_lib/pointnet2_ops/_ext.cpython-310-x86_64-linux-gnu.so": "d850103051d4b190e16d008d09b35c196f11e7005b888845c8dfaf1f369be3a7",
+      "runtime/python/lib/python3.10/site-packages/knn_cuda/csrc/_ext/knn/knn.so": "bc53127005c3ccbf8643553a2d90086f3f5a97aff75753f4fb27eec537b36216"
+    },
+    "ok": true,
+    "sha256": "a2ca30596692a5e4504dcf32e59c7badb4e381e4ace45422af2c40b0070b70a8",
+    "size": 1477044
+  },
+  "verify": "a2ca30596692a5e4504dcf32e59c7badb4e381e4ace45422af2c40b0070b70a8",
+  "receipts": {
+    "runpod-12b/done.json": "b0319ffb66b75cb839ea0e839b4229320354c10b69456d5ab454303a53154f60",
+    "runtime-12c/runtime.json": "b1a4701a102290c252bae5672191408adab13bb4d3369c378c90d853787d3998",
+    "verify-12c/verified.json": "ee3d50a11cb05555aac81881a8a667e92886782bcc78f7a9e5dbcedda8f404c8",
+    "coverage-12a/coverage.json": "6b0fed5703fafe9626cc3848d1721b4e3d5f2f3ded0e31f43e3efead124adb6b",
+    "bench-12a/stats.json": "d859fca0a615e96cae44d931bf4d6e5e390a85ddd03d1d438faf78c3344fc46f",
+    "test-12c/tests.json": "8fc461a9125e419fee4eb9e61351cfaa63155cac260c9c8b00a6221a655586b3",
+    "integration-12a/integration.json": "8707c679496eb804a5a64da58da6e110ad8e05c837c97ea7b3d0198b30421b8c"
+  },
+  "prefix": "s3://ocamo-research/projects/ocamo/projfusion/PF-v1.2/",
+  "resources": {
+    "image": "runpod/pytorch:2.1.0-py3.10-cuda11.8.0-devel-ubuntu22.04",
+    "rateUSDPerHour": 0.28,
+    "created": "2026-12-27T08:29:47.337Z",
+    "absenceVerified": "2026-12-27T08:40:16.966898Z",
+    "estimateComputeUSD": 0.049,
+    "invoice": "not posted at removal",
+    "gpuPodsRemainingForTask": 0,
+    "kaggleGpuBatch": "CANCEL_ACKNOWLEDGED"
+  }
+}

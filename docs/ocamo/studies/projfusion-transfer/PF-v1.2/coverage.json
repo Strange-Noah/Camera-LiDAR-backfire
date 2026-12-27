@@ -1,0 +1,100 @@
+{
+  "groups": {
+    "M135": {
+      "by_channel": {
+        "CAM_BACK": 39,
+        "CAM_BACK_LEFT": 39,
+        "CAM_BACK_RIGHT": 39,
+        "CAM_FRONT": 1566,
+        "CAM_FRONT_LEFT": 39,
+        "CAM_FRONT_RIGHT": 39,
+        "LIDAR_TOP": 1566
+      },
+      "counts": {
+        "complete7_frames": 39,
+        "complete7_scenes": 1,
+        "complete_metadata": 5419,
+        "frames": 5419,
+        "front_lidar_frames": 1566,
+        "front_lidar_scenes": 39,
+        "timing_mismatch": 0
+      },
+      "dt_ms_median": {
+        "CAM_BACK": -10.19,
+        "CAM_BACK_LEFT": -0.292,
+        "CAM_BACK_RIGHT": -19.822,
+        "CAM_FRONT": -35.255,
+        "CAM_FRONT_LEFT": -42.871,
+        "CAM_FRONT_RIGHT": -27.376
+      },
+      "logs": 42,
+      "max_per_log": 11,
+      "scenes": 135
+    },
+    "T115": {
+      "by_channel": {
+        "CAM_BACK": 4613,
+        "CAM_BACK_LEFT": 4613,
+        "CAM_BACK_RIGHT": 4613,
+        "CAM_FRONT": 4613,
+        "CAM_FRONT_LEFT": 4613,
+        "CAM_FRONT_RIGHT": 4613,
+        "LIDAR_TOP": 4613
+      },
+      "counts": {
+        "complete7_frames": 4613,
+        "complete7_scenes": 115,
+        "complete_metadata": 4613,
+        "frames": 4613,
+        "front_lidar_frames": 4613,
+        "front_lidar_scenes": 115,
+        "timing_mismatch": 0
+      },
+      "dt_ms_median": {
+        "CAM_BACK": -10.739,
+        "CAM_BACK_LEFT": -0.852,
+        "CAM_BACK_RIGHT": -20.312,
+        "CAM_FRONT": -35.838,
+        "CAM_FRONT_LEFT": -43.445,
+        "CAM_FRONT_RIGHT": -27.891
+      },
+      "logs": 18,
+      "max_per_log": 13,
+      "scenes": 115
+    },
+    "V35": {
+      "by_channel": {
+        "CAM_BACK": 1406,
+        "CAM_BACK_LEFT": 1406,
+        "CAM_BACK_RIGHT": 1406,
+        "CAM_FRONT": 1406,
+        "CAM_FRONT_LEFT": 1406,
+        "CAM_FRONT_RIGHT": 1406,
+        "LIDAR_TOP": 1406
+      },
+      "counts": {
+        "complete7_frames": 1406,
+        "complete7_scenes": 35,
+        "complete_metadata": 1406,
+        "frames": 1406,
+        "front_lidar_frames": 1406,
+        "front_lidar_scenes": 35,
+        "timing_mismatch": 0
+      },
+      "dt_ms_median": {
+        "CAM_BACK": -10.5695,
+        "CAM_BACK_LEFT": -0.696,
+        "CAM_BACK_RIGHT": -20.1275,
+        "CAM_FRONT": -35.678,
+        "CAM_FRONT_LEFT": -43.294,
+        "CAM_FRONT_RIGHT": -27.7075
+      },
+      "logs": 13,
+      "max_per_log": 6,
+      "scenes": 35
+    }
+  },
+  "metadata_sha256": "db48746b10e3544d5ef619eaa3d687e3960626fe1b4422ed856711da5aa7325b",
+  "scope": "archived filenames + keyframe joins only, no imagery or point records opened",
+  "unique_paths": 59881
+}

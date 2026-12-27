@@ -1,0 +1,11 @@
+{
+  "code": 0,
+  "elapsed": 2.806,
+  "hashes": {
+    "pf_adapter.py": "1e384bc5d6879b1dcc2f2cb6b17df36ab0e8edea5f75804a23f0309d5dd88260",
+    "prepare.py": "c4c44dc2388a688e0463738b76dba991cd9035505745fbbf78f780b7e78e245e",
+    "stability.py": "eec85e308d912e3d8dd1ee2c7875329ae9c4cc624393b2073bf9c804ad2d3e02",
+    "test_adapter.py": "df20896a3a919c41c5e77df227e744686c19c434ced7c92288e124099643bf8e"
+  },
+  "tail": "{\"synthetic\": true, \"cameras\": 6, \"variants\": 4, \"frames\": 2, \"projection_points\": 20000, \"batch\": 24, \"matched_assignment\": 135, \"stability_tests\": 3, \"rollback\": true, \"empty_roi\": true}\n"
+}

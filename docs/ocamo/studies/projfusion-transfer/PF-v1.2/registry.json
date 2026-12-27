@@ -1,0 +1,41 @@
+{
+  "version": "PF-v1.2",
+  "date": "2026-12-27",
+  "parent": "3ee345396313ba13c8fc6b753f7c4b364c7fca4e",
+  "stage": "Engineering verification on synthetic inputs, inventory from path and metadata joins only",
+  "bucket": "ocamo-research",
+  "prefix": "projects/ocamo/projfusion/PF-v1.2/",
+  "release": {
+    "key": "projects/ocamo/projfusion/PF-v1.2/delivery/PF-v1.2_35d5558e6c06d52c.zip",
+    "sha256": "35d5558e6c06d52cb59a6f3dfe1cc45dda765cf87d8eee502d6c8c9a73d697d9",
+    "bytes": 36742,
+    "files": 21,
+    "readback": "independent read, ZIP CRC, Python parse, JSON load, four test-source identities and four receipt hashes verified"
+  },
+  "cuda": {
+    "key": "projects/ocamo/projfusion/PF-v1.2/runtime-12c/runtime.tar.gz",
+    "sha256": "a2ca30596692a5e4504dcf32e59c7badb4e381e4ace45422af2c40b0070b70a8",
+    "bytes": 1477044,
+    "members": 6,
+    "readback": "digest and all 6 members matched in a separate process",
+    "target": "sm89 CPython 3.10 Linux x86_64 Torch 2.6.0+cu118",
+    "restore": "restore_runtime.py"
+  },
+  "inputs": "../PF-v1.0/artifacts.json",
+  "private_receipts_relative_to_prefix": {
+    "runpod-12b/done.json": "b0319ffb66b75cb839ea0e839b4229320354c10b69456d5ab454303a53154f60",
+    "runtime-12c/runtime.json": "b1a4701a102290c252bae5672191408adab13bb4d3369c378c90d853787d3998",
+    "verify-12c/verified.json": "ee3d50a11cb05555aac81881a8a667e92886782bcc78f7a9e5dbcedda8f404c8",
+    "coverage-12a/coverage.json": "6b0fed5703fafe9626cc3848d1721b4e3d5f2f3ded0e31f43e3efead124adb6b",
+    "bench-12a/stats.json": "d859fca0a615e96cae44d931bf4d6e5e390a85ddd03d1d438faf78c3344fc46f",
+    "test-12c/tests.json": "8fc461a9125e419fee4eb9e61351cfaa63155cac260c9c8b00a6221a655586b3",
+    "integration-12a/integration.json": "8707c679496eb804a5a64da58da6e110ad8e05c837c97ea7b3d0198b30421b8c"
+  },
+  "access": "Use the established project read-only R2 identity in an authorized private environment. No access URLs are published.",
+  "limitations": [
+    "No evaluation on real observations",
+    "No Historical Test access",
+    "M135 has only one scene with all required filenames",
+    "Billing records not yet available at shutdown"
+  ]
+}
