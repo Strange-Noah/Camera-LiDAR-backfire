@@ -1,0 +1,38 @@
+{
+  "key": "projects/ocamo/projfusion/PF-v1.4/delivery/candidate-6b17912d45511f38.zip",
+  "bytes": 24793,
+  "sha256": "6b17912d45511f386a7e1fd8a5e3910df5c80f61dbb81f9c4f5b41ed5b46061d",
+  "files": {
+    "README.md": "5776e7f43e88101da6af70f5405d739ae88503e2740b08cc1cc231096f5b0f24",
+    "audit.py": "f22fb0b0ca682859032683345d75d87964371a2398eca3a28f40a644e5aeed0e",
+    "cloud.py": "55e4d5d834870f5829a54ced870f6d2e908bb723fa974736a88720d5fc0f4c65",
+    "design.py": "f1bce2cbde303c64fd378a3570966096d0755406adf9ae794a85b2f93ccad365",
+    "fast.py": "de1ea6a3c854751d5454b2440358b046769f24fffdd64edb5c5b8e22cbe5cefc",
+    "launch.py": "7a93d284926ab9fdae63e23c28bc4e2c1a585fd1a49f1b5cf5bdde83728873c2",
+    "pack14.py": "772d73121f52ddb1b7078f4055c059d8b395994c40559db35cb2e0f60f90732e",
+    "packctl.py": "7fdb5cc1c3c3425d2edbefa24efcf790e14b9534c6cd507afd91140e3c77e8bc",
+    "pipeline.py": "506aea3fae8a1b22bce418befff1e9c30ffb871e089bbe833d27fa5bd27168a2",
+    "poll.py": "bd086b9a0c274f7bca64aeda83fb2dca42d9b36b6a336f1a15feea1f621ff6e0",
+    "rows14.py": "766f82af63a80cb38ebc0613c68b7474e02f4e9f2b8f2b26e150e9b217a637cc",
+    "stress.py": "00efb215d7d7a8ecab2a086756fe6c4a5ff1f021d3808d71a18ac7f7223fe826",
+    "test_pipeline.py": "77d91b09b74e801543c7dbffa62d7517875fc8266b0856daa3df32f5d607f389",
+    "worker.py": "cfe24530da307f6f933315a49784816079690a11958fe78ba93b08ff98489913"
+  },
+  "plan": {
+    "effective_repeats": {
+      "8": 15,
+      "9": 70,
+      "10": 65
+    },
+    "frames": 6008,
+    "grid": "aa902bd4a957ae7a9e271667c660b384c8905a894c4fc6cf47e2758748f03c46",
+    "matrices": 150,
+    "multiplicity": 10,
+    "plan": "fb5c804ff44c77b43d07c5d9b4e964ac01c4995fee7ba66a8bc594068fe515d2",
+    "scenes": 150,
+    "trajectories": 39600,
+    "updates": 1586112
+  },
+  "freeze": "976d72aef12acc5731dface3ef0c62659bfe19b82cc744e69d93215737200420",
+  "status": "PRETEST_ONLY"
+}
