@@ -1,5 +1,7 @@
 # PF-v1.0 · ProjFusion 迁移准备
 
+[迁移审查与验收结果](STATUS.md) · [恢复步骤](RESTORE.md) · [R2 清单](artifacts.json)
+
 本阶段只整理 nuScenes 复现依赖、核对数据和装载路径，不启动训练和标定评测。用现有 ABC 开发数据做迁移，与复现作者在官方 nuScenes test 上的指标分开登记。项目 Historical Test 保持封存。
 
 ## 固定来源

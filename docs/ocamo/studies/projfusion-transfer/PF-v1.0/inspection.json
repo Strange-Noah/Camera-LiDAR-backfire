@@ -1,0 +1,117 @@
+{
+  "audit": {
+    "cache": {
+      "at_least_5": 2627,
+      "extension_setup": [
+        "models/pointgpt/chamfer_dist/setup.py",
+        "models/tools/csrc/setup.py"
+      ],
+      "mean_deg": 4.827557447923959,
+      "raw_data": [],
+      "rows": 6008,
+      "test": 150,
+      "train": 680,
+      "train_test_intersection": 0,
+      "val": 170,
+      "val_test_intersection": 0
+    },
+    "dataset": {
+      "test": {
+        "cam_sensor_name": "CAM_FRONT",
+        "extend_ratio": [
+          2.5,
+          2.5
+        ],
+        "pcd_sample_num": 8192,
+        "resize_size": [
+          224,
+          448
+        ],
+        "version": "v1.0-test"
+      },
+      "test_time": {
+        "cam_sensor_name": "CAM_FRONT",
+        "extend_ratio": [
+          2.5,
+          2.5
+        ],
+        "pcd_sample_num": 20000,
+        "resize_size": [
+          224,
+          448
+        ],
+        "version": "v1.0-test"
+      }
+    },
+    "dinov2_vits14_pretrain.pth": {
+      "aligned": 175,
+      "identical": 175,
+      "source": 175,
+      "target": 175
+    },
+    "kitti_pointgpt_tiny.pth": {
+      "aligned": 151,
+      "identical": 2,
+      "source": 151,
+      "target": 153
+    },
+    "model_keys": 426,
+    "nusc_pointgpt_tiny.pth": {
+      "aligned": 151,
+      "identical": 2,
+      "source": 151,
+      "target": 153
+    },
+    "parts": {
+      "encoder.fnet_2d": 175,
+      "encoder.fnet_3d": 153,
+      "encoder.harmonic_embedding": 2,
+      "encoder.rot_cross_attention": 7,
+      "encoder.tsl_cross_attention": 7,
+      "rot_aggregation.head_conv": 36,
+      "rot_mlp.head_mlps": 5,
+      "tsl_aggregation.head_conv": 36,
+      "tsl_mlp.head_mlps": 5
+    },
+    "pointgpt_load_calls": [
+      "load",
+      "apply",
+      "replace",
+      "keys",
+      "startswith",
+      "items",
+      "startswith"
+    ],
+    "source_hashes": {
+      "cfg/pointgpt/KITTI.yaml": "ee10110f80c8d81a8519b0ae32b737d2e2301aa1a1e0605f1ed743ab4a519f39",
+      "cfg/pointgpt/finetune_kitti_tiny.yaml": "0d1f04303247b5602e787944b48f212aa662d33334c55cc5ebf66147bbc4f5b9",
+      "core/tools.py": "7c8f9e435de0923d9c54ad1b6e881ade00b3776dbb9c079218881d55c82d03a1",
+      "dataset.py": "fb52a07b478c21a6eff153018c1bfe5c7600edc1391bd0e0ab5b6c94b84d286a",
+      "metrics.py": "619ef724b49f05a43284b974937fb4584b1fbe8f57a5f7463a67ab966295a698",
+      "models/pointgpt/PointGPT.py": "a8994b485db34dceea7350a865df9f7b6c2d5a7d33d54d814724fa90545f8dab",
+      "models/pointgpt/chamfer_dist/setup.py": "e212a67b47d05ae9c7eeb239a992954d27c658cde3be2b03681237479120c950",
+      "models/tools/attention.py": "ea6952183eddf27b1f834d40d5760ccf632d92207a366950ea5e39663fac96db",
+      "models/tools/core.py": "f525999bb2f9397376f313088f821fb3e24b61f8897605ca48fb7d6fa1e298d9",
+      "test.py": "59b63a9bdf149e32d909ab73061ff35fcbbeb4a319e77b61c3f6c51248b22e79"
+    }
+  },
+  "checks": {
+    "dinov2.tar.gz": true,
+    "dinov2_vits14_pretrain.pth": true,
+    "kitti_pointgpt_tiny.pth": true,
+    "model_nusc_r10_t0.5.pth": true,
+    "nusc_pointgpt_tiny.pth": true,
+    "nusc_r10_t0.5.yml": true,
+    "paper.pdf": true,
+    "pointnet2.tar.gz": true,
+    "projfusion.tar.gz": true
+  },
+  "knn_source": {
+    "bytes": 92525,
+    "origin": "historical source; no claim of binary equivalence",
+    "readback": true,
+    "sha256": "b591aacbb506f7901c3b28b57c9c5d6a479e326bf72ac1886edbd65aa5e5f897",
+    "source": "https://codeload.github.com/unique1i/knn_cuda/tar.gz/619617b51ce2df785e276164cd8cac0234eb8e8c"
+  },
+  "torch": "2.11.0+cpu"
+}

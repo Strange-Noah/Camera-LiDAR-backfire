@@ -1,0 +1,219 @@
+{
+  "id": "PF-transfer-v1",
+  "status": "CPU_RESTORE_VERIFIED; OFFICIAL_TEST_MISSING; GPU_UNVERIFIED",
+  "root": "s3://ocamo-research/projects/ocamo/projfusion/PF-transfer-v1/",
+  "log_date": "2026-12-27",
+  "source_registration": "registration/SOURCES_33a8f932610b2221.json",
+  "repo": "Strange-Noah/Camera-LiDAR-backfire",
+  "registration_commit": "112ecd35074cb6633872ab86c52368aef6271cec",
+  "source_commit": "30236d6b3cc339d2515a04357555633a231ae650",
+  "access": "Private research use. Respect upstream dataset, weight, toolkit and package licenses. No credentials included.",
+  "payload_count": 26,
+  "payload_bytes": 4520115652,
+  "wheel_count": 124,
+  "receipt_count": 10,
+  "objects": {
+    "deps-27b/dinov2.tar.gz": {
+      "sha256": "c27dcdaf50e9fb5bbdf2bb529da357716372e19c6afab17d5350f3f0094aed4b",
+      "bytes": 2869642,
+      "source": "https://codeload.github.com/facebookresearch/dinov2/tar.gz/7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+      "readback": true
+    },
+    "deps-27b/dinov2_vits14_pretrain.pth": {
+      "sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "bytes": 88283115,
+      "source": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+      "readback": true
+    },
+    "deps-27b/kitti_pointgpt_tiny.pth": {
+      "sha256": "f63b5b0f3ce6caa6aaa6a185b207b8f1880fe3832d85f9e0141a82508fdcc76c",
+      "bytes": 220268677,
+      "source": "https://github.com/gitouni/ProjFusion/releases/download/pointgpt-weights/kitti_pointgpt_tiny.pth",
+      "readback": true
+    },
+    "deps-27b/model_nusc_r10_t0.5.pth": {
+      "sha256": "71b28d665da5c8d17f7c93850fd5096c70dce8aeff0830b1702fb6be8525a0c8",
+      "bytes": 257863446,
+      "source": "https://github.com/gitouni/ProjFusion/releases/download/pretrained-model/model_nusc_r10_t0.5.pth",
+      "readback": true
+    },
+    "deps-27b/nusc_pointgpt_tiny.pth": {
+      "sha256": "e3d99b495f46469c195853d6d399e7448b563dd1109392e4ea23fc1969f0f508",
+      "bytes": 220268677,
+      "source": "https://github.com/gitouni/ProjFusion/releases/download/pointgpt-weights/nusc_pointgpt_tiny.pth",
+      "readback": true
+    },
+    "deps-27b/nusc_r10_t0.5.yml": {
+      "sha256": "356a66249279d0235335c34b6318542b8a0183d04904fd4e81debac55743691d",
+      "bytes": 12383,
+      "source": "https://github.com/gitouni/ProjFusion/releases/download/pretrained-model/nusc_r10_t0.5.yml",
+      "readback": true
+    },
+    "deps-27b/paper.pdf": {
+      "sha256": "6820e6180d4e888f5c156f6a47fcc5f600d75c335e49ef835b25ae301b82e17c",
+      "bytes": 1842165,
+      "source": "https://arxiv.org/pdf/2603.29414",
+      "readback": true
+    },
+    "deps-27b/pointnet2.tar.gz": {
+      "sha256": "a1e568a4f116eacfa41658077ba9c93efbce547856343857e09d1155211291e8",
+      "bytes": 20722,
+      "source": "https://codeload.github.com/erikwijmans/Pointnet2_PyTorch/tar.gz/b5ceb6d9ca0467ea34beb81023f96ee82228f626",
+      "readback": true
+    },
+    "deps-27b/projfusion.tar.gz": {
+      "sha256": "5abedaa4ff07939e82f24c7e41d97be1e299c2ad8ba5211b7f550f3a48b1f68c",
+      "bytes": 15822555,
+      "source": "https://codeload.github.com/gitouni/ProjFusion/tar.gz/30236d6b3cc339d2515a04357555633a231ae650",
+      "readback": true
+    },
+    "check-27a/knn_cuda_02_source.tar.gz": {
+      "sha256": "b591aacbb506f7901c3b28b57c9c5d6a479e326bf72ac1886edbd65aa5e5f897",
+      "bytes": 92525,
+      "source": "https://codeload.github.com/unique1i/knn_cuda/tar.gz/619617b51ce2df785e276164cd8cac0234eb8e8c",
+      "readback": true
+    },
+    "restore-27a/knn_cuda-0.2+pf619617b-py3-none-any.whl": {
+      "sha256": "6d37326375a3a4454ddd55c46f77ff431f1b1edfd62bea09255718b277fb4bf0",
+      "bytes": 14080,
+      "readback": true
+    },
+    "wheel-27a/python310.tar.gz": {
+      "sha256": "c28f5698033f3ba47f0c0f054fcf6b9134ff5082b478663c7c7c25bb7e0c4422",
+      "bytes": 44151136,
+      "source": "https://github.com/astral-sh/python-build-standalone/releases/download/20250612/cpython-3.10.18%2B20250612-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "readback": true
+    },
+    "wheel-27a/w00.tar": {
+      "sha256": "c661509b9e5a3b82842cc58534070fb34bb8941bc35202882d92f88628a8b09f",
+      "bytes": 65792000,
+      "readback": true
+    },
+    "wheel-27a/w01.tar": {
+      "sha256": "622671ce09ac19f7275fb010eb23bd78d1114a38f63b11d3397d257dcb989e64",
+      "bytes": 417873920,
+      "readback": true
+    },
+    "wheel-27a/w02.tar": {
+      "sha256": "3bcb8ca14838badb84e0b00e6bf6b0bb4ba0d9635c273678885fec02c70b1c7c",
+      "bytes": 37150720,
+      "readback": true
+    },
+    "wheel-27a/w03.tar": {
+      "sha256": "efcc75132b2c1c0167015c3b41ee21faca58528b488ce376c4b942043b12b752",
+      "bytes": 663930880,
+      "readback": true
+    },
+    "wheel-27a/w04.tar": {
+      "sha256": "5f9b04f77e87d42743ad5a1f7fbf9f5c5cbca58d9cd53a30015bc0e4fb32dfbd",
+      "bytes": 354785280,
+      "readback": true
+    },
+    "wheel-27a/w05.tar": {
+      "sha256": "b17d220895081c613bcfceafb45ae8f9bc06b96d65d1153b7524508e7245bbb4",
+      "bytes": 352051200,
+      "readback": true
+    },
+    "wheel-27a/w06.tar": {
+      "sha256": "0f906d43ce8f276e8eca365493837d64a9585bd7c0fbeecfed90a84db4ba3244",
+      "bytes": 447682560,
+      "readback": true
+    },
+    "wheel-27a/w07.tar": {
+      "sha256": "0fbbbcb52f0eb90ad5b36970d94badce637f152b18c10970ab6d53b4999aa51b",
+      "bytes": 157767680,
+      "readback": true
+    },
+    "wheel-27a/w08.tar": {
+      "sha256": "403af93dadda0c98954a52d1fa074bbe21addf2215cab8669e4ebd2050f8a13b",
+      "bytes": 848721920,
+      "readback": true
+    },
+    "wheel-27a/w09.tar": {
+      "sha256": "a01b3b363482b8476792267e1688f47c5d42333446b79d78df455045cfecf41b",
+      "bytes": 277647360,
+      "readback": true
+    },
+    "build-27a/cuda_cccl.tar.xz": {
+      "sha256": "99d77d9e4c75d5e4663e473577f1871e65bca4ea0b9023f544a3556f0c1776c7",
+      "bytes": 1006416,
+      "source": "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cccl/linux-x86_64/cuda_cccl-linux-x86_64-11.8.89-archive.tar.xz",
+      "readback": true
+    },
+    "build-27a/cuda_cudart.tar.xz": {
+      "sha256": "56129e0c42df03ecb50a7bb23fc3285fa39af1a818f8826b183cf793529098bb",
+      "bytes": 913876,
+      "source": "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cudart/linux-x86_64/cuda_cudart-linux-x86_64-11.8.89-archive.tar.xz",
+      "readback": true
+    },
+    "build-27a/cuda_nvcc.tar.xz": {
+      "sha256": "7ee8450dbcc16e9fe5d2a7b567d6dec220c5894a94ac6640459e06231e3b39a5",
+      "bytes": 43230952,
+      "source": "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvcc/linux-x86_64/cuda_nvcc-linux-x86_64-11.8.89-archive.tar.xz",
+      "readback": true
+    },
+    "build-27a/redistrib_11.8.0.json": {
+      "sha256": "941a950a4ab3b95311c50df7b3c8bca973e0cdda76fc2f4b456d2d5e4dac0281",
+      "bytes": 51765,
+      "source": "https://developer.download.nvidia.com/compute/cuda/redist/redistrib_11.8.0.json",
+      "readback": true
+    },
+    "deps-27b/assets.json": {
+      "sha256": "e5fc2dc93a29900cdece1a9e14ef00fd45ba109c5eb54fe34f87e84b8fa43445",
+      "bytes": 2544
+    },
+    "check-27a/audit.json": {
+      "sha256": "de1b56eb379b1dbe1c17b9712b1202e7ef8728e338e0dcf22fba27f927b8a2fb",
+      "bytes": 3508
+    },
+    "check-27a/readback.json": {
+      "sha256": "6eb9e50faa31af0733082b760fa0a6a119c5a4eba442e0fce070eaea1aec7d98",
+      "bytes": 337
+    },
+    "check-27a/inventory.json": {
+      "sha256": "04e16181b5c5922379cc8f5d91e40b96316514b62e55b44d0b0bc39afb8aa668",
+      "bytes": 2366
+    },
+    "restore-27a/knn.json": {
+      "sha256": "c373cb74656dbe51384fcddc0819ef8ce0280d83f6b4aa94992924e0199ca932",
+      "bytes": 561
+    },
+    "restore-27a/parts.json": {
+      "sha256": "4733d0314c16cd1675e9a4e49f96da73d80c8497f11f574d6d87d5e937305cb3",
+      "bytes": 754
+    },
+    "wheel-27a/wheels.json": {
+      "sha256": "7cc0c85842eeed819491e4a75b70c3458dc74e22e226f31e09e9627ed00c727e",
+      "bytes": 26463
+    },
+    "build-27a/toolkit.json": {
+      "sha256": "fcffa4c381476163a635bd5fa9f712b0606eebf3ecf3b79b19c640be33303225",
+      "bytes": 1321
+    },
+    "restore-27a/pip.json": {
+      "sha256": "8fdf7f3f10f8785a629cab758f384a5c543fe2205ed81fd143ed706ee740697e",
+      "bytes": 1328
+    },
+    "restore-27a/restore.json": {
+      "sha256": "7db3076b5f7810940507bf814884bee17bef7787f4d09001276e6d6619725993",
+      "bytes": 1474
+    }
+  },
+  "exceptions": [
+    "Original KNN_CUDA wheel 404. Private repackage from historical source. No binary or GPU equivalence claimed.",
+    "nuScenes official v1.0-test sensor payloads not included; project Historical Test remains locked.",
+    "No GPU compilation or inference. ABC split identities and coverage not audited in this transfer."
+  ],
+  "checks": {
+    "main_sha256": "71b28d665da5c8d17f7c93850fd5096c70dce8aeff0830b1702fb6be8525a0c8",
+    "torch": "2.6.0+cu118",
+    "torchvision": "0.21.0+cu118",
+    "python": "3.10.18",
+    "checkpoint_entries": 426,
+    "offline_resolve": true,
+    "pip_check": true,
+    "offline_install": true,
+    "cpu_imports": true,
+    "standalone_py_wheels_verified": 124
+  }
+}
