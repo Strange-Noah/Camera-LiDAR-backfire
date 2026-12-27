@@ -1,0 +1,206 @@
+{
+  "registry": "s3://ocamo-research/projects/ocamo/nuscenes/full-v1/registry/4a2f0afe06b432f9176c1c3781f1b650ce4c307501ff1455fbfdedbab61620aa.json",
+  "registry_sha256": "4a2f0afe06b432f9176c1c3781f1b650ce4c307501ff1455fbfdedbab61620aa",
+  "bytes": 372952636500,
+  "new_object_bytes": 372490958470,
+  "part_count": 2783,
+  "archives": [
+    {
+      "name": "v1.0-trainval01_blobs.tgz",
+      "size": 31579122687,
+      "etag": "460d969fa1d5f02a9cff49b3cefd82b7-3765",
+      "sha256": "fee4316c55f0780532819ea1b01f347b2ad964303c93477cc815f8191b126171",
+      "part_count": 236,
+      "receipt_sha256": "5d10a58819192f0107b6c67537eb1b17c55c2e85345b3ff52f299d3012f7a2a0",
+      "members": {
+        "empty": 0,
+        "nonempty": 258107,
+        "other": 2,
+        "problem": null,
+        "sha256": "4409473c30e7352e1ad5c70efab8f68cfc7c276d42969e7531e2a48f30cdc366"
+      }
+    },
+    {
+      "name": "v1.0-trainval02_blobs.tgz",
+      "size": 30134721083,
+      "etag": "e9e5da8d76ecf45d5a7ffdb8fafab7fa-3593",
+      "sha256": "292301394af9d4a8eb62cee41b3b3031c6cad78e2b39bf63a91bd6d3b7592373",
+      "part_count": 225,
+      "receipt_sha256": "88bb23c17ba138292a2c7544895933f81afcbe65087da37831d11f2f624fca9e",
+      "members": {
+        "empty": 0,
+        "nonempty": 259566,
+        "other": 2,
+        "problem": null,
+        "sha256": "87d7b203e7fd3a4dd6ee6af720f570d48b53a77c1a3787f89472cf876074d613"
+      }
+    },
+    {
+      "name": "v1.0-trainval03_blobs.tgz",
+      "size": 29872679856,
+      "etag": "b1881d0bb7904d0138102712255a7bd1-3562",
+      "sha256": "9e6e7c949fbea971321112757dfcff757add646078393c191981a0a49d5f483c",
+      "part_count": 223,
+      "receipt_sha256": "ef8e7993bf9168839bebc7bd0b4f9230a8405a3f2f6d92ffc4772b1077bc1f53",
+      "members": {
+        "empty": 0,
+        "nonempty": 259918,
+        "other": 2,
+        "problem": null,
+        "sha256": "2ceeba3383b72c387d38f1bf5fd24ce1c0258b7bd80b3126affc5896a73c70a2"
+      }
+    },
+    {
+      "name": "v1.0-trainval04_blobs.tgz",
+      "size": 32075538096,
+      "etag": "e2dcac0ad0c3e522404e7c7b6375a04e-3824",
+      "sha256": "6927f765f8555ce6f901ed2763569bd860b33ad5e076709bbc6c4cc8a51ffc76",
+      "part_count": 239,
+      "receipt_sha256": "58a2773c3f1f4b30c428017c55c22ce7381f1d2d3b8a5ceec4449c61170a3647",
+      "members": {
+        "empty": 0,
+        "nonempty": 263136,
+        "other": 2,
+        "problem": null,
+        "sha256": "8d84e9f79e030589ae70a6da01d1b5a925a5d220aeff8046f4c3f08e3aed1a7e"
+      }
+    },
+    {
+      "name": "v1.0-trainval05_blobs.tgz",
+      "size": 28191611840,
+      "etag": "5ce92eef109e550606c998e1cd00ea41-3361",
+      "sha256": "ea8d886bc79be30d02e9552d229aaa0843ecffccaaff6606644540b4183f605f",
+      "part_count": 211,
+      "receipt_sha256": "66c39d482c35a1bd127963f1554cee735ebad3941cb631a0f809202c6c18d3a0",
+      "members": {
+        "empty": 0,
+        "nonempty": 264839,
+        "other": 2,
+        "problem": null,
+        "sha256": "2db8c3141e3a49ec7a5c668946321620dc08a02fc47b190a5587c6a6262b3f35"
+      }
+    },
+    {
+      "name": "v1.0-trainval06_blobs.tgz",
+      "size": 27516468993,
+      "etag": "5b049631b716137baeaf21b2375558a1-3281",
+      "sha256": "26e3dfff85d8ef6354d4b9dc0a9d8b3f0ebd8719b6d84eac5841fa31b97b8deb",
+      "part_count": 206,
+      "receipt_sha256": "9dea21bed8bacda641a17aa6b9b8e7be72a02eca6f2602b7c6a6e9395a05e4cd",
+      "members": {
+        "empty": 0,
+        "nonempty": 264627,
+        "other": 2,
+        "problem": null,
+        "sha256": "99dbde62c7c4c0421300bced0ced7e016d3e531ddd9cf466663805c9d1a5ff2a"
+      }
+    },
+    {
+      "name": "v1.0-trainval07_blobs.tgz",
+      "size": 29534216608,
+      "etag": "6e4445ae1a8c60f34f6060f1c7517dd1-3521",
+      "sha256": "70287e2d65386bce2d67001ef56f5c0abdd3dd95d1ec404c3e00a39208fa60b7",
+      "part_count": 221,
+      "receipt_sha256": "2f1b1e22cfb5d2a10f79a028ac6645654836d0de3168274bf9be0dc55306c603",
+      "members": {
+        "empty": 0,
+        "nonempty": 264984,
+        "other": 2,
+        "problem": null,
+        "sha256": "63201a151d6cca43537d55a546cced9267ea9e2124c6d16c7e676eb21060ed94"
+      }
+    },
+    {
+      "name": "v1.0-trainval08_blobs.tgz",
+      "size": 30275496199,
+      "etag": "4ba0a26e764d04d3dd663a305d6c577c-3610",
+      "sha256": "744080381fcfbca3e3ee8d20c5340dce4b5b7fae8020a7e90338ec98b20802c1",
+      "part_count": 226,
+      "receipt_sha256": "269772d69675e676d46410ee07d417ad6fbcfd7c7b4f33afe757b12abb60203e",
+      "members": {
+        "empty": 0,
+        "nonempty": 265373,
+        "other": 2,
+        "problem": null,
+        "sha256": "358cc517f7dd506377f7dc0a41503fa47232fa89dd778b6a4c2c2faf38ff28a5"
+      }
+    },
+    {
+      "name": "v1.0-trainval09_blobs.tgz",
+      "size": 33517622306,
+      "etag": "e7a21318e300774d8b88b347f5664bca-3996",
+      "sha256": "ca3aba09dc63cd22fdc455959f3aea99e0f6ed4de822c8c3f5f96f0efa372ec5",
+      "part_count": 250,
+      "receipt_sha256": "4d158766153381f53d8b241c19cd1b43aa0995e3202041243502e99e171f20c4",
+      "members": {
+        "empty": 0,
+        "nonempty": 265385,
+        "other": 2,
+        "problem": null,
+        "sha256": "318d8239d3c948cdc1868d9a0c8c24575c2df82cfc099c8300997902b93056b9"
+      }
+    },
+    {
+      "name": "v1.0-trainval10_blobs.tgz",
+      "size": 41727447974,
+      "etag": "daa462d2ef4351d40400feb9d203c445-4975",
+      "sha256": "046aa7c5ff2cab63a25eaa6210e00bd8197f835e5324457d305a2a16a262f57a",
+      "part_count": 311,
+      "receipt_sha256": "af087c7ca60d47ded59109ab1153753774515b388e91826c34acc856f5c6adf3",
+      "members": {
+        "empty": 0,
+        "nonempty": 265138,
+        "other": 2,
+        "problem": null,
+        "sha256": "f5bde5ae2e8f401c0585633e47940e08e6988a87df25535db9cf332631f809a1"
+      }
+    },
+    {
+      "name": "v1.0-test_blobs.tgz",
+      "size": 57596693546,
+      "etag": "01259c2ef2fdf674e434afb1f7d8809e-6867",
+      "sha256": "98534ec5cc89e6b710fd5944035abdf9655a030b51931ead651a06a23a2537df",
+      "part_count": 430,
+      "receipt_sha256": "bea87b9f22af954358c024ce916f15878c34401bd244cae0160d04f2173262cf",
+      "members": {
+        "empty": 0,
+        "nonempty": 462900,
+        "other": 2,
+        "problem": null,
+        "sha256": "b24fc7cd1c28da1c8c2eb60640212543262e4c05505495c42e02aa5d0545b65a"
+      }
+    },
+    {
+      "name": "v1.0-test_meta.tgz",
+      "size": 70803751,
+      "etag": "967a353cd3bf9e63015d7db3e73fa449-9",
+      "sha256": "c5f5169875eead4874fc345235e3fc9a4b60dcad42a18386a824a1d1d58f3ed6",
+      "part_count": 1,
+      "receipt_sha256": "953b47cc764f1176e78a8e1d9fbf8e27ae576beae0d7a26b39815f66227872d6",
+      "members": null
+    },
+    {
+      "name": "v1.0-trainval_meta.tgz",
+      "size": 461678030,
+      "etag": "fd4ea76d8701fb567a67a65025d0b022-56",
+      "sha256": "db48746b10e3544d5ef619eaa3d687e3960626fe1b4422ed856711da5aa7325b",
+      "part_count": 1,
+      "receipt_sha256": "86fbd4c40fc2352b134798011e773feaae1bb387403046235bd48bae62e61de5",
+      "members": null
+    },
+    {
+      "name": "nuScenes-map-expansion-v1.3.zip",
+      "size": 398535531,
+      "etag": "c72b29ae15c81569e393c6d9dd54e841-48",
+      "sha256": "9dbc80a095b6b28d9b79fc9a43471a750dc92ca78c6d0db288fd92b34be5a144",
+      "part_count": 3,
+      "receipt_sha256": "16e5a53dd7ab36cf6a8a7ddd9359334b9dd50c49386e1cd88fa257a40f8e5377",
+      "members": null
+    }
+  ],
+  "checked_at": "2026-12-27T10:31:19.779010+00:00",
+  "coverage_receipt": "s3://ocamo-research/projects/ocamo/nuscenes/full-v1/checks/COVERAGE_e8fbf100d53f.json",
+  "coverage_receipt_sha256": "e8fbf100d53f7104e6c469832d740aab60071bdf4b7450e9865b2fbe85c5ed3d",
+  "test_check_sha256": "b391257d4fbc594bb90d627d6ea5cb2df033dc6a88c27772b9176b9b23af1458",
+  "full_check_sha256": "4dbda4005d8c67b6310b9ad40fa8fe03ae5d464d83d71525848cd8f4c6405a1d"
+}

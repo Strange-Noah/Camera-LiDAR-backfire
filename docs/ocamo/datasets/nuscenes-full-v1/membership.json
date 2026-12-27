@@ -1,0 +1,260 @@
+{
+  "reference": {
+    "test": {
+      "meta": "c5f5169875eead4874fc345235e3fc9a4b60dcad42a18386a824a1d1d58f3ed6",
+      "sets": {
+        "10": "b24fc7cd1c28da1c8c2eb60640212543262e4c05505495c42e02aa5d0545b65a"
+      }
+    },
+    "trainval": {
+      "meta": "db48746b10e3544d5ef619eaa3d687e3960626fe1b4422ed856711da5aa7325b",
+      "sets": {
+        "0": "4409473c30e7352e1ad5c70efab8f68cfc7c276d42969e7531e2a48f30cdc366",
+        "1": "87d7b203e7fd3a4dd6ee6af720f570d48b53a77c1a3787f89472cf876074d613",
+        "2": "2ceeba3383b72c387d38f1bf5fd24ce1c0258b7bd80b3126affc5896a73c70a2",
+        "3": "8d84e9f79e030589ae70a6da01d1b5a925a5d220aeff8046f4c3f08e3aed1a7e",
+        "4": "2db8c3141e3a49ec7a5c668946321620dc08a02fc47b190a5587c6a6262b3f35",
+        "5": "99dbde62c7c4c0421300bced0ced7e016d3e531ddd9cf466663805c9d1a5ff2a",
+        "6": "63201a151d6cca43537d55a546cced9267ea9e2124c6d16c7e676eb21060ed94",
+        "7": "358cc517f7dd506377f7dc0a41503fa47232fa89dd778b6a4c2c2faf38ff28a5",
+        "8": "318d8239d3c948cdc1868d9a0c8c24575c2df82cfc099c8300997902b93056b9",
+        "9": "f5bde5ae2e8f401c0585633e47940e08e6988a87df25535db9cf332631f809a1"
+      }
+    }
+  },
+  "result": {
+    "test": {
+      "cross_split_references": {},
+      "duplicate_members": 0,
+      "duplicate_metadata_refs": 1,
+      "expected": {
+        "samples/CAM_BACK": 6008,
+        "samples/CAM_BACK_LEFT": 6008,
+        "samples/CAM_BACK_RIGHT": 6008,
+        "samples/CAM_FRONT": 6008,
+        "samples/CAM_FRONT_LEFT": 6008,
+        "samples/CAM_FRONT_RIGHT": 6008,
+        "samples/LIDAR_TOP": 6008,
+        "samples/RADAR_BACK_LEFT": 6008,
+        "samples/RADAR_BACK_RIGHT": 6008,
+        "samples/RADAR_FRONT": 6008,
+        "samples/RADAR_FRONT_LEFT": 6008,
+        "samples/RADAR_FRONT_RIGHT": 6008,
+        "sweeps/CAM_BACK": 28452,
+        "sweeps/CAM_BACK_LEFT": 28315,
+        "sweeps/CAM_BACK_RIGHT": 28887,
+        "sweeps/CAM_FRONT": 28916,
+        "sweeps/CAM_FRONT_LEFT": 28894,
+        "sweeps/CAM_FRONT_RIGHT": 28818,
+        "sweeps/LIDAR_TOP": 52423,
+        "sweeps/RADAR_BACK_LEFT": 32667,
+        "sweeps/RADAR_BACK_RIGHT": 33218,
+        "sweeps/RADAR_FRONT": 33145,
+        "sweeps/RADAR_FRONT_LEFT": 33548,
+        "sweeps/RADAR_FRONT_RIGHT": 33522
+      },
+      "found": {
+        "samples/CAM_BACK": 6008,
+        "samples/CAM_BACK_LEFT": 6008,
+        "samples/CAM_BACK_RIGHT": 6008,
+        "samples/CAM_FRONT": 6008,
+        "samples/CAM_FRONT_LEFT": 6008,
+        "samples/CAM_FRONT_RIGHT": 6008,
+        "samples/LIDAR_TOP": 6008,
+        "samples/RADAR_BACK_LEFT": 6008,
+        "samples/RADAR_BACK_RIGHT": 6008,
+        "samples/RADAR_FRONT": 6008,
+        "samples/RADAR_FRONT_LEFT": 6008,
+        "samples/RADAR_FRONT_RIGHT": 6008,
+        "sweeps/CAM_BACK": 28452,
+        "sweeps/CAM_BACK_LEFT": 28315,
+        "sweeps/CAM_BACK_RIGHT": 28887,
+        "sweeps/CAM_FRONT": 28916,
+        "sweeps/CAM_FRONT_LEFT": 28894,
+        "sweeps/CAM_FRONT_RIGHT": 28818,
+        "sweeps/LIDAR_TOP": 52423,
+        "sweeps/RADAR_BACK_LEFT": 32667,
+        "sweeps/RADAR_BACK_RIGHT": 33218,
+        "sweeps/RADAR_FRONT": 33145,
+        "sweeps/RADAR_FRONT_LEFT": 33548,
+        "sweeps/RADAR_FRONT_RIGHT": 33522
+      },
+      "groups": {
+        "TEST150": {
+          "added_files_by_archive": {
+            "10": 42056
+          },
+          "added_files_by_channel": {
+            "CAM_BACK": 6008,
+            "CAM_BACK_LEFT": 6008,
+            "CAM_BACK_RIGHT": 6008,
+            "CAM_FRONT": 6008,
+            "CAM_FRONT_LEFT": 6008,
+            "CAM_FRONT_RIGHT": 6008,
+            "LIDAR_TOP": 6008
+          },
+          "counts": {
+            "archive_complete_frames": 6008,
+            "archive_complete_scenes": 150,
+            "frames": 6008,
+            "prior_complete_frames": 0,
+            "prior_complete_scenes": 0,
+            "ready_metadata_and_paths_scenes": 150,
+            "scenes": 150,
+            "valid_calibration_pose_frames": 6008
+          },
+          "logs": 15,
+          "max_frames": 41,
+          "min_frames": 39,
+          "missing_files_by_channel": {}
+        }
+      },
+      "missing": {},
+      "repeated_by_sensor": {
+        "samples/RADAR_BACK_LEFT": 1
+      },
+      "unexpected_unique": 0
+    },
+    "trainval": {
+      "cross_split_references": {},
+      "duplicate_members": 0,
+      "duplicate_metadata_refs": 10,
+      "expected": {
+        "samples/CAM_BACK": 34149,
+        "samples/CAM_BACK_LEFT": 34149,
+        "samples/CAM_BACK_RIGHT": 34149,
+        "samples/CAM_FRONT": 34149,
+        "samples/CAM_FRONT_LEFT": 34149,
+        "samples/CAM_FRONT_RIGHT": 34149,
+        "samples/LIDAR_TOP": 34149,
+        "samples/RADAR_BACK_LEFT": 34149,
+        "samples/RADAR_BACK_RIGHT": 34149,
+        "samples/RADAR_FRONT": 34149,
+        "samples/RADAR_FRONT_LEFT": 34149,
+        "samples/RADAR_FRONT_RIGHT": 34149,
+        "sweeps/CAM_BACK": 161453,
+        "sweeps/CAM_BACK_LEFT": 160856,
+        "sweeps/CAM_BACK_RIGHT": 164266,
+        "sweeps/CAM_FRONT": 164166,
+        "sweeps/CAM_FRONT_LEFT": 164274,
+        "sweeps/CAM_FRONT_RIGHT": 163881,
+        "sweeps/LIDAR_TOP": 297737,
+        "sweeps/RADAR_BACK_LEFT": 185467,
+        "sweeps/RADAR_BACK_RIGHT": 189065,
+        "sweeps/RADAR_FRONT": 188562,
+        "sweeps/RADAR_FRONT_LEFT": 191133,
+        "sweeps/RADAR_FRONT_RIGHT": 190435
+      },
+      "found": {
+        "samples/CAM_BACK": 34149,
+        "samples/CAM_BACK_LEFT": 34149,
+        "samples/CAM_BACK_RIGHT": 34149,
+        "samples/CAM_FRONT": 34149,
+        "samples/CAM_FRONT_LEFT": 34149,
+        "samples/CAM_FRONT_RIGHT": 34149,
+        "samples/LIDAR_TOP": 34149,
+        "samples/RADAR_BACK_LEFT": 34149,
+        "samples/RADAR_BACK_RIGHT": 34149,
+        "samples/RADAR_FRONT": 34149,
+        "samples/RADAR_FRONT_LEFT": 34149,
+        "samples/RADAR_FRONT_RIGHT": 34149,
+        "sweeps/CAM_BACK": 161453,
+        "sweeps/CAM_BACK_LEFT": 160856,
+        "sweeps/CAM_BACK_RIGHT": 164266,
+        "sweeps/CAM_FRONT": 164166,
+        "sweeps/CAM_FRONT_LEFT": 164274,
+        "sweeps/CAM_FRONT_RIGHT": 163881,
+        "sweeps/LIDAR_TOP": 297737,
+        "sweeps/RADAR_BACK_LEFT": 185467,
+        "sweeps/RADAR_BACK_RIGHT": 189065,
+        "sweeps/RADAR_FRONT": 188562,
+        "sweeps/RADAR_FRONT_LEFT": 191133,
+        "sweeps/RADAR_FRONT_RIGHT": 190435
+      },
+      "groups": {
+        "M135": {
+          "added_files_by_archive": {
+            "0": 3376,
+            "1": 4609,
+            "2": 3788,
+            "3": 4975,
+            "4": 3160,
+            "5": 1307,
+            "6": 5050,
+            "7": 2654,
+            "8": 2379,
+            "9": 3308
+          },
+          "added_files_by_channel": {
+            "CAM_BACK": 5380,
+            "CAM_BACK_LEFT": 5380,
+            "CAM_BACK_RIGHT": 5380,
+            "CAM_FRONT": 3853,
+            "CAM_FRONT_LEFT": 5380,
+            "CAM_FRONT_RIGHT": 5380,
+            "LIDAR_TOP": 3853
+          },
+          "counts": {
+            "archive_complete_frames": 5419,
+            "archive_complete_scenes": 135,
+            "frames": 5419,
+            "prior_complete_frames": 39,
+            "prior_complete_scenes": 1,
+            "ready_metadata_and_paths_scenes": 135,
+            "scenes": 135,
+            "valid_calibration_pose_frames": 5419
+          },
+          "logs": 42,
+          "max_frames": 41,
+          "min_frames": 39,
+          "missing_files_by_channel": {}
+        },
+        "T115": {
+          "added_files_by_archive": {},
+          "added_files_by_channel": {},
+          "counts": {
+            "archive_complete_frames": 4613,
+            "archive_complete_scenes": 115,
+            "frames": 4613,
+            "prior_complete_frames": 4613,
+            "prior_complete_scenes": 115,
+            "ready_metadata_and_paths_scenes": 115,
+            "scenes": 115,
+            "valid_calibration_pose_frames": 4613
+          },
+          "logs": 18,
+          "max_frames": 41,
+          "min_frames": 39,
+          "missing_files_by_channel": {}
+        },
+        "V35": {
+          "added_files_by_archive": {},
+          "added_files_by_channel": {},
+          "counts": {
+            "archive_complete_frames": 1406,
+            "archive_complete_scenes": 35,
+            "frames": 1406,
+            "prior_complete_frames": 1406,
+            "prior_complete_scenes": 35,
+            "ready_metadata_and_paths_scenes": 35,
+            "scenes": 35,
+            "valid_calibration_pose_frames": 1406
+          },
+          "logs": 13,
+          "max_frames": 41,
+          "min_frames": 39,
+          "missing_files_by_channel": {}
+        }
+      },
+      "missing": {},
+      "repeated_by_sensor": {
+        "samples/RADAR_BACK_LEFT": 1,
+        "samples/RADAR_BACK_RIGHT": 2,
+        "samples/RADAR_FRONT": 3,
+        "samples/RADAR_FRONT_LEFT": 2,
+        "samples/RADAR_FRONT_RIGHT": 2
+      },
+      "unexpected_unique": 0
+    }
+  }
+}
