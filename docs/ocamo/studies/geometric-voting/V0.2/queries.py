@@ -19,6 +19,7 @@ def setup():
     lib.nearest.argtypes=[ptr,i,ptr,ct.c_double,ptr];lib.nearest.restype=None
     lib.local_edges.argtypes=[ptr,i,i]+[ptr]*6+[ll];lib.local_edges.restype=ll
     lib.assign_edges.argtypes=[i,ptr,ptr,ptr];lib.assign_edges.restype=i
+    lib.cluster.argtypes=[i]+[ptr]*5;lib.cluster.restype=i
     return lib
 
 def ptr(*args):
@@ -103,3 +104,11 @@ def combine(line,expanded,weak_pool):
     ids={k:h for h,k in enumerate(allU)}
     a,b,c,d=[np.array([ids[k] for k in z],dtype='i4') for z in (L,W,N,P)]
     return np.stack(list(allU.values())),dict(A=a,B=a,W=b,N=c,U=d,C=d,G=d),axis
+
+def cluster(frame,ray,m,depth):
+    ids=np.empty(len(frame),dtype='i4')
+    args=[np.ascontiguousarray(frame,dtype='i4'),array(ray),array(m),array(depth),ids]
+    ensure(args[1].shape==args[2].shape==(len(ids),3) and args[3].shape==(len(ids),),'cluster shape')
+    n=setup().cluster(len(ids),*ptr(*args))
+    ensure(n>=0,'cluster')
+    return ids,n

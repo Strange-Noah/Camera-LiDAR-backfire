@@ -40,3 +40,61 @@ def matching():
     assert q.assignment([[0,0],[0,0]],[1.,1.]).tolist()==[0]
     print('sparse matching, alternative edges and ties OK')
 if __name__=='__main__':geometry();matching()
+
+def test_engine():
+    from solver import episode,encode,decode,audit
+    from supplement import chains,image_plus,lidar_plus
+    import cv2
+    from propose import rays
+    import engine,qa
+    from fusion import score,rank,polish,measure,matches
+    from supplement import Frame
+    from queries import cluster
+    from cloudio import ensure
+    K=np.array([[1000.,0,800],[0,1000,450],[0,0,1]])
+    line=qa.toy()().lines
+    target=line.mean(1)
+    p=rays(line,K)*12
+    a=rays(target,K)*12
+    axis=line[:,1]-line[:,0];d=axis/np.linalg.norm(axis,axis=1)[:,None]
+    seg=target[:,None]+d[:,None]*np.array([-1,1])[None,:,None]
+    I=np.eye(4)
+    def build(n,weak=True):
+        ix=np.arange(n)
+        t=len(line) if weak else 0
+        pic=dict(lines=line[:n],types=ix%2,groups=ix,extended_groups=ix,short=line[:0],
+                 size=np.array([1600,900]),tangent=d[:t],arcs=seg[:t],chain=np.arange(t),merged=np.arange(t)+n,
+                 xy=target[:t],normal=d[:t,::-1]*[-1,1])
+        l=dict(ends=p[:n],groups=ix,types=ix%3,combined=ix,tri=p[:0],tri_idx=np.array([],int),
+               E=a[:0],Ed=a[:0],point=a[:t],axis=np.zeros((t,3)),family=np.full(t,3))
+        return l,pic
+    for n,weak,count in [(0,False,6),(0,True,2),(8,True,2)]:
+        l,pic=build(n,weak)
+        anchor=dict(packet=[(K,I,i,i) for i in range(count)],X=I)
+        def run():return [encode(x) for x,t in episode([l]*count,[pic]*count,anchor,'unit')]
+        data=run();assert data==run()
+        assert audit(map(decode,data),count)==count*8
+        v=decode(data[0])
+        if not weak:assert all(not s['moved'] for s in v['states'].values())
+        if not n and weak:assert len(v['pools']['B'])==1 and len(v['weak'])>0
+        if n:
+            old=qa.toy()()
+            U,k,_,_=engine.hypotheses([old]);st=engine.decide([old],U,k,[engine.obs(old,U)])['V3']
+            assert np.array_equal(v['states']['R']['choice'],st['choice'])
+            f=Frame(0,l,pic,K,I,I,'unit')
+            e=measure(f,np.eye(3)[None]);m=matches(f,e,1,'all')[0]
+            z=score([f],np.eye(3),[m],['C'])['C']
+            assert z['clusters']>=3 and abs(z['eig'].sum()-z['total'])<1e-10
+            assert z['geo']<=z['total']+1e-12
+            assert np.allclose(polish([f],np.eye(3),z,'G','all')[0],np.eye(3))
+    ids,n=cluster([0,0,1,2],np.tile([0,0,1],(4,1)),np.tile([0,1,0],(4,1)),np.array([10.,10.,10.2,12.]))
+    assert ids.tolist()==[0,1,0,2]
+    im=np.zeros((900,1600),np.uint8);cv2.line(im,(150,150),(450,350),255,2)
+    v=image_plus(cv2.imencode('.png',im)[1].tobytes())
+    assert len(v['arcs']) and len(v['lines'])
+    random=np.random.default_rng(203)
+    raw=random.normal(size=(2000,5)).astype('<f4');raw[:,4]=np.arange(2000)%32
+    v=lidar_plus(raw.tobytes())
+    assert len(v['tree']) and len(v['point'])
+    print('R compatibility, eight-arm replay, empty support, weak-only, cluster, real extraction code OK')
+if __name__=='__main__':test_engine()

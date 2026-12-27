@@ -166,3 +166,25 @@ extern "C" int assign_edges(int n,const int* pairs,const double* quality,unsigne
  }
  return 0;
 }
+
+// Greedy complete linkage in canonical order. A cluster has at most five members.
+extern "C" int cluster(int n,const int* frame,const V* ray,const V* m,const double* range,int* label){
+ vector<array<int,5>> groups;vector<int> len;
+ for(int i=0;i<n;i++){
+  int g=0;
+  for(;g<int(groups.size());g++){
+   if(frame[groups[g][len[g]-1]]==frame[i])continue;
+   bool ok=true;
+   for(int k=0;k<len[g];k++){
+    int j=groups[g][k];
+    if(dot(ray[i],ray[j])<cos(D)||abs(dot(m[i],m[j]))<cos(5*D)||
+       abs(range[i]-range[j])>.1*min(range[i],range[j])){ok=false;break;}
+   }
+   if(ok)break;
+  }
+  if(g==int(groups.size())){groups.push_back({});len.push_back(0);}
+  if(len[g]>=5)return -1;
+  groups[g][len[g]++]=i;label[i]=g;
+ }
+ return int(groups.size());
+}
