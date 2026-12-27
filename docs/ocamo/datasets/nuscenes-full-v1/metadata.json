@@ -1,0 +1,85 @@
+{
+  "verified_dates_utc": "2026-12-27",
+  "status": "metadata_verified_bulk_pending",
+  "trainval": {
+    "sha256": "db48746b10e3544d5ef619eaa3d687e3960626fe1b4422ed856711da5aa7325b",
+    "bytes": 461678030,
+    "counts": {
+      "meta": {
+        "sample.json": 34149,
+        "scene.json": 850
+      },
+      "rows": {
+        "samples/CAM_BACK": 34149,
+        "samples/CAM_BACK_LEFT": 34149,
+        "samples/CAM_BACK_RIGHT": 34149,
+        "samples/CAM_FRONT": 34149,
+        "samples/CAM_FRONT_LEFT": 34149,
+        "samples/CAM_FRONT_RIGHT": 34149,
+        "samples/LIDAR_TOP": 34149,
+        "samples/RADAR_BACK_LEFT": 34149,
+        "samples/RADAR_BACK_RIGHT": 34149,
+        "samples/RADAR_FRONT": 34149,
+        "samples/RADAR_FRONT_LEFT": 34149,
+        "samples/RADAR_FRONT_RIGHT": 34149,
+        "sweeps/CAM_BACK": 161453,
+        "sweeps/CAM_BACK_LEFT": 160856,
+        "sweeps/CAM_BACK_RIGHT": 164266,
+        "sweeps/CAM_FRONT": 164166,
+        "sweeps/CAM_FRONT_LEFT": 164274,
+        "sweeps/CAM_FRONT_RIGHT": 163881,
+        "sweeps/LIDAR_TOP": 297737,
+        "sweeps/RADAR_BACK_LEFT": 185467,
+        "sweeps/RADAR_BACK_RIGHT": 189065,
+        "sweeps/RADAR_FRONT": 188562,
+        "sweeps/RADAR_FRONT_LEFT": 191133,
+        "sweeps/RADAR_FRONT_RIGHT": 190435
+      }
+    },
+    "status": "R2 reuse verified",
+    "private_receipt_sha256": "86fbd4c40fc2352b134798011e773feaae1bb387403046235bd48bae62e61de5"
+  },
+  "test": {
+    "sha256": "c5f5169875eead4874fc345235e3fc9a4b60dcad42a18386a824a1d1d58f3ed6",
+    "bytes": 70803751,
+    "counts": {
+      "meta": {
+        "sample.json": 6008,
+        "scene.json": 150
+      },
+      "rows": {
+        "samples/CAM_BACK": 6008,
+        "samples/CAM_BACK_LEFT": 6008,
+        "samples/CAM_BACK_RIGHT": 6008,
+        "samples/CAM_FRONT": 6008,
+        "samples/CAM_FRONT_LEFT": 6008,
+        "samples/CAM_FRONT_RIGHT": 6008,
+        "samples/LIDAR_TOP": 6008,
+        "samples/RADAR_BACK_LEFT": 6008,
+        "samples/RADAR_BACK_RIGHT": 6008,
+        "samples/RADAR_FRONT": 6008,
+        "samples/RADAR_FRONT_LEFT": 6008,
+        "samples/RADAR_FRONT_RIGHT": 6008,
+        "sweeps/CAM_BACK": 28452,
+        "sweeps/CAM_BACK_LEFT": 28315,
+        "sweeps/CAM_BACK_RIGHT": 28887,
+        "sweeps/CAM_FRONT": 28916,
+        "sweeps/CAM_FRONT_LEFT": 28894,
+        "sweeps/CAM_FRONT_RIGHT": 28818,
+        "sweeps/LIDAR_TOP": 52423,
+        "sweeps/RADAR_BACK_LEFT": 32667,
+        "sweeps/RADAR_BACK_RIGHT": 33218,
+        "sweeps/RADAR_FRONT": 33145,
+        "sweeps/RADAR_FRONT_LEFT": 33548,
+        "sweeps/RADAR_FRONT_RIGHT": 33522
+      }
+    },
+    "status": "checked at official source on private CPU, metadata archive not persisted",
+    "private_receipt_sha256": "1a1267f426d05bdaf8462263f0e159f5c0504df78eca8d03d06e2f5386a13860"
+  },
+  "sensor_data": {
+    "expected_files": 3093984,
+    "complete_new_blob_archives": 0
+  },
+  "partial_registry_sha256": "83fc8a40faa2e74e0aa432fb9ccd41896de16863e0df10024ea83be148472973"
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "size": 31579122687,
+    "etag": "460d969fa1d5f02a9cff49b3cefd82b7-3765",
+    "name": "v1.0-trainval01_blobs.tgz"
+  },
+  {
+    "size": 30134721083,
+    "etag": "e9e5da8d76ecf45d5a7ffdb8fafab7fa-3593",
+    "name": "v1.0-trainval02_blobs.tgz"
+  },
+  {
+    "size": 29872679856,
+    "etag": "b1881d0bb7904d0138102712255a7bd1-3562",
+    "name": "v1.0-trainval03_blobs.tgz"
+  },
+  {
+    "size": 32075538096,
+    "etag": "e2dcac0ad0c3e522404e7c7b6375a04e-3824",
+    "name": "v1.0-trainval04_blobs.tgz"
+  },
+  {
+    "size": 28191611840,
+    "etag": "5ce92eef109e550606c998e1cd00ea41-3361",
+    "name": "v1.0-trainval05_blobs.tgz"
+  },
+  {
+    "size": 27516468993,
+    "etag": "5b049631b716137baeaf21b2375558a1-3281",
+    "name": "v1.0-trainval06_blobs.tgz"
+  },
+  {
+    "size": 29534216608,
+    "etag": "6e4445ae1a8c60f34f6060f1c7517dd1-3521",
+    "name": "v1.0-trainval07_blobs.tgz"
+  },
+  {
+    "size": 30275496199,
+    "etag": "4ba0a26e764d04d3dd663a305d6c577c-3610",
+    "name": "v1.0-trainval08_blobs.tgz"
+  },
+  {
+    "size": 33517622306,
+    "etag": "e7a21318e300774d8b88b347f5664bca-3996",
+    "name": "v1.0-trainval09_blobs.tgz"
+  },
+  {
+    "size": 41727447974,
+    "etag": "daa462d2ef4351d40400feb9d203c445-4975",
+    "name": "v1.0-trainval10_blobs.tgz"
+  },
+  {
+    "size": 57596693546,
+    "etag": "01259c2ef2fdf674e434afb1f7d8809e-6867",
+    "name": "v1.0-test_blobs.tgz"
+  },
+  {
+    "size": 70803751,
+    "etag": "967a353cd3bf9e63015d7db3e73fa449-9",
+    "name": "v1.0-test_meta.tgz"
+  },
+  {
+    "size": 461678030,
+    "etag": "fd4ea76d8701fb567a67a65025d0b022-56",
+    "name": "v1.0-trainval_meta.tgz"
+  },
+  {
+    "size": 398535531,
+    "etag": "c72b29ae15c81569e393c6d9dd54e841-48",
+    "name": "nuScenes-map-expansion-v1.3.zip"
+  }
+]
