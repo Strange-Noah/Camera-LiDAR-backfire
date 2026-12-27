@@ -87,6 +87,18 @@ def aggregate(r,plans):
           'zero_camera':{cam:group([v for v in z if v[3]==cam]) for cam in CAM},
           'init':{m:group([v for v in collection if v[4]==m]) for m in ['original','zero','0.5','5']},
           'zero_per_view':[{cam:group([v for v in z if v[0]==i and v[3]==cam]) for cam in CAM} for i in [0,1]]}
+    # A grouped identity vote is present in every local pool under the same anchor.
+    # The sum of local counts must be exactly the window count at this one rotation.
+    rows=sorted(z,key=lambda u:u[:3]);prev={};hist=Counter()
+    for i,j,t,ch,label,a in rows:
+        counts=prev.setdefault((i,j),[]);counts.append(a[0][10]);w=counts[-5:]
+        ensure(sum(w)==a[1][10],'identity window')
+        if sum(w)>=3:
+            hist['hits']+=1
+            hist['no_single_frame_three']+=int(max(w)<3)
+            hist['every_frame_at_most_one']+=int(max(w)<2)
+            hist['no_current']+=int(w[-1]==0)
+    data['zero_identity_window']=dict(hist)
     data['qa']=dict(events=len(collection),zero_observations=len(z),episodes=len(r['reports']),wall=r['wall'],verified_original_sha256=digest(enc(r)))
     return data
 def main():
@@ -111,6 +123,6 @@ def main():
             ensure(q['nominations'][1]==q['criteria'][7] and q['contrast'][0]==q['anchor']['valid']['total'],'identity')
             ensure(q['V2']['at_identity_hist']==q['anchor_funnel']['assigned_hist'],'anchor')
     out=Path(__file__).with_name('sparsity.json')
-    out.write_text(json.dumps(d,sort_keys=True,ensure_ascii=False,indent=1)+'\n')
+    out.write_text(json.dumps(d,sort_keys=True,ensure_ascii=False,separators=(",",":"))+'\n')
     print(out.name,digest(out.read_bytes()),out.stat().st_size)
 if __name__=='__main__':main()

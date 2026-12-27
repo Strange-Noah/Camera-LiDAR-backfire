@@ -1,0 +1,94 @@
+{
+  "P1": "2bf1d30c6191c91a7e082ba0cc71aee37ccc81b0",
+  "base": "projects/ocamo/geometric-voting/V0.1/pressure/",
+  "runs": {
+    "v01-members-1228a": {
+      "ephemeral_grant_present": false,
+      "provider": "COMPLETE",
+      "receipt": {
+        "archives": 13,
+        "channels": {
+          "CAM_BACK": [
+            80,
+            80,
+            80
+          ],
+          "CAM_BACK_LEFT": [
+            80,
+            80,
+            80
+          ],
+          "CAM_BACK_RIGHT": [
+            80,
+            80,
+            80
+          ],
+          "CAM_FRONT": [
+            80,
+            80,
+            80
+          ],
+          "CAM_FRONT_LEFT": [
+            80,
+            80,
+            80
+          ],
+          "CAM_FRONT_RIGHT": [
+            80,
+            80,
+            80
+          ],
+          "LIDAR_TOP": [
+            80,
+            80,
+            80
+          ]
+        },
+        "members": 560,
+        "spec": "c68887be164e19f88933ab905d947b4a9e515aa35cd41c59c87aacd69e4fb116",
+        "wall": 28.741001254999986
+      },
+      "sha256": {
+        "heartbeat.json": "dce20efd68e0e9d5ed54eb1d2fa418e8691a39a47b91078fa43b8d6903a876d8",
+        "receipt.json": "1580fe3e5382240ad30d690c20b0f968f0784cdc0060277b1163338e4c11aee5",
+        "source.json.z": "61fedb1be8128ff5d253f6ef86433736b5709a916aa012f8abe5e01b7479da60",
+        "spec.json": "c68887be164e19f88933ab905d947b4a9e515aa35cd41c59c87aacd69e4fb116"
+      }
+    },
+    "v01-trace-1228a": {
+      "ephemeral_grant_present": false,
+      "provider": "COMPLETE",
+      "receipt": {
+        "spec": "013d1925c86eae101e49b9ca7cbaf2df385a916af0ee8c46993acb2fdc555bf8",
+        "version": {
+          "cpu": 4,
+          "machine": "x86_64",
+          "numpy": "2.1.3",
+          "opencv": "4.14.0",
+          "pyarrow": "23.0.1",
+          "python": "3.13.18",
+          "scipy": "1.16.3"
+        },
+        "wall": 62.627590086000055
+      },
+      "sha256": {
+        "accepted.json": "af8b38837bd463e5c02c6f0c9dcfe6182a7bcaa764a12aa18d784847ae87d1e6",
+        "heartbeat.json": "bf535d3b7db7209faed7dd59d8a409b0dc9cf8b1d964c8d2a975f8564283e378",
+        "receipt.json": "ca311845b612d2c0cc55e64840a10a55a84a9410cb8cd5dce2102066c581f4a9",
+        "source.json.z": "1538d1ec1a637d31c52fbd41b2c40244c5f7f279f8409ca1bd52640da9c52787",
+        "spec.json": "013d1925c86eae101e49b9ca7cbaf2df385a916af0ee8c46993acb2fdc555bf8"
+      }
+    }
+  },
+  "scope": "P1 only",
+  "sensor_columns": [
+    "keyframes",
+    "timestamps",
+    "filenames"
+  ],
+  "source": [
+    "af1d2b27550ab9ba38d51769810b06d43fd840b3",
+    "2fce59c39f47c10b0d001abda05f3a5bb83d2d64"
+  ],
+  "stats_sha256": "0f0f1b1aebe4ec360532d77a8e9881b41d5b77a7d55c2d3336792ede9db406d3"
+}
