@@ -23,11 +23,35 @@ def parts():
 def immutable(k,b):
     if not g.exists(k):g.put(k,b)
     ensure(g.get(k)==b,'run drift')
-def metadata(positive_sha):
+def registered_K(p,i):
+    """Two independently indexed development schemas in the pinned ABC registration."""
+    tr=p['track'];tokens=tr['tokens'];is_val=i>=84
+    ensure(len(tokens)==len(set(tokens))==40 and tr['camera'] in CAM,'track shape')
+    ensure(p['i']==(i-84 if is_val else i) and tr['partition']==('validation' if is_val else 'train'),'split identity')
+    if is_val:
+        cameras=p['camera'];packets=p['packets']
+        ensure(len(cameras)==len(packets)==40,'validation frames')
+        ensure(all(c['camera']==tr['camera'] and c['token']==q['token']==t
+                   for c,q,t in zip(cameras,packets,tokens)),'validation join')
+        K=[c['intrinsics'] for c in cameras]
+    else:K=p['K']
+    import numpy as np
+    a=np.asarray(K,dtype=float)
+    ensure(a.shape==(40,3,3) and np.isfinite(a).all() and (a[:,[0,1],[0,1]]>0).all(),'intrinsics schema')
+    return K
+def registration(positive_sha):
     ensure(re.fullmatch('[0-9a-f]{64}',positive_sha),'positive digest')
     positive=g.base+'admission/'+positive_sha+'.json'
     ensure(g.exists(positive),'approved manifest missing')
+    import admission
+    ensure(positive_sha==admission.POSITIVE,'fixed approval')
+    approved=json.loads(g.get(positive,positive_sha))
+    admission.validate(approved)
+    ensure(approved['registration']==g.abc and approved['control']==g.control_sha,'approval source')
     a=json.loads(g.get('projects/ocamo/sparse-geometric-response/ABC-v1.1/REGISTRATION_6ea8cb8933a1.json',g.abc))
+    cfg=a['config']
+    ensure(cfg['test_locked'] is True and cfg['fit']==list(range(72)) and cfg['inner']==list(range(72,84))
+           and cfg['validation']==list(range(24)) and set(a['inputs'])==set(map(str,range(108))),'development only')
     legacy={};geometry={}
     for i in range(108):
         p,links=a['inputs'][str(i)];tr=p['track'];s=tr['scene'];c=tr['camera']
@@ -37,10 +61,17 @@ def metadata(positive_sha):
         o=links['geometry'];sha=o['sha256']
         ensure(sha and len(sha)==64,'registered geometry digest')
         if sha not in geometry:
-            if 'offset' in o:geometry[sha]=g.sign(o['key'],interval='bytes=%d-%d'%(o['offset'],o['offset']+o['bytes']-1),sha=sha)
-            else:geometry[sha]=g.read(o)
-        row['by_cam'][c]=dict(geo_id=sha,K=p['K'])
+            ensure(o['key'].startswith(g.archive+'objects/') and 'offset' in o and o['offset']>=0
+                   and 0<o['bytes']<2**20,'geometry range')
+            geometry[sha]=o
+        row['by_cam'][c]=dict(geo_id=sha,K=registered_K(p,i))
     ensure(len(legacy)==18 and all(set(t['by_cam'])==set(CAM) for t in legacy.values()),'legacy')
+    ensure(len(geometry)==18,'scene geometry')
+    return positive,legacy,geometry
+def metadata(positive_sha):
+    positive,legacy,items=registration(positive_sha)
+    geometry={sha:g.sign(o['key'],interval='bytes=%d-%d'%(o['offset'],o['offset']+o['bytes']-1),sha=sha)
+              for sha,o in items.items()}
     m=archives()['v1.0-trainval_meta.tgz'];ensure(len(m['parts'])==1,'meta archive')
     names={k:g.sign(a['receipt'][:-5]+'.names',sha=a['members']['sha256']) for k,a in parts().items()}
     return dict(mode='metadata',positive=g.sign(positive,sha=positive_sha),legacy=legacy,geometry=geometry,names=names,

@@ -28,7 +28,7 @@ def prepare(job):
         permitted=approved['scenes']
         ensure(isinstance(permitted,dict) and len(permitted)>=120,'positive floor')
         legacy=job['legacy'];ensure(len(legacy)==18,'legacy')
-        permitted={s:v for s,v in permitted.items() if s not in legacy}
+        ensure(set(permitted).isdisjoint(legacy) and len(permitted)==699,'development disjointness')
         names={r['token']:r for r in read('scene') if r['token'] in legacy or r['token'] in permitted}
         ensure(set(names)==set(legacy)|set(permitted),'trainval join')
         logs={r['token']:r for r in read('log') if r['token'] in {x['log_token'] for x in names.values()}}
@@ -66,6 +66,9 @@ def prepare(job):
                    rig=key('rig',[[mount(linked[sequences[s][0]][c])[k] for k in ('translation','rotation','camera_intrinsic')] for c in streams]))
             if s in legacy:base[s]=dict(r,split=legacy[s]['split'])
             else:ext[s]=dict(r,m135=bool(permitted[s].get('m135',False)))
+        base_logs={r['log'] for r in base.values()}
+        new_logs={r['log'] for r in ext.values()}
+        ensure(len(new_logs)==50 and not base_logs.intersection(new_logs),'approved log coverage')
         pop=select(base,ext)
         for s,r in pop.items():
             r['id']=digest(('OExCa_Vote_v0.1|'+s).encode()) if s in legacy else key('scene',s)

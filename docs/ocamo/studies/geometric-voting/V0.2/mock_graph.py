@@ -8,7 +8,22 @@ from panel import key,select,matrix
 from prepare_v import CAM
 from cloudio import enc,digest,ensure
 
+def check_registration():
+    K=[[900.,0,400],[0,900.,300],[0,0,1.]]
+    tokens=list(map(str,range(40)))
+    tr=dict(tokens=tokens,camera=CAM[1],partition='train')
+    assert f.registered_K(dict(track=tr,i=83,K=[K]*40),83)==[K]*40
+    row=dict(track=dict(tr,partition='validation'),i=0,
+             camera=[dict(token=t,camera=CAM[1],intrinsics=K) for t in tokens],
+             packets=[dict(token=t) for t in tokens])
+    assert f.registered_K(row,84)==[K]*40
+    for broken in [dict(row,i=84),dict(row,packets=row['packets'][::-1]),dict(row,camera=row['camera'][:-1]),
+                   dict(row,track=dict(row['track'],camera=CAM[2]))]:
+        try:f.registered_K(broken,84)
+        except ValueError:continue
+        raise AssertionError('mismatched validation identity')
 def trial():
+    check_registration()
     def row(i,g):
         return dict(release='trainval',approved_dev=True,log=str(i),frames=40,streams=7,split=g)
     base={str(i):row(i%10,'fit' if i<12 else 'inner' if i<14 else 'validation') for i in range(18)}
