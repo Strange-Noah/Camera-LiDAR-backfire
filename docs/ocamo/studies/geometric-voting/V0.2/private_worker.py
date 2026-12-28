@@ -99,6 +99,43 @@ def solve(item):
     return dict(**p,uid=task['uid'],states=proof,frames=n,trace=digest(enc(trace)),duration=dur,
                 counts=sizes,reasons=dict(counter),wall=monotonic()-t0,peak=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
 
+def collect(job,futures,wall):
+    """Drain all completions even on failure. Never accept an incomplete shard."""
+    reports=[];failures=[];fatal=None
+    index={t['uid']:j for j,t in enumerate(job['tasks'])}
+    def record(t,e):
+        nonlocal fatal
+        # Never include arbitrary exception text, raw IDs or temporary links in the heartbeat.
+        details=('V3 proposals','V3 decision','previous session','worker','readback',
+                 'hash','assignment input','matching','control collision','cluster','exact vote replay')
+        why=str(e) if type(e) is ValueError and str(e) in details else type(e).__name__
+        failures.append([index[t['uid']],why])
+        if fatal is None or (isinstance(fatal,(OSError,TimeoutError,ConnectionError))
+                              and not isinstance(e,(OSError,TimeoutError,ConnectionError))):
+            fatal=e
+    for f in as_completed(futures):
+        t=futures[f]
+        try:
+            r=f.result()
+            ensure(r['uid']==t['uid'] and r['states']==job['n']*8,'worker')
+            if job['mode']=='replay':
+                ensure(r['trace']==t['trace'] and r['sha256']==t['blob'][1],'previous session')
+            r['spec']=job['spec']
+            journal=persist(t['journal'],enc(r))
+            reports.append(dict(uid=r['uid'],sha256=r['sha256'],states=r['states'],trace=r['trace'],bytes=r['bytes'],
+                                wall=r['wall'],peak=r['peak'],journal=journal))
+        except Exception as exc:
+            record(t,exc)
+        try:
+            progress(job,'draining' if failures else 'journal',done=len(reports),total=len(futures),
+                     failures=failures.copy(),wall=monotonic()-wall,bytes=sum(v['bytes'] for v in reports),
+                     peak=max((v['peak'] for v in reports),default=0))
+        except Exception as exc:
+            record(t,exc)
+    if fatal is not None:raise fatal
+    ensure(len(reports)==len(job['tasks']),'partial shard')
+    return reports
+
 def work(job):
     engine.setup();queries.setup()
     if job['mode']=='run' or job.get('resume'):
@@ -106,7 +143,7 @@ def work(job):
         for t in job['tasks']:
             ensure(t['camera']==info[t['uid']]['camera'],'camera')
             t.update(info[t['uid']])
-    tasks=job['tasks'];wall=monotonic();reports=[]
+    tasks=job['tasks'];wall=monotonic()
     ensure(len({x['uid'] for x in tasks})==len(tasks)>0,'duplicate')
     with tempfile.TemporaryDirectory() as d:
         def load(k):
@@ -116,17 +153,7 @@ def work(job):
         with ThreadPoolExecutor(4) as ex:paths=dict(zip(job['front'],ex.map(load,job['front'])))
         with ProcessPoolExecutor(3,mp_context=mp.get_context('fork')) as pool:
             futures={pool.submit(solve,(t,[paths['6'],paths[str(t['camera'])]],job['mode'])):t for t in tasks}
-            for f in as_completed(futures):
-                t=futures[f];r=f.result()
-                ensure(r['uid']==t['uid'] and r['states']==job['n']*8,'worker')
-                if job['mode']=='replay':
-                    ensure(r['trace']==t['trace'] and r['sha256']==t['blob'][1],'previous session')
-                r['spec']=job['spec']
-                journal=persist(t['journal'],enc(r))
-                reports.append(dict(uid=r['uid'],sha256=r['sha256'],states=r['states'],trace=r['trace'],bytes=r['bytes'],
-                          wall=r['wall'],peak=r['peak'],journal=journal))
-                progress(job,'journal',done=len(reports),total=len(tasks),wall=monotonic()-wall,
-                    bytes=sum(v['bytes'] for v in reports),peak=max(v['peak'] for v in reports))
+            reports=collect(job,futures,wall)
     # Independent consumer, reverse order. No dependence on process-local arrays.
     proof={}
     for t in reversed(tasks):

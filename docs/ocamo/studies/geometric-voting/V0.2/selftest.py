@@ -183,3 +183,38 @@ def test_recovery():
             assert set(r)=={'p','q'} and r['p']==mock['p'] and '-r1' in r['q']['key']
     print('mock: journal accepted, missing UID only, repeat recovery OK')
 if __name__=='__main__' and __import__('pathlib').Path(__file__).with_name('formal.py').exists():test_recovery()
+
+def test_collection():
+    from concurrent.futures import Future
+    from unittest.mock import patch
+    import private_worker as p
+    import time
+    slots=[dict(uid=u,journal='journal-'+u) for u in ('x','y','z')]
+    job=dict(mode='pressure',spec='sha',n=40,tasks=slots)
+    def exercise(failures):
+        fs={};pulses=[];saved=[]
+        for i,t in enumerate(slots):
+            f=Future();fs[f]=t
+            if i in failures:f.set_exception(failures[i])
+            else:f.set_result(dict(uid=t['uid'],sha256='digest',bytes=9,states=320,trace='trace',wall=1.,peak=100))
+        def save(k,b):
+            saved.append(k)
+            return dict(sha256='saved')
+        with patch.object(p,'as_completed',side_effect=lambda a:iter(a)),patch.object(p,'persist',side_effect=save),patch.object(p,'progress',side_effect=lambda j,ph,**kw:pulses.append((ph,kw))):
+            try:
+                out=p.collect(job,fs,time.monotonic())
+            except ValueError as exc:
+                assert str(exc)=='V3 decision' and failures
+            else:
+                assert not failures and len(out)==3
+        assert saved==[t['journal'] for i,t in enumerate(slots) if i not in failures]
+        assert len(pulses)==3 and pulses[-1][1]['done']==len(saved)
+        if failures:
+            assert pulses[0][0]==pulses[-1][0]=='draining'
+            assert len(pulses[-1][1]['failures'])==len(failures)
+            assert 'opaque-private-value' not in repr(pulses)
+    exercise({})
+    exercise({0:ValueError('V3 decision')})
+    exercise({0:OSError('opaque-private-value'),1:ValueError('V3 decision')})
+    print('synthetic pressure failure isolation, later journals and refusal of incomplete shards OK')
+if __name__=='__main__':test_collection()
