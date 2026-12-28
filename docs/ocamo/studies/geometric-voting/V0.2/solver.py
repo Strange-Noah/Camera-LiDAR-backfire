@@ -15,7 +15,7 @@ def legacy(window):
     W=[f.old for f in window];U,k,local,cross=hypotheses(W)
     tables=[obs(w,U) for w in W]
     r,info=tally_rule(W,U,tables,1,.20,{})
-    return dict(choice=r,**info),dict(pool=U,k=k,local=local,cross=cross,tables=tables,source=subset(W[-1]))
+    return dict(**info,choice=r),dict(pool=U,k=k,local=local,cross=cross,tables=tables,source=subset(W[-1]))
 
 def step(w,prev):
     start=perf_counter()

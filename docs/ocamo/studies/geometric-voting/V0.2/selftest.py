@@ -82,10 +82,17 @@ def test_engine():
         if not weak:assert all(v['idle'] for v in result['summary'].values())
         if not weak:assert all(not s['moved'] for s in v['states'].values())
         if not n and weak:assert len(v['pools']['B'])==1 and len(v['weak'])>0
+        from bench import Ledger
+        prev=engine.new_state();ledger=Ledger();views=[]
+        for t,row in enumerate(data):
+            views.append(engine.View(t,l,pic,K,I,I))
+            w=views[-5:];U,k,_,_=engine.hypotheses(w)
+            states=engine.decide(w,U,k,[ledger.access(f,U)[1] for f in w])
+            engine.publish(states,prev)
+            rec=decode(row)
+            assert np.array_equal(rec['old']['pool'],U)
+            assert encode(decode(encode(states['V3'])))==encode(rec['states']['R'])
         if n:
-            old=engine.View(0,l,pic,K,I,I)
-            U,k,_,_=engine.hypotheses([old]);st=engine.decide([old],U,k,[engine.obs(old,U)])['V3']
-            assert np.array_equal(v['states']['R']['choice'],st['choice'])
             f=Frame(0,l,pic,K,I,I,'unit')
             e=measure(f,np.eye(3)[None]);m=matches(f,e,1,'all')[0]
             z=score([f],np.eye(3),[m],['C'])['C']
