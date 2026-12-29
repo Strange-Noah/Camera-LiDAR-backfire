@@ -98,7 +98,7 @@ def pressure(stage,i,suffix):
             tasks.append(task)
     return dict(mode=stage,n=40,front=front,tasks=tasks)
 OLD='cloudio prepare_v features engine propose bench qa frontjob'.split()
-NEW='selftest panel queries weak_reference expanded supplement fusion solver private_worker population archive_cpu judge'.split()
+NEW='selftest panel queries weak_reference expanded supplement fusion solver private_worker population archive_cpu judge salvage'.split()
 def modules():
     files={n+'.py':root.parent/'V0.1'/(n+'.py') for n in OLD}
     files.update({n+'.py':root/(n+'.py') for n in NEW})

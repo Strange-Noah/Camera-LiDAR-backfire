@@ -175,6 +175,9 @@ def run(job):
             import selftest,panel
             panel.test();selftest.geometry();selftest.matching();selftest.test_engine()
             r=dict(version=version(),smoke=True)
+        elif job['mode']=='restore':
+            import salvage
+            r=salvage.verify(job)
         elif job['mode']=='archive':
             import archive_cpu
             r=archive_cpu.prepare(job)

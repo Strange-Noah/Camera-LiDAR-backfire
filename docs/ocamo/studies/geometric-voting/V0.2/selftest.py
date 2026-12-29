@@ -218,3 +218,22 @@ def test_collection():
     exercise({0:OSError('opaque-private-value'),1:ValueError('V3 decision')})
     print('synthetic pressure failure isolation, later journals and refusal of incomplete shards OK')
 if __name__=='__main__':test_collection()
+
+def test_restore_ranges():
+    import salvage as s
+    from unittest.mock import patch
+    data=b'x'*((8<<20)+17)
+    etag='"'+s.hashlib.md5(data,usedforsecurity=False).hexdigest()+'"'
+    def get(url,headers,**kw):
+        assert headers['If-Match']==etag and not kw['allow_redirects']
+        a,b=map(int,headers['Range'][6:].split('-'))
+        return SimpleNamespace(status_code=206,content=data[a:b+1],
+                   headers={'Content-Range':f'bytes {a}-{b}/{len(data)}','ETag':etag})
+    t=dict(size=len(data),url='synthetic',etag=etag)
+    with patch.object(s.requests,'get',get):
+        assert s.ranged(t)==data
+    with patch.object(s.requests,'get',return_value=SimpleNamespace(status_code=200)):
+        try:s.ranged(t)
+        except ValueError:return
+        raise AssertionError('unverified range')
+if __name__=='__main__':test_restore_ranges()
