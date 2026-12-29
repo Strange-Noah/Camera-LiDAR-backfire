@@ -237,3 +237,27 @@ def test_restore_ranges():
         except ValueError:return
         raise AssertionError('unverified range')
 if __name__=='__main__':test_restore_ranges()
+
+def test_piece_io():
+    import private_worker as p
+    from cloudio import digest
+    from unittest.mock import patch
+    st={}
+    def save(dst,b):
+        st[dst[1][0]]=b
+        return dict(sha256=digest(b),bytes=len(b))
+    def get(src):
+        b=st[src[0]]
+        if digest(b)!=src[1]:raise ValueError('digest')
+        return b
+    raw=b'abcdefghijk'
+    outputs=[[None,[i,'','']] for i in range(4)]
+    with patch.object(p,'persist',save),patch.object(p,'fetch',get):
+        x=p.save_episode(dict(out=[None,['desc','','']],pieces=outputs),raw,3)
+        source=[[[i,q['sha256'],''] for i,q in enumerate(x['parts'])],x['sha256'],'pieces']
+        assert len(x['parts'])==4 and p.read_episode(source)==raw
+        st[1]=b'bad'
+        try:p.read_episode(source)
+        except ValueError:return
+        raise AssertionError('part verification')
+if __name__=='__main__':test_piece_io()

@@ -52,7 +52,9 @@ def sign(k,w=False,interval='',sha=''):
     args=dict(Bucket=B,Key=k)
     if interval:args['Range']=interval
     return [s.generate_presigned_url('put_object' if w else 'get_object',Params=args,ExpiresIn=ttl),sha,interval]
-def read(o):return sign(o['key'],sha=o['sha256'])
+def read(o):
+    if 'parts' not in o:return sign(o['key'],sha=o['sha256'])
+    return [[sign(o['key']+f'.part{i:03d}',sha=p['sha256']) for i,p in enumerate(o['parts'])],o['sha256'],'pieces']
 def sensor(o):
     ensure(o['key'].startswith(archive+'objects/') and o['key'].endswith('.tar') and o['offset']>=0 and 0<o['bytes']<2**21,'sensor range')
     return sign(o['key'],interval='bytes=%d-%d'%(o['offset'],o['offset']+o['bytes']-1),sha=o['sha256'])
@@ -169,13 +171,24 @@ def inspect(tag,retire=False):
     ensure(digest(enc(spec))==r['spec'] and spec['parent']==os.environ['OCAMO_REVISION'],'version')
     expected=json.loads(get(p+'expected.json',spec['expected']))
     if 'reports' in r:
+        sizes={}
+        if any('parts' in x for x in r['reports']):
+            for page in s.get_paginator('list_objects_v2').paginate(Bucket=B,Prefix=p+'episodes/'):
+                sizes.update({x['Key']:x['Size'] for x in page.get('Contents',[])})
         u={v['uid'] for v in r['reports']}
         ensure(len(u)==len(r['reports']) and u==set(r['proof'])==set(expected['episodes']),'count')
         def verify(x):
             j=json.loads(get(p+'journal/'+x['uid']+'.json',x['journal']['sha256']))
             ensure(all(j[k]==x[k] for k in ('uid','sha256','states','bytes','trace')),'journal')
             ensure(r['proof'][j['uid']]==j['sha256'] and j['states']==expected['n']*8,'readback')
-            if spec['scope']!='replay':
+            ensure(j['spec']==r['spec'],'journal binding')
+            if 'parts' in x:
+                key=p+'episodes/'+j['uid']+'.bin'
+                meta=json.loads(get(key,x['index']['sha256']))
+                ensure(all(meta[k]==x[k]==j[k] for k in ('parts','bytes','sha256')) and j['index']==x['index'],'parts manifest')
+                ensure(sum(q['bytes'] for q in x['parts'])==j['bytes'] and all(
+                    sizes[key+f'.part{i:03d}']==q['bytes'] for i,q in enumerate(x['parts'])),'part sizes')
+            elif spec['scope']!='replay':
                 ensure(s.head_object(Bucket=B,Key=p+'episodes/'+j['uid']+'.bin')['ContentLength']==j['bytes'],'bytes')
         with ThreadPoolExecutor(6) as pool:list(pool.map(verify,r['reports']))
     if retire:

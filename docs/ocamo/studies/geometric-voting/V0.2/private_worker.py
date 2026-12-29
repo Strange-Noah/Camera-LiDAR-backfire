@@ -65,6 +65,25 @@ def frontend(path,sha):
     b=Path(path).read_bytes();ensure(digest(b)==sha,'local input')
     return unpack(b)
 
+def read_episode(src):
+    if src[2]!='pieces':return fetch(src)
+    refs,sha,_=src
+    out=bytearray()
+    for x in refs:out.extend(fetch(x))
+    ensure(digest(out)==sha,'payload digest')
+    return out
+
+def save_episode(task,b,block=16<<20):
+    if 'pieces' not in task:return persist(task['out'],b)
+    slots=task['pieces']
+    block=max(block,(len(b)+len(slots)-1)//len(slots))
+    sections=[]
+    for i,start in enumerate(range(0,len(b),block)):
+        sections.append(persist(slots[i],b[start:start+block]))
+    descriptor=dict(bytes=len(b),sha256=digest(b),parts=sections)
+    index=persist(task['out'],enc(descriptor))
+    return dict(**descriptor,index=index)
+
 def solve(item):
     task,paths,mode=item;t0=monotonic()
     scan,images=[frontend(*x) for x in paths]
@@ -72,7 +91,7 @@ def solve(item):
     ensure(n in (39,40,41) and len(images)==n,'coverage')
     trace=[];sizes=[];counter=Counter();checks=[];data=[];dur=[]
     if mode=='replay':
-        blob=fetch(task['blob']);proof=audit(records(blob),n)
+        blob=read_episode(task['blob']);proof=audit(records(blob),n)
         compare=records(blob)
     if 'legacy' in task:
         from bench import frames
@@ -94,7 +113,7 @@ def solve(item):
                       sum(len(a['canny']) for a in z['raw'])])
     if mode!='replay':
         blob=b''.join(data);data.clear();proof=audit(records(blob),n)
-        p=persist(task['out'],blob)
+        p=save_episode(task,blob)
     else:p=dict(sha256=digest(blob),bytes=len(blob))
     return dict(**p,uid=task['uid'],states=proof,frames=n,trace=digest(enc(trace)),duration=dur,
                 counts=sizes,reasons=dict(counter),wall=monotonic()-t0,peak=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
@@ -123,7 +142,7 @@ def collect(job,futures,wall):
             r['spec']=job['spec']
             journal=persist(t['journal'],enc(r))
             reports.append(dict(uid=r['uid'],sha256=r['sha256'],states=r['states'],trace=r['trace'],bytes=r['bytes'],
-                                wall=r['wall'],peak=r['peak'],journal=journal))
+                                wall=r['wall'],peak=r['peak'],journal=journal,**{k:r[k] for k in ['parts','index'] if k in r}))
         except Exception as exc:
             record(t,exc)
         try:
@@ -158,7 +177,10 @@ def work(job):
     proof={}
     for t in reversed(tasks):
         rec=next(v for v in reports if v['uid']==t['uid'])
-        b=fetch(t['blob'] if job['mode']=='replay' else t['out'][1])
+        if job['mode']=='replay':b=read_episode(t['blob'])
+        elif 'parts' in rec:
+            b=read_episode([[[url[1][0],part['sha256'],''] for url,part in zip(t['pieces'],rec['parts'])],rec['sha256'],'pieces'])
+        else:b=fetch(t['out'][1])
         ensure(digest(b)==rec['sha256'] and audit(records(b),job['n'])==rec['states'],'readback')
         proof[t['uid']]=rec['sha256']
     return dict(version=version(),reports=reports,proof=proof,wall=monotonic()-wall,

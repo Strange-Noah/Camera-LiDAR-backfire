@@ -69,7 +69,8 @@ def execute(job):
     for item in job['tasks']:
         ensure(item['blob'][1] and item['uid'] in job['prediction_lock'] and
             job['prediction_lock'][item['uid']]==item['blob'][1],'prediction binding')
-        data=score(fetch(item['blob']),lookup[item['uid']]['q'],job['n'])
+        from private_worker import read_episode
+        data=score(read_episode(item['blob']),lookup[item['uid']]['q'],job['n'])
         r=persist(item['result'],enc(data));receipts.append(dict(uid=item['uid'],**r))
         progress(job,'scored',count=len(receipts))
     return dict(results=receipts)
