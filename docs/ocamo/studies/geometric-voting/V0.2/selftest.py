@@ -261,3 +261,14 @@ def test_piece_io():
         except ValueError:return
         raise AssertionError('part verification')
 if __name__=='__main__':test_piece_io()
+
+def test_membership():
+    from inventory_check import membership
+    a,b,c,d=[bytes([j])*16 for j in range(4)]
+    wanted={a:'u',b:'u',c:'v'}
+    assert membership(wanted,[('01',a+d+b),('02',c)])=={'u':'01','v':'02'}
+    for invalid in [[('01',a+c)], [('01',a+b+c+a)], [('01',a),('02',b+c)], [('01',a+b+c+b'.')]]:
+        try:membership(wanted,invalid)
+        except ValueError:continue
+        raise AssertionError('invalid member index accepted')
+if __name__=='__main__':test_membership()

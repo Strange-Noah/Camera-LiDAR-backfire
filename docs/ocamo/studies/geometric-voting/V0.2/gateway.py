@@ -109,7 +109,10 @@ def modules():
 def submit(tag,job,seconds,execute):
     ensure(prefix==ref(tag),'unique path')
     job.update(heartbeat=sign(prefix+'heartbeat.json',True),receipt=out('receipt.json'))
-    src=modules()
+    if job['mode']=='coverage':
+        src={k:v for k,v in modules().items() if k in ('cloudio.py','panel.py','prepare_v.py','population.py')}
+        for name in ('inventory_check.py','admission.py'):src[name]=(root/name).read_text()
+    else:src=modules()
     for k,v in src.items():
         if k.endswith('.py'):compile(v,k,'exec')
     hashes={k:digest(v.encode()) for k,v in src.items()}
@@ -135,9 +138,9 @@ with tempfile.TemporaryDirectory() as d:
   Path(d,name).write_text(v)
  job=json.loads(zlib.decompress(cloudio.fetch(%r)))
  for n,h in job['modules'].items():cloudio.ensure(cloudio.digest(Path(d,n).read_bytes())==h,'module')
- import private_worker
+ import %s as private_worker
  private_worker.run(job)
-"""%(src['cloudio.py'],sign(prefix+'source.json.z',sha=digest(bundle)),sign(prefix+'temporary.grant',sha=digest(grant)))
+"""%(src['cloudio.py'],sign(prefix+'source.json.z',sha=digest(bundle)),sign(prefix+'temporary.grant',sha=digest(grant)),'inventory_check' if job['mode']=='coverage' else 'private_worker')
     compile(prog,'bootstrap.py','exec')
     print('staging',tag,len(prog),len(grant),job['spec'],flush=True)
     if not execute:return
