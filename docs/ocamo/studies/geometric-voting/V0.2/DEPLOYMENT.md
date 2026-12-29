@@ -52,6 +52,8 @@
 
 ## 工程验证与留存
 
+下列静态留存范围描述最初的完整格式。d28a 后续批次以[第三档记录与恢复](CRITICAL_RECORDS.md)为准。
+
 - [合成执行记录](https://github.com/Strange-Noah/Camera-LiDAR-backfire/actions/runs/52176072269) 使用公开的无凭据测试。包括 1,000 条合成射线到有限弧的最近距离与穷举核对，弱提案顺序核对，稀疏图最大权与 SciPy 的对照，旧版三轴正负、重复边、八臂状态、截断检测、39 帧空场回放、模拟中断与全矩阵调度两遍。日志中的模拟写入是内存字典。既有 CI 不能替代真实试压、真实执行成本和恢复效果。
 - [传输控制端](gateway.py) 按任务限定临时权限，启动脚本读取固定摘要的源和任务，签名链接不进入科研记录。私有 R2 计划前缀为 `s3://ocamo-research/projects/ocamo/geometric-voting/V0.2/138/`。旧版输入索引见 [objects.tsv](../V0.1/objects.tsv)。每个版本保存规格、预期键、源码、分片、回执，结束后移除临时 grant。状态以实际存储为准。
 - [观测补录](supplement.py) 与 [双线扩展](expanded.py) 复用 V0.1。近邻树以中点包围盒及弧半径弦长的上界进行安全剪枝。[有限弧和最大权匹配](arc.cpp) 与 [弱提案](queries.py) 保留原始竞争边，复核全部已评格可由格索引、层步长、父格和得分重建。验票及谱评分见 [fusion.py](fusion.py)，八臂轨迹与逐帧回放见 [solver.py](solver.py)。
@@ -96,3 +98,10 @@
 ### 2026-12-29 · d28a 使用空闲的私有 CPU 会话
 
 [并行执行、接续方法和容量预测](PARALLEL_CAPACITY.md) 记录本批最新运行方式。原主进程继续拥有正式接纳与全局冻结权限。[提前调度进程](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/2b55bf3aec5bfd54050aba5a23ccd783a743c3ca/docs/ocamo/studies/geometric-voting/V0.2/ahead_d28a.py) 只提交后续互斥任务。恢复时还要核对 lookahead-v1.json、辅助锁和后续任务的已声明状态。保持原始八臂票型、初值和数据边界。现有两场压力样本不足以估计全部存储开销，容量记录分开列出观测、外推和敏感性。
+
+
+### 2026-12-29 · d28a 精简长期记录
+
+[三档判断、实测和恢复步骤](CRITICAL_RECORDS.md)适用于尚未提交的新预测和重试。保留全部候选、实际参与的对应关系、评分与发布决定。旧结果原地保留。前文关于静态存下全部原始竞争边和网格的描述只对应旧版。新记录只在匹配时使用这些中间量，重建时需要已登记前端和盲锚点。13 条已有真实轨迹的转码核查共 520 帧，预测体积减少 96.97%。正式实验按原有冻结条件执行，转码核查不增加正式样本。
+
+本次[调度接续](https://github.com/Strange-Noah/Camera-LiDAR-backfire/commit/8718fc78432dc9329ae775a6690b51f9cb3bbf77)替代旧提前调度。恢复和验收先核对 critical-v1.json、两把锁、critical.json 和 controller.json。旧状态查询只反映最初的主进程。另运行 [status_critical.py](status_critical.py) 取得新版各格式的常规批存储快照。核实失败记录、原始会话退役与同一清单的重试。不得将原 18 条第二批的未完成碎片或转码样本计入有效轨迹。预测全部冻结后再验收评分。

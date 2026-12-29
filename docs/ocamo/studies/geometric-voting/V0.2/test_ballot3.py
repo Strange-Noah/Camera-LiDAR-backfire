@@ -36,6 +36,16 @@ def test(tmp):
             assert not set(slim).intersection(['raw','traces','grid','old','expanded'])
             b=w.encode_record(slim);old=w.encode_record(z)
             rev=next(w.records(b));c.compare(z,rev);c.compare(next(w.records(old)),rev)
+            if z['t'] in (0,5,n-1):
+                import tier3_replay as restore
+                win=restore.window(rev,[l]*n,[pic]*n,anchor,'mock')
+                for arm,vv in z['states'].items():
+                    seq,peaks=restore.order(rev,arm)
+                    assert np.array_equal(seq,vv['rank']) and np.array_equal(peaks,vv['peaks'])
+                    if arm!='R':
+                        for idx in {vv['leader'],len(seq)-1}:
+                            details=restore.inspect_pose(rev,win,arm,idx)
+                            assert details['information'].shape==(3,3)
             out.append(b);legacy.append(old)
         new=b''.join(out);old=b''.join(legacy)
         assert c.audit(w.records(new),n)==c.audit(w.records(old),n)==8*n
