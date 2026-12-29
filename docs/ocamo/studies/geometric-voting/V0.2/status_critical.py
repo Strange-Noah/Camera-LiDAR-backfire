@@ -18,6 +18,12 @@ def inspect():
     lock=json.loads(g.get(root+'critical-v1.json','24be6bc3ff4a199b3fbb20ec3a03b75d642bcb2c319c39594cf5f6d3ebbde2d4'))
     old=json.loads(g.get(root+'continuation.json'))['modules']
     ensure(lock['base']==os.environ['OCAMO_REVISION'] and old!=lock['modules'],'revision')
+    fast=None
+    if g.exists(root+'throughput-v1.json'):
+        cfg=json.loads(g.get(root+'throughput-v1.json'))
+        ensure(cfg['cap']==4 and cfg['gate']==digest(g.get(root+'speed-gate-v1.json')),'gate')
+        fast=cfg['modules']
+        ensure(fast==json.loads(g.get(root+'speed-gate-v1.json'))['modules'],'speed version')
     def pages(**args):
         return g.s.get_paginator('list_objects_v2').paginate(Bucket=g.B,**args)
     tags=sorted(row['Prefix'].split('/')[-2] for page in pages(Prefix=g.base+'v02-s',Delimiter='/')
@@ -29,8 +35,8 @@ def inspect():
         b=g.get(p+'spec.json')
         spec=json.loads(b)
         ensure(spec['tag']==tag and spec['parent']==lock['base'] and spec['scope']=='run','scope')
-        mode='critical' if spec['modules']==lock['modules'] else 'original'
-        ensure(mode=='critical' or spec['modules']==old,'modules')
+        mode='speed' if fast and spec['modules']==fast else 'critical' if spec['modules']==lock['modules'] else 'original'
+        ensure(mode in ('critical','speed') or spec['modules']==old,'modules')
         expected=json.loads(g.get(p+'expected.json',spec['expected']))
         ids=set(expected['episodes'])
         journals={k[8:-5] for k in sizes if k.startswith('journal/') and k.endswith('.json')}
@@ -46,7 +52,7 @@ def inspect():
             return mode,v,None
         h=json.loads(g.get(p+'heartbeat.json')) if 'heartbeat.json' in sizes else {}
         return mode,v,(tag,mode,h.get('phase'),len(journals),len(ids),v['part_bytes'])
-    totals={'original':Counter(),'critical':Counter()}
+    totals={'original':Counter(),'critical':Counter(),'speed':Counter()}
     with ThreadPoolExecutor(4) as pool:
         for mode,v,open_row in pool.map(batch,tags):
             totals[mode].update(v)
