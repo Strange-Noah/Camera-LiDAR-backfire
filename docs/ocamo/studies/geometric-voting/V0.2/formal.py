@@ -226,6 +226,33 @@ def run_batch(tag,ids,meta,mtag,s,ftag,front_row):
         ensure(proof=={u:x['sha256'] for u,x in partials.items()},'partial replay')
     return recovered
 
+COVERAGE_RECEIPT='3a5c726eec9a5741b94cbf2245e573209192b952f496b66d60193166f0a32e5e'
+COVERAGE_REV='7457e1c3cf3ee3da534baf23e10488bf73b01907'
+def coverage(positive_sha):
+    from inventory_host import TAG,validate
+    p=g.ref(TAG)
+    ack=json.loads(g.get(p+'accepted.json'))
+    ensure(ack['retired'] and ack['provider']=='COMPLETE' and ack['revision']==COVERAGE_REV and
+           ack['receipt']==COVERAGE_RECEIPT and not g.exists(p+'temporary.grant'),'coverage closure')
+    r=json.loads(g.get(p+'receipt.json',COVERAGE_RECEIPT))
+    validate(r)
+    spec=json.loads(g.get(p+'spec.json',r['spec']))
+    ensure(spec['tag']==TAG and spec['scope']=='coverage' and spec['parent']==COVERAGE_REV and
+           r['positive']==positive_sha,'verified metadata preflight')
+    return r
+
+def match_coverage(proof,meta,plan):
+    pop=meta['population']
+    ensure(digest(enc(pop))==proof['population'] and digest(enc(plan))==proof['matrix'],'scene or matrix drift')
+    route={}
+    for archive,entry in meta['routes'].items():
+        for uid in entry['ids']:
+            ensure(uid not in route,'duplicate scene route')
+            route[uid]=archive
+    ensure(set(route)==set(pop) and digest(enc(route))==proof['routing'],'archive route drift')
+    ensure(sum(v['frames'] for v in pop.values())==proof['frames'] and
+           8*sum(v[-1] for v in plan.values())==proof['states'],'coverage size')
+
 def dispatch(suffix,positive_sha):
     ensure(re.fullmatch('[a-z0-9]{2,10}',suffix),'run suffix')
     ensure(re.fullmatch('[0-9a-f]{40}',os.environ['OCAMO_REVISION']),'revision')
@@ -234,11 +261,14 @@ def dispatch(suffix,positive_sha):
                 controller=digest(Path(__file__).read_bytes()),modules={k:digest(v.encode()) for k,v in g.modules().items()})
     root=g.ref('v02-plan-'+suffix)
     ensure(suffix=='d28a','study identity')
+    proof=coverage(positive_sha)
+    signed['coverage']=COVERAGE_RECEIPT
     for i in range(2):pressure_receipts(i)
     immutable(root+'registration.json',enc(signed))
     mtag='v02-meta-'+suffix
     meta=step(mtag,7200,lambda:metadata(positive_sha))
     pop=meta['population'];plan=matrix(pop)
+    match_coverage(proof,meta,plan)
     ensure(len(pop)==138 and len(plan)==meta['events']==10872,'size')
     ensure(len({v['log'] for v in pop.values() if v['split']=='extension'})==meta['new_logs'],'logs')
     for s in pop:

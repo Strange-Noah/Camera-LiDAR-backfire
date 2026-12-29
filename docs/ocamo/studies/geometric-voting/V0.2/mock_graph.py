@@ -34,6 +34,14 @@ def trial():
     for u,(s,c,j,n) in m.items():inputs[s]['tasks'][u]=CAM.index(c)
     routes={'01':dict(ids=list(pop),sha256=key('route'))}
     meta=dict(population=pop,events=len(m),inputs=inputs,new_logs=47,routes=routes)
+    proof=dict(population=digest(enc(pop)),matrix=digest(enc(m)),routing=digest(enc({s:'01' for s in pop})),
+               frames=138*40,states=10872*40*8)
+    f.match_coverage(proof,meta,m)
+    for modified in [dict(meta,routes={'02':routes['01']}),dict(meta,routes={**routes,'03':routes['01']}),
+                     dict(meta,population={**pop,'0':dict(pop['0'],frames=41)})]:
+        try:f.match_coverage(proof,modified,m)
+        except ValueError:continue
+        raise AssertionError('changed sample or route accepted')
     artifacts={};history={};submitted=set();finished=set();receipts={}
     def sign(k,w=False,interval='',sha=''):return [k,sha,interval]
     def verified(tag):return history[tag]
@@ -74,6 +82,7 @@ def trial():
                    'connect':lambda:None,'accepted':verified,'sign':sign}.items():
             e.enter_context(patch.object(g,k,v))
         e.enter_context(patch.object(f,'parts',lambda:{'01':dict(parts=[],sha256=key('test'))}))
+        e.enter_context(patch.object(f,'coverage',lambda sha:proof))
         e.enter_context(patch.object(f,'step',step))
         e.enter_context(patch.object(f,'pressure_receipts',demo))
         f.dispatch('d28a','1'*64)
