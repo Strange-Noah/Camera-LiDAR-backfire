@@ -113,13 +113,15 @@ def retry_reads(label,operation):
     for i in range(100):
         try:return operation()
         except Exception as exc:
-            if i==99 or not transient(exc):raise
+            if not transient(exc):raise
+            if i==99:raise RuntimeError('transport retry budget exhausted') from exc
             delay=min(300,15*2**min(i,5))
             print('WAIT_NETWORK',label,i+1,type(exc).__name__,delay,flush=True)
             time.sleep(delay)
 
 def step(tag,seconds,build):
     g.prefix=g.ref(tag);g.ttl=seconds+1500
+    print('STAGE',tag,int(time.time()),flush=True)
     sent=False
     while True:
         active=retry_reads(tag,lambda:g.inspect(tag,True))
@@ -341,5 +343,7 @@ def dispatch(suffix,positive_sha):
     immutable(root+'scoring.json',enc(scored))
     print('PREDICTIONS_AND_SCORES_PERSISTED',len(scored))
 if __name__=='__main__':
-    ensure(sys.platform!='darwin','independent non-Mac host required')
-    dispatch(*sys.argv[1:])
+    if sys.platform=='darwin':
+        import mac_d28a
+        mac_d28a.run(dispatch,retry_reads,sys.argv[1:])
+    else:dispatch(*sys.argv[1:])

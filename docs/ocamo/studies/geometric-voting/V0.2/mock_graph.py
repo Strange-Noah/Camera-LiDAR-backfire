@@ -42,6 +42,13 @@ def interrupted_readback():
         submit.assert_called_once()
 
 def trial():
+    import mac_d28a,tempfile
+    with tempfile.TemporaryDirectory() as d:
+        with open(d+'/test.lock','a') as a,open(d+'/test.lock','a') as b:
+            assert mac_d28a.exclusive(a) and not mac_d28a.exclusive(b)
+    try:mac_d28a.run(None,None,['other','0'*64])
+    except ValueError as exc:assert str(exc)=='d28a Mac scope'
+    else:raise AssertionError('wrong study accepted')
     check_registration()
     interrupted_readback()
     def row(i,g):
