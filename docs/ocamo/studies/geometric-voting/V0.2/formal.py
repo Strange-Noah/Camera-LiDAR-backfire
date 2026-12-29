@@ -92,7 +92,8 @@ def predict(meta,mtag,s,f_tag,front_row,ids):
     ensure(len(front_row)==7 and all(r['frames']==n for r in front_row),'front coverage')
     return dict(mode='run',n=n,anchors=input_ref(meta,mtag,s,'anchors'),
         front={str(k):g.sign(g.ref(f_tag)+f'front/{s}/{k}.bin',sha=v['blob']['sha256']) for k,v in enumerate(front_row)},
-        tasks=[dict(uid=u,camera=samples[u],out=g.out('episodes/'+u+'.bin'),journal=g.out('journal/'+u+'.json')) for u in ids])
+        tasks=[dict(uid=u,camera=samples[u],out=g.out('episodes/'+u+'.bin'),journal=g.out('journal/'+u+'.json'),
+                    pieces=[g.out('episodes/'+u+f'.bin.part{q:03d}') for q in range(48)]) for u in ids])
 def score(meta,mtag,s,lock):
     items=meta['inputs'][s]['tasks']
     return dict(mode='score',n=meta['population'][s]['frames'],truth=input_ref(meta,mtag,s,'truth'),
@@ -113,17 +114,40 @@ def capacity(stats):
     slow=max(max(r['wall'] for r in x['reports']) for x in stats)
     ensure(slow>0,'benchmark resources')
     return min(84,3*max(1,int(27000/(2.5*slow))))
+FIT_REV='aac4155bf10f5fc3eaac5926499ee68b2723248f'
+def pressure_receipts(i):
+    """Read the disjoint first-Fit sources and the independently replayed second Fit."""
+    import fit_resume as fit
+    def receipt(k):
+        t=fit.tag(k)
+        r=fit.prior(t,FIT_REV)
+        spec=json.loads(g.get(g.ref(t)+'spec.json'))
+        ensure(all(spec['modules'][k]==digest(v.encode()) for k,v in g.modules().items()
+                   if k not in ('selftest.py',)),'Fit worker version')
+        return r
+    name='pressure1' if i else 'patch0'
+    first=receipt(name)
+    part=fit.refs(fit.tag(name),first['reports'])
+    saved={} if i else fit.recovered()
+    sources={**saved,**part}
+    expected=fit.tasks(i)
+    ensure(set(part)==set(expected)-set(saved) and len(sources)==84,'disjoint Fit journal')
+    ensure(first['proof']=={u:x['sha256'] for u,x in part.items()},'pressure manifest')
+    ensure(first['inputs']==digest(enc({u:expected[u] for u in part})),'pressure anchors')
+    replay=receipt('audit'+str(i))
+    ensure(replay['inputs']==digest(enc(expected)) and replay['proof']=={u:x['sha256'] for u,x in sources.items()},'replay identities')
+    ensure(len(replay['reports'])==84 and all(sources[r['uid']]['trace']==r['trace'] for r in replay['reports']),'traces')
+    # Use measured decode, write and replay costs conservatively, never impute missing timing.
+    return sources,dict(inputs=replay['inputs'],proof=replay['proof'],reports=first['reports']+replay['reports'])
 def approved_reuse(meta,suffix):
-    """Only use the two compatible pressure sessions with independent full replay."""
+    ensure(suffix=='d28a','fixed study')
     checked={}
     for i in range(2):
-        p='v02-pressure%d-'%i+suffix
-        r=g.accepted(p);v=g.accepted('v02-replay%d-'%i+suffix)
-        ensure(r['proof']==v['proof'] and len(v['proof'])==84,'cross session')
-        match=[s for s,x in meta['inputs'].items() if set(x['tasks'])==set(v['proof'])]
+        loc,r=pressure_receipts(i)
+        match=[s for s,x in meta['inputs'].items() if set(x['tasks'])==set(r['proof'])]
         ensure(len(match)==1 and meta['population'][match[0]]['split']=='fit','fit only')
-        ensure(r['inputs']==v['inputs']==meta['inputs'][match[0]]['anchors']['sha256'],'anchor equality')
-        checked[match[0]]=(p,r)
+        ensure(r['inputs']==meta['inputs'][match[0]]['anchors']['sha256'],'anchor equality')
+        checked[match[0]]=(loc,r)
     ensure(len(checked)==2,'independent')
     return checked
 def recover(tag,ids,n):
@@ -149,10 +173,16 @@ def recover(tag,ids,n):
         raw=g.get(path);j=json.loads(raw)
         ensure(j['spec']==digest(enc(spec)) and j['uid']==u and j['states']==8*n,'partial journal')
         obj=p+'episodes/'+u+'.bin'
-        ensure(g.s.head_object(Bucket=g.B,Key=obj)['ContentLength']==j['bytes'],'partial object')
+        if 'parts' in j:
+            desc=json.loads(g.get(obj,j['index']['sha256']))
+            ensure(all(desc[z]==j[z] for z in ('bytes','parts','sha256')),'partial descriptor')
+            ensure(sum(x['bytes'] for x in j['parts'])==j['bytes'] and all(
+                g.s.head_object(Bucket=g.B,Key=obj+f'.part{i:03d}')['ContentLength']==p['bytes']
+                for i,p in enumerate(j['parts'])),'partial parts')
+        else:ensure(g.s.head_object(Bucket=g.B,Key=obj)['ContentLength']==j['bytes'],'partial object')
         # The child wrote its durable journal only after read-after-write and restore.
         # Full reverse-order independent GET is required a second time before scoring.
-        accepted[u]=dict(key=obj,sha256=j['sha256'],trace=j['trace'],journal=digest(raw))
+        accepted[u]=dict(key=obj,sha256=j['sha256'],trace=j['trace'],journal=digest(raw),**{k:j[k] for k in ('parts',) if k in j})
     immutable(p+'partial.json',enc(accepted))
     return accepted
 
@@ -175,7 +205,9 @@ def run_batch(tag,ids,meta,mtag,s,ftag,front_row):
             time.sleep(15*(2**attempt))
             continue
         ensure(set(report['proof'])==set(pending),'missing predictions')
-        recovered.update({u:dict(key=g.ref(current)+'episodes/'+u+'.bin',sha256=h) for u,h in report['proof'].items()})
+        layouts={v['uid']:v['parts'] for v in report.get('reports',[]) if 'parts' in v}
+        recovered.update({u:dict(key=g.ref(current)+'episodes/'+u+'.bin',sha256=h,
+                       **({'parts':layouts[u]} if u in layouts else {})) for u,h in report['proof'].items()})
         break
     ensure(set(recovered)==set(ids),'expired retry budget')
     # Scoring may see only validated data. Recover partial artifacts via a separate
@@ -187,7 +219,7 @@ def run_batch(tag,ids,meta,mtag,s,ftag,front_row):
             job['mode']='replay';job['resume']=True
             for t in job['tasks']:
                 prev=partials[t['uid']]
-                t.pop('out')
+                t.pop('out');t.pop('pieces',None)
                 t.update(trace=prev['trace'],blob=g.read(prev))
             return job
         proof=step(tag+'-check',40500,build)['proof']
@@ -201,7 +233,8 @@ def dispatch(suffix,positive_sha):
     signed=dict(revision=os.environ['OCAMO_REVISION'],positive_sha=positive_sha,registry=MANIFEST,abc=g.abc,
                 controller=digest(Path(__file__).read_bytes()),modules={k:digest(v.encode()) for k,v in g.modules().items()})
     root=g.ref('v02-plan-'+suffix)
-    for i in range(2):g.accepted('v02-replay%d-'%i+suffix)
+    ensure(suffix=='d28a','study identity')
+    for i in range(2):pressure_receipts(i)
     immutable(root+'registration.json',enc(signed))
     mtag='v02-meta-'+suffix
     meta=step(mtag,7200,lambda:metadata(positive_sha))
@@ -215,7 +248,8 @@ def dispatch(suffix,positive_sha):
     inventory={};lock={}
     def add(tag,r,expected):
         ensure(set(r['proof'])==set(expected) and not set(expected)&set(lock),'duplicate')
-        for u in expected:lock[u]=dict(key=g.ref(tag)+'episodes/'+u+'.bin',sha256=r['proof'][u])
+        ensure(set(tag)==set(expected) and all(tag[u]['sha256']==r['proof'][u] for u in expected),'reused digests')
+        lock.update(tag)
     for s,(p,r) in checked.items():add(p,r,meta['inputs'][s]['tasks'])
     def priority(s):return (['fit','inner','validation','extension'].index(pop[s]['split']),s)
     ordered=sorted(set(pop)-set(checked),key=priority)
@@ -247,4 +281,6 @@ def dispatch(suffix,positive_sha):
     ensure(set(scored)==set(plan),'scored')
     immutable(root+'scoring.json',enc(scored))
     print('PREDICTIONS_AND_SCORES_PERSISTED',len(scored))
-if __name__=='__main__':dispatch(*sys.argv[1:])
+if __name__=='__main__':
+    ensure(sys.platform!='darwin','independent non-Mac host required')
+    dispatch(*sys.argv[1:])

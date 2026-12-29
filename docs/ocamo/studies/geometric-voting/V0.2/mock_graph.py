@@ -43,6 +43,9 @@ def trial():
             history[f'v02-{mode}{i}-zz']=dict(inputs=v['anchors']['sha256'],reports=[dict(wall=200.) for u in v['tasks']],
                                          proof={u:key('verified',u) for u in v['tasks']})
         submitted.update(v['tasks'])
+    def demo(i):
+        v=history[f'v02-replay{i}-zz']
+        return {u:dict(key='mock/'+u,sha256=h) for u,h in v['proof'].items()},v
     def step(tag,seconds,build):
         g.prefix=g.ref(tag)
         if tag in receipts:return receipts[tag]
@@ -53,10 +56,11 @@ def trial():
         elif job['mode']=='run':
             ids={t['uid'] for t in job['tasks']}
             ensure(not ids&submitted and 'truth' not in job and len(ids)==len(job['tasks']),'unique')
+            ensure(all(len(t['pieces'])==48 for t in job['tasks']),'segmented outputs')
             submitted.update(ids)
             out=dict(proof={u:key('pred',u) for u in ids})
         else:
-            ensure(submitted==set(m) and g.ref('v02-plan-zz')+'predictions.json' in artifacts,'lock first')
+            ensure(submitted==set(m) and g.ref('v02-plan-d28a')+'predictions.json' in artifacts,'lock first')
             ensure(job['mode']=='score','scoring')
             ids={t['uid'] for t in job['tasks']}
             ensure(not ids&finished and set(job['prediction_lock'])==ids,'scoring duplicate')
@@ -71,10 +75,11 @@ def trial():
             e.enter_context(patch.object(g,k,v))
         e.enter_context(patch.object(f,'parts',lambda:{'01':dict(parts=[],sha256=key('test'))}))
         e.enter_context(patch.object(f,'step',step))
-        f.dispatch('zz','1'*64)
+        e.enter_context(patch.object(f,'pressure_receipts',demo))
+        f.dispatch('d28a','1'*64)
         ensure(len(finished)==len(submitted)==10872,'population')
         old=dict(artifacts);n=len(receipts)
-        f.dispatch('zz','1'*64)
+        f.dispatch('d28a','1'*64)
         assert artifacts==old and len(receipts)==n
         print('synthetic 138-scene scheduling and idempotent second traversal OK',len(finished))
 if __name__=='__main__':trial()
