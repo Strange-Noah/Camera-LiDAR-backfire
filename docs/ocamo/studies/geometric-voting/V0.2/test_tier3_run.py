@@ -8,7 +8,7 @@ from cloudio import digest,enc
 from panel import matrix
 from prepare_v import CAM
 
-def trial():
+def trial(cap=5):
     population={str(i):dict(split='fit' if i<18 else 'extension',frames=40) for i in range(138)}
     inputs={s:dict(index=int(s),tasks={},anchors=dict(sha256='a'*64),truth=dict(sha256='b'*64)) for s in population}
     plan=matrix(population)
@@ -36,7 +36,7 @@ def trial():
         return capacity[0],set(inflight)
     def submit(tag,job,seconds,execute):
         assert tag not in records and tag not in inflight and execute and p.g.prefix==p.g.ref(tag)
-        assert len(inflight)+capacity[0]<5
+        assert len(inflight)<cap and len(inflight)+capacity[0]<5
         assert tag not in (r.HEAD,r.FAILED)
         assert r.gate.fingerprint(p.g.modules())==(full if tag in a else lean)
         specs[p.g.ref(tag)+'spec.json']=enc(dict(tag=tag,parent=p.BASE,modules=full if tag in a else lean))
@@ -93,8 +93,6 @@ def trial():
                 continue
             assert r.FAILED+'-r1' in records and r.FAILED not in records
             assert attempt>0 and not inflight and len(records)==420 and len(files)==138
-            assert started==set(plan)==scored and peak[0]==5
-        print('SIMULATION ONLY: 4 -> 5 slots, original running + failed, live restart, 420 batches, 10872 unique IDs, second traversal OK')
+            assert started==set(plan)==scored and peak[0]==cap
+        print(f'SIMULATION ONLY: 4 -> {cap} slots, original running + failed, live restart, 420 batches, 10872 unique IDs, second traversal OK')
 if __name__=='__main__':trial()
-
-
