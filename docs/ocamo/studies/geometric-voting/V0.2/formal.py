@@ -1,7 +1,7 @@
 """Deterministic serial coordinator. Use a previously approved always-on control host.
 No account credentials or Kaggle API calls in science workers. No paid resources.
 """
-import os,sys,re,time,json,statistics
+import os,sys,re,time,json,statistics,subprocess
 from collections import Counter
 from itertools import islice
 from pathlib import Path
@@ -99,13 +99,42 @@ def score(meta,mtag,s,lock):
     return dict(mode='score',n=meta['population'][s]['frames'],truth=input_ref(meta,mtag,s,'truth'),
             prediction_lock={u:lock[u]['sha256'] for u in items},
             tasks=[dict(uid=u,blob=g.read(lock[u]),result=g.out('scores/'+u+'.json')) for u in sorted(items)])
+def transient(exc):
+    """Restrict automatic recovery to transport errors and provider status lookup."""
+    if isinstance(exc,(ConnectionError,TimeoutError,subprocess.TimeoutExpired)):return True
+    if isinstance(exc,ValueError) and str(exc)=='Kaggle status':return True
+    if type(exc).__module__.startswith('botocore.'):
+        if type(exc).__name__ in {'EndpointConnectionError','ReadTimeoutError','ConnectTimeoutError',
+                                  'ConnectionClosedError','ResponseStreamingError','HTTPClientError'}:return True
+        return getattr(exc,'response',{}).get('ResponseMetadata',{}).get('HTTPStatusCode') in (408,429,500,502,503,504)
+    return False
+
+def retry_reads(label,operation):
+    for i in range(100):
+        try:return operation()
+        except Exception as exc:
+            if i==99 or not transient(exc):raise
+            delay=min(300,15*2**min(i,5))
+            print('WAIT_NETWORK',label,i+1,type(exc).__name__,delay,flush=True)
+            time.sleep(delay)
+
 def step(tag,seconds,build):
     g.prefix=g.ref(tag);g.ttl=seconds+1500
+    sent=False
     while True:
-        active=g.inspect(tag,True)
-        if active:return g.accepted(tag)
-        if active is None:g.submit(tag,build(),seconds,True)
+        active=retry_reads(tag,lambda:g.inspect(tag,True))
+        if active:return retry_reads(tag,lambda:g.accepted(tag))
+        if active is None:
+            ensure(not sent,'missing claim after submission')
+            job=build()
+            # Only this call creates a provider job. Never retry the send itself.
+            sent=True
+            try:g.submit(tag,job,seconds,True)
+            except RuntimeError as exc:
+                if not str(exc).startswith('check exact remote slug before retry:'):raise
+                print('CONFIRM_EXISTING_ONLY',tag,flush=True)
         time.sleep(55)
+
 def batches(tasks,size):
     ordered=iter(sorted(tasks,key=lambda u:(tasks[u],u)))
     while batch:=list(islice(ordered,size)):yield batch

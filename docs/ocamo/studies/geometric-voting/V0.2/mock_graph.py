@@ -22,8 +22,28 @@ def check_registration():
         try:f.registered_K(broken,84)
         except ValueError:continue
         raise AssertionError('mismatched validation identity')
+def interrupted_readback():
+    tag='v02-meta-d28a'
+    with patch.object(f.time,'sleep'),patch.object(g,'accepted',return_value={'verified':True}), \
+         patch.object(g,'inspect',side_effect=[TimeoutError(),None,ValueError('Kaggle status'),False,True]), \
+         patch.object(g,'submit',side_effect=RuntimeError('check exact remote slug before retry: 1')) as submit:
+        assert f.step(tag,7200,dict)=={'verified':True}
+        submit.assert_called_once()
+    for error in (ValueError('terminal failure'),ValueError('readback'),ValueError('version')):
+        with patch.object(g,'inspect',side_effect=error),patch.object(g,'submit') as submit:
+            try:f.step(tag,7200,dict)
+            except ValueError as exc:assert exc is error
+            else:raise AssertionError('integrity failure ignored')
+            submit.assert_not_called()
+    with patch.object(f.time,'sleep'),patch.object(g,'inspect',side_effect=[None,None]),patch.object(g,'submit') as submit:
+        try:f.step(tag,7200,dict)
+        except ValueError as exc:assert str(exc)=='missing claim after submission'
+        else:raise AssertionError('lost claim accepted')
+        submit.assert_called_once()
+
 def trial():
     check_registration()
+    interrupted_readback()
     def row(i,g):
         return dict(release='trainval',approved_dev=True,log=str(i),frames=40,streams=7,split=g)
     base={str(i):row(i%10,'fit' if i<12 else 'inner' if i<14 else 'validation') for i in range(18)}
