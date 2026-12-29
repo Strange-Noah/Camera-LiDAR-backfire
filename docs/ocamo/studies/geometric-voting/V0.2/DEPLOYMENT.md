@@ -115,3 +115,9 @@
 本次只交接常驻补位程序。核查 `cpu-four.handoff.json`、`cpu-four.code.json`、`critical.json`、`controller.json`、`cpu-four.lock`、`ahead.lock` 和 `d28a.lock`。日志中原辅助程序收到一次 CPU_CAP_HANDOFF 后释放锁，旧进程的 TIER3_STOP 仅在身份、触发行及交接记录全部匹配并可见后续 CPU_FOUR_ACTIVE 与 TIER3_PUMP 时属于预期。其他异常仍按故障处理。主进程继续处理原在途批。恢复时以四会话入口及相同绑定启动，已有活动控制器则只核查，不重投。不要直接从旧的五会话入口恢复。
 
 北京时间 23:26，09 号归档自然结束，13 场前端的回执已接纳且临时授权已退役。该回执 SHA-256 为 `395a17f664a427103c42da07064d59f81041d1e5fdb367bd006455cd023154f3`。独立核对 Kaggle 和两轮连续调度记录，均为四个私有 CPU 会话。变更至该检查点没有新提交，五个原会话均未取消。三补四已通过模拟，现场尚未触发。
+
+### 北京时间 2026-12-30　四会话调度与求解器提速
+
+详见[四项 CPU 优化及实测](THROUGHPUT.md)。本次交接后的常驻入口为 [throughput.py](throughput.py)。它在四会话规则下核验 speed-gate-v1.json 和四条真实重放的回执，然后按 throughput-v1.json 仅对新任务切换代码。恢复时先读 speed.handoff.json、speed.code.json、throughput.code.json、critical.json 和 controller.json，核对三把锁、私有会话与 R2 已登记任务。已有活跃调度时只核查。旧版调度、交接脚本及验证任务都无需再次提交。
+
+[status_critical.py](status_critical.py) 分开统计普通预测中原格式、紧凑格式和优化格式的写入量。已写日志、通过批验收和全体冻结分开计算。评分继续使用原有紧凑格式读取程序，冻结前禁止访问评分端。
