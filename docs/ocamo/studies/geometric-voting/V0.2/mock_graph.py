@@ -41,7 +41,14 @@ def interrupted_readback():
         else:raise AssertionError('lost claim accepted')
         submit.assert_called_once()
 
-def trial():
+def trial(repair=False):
+    a={'x':dict(camera=0,anchor=dict(X=[0.0],packet=[1]),observation='a')}
+    assert not f.changed_inputs(a,a)
+    assert f.changed_inputs(a,{'x':dict(a['x'],anchor=dict(X=[1.e-16],packet=[1]))})==['x']
+    for b in [{'x':dict(a['x'],camera=1)}, {'x':dict(a['x'],anchor=dict(X=[0.0],packet=[2]))},{}]:
+        try:f.changed_inputs(a,b)
+        except ValueError:continue
+        raise AssertionError('mismatched identity or packet')
     import mac_d28a,tempfile
     with tempfile.TemporaryDirectory() as d:
         with open(d+'/test.lock','a') as a,open(d+'/test.lock','a') as b:
@@ -77,7 +84,14 @@ def trial():
         for mode in ('pressure','replay'):
             history[f'v02-{mode}{i}-zz']=dict(inputs=v['anchors']['sha256'],reports=[dict(wall=200.) for u in v['tasks']],
                                          proof={u:key('verified',u) for u in v['tasks']})
-        submitted.update(v['tasks'])
+        if repair:
+            v['anchors']['sha256']=key('formal',i)
+            submitted.update(sorted(v['tasks'])[(24,27)[i]:])
+        else:submitted.update(v['tasks'])
+    def correction(i,entry,old_hash):
+        assert repair and old_hash!=entry['anchors']['sha256']
+        return dict(index=i,ids=sorted(entry['tasks'])[:(24,27)[i]],tag='v02-front%d-d28a'%i,
+                    front=[dict(blob=dict(sha256=key('old',i,c)),frames=40) for c in range(7)])
     def demo(i):
         v=history[f'v02-replay{i}-zz']
         return {u:dict(key='mock/'+u,sha256=h) for u,h in v['proof'].items()},v
@@ -92,6 +106,10 @@ def trial():
             ids={t['uid'] for t in job['tasks']}
             ensure(not ids&submitted and 'truth' not in job and len(ids)==len(job['tasks']),'unique')
             ensure(all(len(t['pieces'])==48 for t in job['tasks']),'segmented outputs')
+            if 'fitfix' in tag:
+                i=int(tag.split('fitfix')[1][0])
+                assert len(ids)==(24,27)[i] and job['anchors'][1]==key('formal',i)
+                assert all(job['front'][str(c)][0]==g.ref('v02-front%d-d28a'%i)+'front/%d.bin'%c for c in range(7))
             submitted.update(ids)
             out=dict(proof={u:key('pred',u) for u in ids})
         else:
@@ -112,10 +130,11 @@ def trial():
         e.enter_context(patch.object(f,'coverage',lambda sha:proof))
         e.enter_context(patch.object(f,'step',step))
         e.enter_context(patch.object(f,'pressure_receipts',demo))
+        e.enter_context(patch.object(f,'resolve_fit',correction))
         f.dispatch('d28a','1'*64)
         ensure(len(finished)==len(submitted)==10872,'population')
         old=dict(artifacts);n=len(receipts)
         f.dispatch('d28a','1'*64)
         assert artifacts==old and len(receipts)==n
         print('synthetic 138-scene scheduling and idempotent second traversal OK',len(finished))
-if __name__=='__main__':trial()
+if __name__=='__main__':trial();trial(True)

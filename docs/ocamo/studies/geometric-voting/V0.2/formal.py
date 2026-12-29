@@ -90,8 +90,9 @@ def input_ref(meta,mtag,s,field):
 def predict(meta,mtag,s,f_tag,front_row,ids):
     samples=meta['inputs'][s]['tasks'];n=meta['population'][s]['frames']
     ensure(len(front_row)==7 and all(r['frames']==n for r in front_row),'front coverage')
+    directory='front/' if f_tag in ('v02-front0-d28a','v02-front1-d28a') else f'front/{s}/'
     return dict(mode='run',n=n,anchors=input_ref(meta,mtag,s,'anchors'),
-        front={str(k):g.sign(g.ref(f_tag)+f'front/{s}/{k}.bin',sha=v['blob']['sha256']) for k,v in enumerate(front_row)},
+        front={str(k):g.sign(g.ref(f_tag)+directory+f'{k}.bin',sha=v['blob']['sha256']) for k,v in enumerate(front_row)},
         tasks=[dict(uid=u,camera=samples[u],out=g.out('episodes/'+u+'.bin'),journal=g.out('journal/'+u+'.json'),
                     pieces=[g.out('episodes/'+u+f'.bin.part{q:03d}') for q in range(48)]) for u in ids])
 def score(meta,mtag,s,lock):
@@ -170,6 +171,58 @@ def pressure_receipts(i):
     ensure(len(replay['reports'])==84 and all(sources[r['uid']]['trace']==r['trace'] for r in replay['reports']),'traces')
     # Use measured decode, write and replay costs conservatively, never impute missing timing.
     return sources,dict(inputs=replay['inputs'],proof=replay['proof'],reports=first['reports']+replay['reports'])
+BASE_REV='e1976a37887e27a5e3a26a5794656b6671ff21f7'
+BASE_REG='eddaf9e5d4942575b5af333b279a2fd4d0856e0b1bef12af2d0722baeafeeaf1'
+META_SHA='01922e8c045149ee8ca312b1d3acfc1adcb57bb8f7f8577d5ec552f3fafaa52f'
+META_SPEC='006cc00870418d09f71fb1b03e59fd611bed41da6f6b1a685f5fcb4c08a75c5e'
+FIT_FORMAL=('35a10bc7bd11f09623c7cfbaf39176ee03ebf9a6f7ec42d22731f8fb3cd23a30',
+            'a0f248bb73997b6e673686a285c529d3d718634c26f79106eeeca4a4f3daf874')
+def continued_metadata(root,signed,mtag):
+    path=root+'registration.json'
+    if not g.exists(path) or g.get(path)==enc(signed):
+        immutable(path,enc(signed))
+        return step(mtag,7200,lambda:metadata(signed['positive_sha']))
+    old=json.loads(g.get(path,BASE_REG))
+    ensure(old['revision']==BASE_REV and all(old[k]==signed[k] for k in
+           ('positive_sha','registry','abc','modules','coverage')),'scientific revision changed')
+    p=g.ref(mtag)
+    ack=json.loads(g.get(p+'accepted.json'))
+    ensure(ack['revision']==BASE_REV and ack['provider']=='COMPLETE' and ack['retired'] and
+           ack['receipt']==META_SHA and not g.exists(p+'temporary.grant'),'old metadata not closed')
+    spec=json.loads(g.get(p+'spec.json',META_SPEC))
+    ensure(spec['tag']==mtag and spec['parent']==BASE_REV and spec['modules']==signed['modules'],'metadata version')
+    meta=json.loads(g.get(p+'receipt.json',META_SHA))
+    ensure(meta['spec']==META_SPEC,'metadata receipt binding')
+    immutable(root+'continuation.json',enc(dict(signed,previous=BASE_REG,metadata=META_SHA)))
+    return meta
+
+def changed_inputs(original,current):
+    ensure(set(original)==set(current),'Fit input keys')
+    repair=[]
+    for uid,row in original.items():
+        other=current[uid]
+        if enc(row)==enc(other):continue
+        # Reject identity or packet drift. Any matrix difference requires a new prediction.
+        candidate=dict(row,anchor=dict(row['anchor'],X=other['anchor']['X']))
+        ensure(enc(candidate)==enc(other),'Fit input outside X changed')
+        repair.append(uid)
+    return sorted(repair)
+
+def resolve_fit(i,entry,old_hash):
+    import fit_resume as fit
+    expected=fit.tasks(i)
+    ensure(digest(enc(expected))==old_hash,'original Fit input')
+    ensure(entry['anchors']['sha256']==FIT_FORMAL[i],'unexpected formal anchors')
+    path=g.ref('v02-meta-d28a')+'input/%d/anchors.json'%entry['index']
+    actual=json.loads(g.get(path,FIT_FORMAL[i]))
+    ensure(digest(enc(actual))==FIT_FORMAL[i],'canonical anchors')
+    repair=changed_inputs(expected,actual)
+    ensure(len(repair)==(24,27)[i],'changed Fit count')
+    tag='v02-front%d-d28a'%i
+    front=fit.prior(tag,FIT_REV if i else fit.BASE)
+    ensure(front['old_compared'] and len(front['blobs'])==7 and all(v['count']==40 for v in front['blobs']),'Fit cache')
+    return dict(index=i,ids=repair,tag=tag,front=[dict(blob=x['blob'],frames=40) for x in front['blobs']])
+
 def approved_reuse(meta,suffix):
     ensure(suffix=='d28a','fixed study')
     checked={}
@@ -177,7 +230,11 @@ def approved_reuse(meta,suffix):
         loc,r=pressure_receipts(i)
         match=[s for s,x in meta['inputs'].items() if set(x['tasks'])==set(r['proof'])]
         ensure(len(match)==1 and meta['population'][match[0]]['split']=='fit','fit only')
-        ensure(r['inputs']==meta['inputs'][match[0]]['anchors']['sha256'],'anchor equality')
+        entry=meta['inputs'][match[0]]
+        if r['inputs']!=entry['anchors']['sha256']:
+            change=resolve_fit(i,entry,r['inputs'])
+            loc={u:v for u,v in loc.items() if u not in change['ids']}
+            r=dict(r,proof={u:r['proof'][u] for u in loc},repair=change)
         checked[match[0]]=(loc,r)
     ensure(len(checked)==2,'independent')
     return checked
@@ -295,9 +352,8 @@ def dispatch(suffix,positive_sha):
     proof=coverage(positive_sha)
     signed['coverage']=COVERAGE_RECEIPT
     for i in range(2):pressure_receipts(i)
-    immutable(root+'registration.json',enc(signed))
     mtag='v02-meta-'+suffix
-    meta=step(mtag,7200,lambda:metadata(positive_sha))
+    meta=continued_metadata(root,signed,mtag)
     pop=meta['population'];plan=matrix(pop)
     match_coverage(proof,meta,plan)
     ensure(len(pop)==138 and len(plan)==meta['events']==10872,'size')
@@ -311,11 +367,24 @@ def dispatch(suffix,positive_sha):
         ensure(set(r['proof'])==set(expected) and not set(expected)&set(lock),'duplicate')
         ensure(set(tag)==set(expected) and all(tag[u]['sha256']==r['proof'][u] for u in expected),'reused digests')
         lock.update(tag)
-    for s,(p,r) in checked.items():add(p,r,meta['inputs'][s]['tasks'])
+    fixes={}
+    for s,(p,r) in checked.items():
+        pending=r.get('repair',{}).get('ids',[])
+        add(p,r,set(meta['inputs'][s]['tasks'])-set(pending))
+        if pending:fixes[s]=r['repair']
     def priority(s):return (['fit','inner','validation','extension'].index(pop[s]['split']),s)
     ordered=sorted(set(pop)-set(checked),key=priority)
     immutable(root+'matrix.json',enc(dict(task_hash=digest(enc(plan)),frames=sum(v[-1] for v in plan.values()),
           scenes=len(pop),logs=meta['new_logs'],batch=size,order=ordered,admission=positive_sha)))
+    if fixes:
+        immutable(root+'fit-partition.json',enc({s:dict(reuse=sorted(checked[s][0]),recompute=v['ids'],
+                  formal_inputs=meta['inputs'][s]['anchors']['sha256'],fit_inputs=checked[s][1]['inputs']) for s,v in fixes.items()}))
+        for s,v in fixes.items():
+            ids=v['ids']
+            ensure(0<len(ids)<=size and not set(ids)&set(lock),'Fit repair bounds')
+            tag='v02-fitfix%d-'%v['index']+suffix
+            lock.update(run_batch(tag,ids,meta,mtag,s,v['tag'],v['front']))
+            immutable(root+'fit-final-%d.json'%v['index'],enc({u:lock[u] for u in meta['inputs'][s]['tasks']}))
     for i,s in enumerate(ordered):
         if s not in inventory:
             part,=[k for k,v in meta['routes'].items() if s in v['ids']]
