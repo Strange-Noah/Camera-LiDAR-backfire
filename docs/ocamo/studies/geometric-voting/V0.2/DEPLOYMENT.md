@@ -121,3 +121,7 @@
 详见[四项 CPU 优化及实测](THROUGHPUT.md)。本次交接后的常驻入口为 [throughput.py](throughput.py)。它在四会话规则下核验 speed-gate-v1.json 和四条真实重放的回执，然后按 throughput-v1.json 仅对新任务切换代码。恢复时先读 speed.handoff.json、speed.code.json、throughput.code.json、critical.json 和 controller.json，核对三把锁、私有会话与 R2 已登记任务。已有活跃调度时只核查。旧版调度、交接脚本及验证任务都无需再次提交。
 
 [status_critical.py](status_critical.py) 分开统计普通预测中原格式、紧凑格式和优化格式的写入量。已写日志、通过批验收和全体冻结分开计算。评分继续使用原有紧凑格式读取程序，冻结前禁止访问评分端。
+
+### 北京时间 2026-12-30　五会话恢复及回放容错
+
+当前常驻入口为 [resume_five.py](resume_five.py)，详见[五会话恢复与回放验收](FIVE_RECOVERY.md)。新调度器持有原三把独占锁，五会话计划接续已核对的四会话历史版本。恢复只接手原有 d28a 工作，不重投同名任务。回放恢复要把原始日志、重试日志和完整逆序读回证明合并核对。优先检查 five-v1.json、replay-v1/ 及服务商终态，尤其核对首批合并证明、TASK_BLOCKED、UNRESOLVED、FIVE_STOP。使用既定的预测全体冻结和评分规则。
