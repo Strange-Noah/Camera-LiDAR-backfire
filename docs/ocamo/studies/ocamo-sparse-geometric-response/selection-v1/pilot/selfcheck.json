@@ -1,0 +1,64 @@
+{
+  "code": {
+    "check_design.py": "2f21b78b5914c1ba87412be77c978053b6098a7f64087de05d2cb516be624763",
+    "diagnostic.py": "3f9a16466d4804971f2ee18fd05c3ea574949159372f4eb957441ac47ba67f7f",
+    "inputs.py": "2d6bd0fb454cbcfb9fd9e5b652f69c511b57494374a80f39db0ff99361ae7974",
+    "original.py": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b",
+    "run.py": "e719a60587e9da9521a4a73578bae9078a2f9e4ab367b1d8eacd71a3e1f0a5cc"
+  },
+  "kind": "synthetic_only",
+  "non_timing_outputs_equal": true,
+  "opencv": "4.13.0",
+  "packages": {
+    "Py-BOBYQA": "1.5.0",
+    "clarabel": "0.11.1",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "python": "3.12.16",
+  "tests": {
+    "bad_digest_rejected": true,
+    "checks": "passed",
+    "expired_grant_rejected": true,
+    "fake_restore": true,
+    "first_checkpoint_preserved": true,
+    "hidden_truth_and_future_frames_changed": true,
+    "integrity": "passed",
+    "order_rejected": true,
+    "population_rejected": true,
+    "positive_and_infeasible": true,
+    "tamper_rejected": true
+  },
+  "verified_runs": [
+    {
+      "digest": "a251987a47c521ec1d8ac365e521ad18a8ae21e46a6bed7d9c3cbbef8aeceafd",
+      "formal": false,
+      "frames": 6,
+      "integrity": "passed",
+      "lp_attempted": 26,
+      "lp_failure": {
+        "lp_2": 14
+      },
+      "lp_ok": 12,
+      "qp_attempted": 19,
+      "qp_ok": 19,
+      "solver_calls": 144,
+      "source": "synthetic"
+    },
+    {
+      "digest": "958638fabe6aafe2f7d4e9d1f045f115848538e0988279c6923285875cc5534b",
+      "formal": false,
+      "frames": 6,
+      "integrity": "passed",
+      "lp_attempted": 26,
+      "lp_failure": {
+        "lp_2": 14
+      },
+      "lp_ok": 12,
+      "qp_attempted": 19,
+      "qp_ok": 19,
+      "solver_calls": 144,
+      "source": "synthetic"
+    }
+  ]
+}

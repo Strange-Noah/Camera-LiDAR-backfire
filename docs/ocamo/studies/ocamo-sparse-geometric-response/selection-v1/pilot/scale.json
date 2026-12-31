@@ -1,0 +1,21 @@
+{
+  "events_per_track": 14,
+  "extra_qp_relax": 1944,
+  "logical_before_disjoint_cache_and_failures": true,
+  "lp_terms": {
+    "centers": 5364,
+    "full_GT": 20160,
+    "group_GT": 40320,
+    "group_cross_self": 80640,
+    "history_and_current": 12600
+  },
+  "lp_total": 159084,
+  "per_instance_trajectories": 1056,
+  "reference_cpu_hours_if_every_frame_took_budget": 53.31807700266667,
+  "seconds_per_frame_reference": 0.174775165,
+  "static_pose_pairs": 29252160,
+  "static_states": 20160,
+  "timed_frames": 1098240,
+  "timed_instances": 26,
+  "track_frames": 1440
+}
