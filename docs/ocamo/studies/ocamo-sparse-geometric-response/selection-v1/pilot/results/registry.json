@@ -1,0 +1,283 @@
+{
+  "access": "Private results, source registration and inputs require existing OCaMo access and underlying dataset permissions. Paths relative to prefix unless absolute object key given.",
+  "binding": "Single logical CPU affinity. 128 OS threads in a process snapshot. No per-thread CPU profile.",
+  "bucket": "ocamo-research",
+  "controller_boto3": "1.45.8",
+  "controller_python": "3.15.2",
+  "experiment": "sgr-v1-72-b3126ed-01",
+  "freeze": "9c5a043ef9c78b39e3541c0fe28cda9d5daff360a6dd25969ac595069c9c7581",
+  "objects": {
+    "created.json": {
+      "bytes": 402,
+      "sha256": "5a0628414cfb499ababaae9092eac27f7fef0e6304ebeda0992a7614eb16c3a3"
+    },
+    "done.json": {
+      "bytes": 4257,
+      "sha256": "479b3d38c4d327da6e30e6d77efea11b0f815ae8723509a12bc3e05c4edaf240"
+    },
+    "environment.txt": {
+      "bytes": 240,
+      "sha256": "3470792817d43694b235452e3359d3caec7b87d5c836482ea1fd7bb9b29b3d57"
+    },
+    "evidence/billing-first.json": {
+      "bytes": 64,
+      "sha256": "4d75665ebfd38fed571ebfd445cec4513af637a48981d976da5827f8144a0a85"
+    },
+    "evidence/controller.jsonl": {
+      "bytes": 1584,
+      "sha256": "6a5c1057e6459abeb7cb86303260058fcd3befb6140e94988ce8279272f9228d"
+    },
+    "evidence/linux-sample.json": {
+      "bytes": 566,
+      "sha256": "388424a21ff998c1d002ec3ddaa9a23ee82a67da6f2fb37e84bcbb53b8fcdf7f"
+    },
+    "evidence/wheels.json": {
+      "bytes": 1502,
+      "sha256": "77bfe6c73d8dfb24d93de04d030d86bda7de0b2ef312b8c60e72c56bb0cb9181"
+    },
+    "host-readback.json": {
+      "bytes": 1825,
+      "sha256": "f59c7663af7f0564bd4d672132739f55bc6993e7850ead5664bea9beb882a923"
+    },
+    "lease.json": {
+      "bytes": 123,
+      "sha256": "78420780d5a5019a7a2d1d05d503eee395962abf74156b4f835b622159233d22"
+    },
+    "private-log.json": {
+      "bytes": 6262,
+      "sha256": "3a467182bc2e92fbf071d2ebd7211e6f1e73e9203817bdd6dc62ee3a14512620"
+    },
+    "real/blind0.json": {
+      "bytes": 972,
+      "sha256": "5abec3f59ad468934dc9270dbcd60752973d91af8b8b52392251c8ec021f9b29"
+    },
+    "real/blind1.json": {
+      "bytes": 989,
+      "sha256": "c7c6b225b5b27ed192a15a8319d757a0c487b88d9f4321427475f1a131b1fab6"
+    },
+    "real/blind2.json": {
+      "bytes": 991,
+      "sha256": "31814b2490169e37183437cd3c6b89fad230982422404f916b2c8aaabbb06690"
+    },
+    "real/blind3.json": {
+      "bytes": 989,
+      "sha256": "6b807cc44eea6ad20ceed4943dff3ac2a8bee566b0f308b8a91c174c0a155a3e"
+    },
+    "real/blind4.json": {
+      "bytes": 991,
+      "sha256": "4a08f55f8bfbc390b9deef852b053e890082611120351e007a62a3f73bc6f282"
+    },
+    "real/blind5.json": {
+      "bytes": 985,
+      "sha256": "46e0329f15eab47b621e58784a3f81889bf4d0119443a6028fa232f10a3127c2"
+    },
+    "real/complete.json": {
+      "bytes": 713,
+      "sha256": "a804435d88ee28b7d275a5daf16b6c46060fe0834a4e8a2b8f76c5dfb3b7b157"
+    },
+    "real/offline.json": {
+      "bytes": 24460,
+      "sha256": "01926dfe31c6c39fc4e0607c1e3acde65f24c9ca88c4997eb2419e7039f957ff"
+    },
+    "real/start.json": {
+      "bytes": 861,
+      "sha256": "67e28bd978da344dacc4f742409dc93b4527d9b575b1a63255bdd6d9dd19471a"
+    },
+    "released.json": {
+      "bytes": 259,
+      "sha256": "3d69be4b26965fc7df7e718c050deb2087cc2946dea61ef65a756615334a07d1"
+    },
+    "source.json": {
+      "bytes": 105325,
+      "sha256": "25112bfd4ea0e7023d987ccfffce9fca06b5c8c34e91018b7fd03be10cca9c17"
+    },
+    "spec.json": {
+      "bytes": 5001,
+      "sha256": "9c5a043ef9c78b39e3541c0fe28cda9d5daff360a6dd25969ac595069c9c7581"
+    },
+    "state.json": {
+      "bytes": 4257,
+      "sha256": "479b3d38c4d327da6e30e6d77efea11b0f815ae8723509a12bc3e05c4edaf240"
+    },
+    "synthetic.json": {
+      "bytes": 22923,
+      "sha256": "8feaf2d1c9190680a243344148c704ee292fcf9b0e16549b211b84b93575ba71"
+    },
+    "timings.json": {
+      "bytes": 3166,
+      "sha256": "7d256e72b782d34eee39e9c3ca19d00fa8d3bd091a5d20d560f69b45339ffd6b"
+    }
+  },
+  "prefix": "projects/ocamo/sparse-geometric-response/selection-v1/pilot/sgr-v1-72-b3126ed-01/",
+  "recovery": "Run recover.py with the existing R2 profile in the published results folder. SHA-256 identifies content. See RECOVERY.md.",
+  "registration": {
+    "bytes": 4023369,
+    "inputs": {
+      "geometry": {
+        "bytes": 91471,
+        "sha256": "d342de3bc690fefe0a99c5133c8d5bd8bdcc47694a67563e44ed27501411ef33"
+      },
+      "im0": {
+        "bytes": 137735,
+        "sha256": "4c3f4b3e451402d8f0e11aa2bb5a9a9754af437cde98fdce65ddda2da7921ce4"
+      },
+      "im1": {
+        "bytes": 145105,
+        "sha256": "41aefc7042f9d35c8e63215c0a927a14a27f5d24e03e79ca6db28d1ab661783b"
+      },
+      "im2": {
+        "bytes": 148783,
+        "sha256": "e15182c3fcf7d15f320719dd46184c71bf5dd3b9563843d67e7f1133132e3c26"
+      },
+      "im3": {
+        "bytes": 152106,
+        "sha256": "9fd98ce47ebf5d6d0e41462c8699f5ef713ecec6606062c7c2b6aec28276e5dc"
+      },
+      "im4": {
+        "bytes": 152065,
+        "sha256": "6a1104cd866d379dc2f091cb2cb308f98948cf36b56cae55a9f4aa6e9f223eda"
+      },
+      "im5": {
+        "bytes": 155550,
+        "sha256": "762e629e29276b8face87151564c61cdb391f2fcdae615e4209c4b5246f9700c"
+      },
+      "x0": {
+        "bytes": 6285383,
+        "sha256": "36f02b4656941a20f3a42624643deafd69859d60019ef736db8569aa569f4419"
+      },
+      "x1": {
+        "bytes": 6652409,
+        "sha256": "515a031264489166f057423e9dae775730ab81e8791bb8b8444d586ea39da7cb"
+      },
+      "x2": {
+        "bytes": 6114826,
+        "sha256": "f94e9afc0b1693c6a5b6d77d094fb6d3ddd29932968c63ce5ccb96b7c5e5edef"
+      },
+      "x3": {
+        "bytes": 6796664,
+        "sha256": "bdbaaf127d356f3bc854e346c05b728dd5bde3d20acd0ff9a56b4f8b731aea58"
+      },
+      "x4": {
+        "bytes": 6489418,
+        "sha256": "31ddd857710d01b6552ef9e8eec0f91efc19201d0b9e216453419ec359093226"
+      },
+      "x5": {
+        "bytes": 6520536,
+        "sha256": "983a70fa3cd038977ad7b84ec47270cef3db1cda85dcc4006bd0f8713569e655"
+      }
+    },
+    "key": "projects/ocamo/sparse-geometric-response/ABC-v1.1/REGISTRATION_6ea8cb8933a1.json",
+    "sha256": "6ea8cb8933a1ae7985036c8e6bfa8f61c36c856dc9f32d74b783fee9b3c00e31"
+  },
+  "release": {
+    "absent_at": 1798752937.5171452,
+    "absent_by_id_and_name": true,
+    "by_id": 404,
+    "checked_at": 1798752937.773511,
+    "grant_bundle_absent": true,
+    "grant_expiry": 1798754107,
+    "mounts": 0,
+    "no_repeat": true,
+    "scheduled": false,
+    "seconds_to_absence": 150.51714515686035,
+    "t0": 1798752787
+  },
+  "review_archive": {
+    "bytes": 43042,
+    "file": "delivery/review-7bc88d3fb35c3fb6.zip",
+    "sha256": "7bc88d3fb35c3fb63517b3e79fc0b7c23e82425dedf983a0f060fc4ae4e8738b"
+  },
+  "review_files": {
+    "BUDGET.md": {
+      "bytes": 5769,
+      "sha256": "0ddccb45acd87809e6a7dabc8af69bbeeb040e0cf67123e2c9eff6b7a185a275"
+    },
+    "README.md": {
+      "bytes": 9198,
+      "sha256": "78084e73b812f601a27fbdac61d3e13c8e649db831aaa3699dbd85b3f5448434"
+    },
+    "RECOVERY.md": {
+      "bytes": 4271,
+      "sha256": "32365ccf3235b6ed3ce2ca0aa17e0cb819a8713e9630e07f61b2dbe85480f880"
+    },
+    "environment.txt": {
+      "bytes": 240,
+      "sha256": "3470792817d43694b235452e3359d3caec7b87d5c836482ea1fd7bb9b29b3d57"
+    },
+    "estimate.json": {
+      "bytes": 9392,
+      "sha256": "7c8f01887099a26d56d0b29292d2677425faaf174a701243ac8b67b1c2b44852"
+    },
+    "figure.py": {
+      "bytes": 3309,
+      "sha256": "10edbe6701e30bcd415c8428da55f6d468c269708282fe0819a2b6df49af5dee"
+    },
+    "forecast.py": {
+      "bytes": 4658,
+      "sha256": "51b6360effd967bb9b7c88904c4d56efc08683e966d548ee5ac4526ca2b48238"
+    },
+    "limit-highs-threads.patch": {
+      "bytes": 518,
+      "sha256": "962002670cd9678520b55330371558bf56c59cef82fe4c0263658dfb6311323d"
+    },
+    "ops/boot.py": {
+      "bytes": 803,
+      "sha256": "75a553d022e3cffd2c8eeb0629b1eae479baa160426c640a58794a279366c3e8"
+    },
+    "ops/check_release.py": {
+      "bytes": 1358,
+      "sha256": "b2e8236b661802d9f4d4d5e45cd8b30cddc444e7ca4c0ae192510126044165a1"
+    },
+    "ops/control.py": {
+      "bytes": 4684,
+      "sha256": "c464c152d6f07d3d73e54ef6758cea4c9704e8d81e01debecbd8c42f0fe8d8d6"
+    },
+    "ops/driver.py": {
+      "bytes": 10378,
+      "sha256": "236561d15e060cf1f1f89a207f4eb540e15742717a0d086d81ab8a4d30be689b"
+    },
+    "ops/guard.py": {
+      "bytes": 2511,
+      "sha256": "f662962194e8095e7a9987925e1f89deff47033c342b575d22e1dbda399a4e85"
+    },
+    "ops/reduce.py": {
+      "bytes": 7158,
+      "sha256": "738fec0c7b0b1a4a889fedc1a2ad0d769699f989aefd0320d4188ee2c3072514"
+    },
+    "ops/sitecustomize.py": {
+      "bytes": 1412,
+      "sha256": "15bc3d3b63619fb3c439ce500fca2e7c7414a8f56b4e9e7ab4f12073498e18b8"
+    },
+    "ops/worker.py": {
+      "bytes": 6562,
+      "sha256": "85297a6ddc97d2859090d4f2e25302af668e409f8e77799377de172d541369e7"
+    },
+    "process-sample.json": {
+      "bytes": 566,
+      "sha256": "388424a21ff998c1d002ec3ddaa9a23ee82a67da6f2fb37e84bcbb53b8fcdf7f"
+    },
+    "recover.py": {
+      "bytes": 4231,
+      "sha256": "b5bc4a72496b2531322e3b7008dc8f1aafd8890a5d23c4aaeeccd9c6011d595d"
+    },
+    "scale.json": {
+      "bytes": 571,
+      "sha256": "cfd9aef4969499b014c4710e1e49e56c6feb27adb7d63487021f25a65ffa2396"
+    },
+    "source-manifest.json": {
+      "bytes": 2575,
+      "sha256": "e24c6d1bae48c02f41666290803961aef4b0d5c1d28de8bbc9816b3e428401cd"
+    },
+    "timing.json": {
+      "bytes": 11763,
+      "sha256": "d7af7f236f7d47f7556f901d3623be53a126cd023f86cd3bebe5b8cb90772af2"
+    },
+    "timing.svg": {
+      "bytes": 10096,
+      "sha256": "17bb4688b14097382c6a6bd83ec45ceb12639de25d23b70cbec9c3a6f769ed6d"
+    }
+  },
+  "scope": "One CPU engineering pilot, Train-inner 72 first six. Historical Test sealed. No formal evaluation.",
+  "source": "b3126edd098b2f630b97996c5c0d97db8a320096",
+  "version": 1
+}

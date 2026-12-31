@@ -1,0 +1,15 @@
+{
+  "sampling_utc_minute": "2026-12-31T21:35Z",
+  "phase": "after six blind records, during offline processing",
+  "source": "RunPod v2 exec, Linux /proc for the real Python process",
+  "state": "R",
+  "VmHWM_kib": 279748,
+  "VmRSS_kib": 279748,
+  "threads": 128,
+  "allowed_logical_cpus": 1,
+  "user_ticks": 7664,
+  "system_ticks": 74,
+  "child_wait4_peak_kib": 277628,
+  "per_thread_sample": "not available after termination",
+  "limitation": "Thread count is not active parallelism. Unknown worker thread origin. One-CPU affinity and CPU seconds are verified."
+}

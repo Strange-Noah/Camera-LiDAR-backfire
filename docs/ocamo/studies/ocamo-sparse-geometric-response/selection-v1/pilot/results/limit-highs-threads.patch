@@ -1,0 +1,11 @@
+--- a/pilot/diagnostic.py
++++ b/pilot/diagnostic.py
+@@ -47,7 +47,7 @@
+     z = np.zeros(M.shape[0])
+     t_lp=perf_counter()
+     lp = linprog(np.r_[np.zeros(m),-1.],M,z,eq,[1.],bounds=[(0.,4.)]*m+[(None,None)],
+-                 method='highs',options=dict(primal_feasibility_tolerance=1e-9,
++                 method='highs',options=dict(threads=1,primal_feasibility_tolerance=1e-9,
+                                              dual_feasibility_tolerance=1e-9))
+     lp_s=perf_counter()-t_lp
+     if not lp.success:

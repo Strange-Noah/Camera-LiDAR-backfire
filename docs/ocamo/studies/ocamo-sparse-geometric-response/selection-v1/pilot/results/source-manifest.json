@@ -1,0 +1,72 @@
+{
+  "check_design.py": {
+    "bytes": 8053,
+    "git": "3319332db395770c6e06581464c005b0dacd6ce4",
+    "sha256": "2f21b78b5914c1ba87412be77c978053b6098a7f64087de05d2cb516be624763"
+  },
+  "original.py": {
+    "bytes": 10730,
+    "git": "08ee3297e20800f3121e7372af5a21afbf9c60b7",
+    "sha256": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b"
+  },
+  "pilot/README.md": {
+    "bytes": 5566,
+    "git": "3d43d1287331162d7e76de6884477407d6c1fd74",
+    "sha256": "74c36d756b32afbd20c35dde6ba38bdcf5dfb45f15c069627d0958f6e04a4b67"
+  },
+  "pilot/RUNPOD.md": {
+    "bytes": 5593,
+    "git": "a82692bee09fb2c07be99e8490f47d2b9f9c3e26",
+    "sha256": "6c6182ea20c5431c37134e52796e7f92601bb57175b01f256da8fb3714ac0c88"
+  },
+  "pilot/diagnostic.py": {
+    "bytes": 5598,
+    "git": "96f7d898b86766ffa8660dc559b587d34df43436",
+    "sha256": "3f9a16466d4804971f2ee18fd05c3ea574949159372f4eb957441ac47ba67f7f"
+  },
+  "pilot/inputs.py": {
+    "bytes": 5691,
+    "git": "967c58af38b0fa8690fca93626bcf2e9adee4d1f",
+    "sha256": "2d6bd0fb454cbcfb9fd9e5b652f69c511b57494374a80f39db0ff99361ae7974"
+  },
+  "pilot/readback.py": {
+    "bytes": 3735,
+    "git": "9c1e37e139617f847aaab2fee723cec8b0d4316d",
+    "sha256": "f32d99f3a22f66491b3cc77e6425efd45d772b216309bfb03c78a3c7f95bc833"
+  },
+  "pilot/repeat.py": {
+    "bytes": 1477,
+    "git": "711aa7b8484faafe579f58d6d66f40deb796fe2f",
+    "sha256": "6d4290702f57ae0530f4465e7856ad194b2d2221c5b123b99e7a8c24bea9d896"
+  },
+  "pilot/requirements.txt": {
+    "bytes": 130,
+    "git": "2277ac902980d15d210770bc8f2a8617a38852b6",
+    "sha256": "25f889486db24d59fbb7c14bf8aa994a8eaba6d54922e9889601ba664d5b9a77"
+  },
+  "pilot/run.py": {
+    "bytes": 11140,
+    "git": "4382ed998fce054283f78e02810af8738a32f2f9",
+    "sha256": "e719a60587e9da9521a4a73578bae9078a2f9e4ab367b1d8eacd71a3e1f0a5cc"
+  },
+  "pilot/scale.json": {
+    "bytes": 571,
+    "git": "c4274a7ad16dc09acefb6024779b504c3d0bb8db",
+    "sha256": "cfd9aef4969499b014c4710e1e49e56c6feb27adb7d63487021f25a65ffa2396"
+  },
+  "pilot/scale.py": {
+    "bytes": 1603,
+    "git": "dd7e1dae8995bbf5b0dd12fd65a76ca368da8e06",
+    "sha256": "e686ba09417b5c0d50cdae227c06e06b8565515268116499c93a7ed6cd7fe5cb"
+  },
+  "pilot/selfcheck.json": {
+    "bytes": 1812,
+    "git": "56dd41ef68f93f64faf38e1e35a7b985318d9423",
+    "sha256": "98de0bbc9fcd402fac71ebeaf191b9c7868ad37c4f4b47973635f5752cc73e36"
+  },
+  "pilot/tests.py": {
+    "bytes": 3845,
+    "git": "5bd374a4ad1edc0840e4fc4b0c70440f6af35cac",
+    "sha256": "5d3ca2b03e1b5c98c5fed2749437ba3dd6d96e2fcd8e62df62c9c270488564ee"
+  }
+}
