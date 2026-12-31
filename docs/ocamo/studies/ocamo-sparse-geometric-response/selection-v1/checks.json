@@ -1,0 +1,59 @@
+{
+  "scope": "design-only, no sensor execution or timing",
+  "config_sha256": "560bdc358b2be83edbdbe4de02c2aa36ff4c1af14a318a6d80350f8baa96e89e",
+  "inner_events": 168,
+  "validation_events": 336,
+  "states_per_arm": 20160,
+  "physical_track_frames": 1440,
+  "candidates_before_bounds": {
+    "D_local": 56,
+    "D_wide": 672,
+    "H_local": 32,
+    "H_wide": 690,
+    "incumbent": 1
+  },
+  "static_state_pose_pairs_including_incumbent": 29252160,
+  "minimum_intervector_gap_deg": 0.17320508,
+  "H_nearest_deg_unclipped_plus_xyz_then_minus_xyz": {
+    "0.5": [
+      0.291461,
+      0.199105,
+      0.186714,
+      0.291461,
+      0.199105,
+      0.186714
+    ],
+    "5.0": [
+      0.508009,
+      0.529157,
+      0.402298,
+      0.508009,
+      0.529157,
+      0.402298
+    ]
+  },
+  "quadratic_example": [
+    {
+      "probe_deg": 0.01,
+      "min_loss_change_over_delta2": -0.25,
+      "bound_over_delta2": -0.5
+    },
+    {
+      "probe_deg": 0.1,
+      "min_loss_change_over_delta2": 42.5,
+      "bound_over_delta2": 40.0
+    },
+    {
+      "probe_deg": 0.5,
+      "min_loss_change_over_delta2": 1212.5,
+      "bound_over_delta2": 1200.0
+    }
+  ],
+  "held_probes_per_center": 128,
+  "response_invariants": {
+    "identical_evidence_same_scores": true,
+    "near_tie_flip": true,
+    "opposite_choices_same_disagreement": true
+  },
+  "checks": "passed"
+}
