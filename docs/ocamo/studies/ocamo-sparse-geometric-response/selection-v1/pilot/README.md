@@ -2,7 +2,9 @@
 
 [完整计划](../PROTOCOL.md) · [1B 构造诊断](../ORACLE.md) · [计算量复算](scale.json) · [合成回读](selfcheck.json) · [RunPod 控制端](RUNPOD.md)
 
-**1B 全部列入实验计划。** 首次试跑用来发现程序错误和测量单项开销。正式 1B 仍需复核原始探针、逐半径尺度、权重和 T2 支持集。当前没有来自本次 RunPod 私有数据的结果。
+**1B 全部列入实验计划。** 首次试跑用来发现程序错误和测量单项开销。正式 1B 仍需复核原始探针、逐半径尺度、权重和 T2 支持集。已在 RunPod 对 Train-inner 72 完成一次真实六帧工程试跑。26 个 LP 可行，33 个 QP 通过回代，严格与放宽配对 7 组。实例已终止，未进入正式验证。
+
+[固定结果与资源记录](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/2f472d5a48dc1e65221b696cb3f28611cbdd31e3/docs/ocamo/studies/ocamo-sparse-geometric-response/selection-v1/pilot/results/README.md) · [初筛与全量估价](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/2f472d5a48dc1e65221b696cb3f28611cbdd31e3/docs/ocamo/studies/ocamo-sparse-geometric-response/selection-v1/pilot/results/BUDGET.md) · [R2 资产清单](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/2f472d5a48dc1e65221b696cb3f28611cbdd31e3/docs/ocamo/studies/ocamo-sparse-geometric-response/selection-v1/pilot/results/registry.json) · [独立验收](results/verification.json)
 
 ## 量主要增加在哪里
 

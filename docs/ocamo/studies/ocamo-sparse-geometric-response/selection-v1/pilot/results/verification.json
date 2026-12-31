@@ -1,0 +1,73 @@
+{
+  "branch": "noah/ocamo-experiments",
+  "cleanup": {
+    "absent_from_list": true,
+    "all_capabilities_deadline": "2026-12-31T21:57:57+00:00",
+    "attached_volumes": 0,
+    "expiry_check": "Server time beyond all signed lifetimes with margin. No credential retained to replay.",
+    "grant_bundle_absent": true,
+    "guard_unloaded": true,
+    "host_and_worker_grant_files_removed": true,
+    "lookup_http": 404,
+    "r2_time_after_expiry": "2026-12-31T21:58:20+00:00",
+    "read_capability_deadline": "2026-12-31T21:55:07+00:00",
+    "scheduled_followup": false,
+    "t0_to_absence_s": 150.51714515686035,
+    "t0_to_closure_s": 150.77351093292236,
+    "terminated": true
+  },
+  "github_files_read_back_byte_identical": 23,
+  "github_report": "https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/2f472d5a48dc1e65221b696cb3f28611cbdd31e3/docs/ocamo/studies/ocamo-sparse-geometric-response/selection-v1/pilot/results/README.md",
+  "invoice": {
+    "checked_at": "2026-12-31T21:58:21+00:00",
+    "status": "not posted"
+  },
+  "limitations": [
+    "One track, six frames, first frame offline only",
+    "One logical CPU allowed. Per-thread activity not available.",
+    "Forecast uses explicit scenarios. Full runs not launched."
+  ],
+  "paired_qp": 7,
+  "r2_bucket": "ocamo-research",
+  "r2_raw_and_evidence_objects": 25,
+  "r2_registry": {
+    "bytes": 9859,
+    "key": "projects/ocamo/sparse-geometric-response/selection-v1/pilot/sgr-v1-72-b3126ed-01/delivery/registry-b99f4099ced82769.json",
+    "sha256": "b99f4099ced82769ac41f74c35459cf58eb6440cf181ccbabf83a6c94385459b"
+  },
+  "r2_review_archive": {
+    "bytes": 43042,
+    "file": "delivery/review-7bc88d3fb35c3fb6.zip",
+    "sha256": "7bc88d3fb35c3fb63517b3e79fc0b7c23e82425dedf983a0f060fc4ae4e8738b"
+  },
+  "real_entry_calls": 1,
+  "reproduced_files": [
+    "timing.json",
+    "environment.txt",
+    "estimate.json",
+    "timing.svg"
+  ],
+  "restored_private_verifiers": [
+    "synthetic",
+    "train_inner_72_first_six"
+  ],
+  "results_commit": "2f472d5a48dc1e65221b696cb3f28611cbdd31e3",
+  "scientific_status": "Engineering only. No historical parity or method comparison accepted.",
+  "source": "b3126edd098b2f630b97996c5c0d97db8a320096",
+  "summary": {
+    "digest": "a804435d88ee28b7d275a5daf16b6c46060fe0834a4e8a2b8f76c5dfb3b7b157",
+    "formal": false,
+    "frames": 6,
+    "integrity": "passed",
+    "lp_attempted": 26,
+    "lp_failure": {},
+    "lp_ok": 26,
+    "qp_attempted": 33,
+    "qp_ok": 33,
+    "solver_calls": 144,
+    "source": "train_inner_72_first_six"
+  },
+  "t0_utc": "2026-12-31T21:33:07+00:00",
+  "tag": "sgr-v1-72-b3126ed-01",
+  "verified_at": "2026-12-31T21:58:23+00:00"
+}
