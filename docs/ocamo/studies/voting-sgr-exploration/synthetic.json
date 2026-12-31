@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "trace_frames": 40,
+  "two_centers": [
+    {
+      "status": "ok",
+      "gamma": 3.276808928491482,
+      "raw_margin": 888.9454702561158,
+      "mass": 0.9999999999999999,
+      "equal_mass": 0.9999999999999999,
+      "winner": 0,
+      "anchor_deficit": 0.0
+    },
+    {
+      "status": "ok",
+      "gamma": 3.276808928491482,
+      "raw_margin": 888.9454702561158,
+      "mass": 1.0,
+      "equal_mass": 1.0,
+      "winner": 1,
+      "anchor_deficit": 0.0
+    }
+  ]
+}
