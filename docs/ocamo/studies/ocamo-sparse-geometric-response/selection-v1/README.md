@@ -1,5 +1,7 @@
 # SGR · 第一轮设计与自查
 
+[配对初筛 01](screen/README.md) · [原控制端执行指令](screen/AGENT.md) · [冻结任务表](screen/manifest.json)
+
 [0–3 实验方案](PROTOCOL.md) · [Oracle 推导与可预测性](ORACLE.md) · [合成检查代码](check_design.py) · [检查结果](checks.json) · [回到研究索引](../../../RESEARCH_INDEX.md)
 
 **阶段 1B 全部纳入计划。** [规模拆解、初筛建议与试跑记录](pilot/README.md) · [RunPod 控制端执行说明](pilot/RUNPOD.md)。已完成公式检查和合成测试。其后在一台 CPU Pod 上运行了 [Train-inner 72 的前六帧](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/2f472d5a48dc1e65221b696cb3f28611cbdd31e3/docs/ocamo/studies/ocamo-sparse-geometric-response/selection-v1/pilot/results/README.md)，并核对 [耗时外推](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/2f472d5a48dc1e65221b696cb3f28611cbdd31e3/docs/ocamo/studies/ocamo-sparse-geometric-response/selection-v1/pilot/results/BUDGET.md) 和 [独立恢复](pilot/results/verification.json)。正式初筛、Validation 和 Test 均未启动。项目依据版本为 `248754e9ff4d3d4362c7505fc6758a22eef68a9a`。

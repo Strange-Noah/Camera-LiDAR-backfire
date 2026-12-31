@@ -1,0 +1,29 @@
+{
+  "base": "9c05a9178e7191be17b9930d6461ead04f24c627",
+  "files": {
+    "../unified_iii/ls11/lsclock.py": "b7f590b046dd1737d03cff271162fbe4bd619de392b25f2e58b68298c57e16f0",
+    "../unified_iii/original.py": "16e9b2f75ec883b3d597229d9209bbcc8d1ad6d831a22d94b6b7e77eea56524b",
+    "check_design.py": "2f21b78b5914c1ba87412be77c978053b6098a7f64087de05d2cb516be624763",
+    "pilot/diagnostic.py": "3f9a16466d4804971f2ee18fd05c3ea574949159372f4eb957441ac47ba67f7f",
+    "pilot/inputs.py": "2d6bd0fb454cbcfb9fd9e5b652f69c511b57494374a80f39db0ff99361ae7974",
+    "pilot/requirements.txt": "25f889486db24d59fbb7c14bf8aa994a8eaba6d54922e9889601ba664d5b9a77",
+    "screen/admission.py": "501f8d9708cb63370932a7a257bd0375d1a71e62aa197b53340b5876f267c86c",
+    "screen/bench.py": "54fc3cbf986a3e93a01d26e31b0a341b14131892139cb6bae26ea0de85789cea",
+    "screen/closed.py": "793d191734a8844267f0f1e9498164dd72392b03c345bd3daeb0271ffd99c49f",
+    "screen/data.py": "46ed93c48f7597cdab87a9433a561c70991dceadabf79e134d612cd6da051dda",
+    "screen/freeze.py": "4c974971f3237d545dc5ab7248dad892f3f823e43ef3f9a665631f54513ddd34",
+    "screen/geometry.py": "217afcc096e45c74df41ff1fd86327741d49cb3f3dfba9acb2884a9f179d6c36",
+    "screen/integration_test.py": "5cea5dec00c01292644ffc7eeea34dc3d833015922c8b9b8b6773d8db2071789",
+    "screen/launch.py": "20f6fd203ae237752c6151088cb94be306e6d1c2e5ece1f60aa1f258fe577090",
+    "screen/manifest.json": "6d665396ce3637f5bdb24b10602331c24e02588fe437b9c54ad9ab12ed863e3b",
+    "screen/oracle_screen.py": "9b2e0317d624c201512e42ea73d5cea12ceea29f530e11777bfee926f5bef574",
+    "screen/pilot_review.py": "cd804e58cfa3f1f0aefc6f9cd04ecd39a3dc30084bff2d23df18d932a8de7116",
+    "screen/plan.py": "870765007bb1234b0db2fc649e193168ad54d44a0183f85c2f0983bf64e38abb",
+    "screen/readback.py": "df42eda3d19123e76c7bbb62b60d5ed926d2cf2edb27d69e8c0159868f31e525",
+    "screen/stage.py": "bf36d050281d0109f02f06a9ab5af4e6b1e824250f783e88f8ffeefd1fb4eb59",
+    "screen/static_eval.py": "9c8882b3c0098ca00ac763092bbc6feefd491a8a388e795ee0e25d549c55a4c3",
+    "screen/tests.py": "4253875ddd6566befd47c0d68e20dd2ac370d6c983bb69ca495334bd60c8de2e",
+    "screen/worker.py": "910154c68332eaa90fdc7d5fd7565d739cc7b242071a474703a424911f995519"
+  },
+  "plan_sha": "e24a89d026b13744589e82954ddcf2c83b4f421a34fbd71ad2199218f35b107a"
+}

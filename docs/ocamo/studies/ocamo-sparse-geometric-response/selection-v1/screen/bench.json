@@ -1,0 +1,37 @@
+{
+  "original": {
+    "threads": {
+      "before": 2,
+      "after": 6,
+      "active_ticks": 1
+    },
+    "seconds": 0.5926620980001189
+  },
+  "one": {
+    "threads": {
+      "before": 2,
+      "after": 2,
+      "active_ticks": 1
+    },
+    "seconds": 0.4790333380001357
+  },
+  "parallel1": {
+    "threads": {
+      "before": 2,
+      "after": 2,
+      "active_ticks": 1
+    },
+    "seconds": 0.6510347159999128
+  },
+  "parallel2": {
+    "threads": {
+      "before": 2,
+      "after": 2,
+      "active_ticks": 1
+    },
+    "seconds": 0.6517087100000936
+  },
+  "synthetic_throughput_ratio": 1.4700841975859642,
+  "scope": "four synthetic LPs, eight QPs and four fixed searches per process",
+  "parity": "passed"
+}

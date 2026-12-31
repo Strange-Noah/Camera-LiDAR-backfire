@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic cache only",
+  "frames": 40,
+  "actual_arms": 16,
+  "full_event_worker": true,
+  "readback": true,
+  "unrun_tasks": 37
+}

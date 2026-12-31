@@ -1,0 +1,18 @@
+{
+  "scope": "synthetic only",
+  "matrix": "passed",
+  "pilot_reader_fixture": true,
+  "fixed_methods": 16,
+  "closed_frames": 640,
+  "static_frames": 6,
+  "full_size_banks": [
+    728,
+    722
+  ],
+  "checked_centers": 30,
+  "additional_controls": 9,
+  "changed_labels_same_choices": true,
+  "raw_clock_fixture": true,
+  "readback_coverage": true,
+  "checks": "passed"
+}
