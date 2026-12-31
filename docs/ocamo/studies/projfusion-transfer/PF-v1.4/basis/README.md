@@ -1,5 +1,9 @@
 # PF-v1.4 坐标表示配对复算
 
+[真实推理结果与判读](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/e12349fe71d0e70fe9a40842aaa9733254b65022/docs/ocamo/studies/projfusion-transfer/PF-v1.4/basis/basis31a/README.md) · [逐轨表](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/e12349fe71d0e70fe9a40842aaa9733254b65022/docs/ocamo/studies/projfusion-transfer/PF-v1.4/basis/basis31a/tracks.csv) · [私有资产清单](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/e12349fe71d0e70fe9a40842aaa9733254b65022/docs/ocamo/studies/projfusion-transfer/PF-v1.4/basis/basis31a/delivery.json) · [独立恢复与验收](basis31a/verification.json)
+
+2026-12-31 已完成本轮回放。非前视末帧误差 40/40 改善，19/40 优于初值，末五帧稳定 0/40。工作节点已销毁。原始提交的取件脚本会在运行前因两个历史文件的末尾换行差异而停止。本分支保留了经双重哈希校验的修正。复核已有回执时使用 `python fetch.py d9f6bea7fbd38f6dfc2c3f9b694268f722efd9f9 verify`。下文为[原预设方案](https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/d9f6bea7fbd38f6dfc2c3f9b694268f722efd9f9/docs/ocamo/studies/projfusion-transfer/PF-v1.4/basis/README.md)。
+
 本轮复用 [angles27a](../angles/README.md) 的两个 T565 开发场景、原有两次注入、每场六路相机、3D/6D 与当前/固定筛点四种设置、每条 40 帧。两个场景均在作者训练名单中。48 条轨迹来自 12 个场景与视角组合，各有四种更新设置。保留逐轨原版作为配对对照，冻结权重、筛点、每帧三步、相机内参和车体运动补偿。试验仅涉及开发数据。
 
 ## 假设

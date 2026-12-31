@@ -1,0 +1,54 @@
+{
+  "archive": {
+    "bytes": 64699,
+    "key": "projects/ocamo/projfusion/PF-v1.4/delivery/basis31a-240514ff91495cc2.zip",
+    "sha256": "240514ff91495cc2ca0d2d2caf26de5cbefb9e45475b12b4086a87588982c2af"
+  },
+  "branch": "noah/ocamo-experiments",
+  "git_exact_bytes_files": 11,
+  "probes": 16,
+  "r2_index": {
+    "bytes": 11739,
+    "key": "projects/ocamo/projfusion/PF-v1.4/delivery/basis31a-index-fbd892136084dbf8.json",
+    "sha256": "fbd892136084dbf866c1d644f4346389bb802c980d9b58fe2c923d41db4275a1"
+  },
+  "recovered_frames": 5760,
+  "regenerated": [
+    "groups.json",
+    "tracks.csv",
+    "curves.svg"
+  ],
+  "reproduced": true,
+  "restored_entry": "basis31a/audit.py",
+  "results_commit": "e12349fe71d0e70fe9a40842aaa9733254b65022",
+  "source": "d9f6bea7fbd38f6dfc2c3f9b694268f722efd9f9",
+  "verified_at": "2026-12-31T15:17:42.904743+00:00",
+  "billing": {
+    "status": "not posted",
+    "checked_at": "2026-12-31T15:17:43.481850+00:00"
+  },
+  "results_url": "https://github.com/Strange-Noah/Camera-LiDAR-backfire/tree/e12349fe71d0e70fe9a40842aaa9733254b65022/docs/ocamo/studies/projfusion-transfer/PF-v1.4/basis/basis31a",
+  "r2_verification_key": "projects/ocamo/projfusion/PF-v1.4/delivery/basis31a-verified-e12349fe71d0e70fe9a40842aaa9733254b65022.json",
+  "r2_bucket": "ocamo-research",
+  "compute": {
+    "lease_released": true,
+    "by_id_http": 404,
+    "absent_by_name": true,
+    "no_attached_volumes": true,
+    "temporary_grant_removed": true,
+    "estimated_usd": 0.035521,
+    "cap_usd": 0.2
+  },
+  "scope": "Two T565 development scenes only. No Voting scheduler changes. No additional deployment.",
+  "science": {
+    "paired_tracks": 48,
+    "frames_per_track": 40,
+    "nonfront_better": 40,
+    "nonfront_worse": 0,
+    "nonfront_stable_original": 0,
+    "nonfront_stable_virtual": 0,
+    "nonfront_virtual_below_initial": 19,
+    "archive_stability_changes": 0
+  },
+  "integrity": "Recovered index and ZIP independently by SHA-256. Re-scored all original, virtual and historical frame ends and front probes from private R2. All 11 files read back byte-identically from the exact GitHub results commit. Regenerated CSV, groups and SVG byte-identically."
+}
