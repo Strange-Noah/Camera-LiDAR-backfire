@@ -49,6 +49,15 @@ def main():
                     if j==3: raise
                     time.sleep(2**j)
             if hashlib.sha256(b).hexdigest()!=FILES[k]:raise ValueError('Source mismatch: '+k)
+            # Reproduce exactly the two PF-v1.0 text artifacts packaged for angles27a.
+            # FILES above authenticates the Git bytes first. deploy.py also checks the R2 spec.
+            prior = {
+                "PF-v1.0/requirements-target.txt": "19d7aa2cc568ce13a65b8f7f07bd44bf8f9b82c0bca4cfcedfad5dd48de550d8",
+                "PF-v1.0/artifacts.json": "871a35c3472ae19a6949fa440f0d58de57c860d675deea1225a78224909ce708",
+            }
+            if k in prior:
+                b += b'\n'
+                if hashlib.sha256(b).hexdigest()!=prior[k]:raise ValueError('Parent mismatch: '+k)
             p.write_bytes(b)
         with ThreadPoolExecutor(5) as pool:list(pool.map(transfer,FILES))
         path=Path(wd)/'PF-v1.4/basis'

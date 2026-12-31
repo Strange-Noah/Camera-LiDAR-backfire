@@ -1,0 +1,258 @@
+{
+  "access": "Approved ocamo-research profile and applicable dataset and model permissions. Run audit.py in the basis31a results directory. No raw poses, images, input keys, grant contents or provider IDs in Git.",
+  "bootstrap": "642ece37886b39c12b27fd999ca928045a92423cbb31716b64f9a857bb563be8",
+  "bucket": "ocamo-research",
+  "checks": {
+    "front_probes_rescored": 16,
+    "historical_track_checks": 48,
+    "independent_frame_end_rescore": 5760,
+    "r2_controller_readback": true,
+    "r2_worker_readback": true,
+    "test_accessed": false
+  },
+  "controller": "0e083886faa9e9b2b78933c5c0178e7fb37ae7e460f49c45e4ddb56c85047804",
+  "fetch_executed_sha256": "6939e48097efbc51de105ed348751933983a874445a7fed9d8e2ed851836043f",
+  "fetch_source_sha256": "b7d819989c4c0047e14f9647bcad4670d05b727a996adb18b1ddbb21e4d7d046",
+  "files_used": {
+    "artifacts.json": "871a35c3472ae19a6949fa440f0d58de57c860d675deea1225a78224909ce708",
+    "batch.py": "abd74bc7bf520584d6979efa1f7bc3ffe4bc1383ff7f7b5ab5da6f1651307cc8",
+    "check_gpu.py": "46f64295a1f0df1a2303764ee10a90eeb23f09386cdfb9404f41602337e529ba",
+    "environment.json": "39c9c43c246742b70172530db228ebeb33388e90a5b6dcf8a6e41536a28ee8e8",
+    "online13.py": "ef38d1e80343254d19533dc3ad395a100d2656a3d894c7012cfa203bfaefd96f",
+    "pf_backend.py": "b43878ef788e8afe3a933b8cc0095824111e2230636a7a8c1c4e69a12897c74e",
+    "pf_basis.py": "b4c67dd556fbeb739152016d037f63c7ec257d34ea3fb29b5ad29fb036196e44",
+    "pipeline.py": "ad1e9d9d4a808925cb83f57358a0b0c781bd57ed9b864018545d4e3a3c075370",
+    "prepare_offline.py": "9e6b396a6e3e6379ee441ef0b0d58eb2baed1269b4d508771e469e1642a2a1c5",
+    "requirements-target.txt": "19d7aa2cc568ce13a65b8f7f07bd44bf8f9b82c0bca4cfcedfad5dd48de550d8",
+    "restore_runtime.py": "299743d7ce466cc5689ee73d3a5fb1332448f2fb7a744a8ba75e08a4abcc40a2",
+    "scene.py": "34323e4fcb30c58fc527b7beb1d5b318825426dfe01ff92f59fa7ea64df9a697",
+    "score_basis.py": "ac679a46c464b7c42ecee62bacabaef81e7a5efe483e7790666fb8f09daf9f68",
+    "transport.py": "29e74d296d3afe5e53a9af8d1510202ccee05757af414da47093931b0cddf6d4"
+  },
+  "formal_started": false,
+  "freeze": "57a4fd1954e2be4a4a6bfb5765da4225dbab43224eddfc122a775e1bce040348",
+  "inputs": [
+    "986404a38c765e5bd914ddab749184b9d34f8588139a57b22c5ae5c0a0468c78",
+    "c055c2aae3655bc1ed645a860a83f27e61fb030a7109e14c97f3c63d19e36375"
+  ],
+  "model_manifest": "PF-v1.0/artifacts.json at source commit. Individual keys, lengths and SHA-256 in objects. Runtime in PF-v1.2/registry.json cuda.",
+  "outputs": {
+    "metrics.json": {
+      "bytes": 4074,
+      "sha256": "b08556e01d407e65d81ac230bc39d095c181375638f7f7ae7c99c87afcecd6cf"
+    },
+    "original.gz": {
+      "bytes": 2983114,
+      "sha256": "4b7be722217d3f85180ae2a3540b61da0f282188bec93647514bf67a4ede3e95"
+    },
+    "paired.json": {
+      "bytes": 143691,
+      "sha256": "a75903ed674a341e73f10ed6568eed7a2d3fd29ff97d0f1065e41c12fede72ce"
+    },
+    "probes.gz": {
+      "bytes": 11527,
+      "sha256": "3f7b064825e16b0bce6aa72a0c5112b17ec374d728635c32ffad527243c99a21"
+    },
+    "virtual.gz": {
+      "bytes": 2995205,
+      "sha256": "43c4dae8d466d43f955068cd7789fe88bb4d25cc0715e28b9db12450fe3ec8b7"
+    }
+  },
+  "parent_spec": "c8a10b18e9a8a925581ca8078ea5e5d3841e8cb3dd6a8b5dbae9921205bcc283",
+  "post": {
+    "archived.gz": "c96d2f84ff7dc28de705288e033f8974b17d1a27dc35c4f10ffcd5385c47ec58",
+    "score0": "8e23b6bd2e67293a3bff951bb228595253c91a2ef585a91fe4523d19cf170496",
+    "score1": "6c31ea7c4fec03f38269b44e28e60d976f09d6ecab69ce17549167b4713b3b21"
+  },
+  "prefix": "projects/ocamo/projfusion/PF-v1.4/basis31a/",
+  "reconstruction": {
+    "PF-v1.0/artifacts.json": {
+      "append_hex": "0a",
+      "git_sha256": "f5d3b3210673a6ca3eac156337dafb26b6713b7dfeff91eb76d87dbd36401eed",
+      "package_sha256": "871a35c3472ae19a6949fa440f0d58de57c860d675deea1225a78224909ce708"
+    },
+    "PF-v1.0/requirements-target.txt": {
+      "append_hex": "0a",
+      "git_sha256": "da11d0d1b4f2993c784a747d0303469130433a518e07fe0b24d4ebb6527a6b44",
+      "package_sha256": "19d7aa2cc568ce13a65b8f7f07bd44bf8f9b82c0bca4cfcedfad5dd48de550d8"
+    }
+  },
+  "records": {
+    "claim.json": {
+      "bytes": 105,
+      "sha256": "32d88979d9147b54d7ada463e1a7eda46535cd1b35f995def99f5ad1c62fe2c0"
+    },
+    "created.json": {
+      "bytes": 419,
+      "sha256": "d59b6e1641a7397b4810a15ec65470b7831ae1a63b1df3bf91e2146389c4233c"
+    },
+    "done": {
+      "bytes": 1225,
+      "sha256": "d2068e4e16e35ff23331a6a4af74d1493c43429c0f485a26c6d428329dffe4fa"
+    },
+    "grant-id.json": {
+      "bytes": 155,
+      "sha256": "1ab13fb0358b4b71c311c748428ac4018facab70d6023b37b23d0b96093e4095"
+    },
+    "readback.json": {
+      "bytes": 760,
+      "sha256": "90ff19ea89bf84ef7a0090ae1d16530e023ce42eff2a9677b1320b817011acd1"
+    },
+    "spec.json": {
+      "bytes": 1938,
+      "sha256": "57a4fd1954e2be4a4a6bfb5765da4225dbab43224eddfc122a775e1bce040348"
+    },
+    "state": {
+      "bytes": 1214,
+      "sha256": "3dc58094934f4e8351e0fe20121c7f3394b05cc64d0420361765514546d5dcc2"
+    }
+  },
+  "recovery_inputs": {
+    "projects/ocamo/projfusion/PF-v1.2/runtime-12c/runtime.tar.gz": {
+      "bytes": 1477044,
+      "sha256": "a2ca30596692a5e4504dcf32e59c7badb4e381e4ace45422af2c40b0070b70a8"
+    },
+    "projects/ocamo/projfusion/PF-v1.4/angles27a/scalar.gz": {
+      "bytes": 2959561,
+      "sha256": "c96d2f84ff7dc28de705288e033f8974b17d1a27dc35c4f10ffcd5385c47ec58"
+    },
+    "projects/ocamo/projfusion/PF-v1.4/pack-27a/input0": {
+      "bytes": 65146880,
+      "sha256": "986404a38c765e5bd914ddab749184b9d34f8588139a57b22c5ae5c0a0468c78"
+    },
+    "projects/ocamo/projfusion/PF-v1.4/pack-27a/input1": {
+      "bytes": 66447360,
+      "sha256": "c055c2aae3655bc1ed645a860a83f27e61fb030a7109e14c97f3c63d19e36375"
+    },
+    "projects/ocamo/projfusion/PF-v1.4/pack-27a/score0": {
+      "bytes": 149457,
+      "sha256": "8e23b6bd2e67293a3bff951bb228595253c91a2ef585a91fe4523d19cf170496"
+    },
+    "projects/ocamo/projfusion/PF-v1.4/pack-27a/score1": {
+      "bytes": 149457,
+      "sha256": "6c31ea7c4fec03f38269b44e28e60d976f09d6ecab69ce17549167b4713b3b21"
+    }
+  },
+  "resources": {
+    "absent_by_name_and_id": true,
+    "billing": {
+      "checked_at": "2026-12-31T15:14:32.718410+00:00",
+      "status": "not posted"
+    },
+    "budget_usd": 0.2,
+    "by_id_http": 404,
+    "ceiling_estimate_usd": 0.14750000000000002,
+    "checked_at": "2026-12-31T15:13:41.847492+00:00",
+    "cloud": "SECURE",
+    "controller_versions": {
+      "boto3": "1.45.8",
+      "numpy": "2.5.5",
+      "pillow": "13.0.0",
+      "python": "3.14.7"
+    },
+    "count": 1,
+    "created": "2026-12-31T15:06:24.524Z",
+    "disk_gb": 80,
+    "gpu": "NVIDIA RTX 4000 Ada Generation, 8.9, 595.112.13",
+    "interval_estimate_usd": 0.035521,
+    "interval_to_readback_s_upper": 433.476,
+    "lease_s": 1800,
+    "mounts": 0,
+    "paired_control": true,
+    "rate_usd_hour": 0.28,
+    "restart": "NEVER",
+    "stop_at": "2026-12-31T15:36:23Z",
+    "storage_assumption_usd_hour": 0.015,
+    "terminate_on_exit": true,
+    "termination_observed_by": "2026-12-31T15:13:37+00:00",
+    "timings": {
+      "check": 0.767,
+      "evaluation": 1.568,
+      "paired": 227.643,
+      "pip": 86.371,
+      "plugins": 0.216,
+      "prepare": 16.575,
+      "smoke": 33.836
+    },
+    "transient_grant_removed": true,
+    "worker_s": 404.5756385320565
+  },
+  "review_archive": {
+    "bytes": 64699,
+    "key": "projects/ocamo/projfusion/PF-v1.4/delivery/basis31a-240514ff91495cc2.zip",
+    "sha256": "240514ff91495cc2ca0d2d2caf26de5cbefb9e45475b12b4086a87588982c2af"
+  },
+  "review_files": {
+    "basis31a/README.md": {
+      "bytes": 8983,
+      "sha256": "43314232ca9997e4594762427f156482fced5d7c2f651e41f6010407d4bca689"
+    },
+    "basis31a/analyze.py": {
+      "bytes": 4948,
+      "sha256": "a1cc9c262f5a315573be0c353175bc7e81a584363f1bfed92bf09aff58642cba"
+    },
+    "basis31a/audit.py": {
+      "bytes": 5877,
+      "sha256": "791a2523e1f93b4cd84f90a9057f1ce9f44842e565468f8bf3d501604d06d727"
+    },
+    "basis31a/curves.svg": {
+      "bytes": 22670,
+      "sha256": "8e3ece7393d9c90caefae57d85cf722fe5ee1df87a715e6fcc0c86fbb1282f4f"
+    },
+    "basis31a/groups.json": {
+      "bytes": 28200,
+      "sha256": "854bf65a7fe753d97aa9e0e2e190d1b15a01649e0e018772521c6c526fd832f7"
+    },
+    "basis31a/metrics.json": {
+      "bytes": 4074,
+      "sha256": "b08556e01d407e65d81ac230bc39d095c181375638f7f7ae7c99c87afcecd6cf"
+    },
+    "basis31a/paired.json": {
+      "bytes": 143691,
+      "sha256": "a75903ed674a341e73f10ed6568eed7a2d3fd29ff97d0f1065e41c12fede72ce"
+    },
+    "basis31a/plot.py": {
+      "bytes": 3139,
+      "sha256": "dbf1406247df4bf1f28c4b0bb192381de39ab14e50bebb9db8dc232bf55ee90f"
+    },
+    "basis31a/tracks.csv": {
+      "bytes": 14346,
+      "sha256": "122bec6a0d1fd9a036d60ddddbe5b35f5dab6c573129330c45ccd59459251c75"
+    },
+    "fetch.py": {
+      "bytes": 4613,
+      "sha256": "6939e48097efbc51de105ed348751933983a874445a7fed9d8e2ed851836043f"
+    }
+  },
+  "source": "d9f6bea7fbd38f6dfc2c3f9b694268f722efd9f9",
+  "source_hashes": {
+    "PF-v1.0/artifacts.json": "f5d3b3210673a6ca3eac156337dafb26b6713b7dfeff91eb76d87dbd36401eed",
+    "PF-v1.0/requirements-target.txt": "da11d0d1b4f2993c784a747d0303469130433a518e07fe0b24d4ebb6527a6b44",
+    "PF-v1.2/batch.py": "abd74bc7bf520584d6979efa1f7bc3ffe4bc1383ff7f7b5ab5da6f1651307cc8",
+    "PF-v1.2/check_gpu.py": "46f64295a1f0df1a2303764ee10a90eeb23f09386cdfb9404f41602337e529ba",
+    "PF-v1.2/environment.json": "39c9c43c246742b70172530db228ebeb33388e90a5b6dcf8a6e41536a28ee8e8",
+    "PF-v1.2/pf_backend.py": "b43878ef788e8afe3a933b8cc0095824111e2230636a7a8c1c4e69a12897c74e",
+    "PF-v1.2/prepare_offline.py": "9e6b396a6e3e6379ee441ef0b0d58eb2baed1269b4d508771e469e1642a2a1c5",
+    "PF-v1.2/registry.json": "96c37245851e34714722146b69e5fa262b3059c46b6ccb5471c33ac27c25d0dc",
+    "PF-v1.2/restore_runtime.py": "299743d7ce466cc5689ee73d3a5fb1332448f2fb7a744a8ba75e08a4abcc40a2",
+    "PF-v1.3/layout.py": "1a18ab5ba9ee9a0a19baecd34167bcdfebfbc4480852d7b9e1b02ed1ce1998ed",
+    "PF-v1.3/online13.py": "ef38d1e80343254d19533dc3ad395a100d2656a3d894c7012cfa203bfaefd96f",
+    "PF-v1.3/scene.py": "34323e4fcb30c58fc527b7beb1d5b318825426dfe01ff92f59fa7ea64df9a697",
+    "PF-v1.3/transport.py": "29e74d296d3afe5e53a9af8d1510202ccee05757af414da47093931b0cddf6d4",
+    "PF-v1.4/angles/delivery.json": "3a998fa92dcd3628bd178aa743dc6a8017291336598c30f681e790748361b6d8",
+    "PF-v1.4/angles/tracks.csv": "0a0e36ed0198286863774c7dc192e01b7f2f00dd6d79503cade03ca467e992cd",
+    "PF-v1.4/basis/check.py": "a3130ab19c094504617f45c9d02f66873e93abfe7a57e494c3ece57d652e99e2",
+    "PF-v1.4/basis/deploy.py": "0e083886faa9e9b2b78933c5c0178e7fb37ae7e460f49c45e4ddb56c85047804",
+    "PF-v1.4/basis/pf_basis.py": "b4c67dd556fbeb739152016d037f63c7ec257d34ea3fb29b5ad29fb036196e44",
+    "PF-v1.4/basis/score_basis.py": "ac679a46c464b7c42ecee62bacabaef81e7a5efe483e7790666fb8f09daf9f68",
+    "PF-v1.4/cloud.py": "55e4d5d834870f5829a54ced870f6d2e908bb723fa974736a88720d5fc0f4c65",
+    "PF-v1.4/design.py": "f1bce2cbde303c64fd378a3570966096d0755406adf9ae794a85b2f93ccad365",
+    "PF-v1.4/inventory.json": "77561f2fbdc444144e2f8c0696bd5093cc41c43d7acc76ccc5fc65e0d4c50a16",
+    "PF-v1.4/packctl.py": "7fdb5cc1c3c3425d2edbefa24efcf790e14b9534c6cd507afd91140e3c77e8bc",
+    "PF-v1.4/pipeline.py": "ad1e9d9d4a808925cb83f57358a0b0c781bd57ed9b864018545d4e3a3c075370",
+    "PF-v1.4/poll.py": "bd086b9a0c274f7bca64aeda83fb2dca42d9b36b6a336f1a15feea1f621ff6e0",
+    "PF-v1.4/worker.py": "cfe24530da307f6f933315a49784816079690a11958fe78ba93b08ff98489913"
+  },
+  "tag": "basis31a",
+  "version": "basis31a / immutable spec SHA-256 and per-object byte hashes"
+}
