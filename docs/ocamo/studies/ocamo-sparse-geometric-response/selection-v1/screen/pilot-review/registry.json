@@ -1,0 +1,32 @@
+{
+  "access": "Original OCaMo private profile only. Run pilot_review.py then summarize.py.",
+  "bucket": "ocamo-research",
+  "files": {
+    "README.md": {
+      "bytes": 3721,
+      "key": "projects/ocamo/sparse-geometric-response/selection-v1/screen/sgr-screen01-2c35ed5-a/prior/README.md",
+      "sha256": "a6e9f226aa126f1d66ed3f72e176a4cecad6fc67ae36a46da1216610cbd03cce"
+    },
+    "groups.json": {
+      "bytes": 8213,
+      "key": "projects/ocamo/sparse-geometric-response/selection-v1/screen/sgr-screen01-2c35ed5-a/prior/groups.json",
+      "sha256": "79e4ac0e4e174fb63d188e7f572b8f9ba4d919d9f9455b8945a3dfef887ee3aa"
+    },
+    "summarize.py": {
+      "bytes": 1700,
+      "key": "projects/ocamo/sparse-geometric-response/selection-v1/screen/sgr-screen01-2c35ed5-a/prior/summarize.py",
+      "sha256": "e7b9aa38e966e8628c80716b1ab8b4527d18599a75e9de7bec3624f962bcf129"
+    }
+  },
+  "input": {
+    "bytes": 24460,
+    "key": "projects/ocamo/sparse-geometric-response/selection-v1/pilot/sgr-v1-72-b3126ed-01/real/offline.json",
+    "sha256": "01926dfe31c6c39fc4e0607c1e3acde65f24c9ca88c4997eb2419e7039f957ff"
+  },
+  "private_review": {
+    "bytes": 43377,
+    "key": "projects/ocamo/sparse-geometric-response/selection-v1/screen/sgr-screen01-2c35ed5-a/prior/1b-review.json",
+    "sha256": "7307eca905758e29261baf9baceaf3c14f10b0f08e60e37d4b537e17c46f4410"
+  },
+  "source": "2c35ed56f7a30064edfc84aa8e5e7723b876d0c6"
+}

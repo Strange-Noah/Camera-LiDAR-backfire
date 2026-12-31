@@ -1,0 +1,326 @@
+{
+  "groups": {
+    "0.01": {
+      "all_directions_positive_by_radius": [
+        1,
+        6,
+        6
+      ],
+      "changed": 0,
+      "e": 6.056538144347146,
+      "equal_held_wins": 21.5,
+      "equal_margin": 1.3619222154228247e-06,
+      "error_cost": 0.0,
+      "held_change": 36.0,
+      "held_wins": 57.0,
+      "lp": 0.17579472945270105,
+      "margin_change": -2.2631892930173548e-05,
+      "max_abs_slope": 0.1798361426236949,
+      "min_curve": 1030.3851976222054,
+      "min_side_medians": [
+        -3.5051320012800334e-06,
+        0.0016649594695165308,
+        0.03774637746549524
+      ],
+      "n": 6,
+      "qp": 0.175792729452334,
+      "rms_to_own_G": 0.1563008243488644,
+      "rms_uniform": 0.6683878779801772,
+      "scaled_curve_floor": 1030.3851976246137,
+      "sign_counts": {
+        "0.0": {
+          "center_retained": 2,
+          "center_to_gt": 1,
+          "gt_retained": 0,
+          "gt_to_center": 3,
+          "ties": 0
+        },
+        "1e-06": {
+          "center_retained": 2,
+          "center_to_gt": 1,
+          "gt_retained": 0,
+          "gt_to_center": 3,
+          "ties": 0
+        },
+        "1e-09": {
+          "center_retained": 2,
+          "center_to_gt": 1,
+          "gt_retained": 0,
+          "gt_to_center": 3,
+          "ties": 0
+        }
+      },
+      "weighted_margin": -4.623362274046719e-05
+    },
+    "0.5": {
+      "all_directions_positive_by_radius": [
+        2,
+        6,
+        6
+      ],
+      "changed": 5,
+      "e": 7.123057633014291,
+      "equal_held_wins": 17.5,
+      "equal_margin": 0.0038745983138246043,
+      "error_cost": 1.0665194886671445,
+      "held_change": 43.0,
+      "held_wins": 60.5,
+      "lp": 0.17219736516184944,
+      "margin_change": -0.06259942743743563,
+      "max_abs_slope": 0.17334339799066106,
+      "min_curve": 993.1845111321757,
+      "min_side_medians": [
+        -3.870973502538856e-06,
+        0.001440307716640323,
+        0.036593042132238414
+      ],
+      "n": 6,
+      "qp": 0.17219536516186842,
+      "rms_to_own_G": 0.6531836451145878,
+      "rms_uniform": 0.6510940039495076,
+      "scaled_curve_floor": 993.1845111320781,
+      "sign_counts": {
+        "0.0": {
+          "center_retained": 1,
+          "center_to_gt": 0,
+          "gt_retained": 0,
+          "gt_to_center": 5,
+          "ties": 0
+        },
+        "1e-06": {
+          "center_retained": 1,
+          "center_to_gt": 0,
+          "gt_retained": 0,
+          "gt_to_center": 5,
+          "ties": 0
+        },
+        "1e-09": {
+          "center_retained": 1,
+          "center_to_gt": 0,
+          "gt_retained": 0,
+          "gt_to_center": 5,
+          "ties": 0
+        }
+      },
+      "weighted_margin": -0.05535513975992998
+    },
+    "2": {
+      "all_directions_positive_by_radius": [
+        3,
+        6,
+        6
+      ],
+      "changed": 6,
+      "e": 5.58631741967502,
+      "equal_held_wins": 12.5,
+      "equal_margin": 0.025295438158006472,
+      "error_cost": -0.47022072467212617,
+      "held_change": 48.0,
+      "held_wins": 58.5,
+      "lp": 0.1725675034526116,
+      "margin_change": -0.22294543460352706,
+      "max_abs_slope": 0.16466338427923044,
+      "min_curve": 943.4516959517343,
+      "min_side_medians": [
+        6.640722733701829e-07,
+        0.001407065401980873,
+        0.034543870459599654
+      ],
+      "n": 6,
+      "qp": 0.17256550345266458,
+      "rms_to_own_G": 0.850259919843359,
+      "rms_uniform": 0.6352355652954906,
+      "scaled_curve_floor": 943.4516959534319,
+      "sign_counts": {
+        "0.0": {
+          "center_retained": 0,
+          "center_to_gt": 0,
+          "gt_retained": 0,
+          "gt_to_center": 6,
+          "ties": 0
+        },
+        "1e-06": {
+          "center_retained": 0,
+          "center_to_gt": 0,
+          "gt_retained": 0,
+          "gt_to_center": 6,
+          "ties": 0
+        },
+        "1e-09": {
+          "center_retained": 0,
+          "center_to_gt": 0,
+          "gt_retained": 0,
+          "gt_to_center": 6,
+          "ties": 0
+        }
+      },
+      "weighted_margin": -0.21052077714190445
+    },
+    "5": {
+      "all_directions_positive_by_radius": [
+        0,
+        6,
+        6
+      ],
+      "changed": 6,
+      "e": 7.963057329014326,
+      "equal_held_wins": 3.0,
+      "equal_margin": 0.05365561129620775,
+      "error_cost": 1.9065191846671792,
+      "held_change": 56.0,
+      "held_wins": 60.5,
+      "lp": 0.15138226509595432,
+      "margin_change": -0.3123491054450883,
+      "max_abs_slope": 0.1384311076281931,
+      "min_curve": 793.1518220409391,
+      "min_side_medians": [
+        -6.068980090626058e-06,
+        0.001201471772270874,
+        0.029420574059549967
+      ],
+      "n": 6,
+      "qp": 0.15138026509594077,
+      "rms_to_own_G": 0.8530727776667733,
+      "rms_uniform": 0.6213977998570976,
+      "scaled_curve_floor": 793.151822041588,
+      "sign_counts": {
+        "0.0": {
+          "center_retained": 0,
+          "center_to_gt": 0,
+          "gt_retained": 0,
+          "gt_to_center": 6,
+          "ties": 0
+        },
+        "1e-06": {
+          "center_retained": 0,
+          "center_to_gt": 0,
+          "gt_retained": 0,
+          "gt_to_center": 6,
+          "ties": 0
+        },
+        "1e-09": {
+          "center_retained": 0,
+          "center_to_gt": 0,
+          "gt_retained": 0,
+          "gt_to_center": 6,
+          "ties": 0
+        }
+      },
+      "weighted_margin": -0.2588550226698917
+    },
+    "GT": {
+      "all_directions_positive_by_radius": [
+        0,
+        1,
+        1
+      ],
+      "changed": 0,
+      "e": 6.056538144347146,
+      "equal_held_wins": 21.0,
+      "equal_margin": 0.0,
+      "error_cost": 0,
+      "held_change": 37.0,
+      "held_wins": 58,
+      "lp": 0.1769250194306222,
+      "margin_change": 0.0,
+      "max_abs_slope": 0.17972715894893534,
+      "min_curve": 1029.7607671693672,
+      "min_side_medians": [
+        -1.297647098496421e-06,
+        0.0016614305885430864,
+        0.037905690965660294
+      ],
+      "n": 1,
+      "qp": 0.17692301943137806,
+      "rms_to_own_G": 0.0,
+      "rms_uniform": 0.6692184730735508,
+      "scaled_curve_floor": 1029.7607671649107,
+      "weighted_margin": 0.0
+    },
+    "competitor": {
+      "all_directions_positive_by_radius": [
+        0,
+        1,
+        1
+      ],
+      "changed": 1,
+      "e": 6.768360748928772,
+      "equal_held_wins": 4.0,
+      "equal_margin": 0.04852481249689364,
+      "error_cost": 0.7118226045816254,
+      "held_change": 55.0,
+      "held_wins": 59,
+      "lp": 0.19135860633538276,
+      "margin_change": -0.3428270266203657,
+      "max_abs_slope": 0.17093823529935792,
+      "min_curve": 979.4039440062527,
+      "min_side_medians": [
+        -1.0307526202226934e-06,
+        0.0016528119636432014,
+        0.036764369440155785
+      ],
+      "n": 1,
+      "qp": 0.1913566063352953,
+      "rms_to_own_G": 0.8139281421561887,
+      "rms_uniform": 0.63586518226354,
+      "scaled_curve_floor": 979.4039440067025,
+      "sign_counts": {
+        "0.0": {
+          "center_retained": 0,
+          "center_to_gt": 0,
+          "gt_retained": 0,
+          "gt_to_center": 1,
+          "ties": 0
+        },
+        "1e-06": {
+          "center_retained": 0,
+          "center_to_gt": 0,
+          "gt_retained": 0,
+          "gt_to_center": 1,
+          "ties": 0
+        },
+        "1e-09": {
+          "center_retained": 0,
+          "center_to_gt": 0,
+          "gt_retained": 0,
+          "gt_to_center": 1,
+          "ties": 0
+        }
+      },
+      "weighted_margin": -0.294302214123472
+    }
+  },
+  "input_sha256": "01926dfe31c6c39fc4e0607c1e3acde65f24c9ca88c4997eb2419e7039f957ff",
+  "paired": {
+    "e": {
+      "equal": 6,
+      "less": 0,
+      "median": 0.0,
+      "more": 0
+    },
+    "error_cost": {
+      "equal": 6,
+      "less": 0,
+      "median": 0.0,
+      "more": 0
+    },
+    "held_wins": {
+      "equal": 1,
+      "less": 3,
+      "median": -1.5,
+      "more": 2
+    },
+    "rms_to_own_G": {
+      "equal": 0,
+      "less": 6,
+      "median": -0.12914103221219492,
+      "more": 0
+    },
+    "rms_uniform": {
+      "equal": 0,
+      "less": 6,
+      "median": -0.2575101808097734,
+      "more": 0
+    }
+  }
+}
