@@ -46,6 +46,13 @@ LEGACY = {
 }
 BACKOFF = (900, 1800, 3600, 7200)
 PREVIOUS = old.register
+ORIGINAL_TRANSIENT = r.f.transient
+
+def transient(exc):
+    # botocore uses a separate exception when its HTTP proxy disconnects.
+    if type(exc).__module__ == 'botocore.exceptions' and type(exc).__name__ == 'ProxyConnectionError':
+        return True
+    return ORIGINAL_TRANSIENT(exc)
 
 def policy():
     pin = json.loads((D / 'rate.code.json').read_bytes())
@@ -205,23 +212,32 @@ def snapshot():
                 regular_checkpoints=checkpoints, predictions=g.exists(r.ROOT+'predictions.json'),
                 scoring=g.exists(r.ROOT+'scoring.json'), batches=counts)
 
-def main():
-    ensure(sys.platform == 'darwin' and Path.cwd() == D and
-           os.environ.get('OCAMO_HOST_MODE') == 'approved-mac-d28a', 'approved host')
-    r.check_files()
+def startup():
     g.connect()
-    if sys.argv[1:] in ([], ['--status']):
-        print(json.dumps(snapshot(), sort_keys=True), flush=True)
-        return
     record = policy()
     if g.exists(ROOT + 'policy.json'):
         ensure(g.get(ROOT + 'policy.json') == record, 'rate policy drift')
+    return record
+
+def main():
+    with patch.object(r.f, 'transient', transient):
+        run()
+
+def run():
+    ensure(sys.platform == 'darwin' and Path.cwd() == D and
+           os.environ.get('OCAMO_HOST_MODE') == 'approved-mac-d28a', 'approved host')
+    r.check_files()
+    if sys.argv[1:] in ([], ['--status']):
+        g.connect()
+        print(json.dumps(snapshot(), sort_keys=True), flush=True)
+        return
+    record = r.f.retry_reads('rate preflight', startup)
     if len(sys.argv) == 3 and sys.argv[1] == '--takeover':
         old.wait_for_yield(int(sys.argv[2]))
         del sys.argv[1:]
     elif sys.argv[1:] == ['--resume']:
         del sys.argv[1:]
-    ensure(len(sys.argv) == 1 and policy() == record, 'handoff drift')
+    ensure(len(sys.argv) == 1 and r.f.retry_reads('rate handoff', policy) == record, 'handoff drift')
     with patch.object(old, 'Guard', RateGuard), patch.object(old, 'register', register):
         old.main()
 

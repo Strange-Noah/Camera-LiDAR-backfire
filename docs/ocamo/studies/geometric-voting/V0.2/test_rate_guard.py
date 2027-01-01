@@ -262,6 +262,20 @@ class Cases(unittest.TestCase):
         self.assertIsNone(m.next_attempt(NEW))
 
 class Transport(unittest.TestCase):
+    def test_proxy_retry(self):
+        proxy = type('ProxyConnectionError', (Exception,), {'__module__':'botocore.exceptions'})
+        self.assertFalse(m.transient(ValueError('claim changed')))
+        self.assertFalse(m.transient(PermissionError('access denied')))
+        with patch.object(m.r.f,'transient',m.transient), patch.object(m.time,'sleep') as wait:
+            outcomes = iter([proxy(), 'ok'])
+            def read():
+                outcome = next(outcomes)
+                if isinstance(outcome, Exception):
+                    raise outcome
+                return outcome
+            self.assertEqual(m.r.f.retry_reads('offline',read),'ok')
+            wait.assert_called_once_with(15)
+
     def test_child(self):
         from requests.exceptions import HTTPError
         with patch.object(m.runpy,'run_path') as run:
