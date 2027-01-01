@@ -215,3 +215,26 @@
 
 - `s3://ocamo-research/projects/ocamo/geometric-voting/V0.2/138/v02-plan-d28a/admission-repair-v1/rate-v1/return-893dbec6a2da25.json`
 - SHA-256 `893dbec6a2da25a0e836117204bf0aeeef9096d800a8dfb0aee6a25cc33d34cd`
+
+## 2027 年 1 月 1 日晚间连接恢复
+
+北京时间 19:16:17，原控制器因 R2 客户端抛出 `SSLError` 退出。当时在途的五个私有 CPU 会话继续完成计算。21:39 复查时，账号活跃会话为零，原调度锁均已释放。R2 留有五份成功回执，尚待控制器逐项验收。旧记录只保存了异常类型与调用栈，无法据此确定 TLS 错误的具体原因。
+
+[调度修复](https://github.com/Strange-Noah/Camera-LiDAR-backfire/commit/00a3d4581e4abc608b50ad2c378b7ebeed9c2706) · [合成检查](https://github.com/Strange-Noah/Camera-LiDAR-backfire/actions/runs/53146523590)
+
+原 Mac 的 `run_critical.py critical` 配置现指向 `transport_guard.py --resume`。按上节要求先查控制器、三把锁、私有会话和 R2 回执。入口固定在 `transport.code.json`，保留原有全部版本校验。只读状态入口为 `transport_guard.py --status`。
+
+本机 SDK 里，TLS 和代理连接异常同属 botocore 的连接异常。修复版按 SDK 异常类别识别断线。读取对象和查询对象是否存在时，遇到传输异常先等待 5 秒、15 秒各重试一次，仍失败则交给原控制器的有界退避处理。保留证书和主机名验证。提交、写入、授权及数据校验沿用原流程。Mac 端通过 4 项新增测试、17 项限流测试和调度交接回归。故障恢复由离线注入验证，观察期间未人为断开生产连接。
+
+21:41 重启后，唯一控制器验收了 s074b00、s076b00、s078b00、s080b00、s080b01 的 276 条预测及 89,472 个臂状态。逐批回读确认临时授权全部退役，未重新计算。全局检查点达到 83/138 场，共 6,582 个唯一预测键。
+
+21:49 起自动补入五批，21:53:58 收齐五路启动心跳。后续 11 轮完整轮询记录五路同时运行。22:02，s082b01 写出成功回执，12 条预测验收后退役临时授权。控制器自动补入 s083b01，22:07:16 收到启动心跳。排队期间曾有四路实跑，22:08 独立核查已恢复五路运行、外部 CPU 占用为零。
+
+22:09:06 保存阶段性回执。已独立核对新一轮前五批的 68 份预测日志、22,016 个臂状态计数、索引摘要和 96 个分片的长度。随后全局清点含未闭合场景共 6,651/10,872 条。仍待全部预测验收、冻结和评分。
+
+以下私有 R2 对象均已按 SHA-256 独立回读，仅限原项目身份访问。
+
+| 对象 | SHA-256 |
+| --- | --- |
+| `s3://ocamo-research/projects/ocamo/geometric-voting/V0.2/138/v02-plan-d28a/admission-repair-v1/rate-v1/transport-v1.json` | `2f656796540823e876afc0dfc30b45f9627c3d83b0345885c4a02be78a9f8562` |
+| `s3://ocamo-research/projects/ocamo/geometric-voting/V0.2/138/v02-plan-d28a/admission-repair-v1/rate-v1/transport-return-95a2829ebb9fe1.json` | `95a2829ebb9fe110473e897862033d55dab7040bfc0a4380aa9e6e1963dde69a` |
