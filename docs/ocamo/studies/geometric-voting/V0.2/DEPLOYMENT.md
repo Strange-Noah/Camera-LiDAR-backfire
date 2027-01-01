@@ -238,3 +238,26 @@
 | --- | --- |
 | `s3://ocamo-research/projects/ocamo/geometric-voting/V0.2/138/v02-plan-d28a/admission-repair-v1/rate-v1/transport-v1.json` | `2f656796540823e876afc0dfc30b45f9627c3d83b0345885c4a02be78a9f8562` |
 | `s3://ocamo-research/projects/ocamo/geometric-voting/V0.2/138/v02-plan-d28a/admission-repair-v1/rate-v1/transport-return-95a2829ebb9fe1.json` | `95a2829ebb9fe110473e897862033d55dab7040bfc0a4380aa9e6e1963dde69a` |
+
+## 2027 年 1 月 2 日清晨两批补位恢复
+
+北京时间 05:26，Kaggle 确认只有三路私有 CPU 在运行。s085b01、s088b01 两个提交结果为 `UNKNOWN` 的批次仍占调度名额。两批均没有工作进程心跳、预测日志或成功回执。账号清单、所有者检索、精确查询和已完成的私有对照任务经过两轮复查。
+
+用已安装的 Kaggle SDK 模拟 HTTP 429，复现了版本提示出现在限流标记之前、旧解析器将整段输出判为未知的情况。原始两次返回缺少足够证据，保留原分类。修复版仅在发送器以 75 退出、最后一个非空行完整匹配且仅有一个限流标记时执行退避。
+
+[调度修复](https://github.com/Strange-Noah/Camera-LiDAR-backfire/commit/f55a679a2d0994786d655a29c05a64bb85aa5aba) · [合成检查](https://github.com/Strange-Noah/Camera-LiDAR-backfire/actions/runs/53202481123)
+
+05:31:08 在原 Mac 完成交接，同一控制器持有三把锁。恢复前须先检查已有控制器、锁、私有会话与 R2 回执。原 `run_critical.py critical` 配置现在指向 `sender_guard.py --resume`，固定文件为 `sender.code.json`，沿用原连接恢复和版本校验。仅上述两份指定摘要的历史记录可重入复核。控制器检查同一任务规格、授权对象版本和提交记录链，间隔至少 120 秒复查两次，均确认无活动会话且仍有容量后才允许提交。其他未知结果继续保留待核。五路上限、计算代码、场景及评分规则均未改变。
+
+- s085b01 于 05:40:38 提交，05:42:03 收到启动心跳，06:26:40 完成 12/12。s091b00 也完成 66/66。两批均通过验收，临时授权已退役。
+- s088b01 于 05:41:13 真实收到 HTTP 429。控制器按规则等待 30 分钟，再次核查后于 06:15:23 自动提交，06:17:09 收到启动心跳。阶段回读时已有 4/12 条预测。
+- 06:18:14 独立确认五路实跑。s091b00 结束后自动补入 s092b01，06:24:51 收到启动心跳。两组共七轮完整轮询观测到五路同时运行。换批及限流期间存在空位。
+
+06:33:26 保存阶段回执。独立回读交接后写入的 94 份预测日志，对应 30,072 个臂状态，核对索引摘要和 273 个分片的长度。06:35 另行清点，92/138 场已完整验收，覆盖 7,284 个唯一预测键。计入未闭合场景已有 7,462/10,872 个唯一键，冻结和评分仍待完成。
+
+以下私有 R2 对象均已按 SHA-256 独立回读。
+
+| 对象 | SHA-256 |
+| --- | --- |
+| `s3://ocamo-research/projects/ocamo/geometric-voting/V0.2/138/v02-plan-d28a/admission-repair-v1/rate-v1/sender-v2.json` | `ad9c13b696aa296f761d2c083358d02d22800e64cce5266eba5641a0697e0ea9` |
+| `s3://ocamo-research/projects/ocamo/geometric-voting/V0.2/138/v02-plan-d28a/admission-repair-v1/rate-v1/sender-return-ca2f91bb2ea687.json` | `ca2f91bb2ea68726a61e462f6997c1d49e99dbe31023e74dfc9943ab07e02d36` |
