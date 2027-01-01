@@ -1,0 +1,388 @@
+{
+  "audit": "https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/4a214101b2d0508dfdba5677da2f7c663307cd43/docs/ocamo/studies/ocamo-sparse-geometric-response/selection-v1/screen/results/audit.json",
+  "branch": "noah/ocamo-experiments",
+  "calendar": "2027-01-01T03:27:13+00:00",
+  "exact_text_equal": true,
+  "files": {
+    "01-deciles.svg": {
+      "blob": "7c9ef9a30b9b604558e0bc7ee550239da3c5a11f",
+      "bytes": 9877,
+      "sha256": "bfb7f1c440d9a4d5519c56990c5c9dac88a9dfde69bcc7f62a269d2bd5558448"
+    },
+    "02-oracle.svg": {
+      "blob": "a6d457b91dabedd66d5fb907d977d474ac6a293d",
+      "bytes": 6749,
+      "sha256": "a1f79aa45838c52b04bc4f0234ac050527a4a44b2e7dea8b3000cc21b80cf10c"
+    },
+    "03-reference.svg": {
+      "blob": "238e3a992767e9216b3a7307a56fb60913ac445a",
+      "bytes": 4995,
+      "sha256": "d9cbc1333d6bf23b2f844a6d5aeb62a8b52ba905cb355d78d0d35ec6c3029ee5"
+    },
+    "04-window.svg": {
+      "blob": "7ace4a596fded7663c7f1aaa809f7cc72ac1f8c3",
+      "bytes": 6399,
+      "sha256": "cf2520a4790c151c29c61cd2f32113661d13ec77af0b71e5c7848f353c30291f"
+    },
+    "05-closed.svg": {
+      "blob": "6c3e981450a76398469de73b041180db8a9a3e68",
+      "bytes": 17516,
+      "sha256": "fcbc887cb24eae6f32d4660bb1d5e692289acd6e89901f155532679a05f9be9e"
+    },
+    "OPERATIONS.md": {
+      "blob": "fd5d55bf044e0601b1e6345aa6cf76f9e6599990",
+      "bytes": 5908,
+      "sha256": "4424c86a07688ae1215a5d9507f82dbf67b152d51987004bfee11cd41f4b4525"
+    },
+    "README.md": {
+      "blob": "bca4a053b5c99e1326159b58e1324bedc19780b9",
+      "bytes": 11356,
+      "sha256": "d7dbeecc1d68bbddb74bfd4a6d52c648eb3f7f2730ea6a3aa90f467dec190cfe"
+    },
+    "RECOVERY.md": {
+      "blob": "7eb653643bd699bd01c58d9dcd419cddd5206421",
+      "bytes": 5000,
+      "sha256": "273e1e0a002859ce21d054ccc5bf6d265986c709ce2d11c0ff753033b6d1a70c"
+    },
+    "arms.csv": {
+      "blob": "975440b08176552a636aa87487a6742bf73f3043",
+      "bytes": 24795,
+      "sha256": "9b6a82494e9002f3b6d7d5fd2a9788b53f725156ed5982845164ccba3783302d"
+    },
+    "audit.json": {
+      "blob": "4e4a19fc537bd78cc2b2ef3bf33325d56cc4fd52",
+      "bytes": 7209,
+      "sha256": "bfc2f7ba751000db072a7b48e42b6d532bf686d614f063abe4f2fc7603f99d13"
+    },
+    "center-summary.csv": {
+      "blob": "3858e69539ebd141bf6927761fe625cec01b49de",
+      "bytes": 11786,
+      "sha256": "84975db37f769fc9ce2e013a33721c516777fe16fc2a715e7bd5bfcde66b7eae"
+    },
+    "centers.csv": {
+      "blob": "016a76a10a0264e7afee70d93be7d35a9fe2a28c",
+      "bytes": 148692,
+      "sha256": "8506bd8f48dc3ca0c5eee4fb5422d8d4ca16234a77d8f3e3ca3dc8b820ce020a"
+    },
+    "checkerboard.csv": {
+      "blob": "e96bf1e213b9ffe50a66d984b963eda981f803ea",
+      "bytes": 1679,
+      "sha256": "1be3d07807ab56edc4ef7f71cf09e9b504d518d71d9afb4e3f5fd7938e8bf951"
+    },
+    "clock.csv": {
+      "blob": "bd07396b01e20c9e3ebbcc5e4d91cecf094246f3",
+      "bytes": 1360,
+      "sha256": "aa151f89bd538915e90b503818191e2d26acac3daed8290b2ba06e2d50dcd250"
+    },
+    "controls.csv": {
+      "blob": "4ffc52acc9a8563539ed6718189375e03428d928",
+      "bytes": 35702,
+      "sha256": "ce6db2eae53d777f750b0aa982f7625101542898383120d904f8ae90f49f00e7"
+    },
+    "coverage.csv": {
+      "blob": "8ae3aa336742c16bb63cc06945b9589b4c73fec7",
+      "bytes": 1570,
+      "sha256": "45e2688bc3ae291b0b0ea0da9e95cd9e9a52257726dfa95f8a25e54a9ad1f3fe"
+    },
+    "deciles.csv": {
+      "blob": "4708ac7722a4226fc03704f56be7a14042b034ce",
+      "bytes": 184020,
+      "sha256": "58b69a5bb044648aa129d70ed26bee2a4a176d7a5716b4297be118931e0ad4a5"
+    },
+    "decisions.csv": {
+      "blob": "41c6a1c953149537488ea804c6c63ce213219530",
+      "bytes": 15324,
+      "sha256": "8bd823090dfe93d756fc597d017e9e2ad913207e2a17b6995118ef98f17980fe"
+    },
+    "environment.txt": {
+      "blob": "f59eeecc0b998a5c9a4db3073f04efe1f74972cd",
+      "bytes": 240,
+      "sha256": "3470792817d43694b235452e3359d3caec7b87d5c836482ea1fd7bb9b29b3d57"
+    },
+    "event-pairs.csv": {
+      "blob": "16fe9a01538707d336c6bfd162623fcea792211d",
+      "bytes": 66370,
+      "sha256": "b3ec35f2390aa9154da6e3b4e26787a044640fa09640713116e46551887c38fe"
+    },
+    "events.csv": {
+      "blob": "4a284350848f8c840298f7dc8814e92a1d8bb7da",
+      "bytes": 101095,
+      "sha256": "f295e99a89dad093f38d841b1c9c1de3f8b77b667394f4f85dcd433c9e5fa99e"
+    },
+    "forecast.json": {
+      "blob": "a22f88d4ffcc29326874130bca3bbd8be9fe91be",
+      "bytes": 418,
+      "sha256": "5ba9abe43f78d63a8fbac999b2f9aac426e893a0c99978c65301e4346293d2ca"
+    },
+    "manifest.json": {
+      "blob": "26f22ef608b73ab513b89d7f00ac03c45c7e11d4",
+      "bytes": 22279,
+      "sha256": "7562947f9b7db58ace5dbd6b93e85cea96966850bb72b00b994fa6b712f638c5"
+    },
+    "ops/archive.py": {
+      "blob": "0df952f3581b26fd55e4db73534c179630051540",
+      "bytes": 3896,
+      "sha256": "7ce70793e9aae39ddfd48dbbf8cdc223a40fe98155940fb88281ad25f0fdb807"
+    },
+    "ops/audit.py": {
+      "blob": "ade366a8f99e73c978af1a70a7381389c82a1471",
+      "bytes": 6101,
+      "sha256": "8ebde3e299f4856431831fe99b0efb0b7e3a36c366e07ff19f7e8ee2de15e779"
+    },
+    "ops/bill.py": {
+      "blob": "8cedd63d758f1ea705abb889421094c95b808e28",
+      "bytes": 1483,
+      "sha256": "d93ee144e19e0305cfa3c96462e8ff659d77e879368dafca51412ce566c1123f"
+    },
+    "ops/bind.py": {
+      "blob": "80ca6f02ff77d524fa17711b8764ecb67b741402",
+      "bytes": 426,
+      "sha256": "06fba5d6e484a7a8f9088bb8fc7e4b6076a33d9f829f8535a75c0dee34c4e0c2"
+    },
+    "ops/boot.py": {
+      "blob": "23b02c56b33aed38c6e499c84e4ee303b8681eda",
+      "bytes": 801,
+      "sha256": "74539d113c3f0390d6e3e662cf810ac4a68dbe6d15fb6f0e63e13c8884d21d90"
+    },
+    "ops/calbind.py": {
+      "blob": "2b3025b06de6cbd27c59e75bdfe6896320ab2b5f",
+      "bytes": 1019,
+      "sha256": "b68283e4650f3289f4184f3846237f85568ff67498b0325e73d8d29006829167"
+    },
+    "ops/check_release.py": {
+      "blob": "bf127b64897f1cd27a7b333b4203ffdf23bf9813",
+      "bytes": 1376,
+      "sha256": "668ec7d8f903336f3d66894d05f7637a6dfd6f196c47318f96895128a758f6d8"
+    },
+    "ops/cloud.py": {
+      "blob": "8126174592495a47a8d8c24adfe428bcf57db301",
+      "bytes": 2487,
+      "sha256": "24e7a815bf0abe183db49289ec86ab26b613326cc694ae71297063bf8a969fbb"
+    },
+    "ops/discover.py": {
+      "blob": "d1579a1763b3c077020125d8edd584be7375f897",
+      "bytes": 371,
+      "sha256": "e996f303fcb6bf61323bc01d1bc5fd72fbb7046da56ba101937be2c535ee50f5"
+    },
+    "ops/dispatch.py": {
+      "blob": "8b653949ff2ad4108929c3f3feb22129c900e23b",
+      "bytes": 1185,
+      "sha256": "3c8d979561b2d62da43522413d6fa8683dc48e260f24dd6d2fcedf25b46d8fb7"
+    },
+    "ops/driver.py": {
+      "blob": "1696d5a129524c34ae06e43965d324f0a28febbb",
+      "bytes": 13174,
+      "sha256": "0e8dafef82ad060f87e5300d0bd34fc85e9eec714af5442d7c461ff90138afeb"
+    },
+    "ops/features.py": {
+      "blob": "be6f8eadb316954ba2b8051e8a5c0029939304ec",
+      "bytes": 98,
+      "sha256": "b113f962bb37d904c57c10f50359ee02c188aaa995887ff9ce5327ae8058ee1c"
+    },
+    "ops/figures.py": {
+      "blob": "f5b997c55bee044ede9b14edd26b47b367bea44f",
+      "bytes": 5591,
+      "sha256": "d835bddebf0e52be14248d0bace3a0b37e1477b7d7b5395b76b51040e326bcaf"
+    },
+    "ops/guard.py": {
+      "blob": "0f9a4079da6e135c1c187b93509a3ec06c4c572a",
+      "bytes": 2520,
+      "sha256": "d201411a91f28c0a853826e0d4de156e5f8b6a00c8e46080a1dcdf0ab7b35863"
+    },
+    "ops/hist.py": {
+      "blob": "d0a9c5441672d0264c69b78cca364e1c2ce5d963",
+      "bytes": 577,
+      "sha256": "6bf8b4c2c53faf9afa8f7200f3abe4f18f812f5bcff00cdefd9c9869b1b8523c"
+    },
+    "ops/lookup_assets.py": {
+      "blob": "73a6b012cdfef23f6689486eb69741515f9f84d5",
+      "bytes": 709,
+      "sha256": "b8effd635ae6aaafe28d9a7634351819df4093013f11a64803c06485a602043d"
+    },
+    "ops/more.py": {
+      "blob": "67344cab37d584231cf399756d6223e0f16ded4d",
+      "bytes": 1212,
+      "sha256": "21c473529f1a847d8536afba509786e924f3d2018224d72357623fe52cde1ba6"
+    },
+    "ops/node.py": {
+      "blob": "099adb8d683e0fba9973f25ef9e76d2ad237998f",
+      "bytes": 7366,
+      "sha256": "2ed900914c085ff54549e0c572529d6a5b02442e5b0bbea8a6a135f674158c6e"
+    },
+    "ops/parity.py": {
+      "blob": "98b4339fe98ecc8aaceb38f145a758f962ca16d8",
+      "bytes": 2675,
+      "sha256": "65d37eda88b227433bd743cfc9fab6b3aed41dc4a8880654f1aa5a68c2a32fd9"
+    },
+    "ops/rawbind.py": {
+      "blob": "ce098f1e098889eed2724c5ca7b686c4c20c9372",
+      "bytes": 5446,
+      "sha256": "af86a56e9bb80d49b39b76e28a41f735b1c787edac9333bb3b4eb8cb74fd9adc"
+    },
+    "ops/restore.py": {
+      "blob": "3f047a8fbeee447786d7acd35463248d6302481c",
+      "bytes": 2475,
+      "sha256": "c750840eac33f43bf94b963eb97be94bd54f2eface7c4558ad2647ee9468aee2"
+    },
+    "ops/tabulate_screen.py": {
+      "blob": "8b956802fe241b0b1dff0ec07f55056fe6cceac0",
+      "bytes": 15327,
+      "sha256": "da911debb6563c1830906bdbbe5954741355788634d05b37250a378cbe094fb5"
+    },
+    "ops/taskrun.py": {
+      "blob": "0c606df1a96345c6d8b58fb4ad1e42e899624ae2",
+      "bytes": 547,
+      "sha256": "4e38a2cbaec3eb4ad8fc647c40320eee4473febc59b21d8eba7fb8ce073056df"
+    },
+    "ops/validate_inputs.py": {
+      "blob": "4513129fcbba30663bb923468192f88b95058194",
+      "bytes": 1333,
+      "sha256": "ee75639037c595afb2834d401ebe5dcbae10e949e6961521af5cc1f3c993f876"
+    },
+    "pairs.csv": {
+      "blob": "9a0c5a093e8dd8ac7610a60ae3ead97042738327",
+      "bytes": 31803,
+      "sha256": "471147e0bbfab938b0c7a71dc654eb778e3b36c6f795c495e12d94f8446dc8a3"
+    },
+    "r2.json": {
+      "blob": "c03664e1f2fa0e9a2c2661a36bd78b88eefd0ab8",
+      "bytes": 237,
+      "sha256": "bc097d8bf7af85522087b655ffbcebcf78a8c602fc23f2c1465d2b8e414256cf"
+    },
+    "ranking-tracks.csv": {
+      "blob": "400cfe53eeec9a24a531f95a22b75c4712fa1eb0",
+      "bytes": 69034,
+      "sha256": "15ed22b1dcdee5932cf1e7651b5e76781f1dac5c6d503dc0a85071d8b70ca411"
+    },
+    "ranking.csv": {
+      "blob": "7694997a354d5e549842f06653957b2fe1803994",
+      "bytes": 27360,
+      "sha256": "0ae2012b13217c77b4535cd7c65a77ec491f4c01d8a65245287d46310ff7e9ce"
+    },
+    "recovery.json": {
+      "blob": "5b9e7616cdb091ad760efeea0c31a2b94af74c89",
+      "bytes": 377,
+      "sha256": "02141b1573d1008d44e07791079614aefcc86bf7495357b715dc0e2f1cd92036"
+    },
+    "reference.csv": {
+      "blob": "4f95552114fd64a385939a7cd11aef9b7900406c",
+      "bytes": 15475,
+      "sha256": "e29dedfd50daeedbaa23d0a04023eb885ccb5cee6cc68ce90f2a552357008659"
+    },
+    "relaxation-summary.csv": {
+      "blob": "c9772ff6831393182dfcf72e7ebbe83f90e54569",
+      "bytes": 2481,
+      "sha256": "7374d0855f7fe8e14e4f6ae007195194dc361c1031072ee95c2e604ece830790"
+    },
+    "relaxation.csv": {
+      "blob": "e5be395a05dd6e50fd31036e0e3cbe015521217b",
+      "bytes": 16675,
+      "sha256": "840804682dcd3849e4c258ed752ed6bdd8a8ed89b2a73539fef847b3cbb28fd1"
+    },
+    "resources.json": {
+      "blob": "fa378da25268ae48b36da6341f8fc09ecf3cab4c",
+      "bytes": 9079,
+      "sha256": "0b05ddc21c04d73df4dbefaa56632fa316d207428d234740b1ecccde96a356c6"
+    },
+    "support.csv": {
+      "blob": "ff0b649b00e318bf53d2afbc26c7697ec5e2d7e2",
+      "bytes": 12502,
+      "sha256": "143b1c4e670752dd1ad6f065d6fa143ce5eade5d6b8726f97e54fb66b41034e3"
+    },
+    "timing.csv": {
+      "blob": "cb1ffd1819d74ee3d3ee7ceab94fdc10ef50be7a",
+      "bytes": 3276,
+      "sha256": "a461318481e16f5b52d59048870bac1362bedd90e24c5a2186026df947f35dc6"
+    },
+    "usage.csv": {
+      "blob": "c3e8b79e43faffd5f7175322d0c99b5db08da71b",
+      "bytes": 2091,
+      "sha256": "eb696bd83578fde0feba6dcc0f4da1a9b8c9d61115c65c0ce8bdbabb4f373453"
+    },
+    "windows.csv": {
+      "blob": "d9b23c8939eb74beda4cd9a7c122f7f709035bbc",
+      "bytes": 12543,
+      "sha256": "54f18681870ee4a07386181976f4714308c0ab078efce706e797e5cd6fe112e0"
+    }
+  },
+  "github_files_read_back": 60,
+  "github_report": "https://github.com/Strange-Noah/Camera-LiDAR-backfire/blob/4a214101b2d0508dfdba5677da2f7c663307cd43/docs/ocamo/studies/ocamo-sparse-geometric-response/selection-v1/screen/results/README.md",
+  "prior_review": "d16fb51c381fa010c6a1b8843729c6386a964f69",
+  "r2_publication": {
+    "bytes": 16235,
+    "key": "projects/ocamo/sparse-geometric-response/selection-v1/screen/sgr-screen01-2c35ed5-a/delivery/public-index.json",
+    "sha256": "73841cd08b8be1f5c03e658863d0db4ff56a37dc101f639a31dd8005be94ef2a"
+  },
+  "r2_registry": {
+    "bytes": 22279,
+    "key": "projects/ocamo/sparse-geometric-response/selection-v1/screen/sgr-screen01-2c35ed5-a/delivery/registry-7562947f9b7db58a.json",
+    "sha256": "7562947f9b7db58ace5dbd6b93e85cea96966850bb72b00b994fa6b712f638c5"
+  },
+  "resources": {
+    "absent": "2027-01-01T00:02:05+00:00",
+    "absent_by_name": true,
+    "additional_volumes": 0,
+    "buckets": [
+      {
+        "cpuAmount": 0.0747059112181887,
+        "diskAmount": 0.0011111111962236464,
+        "endTime": "2027-01-01T00:00:00Z",
+        "gpuAmount": 0,
+        "startTime": "2026-12-31T23:00:00Z",
+        "timeBilledMs": 3361766,
+        "totalAmount": 0.07581702241441235
+      },
+      {
+        "cpuAmount": 0.005314622074365616,
+        "diskAmount": 0,
+        "endTime": "2027-01-01T01:00:00Z",
+        "gpuAmount": 0,
+        "startTime": "2027-01-01T00:00:00Z",
+        "timeBilledMs": 239158,
+        "totalAmount": 0.005314622074365616
+      }
+    ],
+    "budget_checked": true,
+    "by_id": 404,
+    "cpuAmount": 0.08002053329255432,
+    "diskAmount": 0.0011111111962236464,
+    "disk_gb": 8,
+    "elapsed_estimate": 0.08128218929589794,
+    "expired": true,
+    "expiry_utc": "2027-01-01T03:20:17+00:00",
+    "gpuAmount": 0,
+    "grant_deleted": true,
+    "guard_removed": true,
+    "period": [
+      "2026-12-31T23:00:00+00:00",
+      "2027-01-01T01:00:00+00:00"
+    ],
+    "r2_time_utc": "2027-01-01T03:22:05+00:00",
+    "reconciled": true,
+    "repeat": false,
+    "t0": "2026-12-31T23:01:57+00:00",
+    "timeBilledMs": 3600924,
+    "totalAmount": 0.08113164448877797,
+    "total_elapsed_s": 3608.270159959793,
+    "verified_utc": "2027-01-01T03:22:05+00:00"
+  },
+  "restoration": {
+    "anchors": {
+      "1B.lp_ok": 360,
+      "1B.relaxed.pass": 132,
+      "1B.strict.pass": 360,
+      "full.lp_ok": 108,
+      "full.strict.pass": 108,
+      "half.lp_ok": 216,
+      "half.strict.pass": 216
+    },
+    "source": "2c35ed56f7a30064edfc84aa8e5e7723b876d0c6",
+    "summary_sha": "7db4a96decbffd06743508da63ed146f343f376c14241ddf7c62de71387f13e4",
+    "tasks": 38,
+    "verified": 147
+  },
+  "results_commit": "4a214101b2d0508dfdba5677da2f7c663307cd43",
+  "scope": "SGR paired screening only, Train-inner 72–83, 2 scenes. No training, validation or test.",
+  "source": "2c35ed56f7a30064edfc84aa8e5e7723b876d0c6",
+  "status": "38 of 38 controller verified, no missing tasks. Paid resources closed."
+}
