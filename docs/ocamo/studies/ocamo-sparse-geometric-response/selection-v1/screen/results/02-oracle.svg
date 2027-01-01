@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 475" width="1120" height="475" font-family="Arial, sans-serif"><title>A wrong center can win on held-out directions</title>
+<rect x="0.00" y="0.00" width="1120.00" height="475.00" fill="#FFFFFF" rx="2"/>
+<rect x="28.00" y="27.00" width="5.00" height="58.00" fill="#007C6D" rx="2"/>
+<text x="49" y="47" fill="#007C6D" font-size="14" font-weight="700" text-anchor="start">SGR   /   SCREEN 01     •     02</text>
+<text x="48" y="82" fill="#142F40" font-size="28" font-weight="700" text-anchor="start">A wrong center can win on held-out directions</text>
+<text x="48" y="111" fill="#546977" font-size="16" font-weight="400" text-anchor="start">Strict F4 · mean bilateral wins out of 64 held-out pairs and error on the shared H bank</text>
+<text x="48" y="152" fill="#546977" font-size="16" font-weight="600" text-anchor="start">Center</text>
+<text x="250" y="152" fill="#546977" font-size="16" font-weight="600" text-anchor="start">Pairs at center</text>
+<text x="538" y="152" fill="#546977" font-size="16" font-weight="600" text-anchor="start">Pairs at truth</text>
+<text x="822" y="152" fill="#546977" font-size="16" font-weight="600" text-anchor="start">H error (°)</text>
+<text x="48" y="188" fill="#142F40" font-size="16" font-weight="400" text-anchor="start">G   (n=12)</text>
+<rect x="250.00" y="176.00" width="203.15" height="13.00" fill="#1B5A89" rx="2"/>
+<text x="458" y="188" fill="#1B5A89" font-size="14" font-weight="600" text-anchor="start">59.75</text>
+<rect x="538.00" y="176.00" width="203.15" height="13.00" fill="#007C6D" rx="2"/>
+<text x="746" y="188" fill="#007C6D" font-size="14" font-weight="600" text-anchor="start">59.75</text>
+<rect x="822.00" y="176.00" width="98.97" height="13.00" fill="#C04E36" rx="2"/>
+<text x="926" y="188" fill="#C04E36" font-size="14" font-weight="600" text-anchor="start">2.67</text>
+<text x="48" y="223" fill="#142F40" font-size="16" font-weight="400" text-anchor="start">0.01   (n=72)</text>
+<rect x="250.00" y="211.00" width="205.18" height="13.00" fill="#1B5A89" rx="2"/>
+<text x="460" y="223" fill="#1B5A89" font-size="14" font-weight="600" text-anchor="start">60.35</text>
+<rect x="538.00" y="211.00" width="180.62" height="13.00" fill="#007C6D" rx="2"/>
+<text x="724" y="223" fill="#007C6D" font-size="14" font-weight="600" text-anchor="start">53.12</text>
+<rect x="822.00" y="211.00" width="95.90" height="13.00" fill="#C04E36" rx="2"/>
+<text x="923" y="223" fill="#C04E36" font-size="14" font-weight="600" text-anchor="start">2.59</text>
+<text x="48" y="258" fill="#142F40" font-size="16" font-weight="400" text-anchor="start">0.5   (n=72)</text>
+<rect x="250.00" y="246.00" width="205.61" height="13.00" fill="#1B5A89" rx="2"/>
+<text x="461" y="258" fill="#1B5A89" font-size="14" font-weight="600" text-anchor="start">60.47</text>
+<rect x="538.00" y="246.00" width="69.46" height="13.00" fill="#007C6D" rx="2"/>
+<text x="612" y="258" fill="#007C6D" font-size="14" font-weight="600" text-anchor="start">20.43</text>
+<rect x="822.00" y="246.00" width="115.27" height="13.00" fill="#C04E36" rx="2"/>
+<text x="942" y="258" fill="#C04E36" font-size="14" font-weight="600" text-anchor="start">3.12</text>
+<text x="48" y="293" fill="#142F40" font-size="16" font-weight="400" text-anchor="start">2   (n=72)</text>
+<rect x="250.00" y="281.00" width="204.19" height="13.00" fill="#1B5A89" rx="2"/>
+<text x="459" y="293" fill="#1B5A89" font-size="14" font-weight="600" text-anchor="start">60.06</text>
+<rect x="538.00" y="281.00" width="43.11" height="13.00" fill="#007C6D" rx="2"/>
+<text x="586" y="293" fill="#007C6D" font-size="14" font-weight="600" text-anchor="start">12.68</text>
+<rect x="822.00" y="281.00" width="138.99" height="13.00" fill="#C04E36" rx="2"/>
+<text x="966" y="293" fill="#C04E36" font-size="14" font-weight="600" text-anchor="start">3.76</text>
+<text x="48" y="328" fill="#142F40" font-size="16" font-weight="400" text-anchor="start">5   (n=72)</text>
+<rect x="250.00" y="316.00" width="206.36" height="13.00" fill="#1B5A89" rx="2"/>
+<text x="461" y="328" fill="#1B5A89" font-size="14" font-weight="600" text-anchor="start">60.69</text>
+<rect x="538.00" y="316.00" width="45.95" height="13.00" fill="#007C6D" rx="2"/>
+<text x="589" y="328" fill="#007C6D" font-size="14" font-weight="600" text-anchor="start">13.51</text>
+<rect x="822.00" y="316.00" width="185.22" height="13.00" fill="#C04E36" rx="2"/>
+<text x="1012" y="328" fill="#C04E36" font-size="14" font-weight="600" text-anchor="start">5.01</text>
+<text x="48" y="363" fill="#142F40" font-size="16" font-weight="400" text-anchor="start">blind   (n=12)</text>
+<rect x="250.00" y="351.00" width="200.03" height="13.00" fill="#1B5A89" rx="2"/>
+<text x="455" y="363" fill="#1B5A89" font-size="14" font-weight="600" text-anchor="start">58.83</text>
+<rect x="538.00" y="351.00" width="50.15" height="13.00" fill="#007C6D" rx="2"/>
+<text x="593" y="363" fill="#007C6D" font-size="14" font-weight="600" text-anchor="start">14.75</text>
+<rect x="822.00" y="351.00" width="191.78" height="13.00" fill="#C04E36" rx="2"/>
+<text x="1019" y="363" fill="#C04E36" font-size="14" font-weight="600" text-anchor="start">5.18</text>
+<text x="48" y="398" fill="#142F40" font-size="16" font-weight="400" text-anchor="start">now   (n=12)</text>
+<rect x="250.00" y="386.00" width="202.87" height="13.00" fill="#1B5A89" rx="2"/>
+<text x="458" y="398" fill="#1B5A89" font-size="14" font-weight="600" text-anchor="start">59.67</text>
+<rect x="538.00" y="386.00" width="50.72" height="13.00" fill="#007C6D" rx="2"/>
+<text x="594" y="398" fill="#007C6D" font-size="14" font-weight="600" text-anchor="start">14.92</text>
+<rect x="822.00" y="386.00" width="175.38" height="13.00" fill="#C04E36" rx="2"/>
+<text x="1002" y="398" fill="#C04E36" font-size="14" font-weight="600" text-anchor="start">4.74</text>
+<text x="48" y="433" fill="#142F40" font-size="16" font-weight="400" text-anchor="start">past   (n=12)</text>
+<rect x="250.00" y="421.00" width="206.83" height="13.00" fill="#1B5A89" rx="2"/>
+<text x="462" y="433" fill="#1B5A89" font-size="14" font-weight="600" text-anchor="start">60.83</text>
+<rect x="538.00" y="421.00" width="46.18" height="13.00" fill="#007C6D" rx="2"/>
+<text x="589" y="433" fill="#007C6D" font-size="14" font-weight="600" text-anchor="start">13.58</text>
+<rect x="822.00" y="421.00" width="131.45" height="13.00" fill="#C04E36" rx="2"/>
+<text x="958" y="433" fill="#C04E36" font-size="14" font-weight="600" text-anchor="start">3.55</text>
+<text x="48" y="461" fill="#546977" font-size="14" font-weight="400" text-anchor="start">Axis offsets are in degrees. Six directions share one anchor per track. Blind centers were selected without truth.</text>
+</svg>

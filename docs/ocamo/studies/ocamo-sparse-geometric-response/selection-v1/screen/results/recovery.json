@@ -1,0 +1,15 @@
+{
+  "anchors": {
+    "1B.lp_ok": 360,
+    "1B.relaxed.pass": 132,
+    "1B.strict.pass": 360,
+    "full.lp_ok": 108,
+    "full.strict.pass": 108,
+    "half.lp_ok": 216,
+    "half.strict.pass": 216
+  },
+  "source": "2c35ed56f7a30064edfc84aa8e5e7723b876d0c6",
+  "summary_sha": "7db4a96decbffd06743508da63ed146f343f376c14241ddf7c62de71387f13e4",
+  "tasks": 38,
+  "verified": 147
+}
