@@ -261,3 +261,25 @@
 | --- | --- |
 | `s3://ocamo-research/projects/ocamo/geometric-voting/V0.2/138/v02-plan-d28a/admission-repair-v1/rate-v1/sender-v2.json` | `ad9c13b696aa296f761d2c083358d02d22800e64cce5266eba5641a0697e0ea9` |
 | `s3://ocamo-research/projects/ocamo/geometric-voting/V0.2/138/v02-plan-d28a/admission-repair-v1/rate-v1/sender-return-ca2f91bb2ea687.json` | `ca2f91bb2ea68726a61e462f6997c1d49e99dbe31023e74dfc9943ab07e02d36` |
+
+## 2027 年 1 月 2 日晚间回放与预测调度恢复
+
+北京时间 18:52，Kaggle 私有 CPU 实跑为零，Mac 调度器仍持有三把锁。s093b00、s098b00 各有四次 HTTP 429 回执，退避已结束，重试次数已用完。s099b00 首轮留下 64 份日志，补算 2 条已成功，独立回放的首次提交未确认。原调度器只隔离常规预测的查询错误，回放状态查询异常导致整轮重新读取历史检查点，连续退避 20 次。三批已完成预测因此未及时验收。
+
+[调度修复](https://github.com/Strange-Noah/Camera-LiDAR-backfire/commit/4b06b30270bf05cab75458dd07c184a35a9bedb4) · [一次性回放恢复](https://github.com/Strange-Noah/Camera-LiDAR-backfire/commit/1c3f576dca54bd6ab049a9faa9d005035c1f4b7c) · [调度合成检查](https://github.com/Strange-Noah/Camera-LiDAR-backfire/actions/runs/53287789449) · [回放入口合成检查](https://github.com/Strange-Noah/Camera-LiDAR-backfire/actions/runs/53288108677)
+
+恢复时，按回放名搜索会返回已完成的同批补算会话。新入口核对完整属主清单、目标精确查询、私有 CPU 对照及近似命中的终态和 R2 证明。19:06:38 在旧控制器的 300 秒等待窗口内，完成两次间隔超过 120 秒的核查、64 条源日志核验和授权版本复查后，仅提交该批回放。两轮清单均含 721 条记录。19:10:04 收到启动心跳。
+
+旧进程自行验收 s100b00、s100b01、s101b00 共 144 条并退役临时授权，随后自动补入 s101b01、s102b00。19:20:32 通过原交接机制释放锁，新控制器单独取得三把锁。原 Mac 的 `run_critical.py critical` 入口现固定 `queue_guard.py --resume` 和 `queue.code.json`。恢复时先核对进程、锁、交接请求、私有会话及 R2 记录。一次性回放已经写入提交记录，后续由常驻调度器接续。
+
+- 状态查询异常在实际子任务上处理。只有通过缺失核查、版本检查、名额检查且没有产出的盲预测或回放可进入自动补位。遇到结果未知或已有提交回执时保留原防重复限制。
+- 仅对上述两份指定 SHA-256 的限流记录各增加两次重试机会。新提交间隔至少 60 秒，保留服务商要求的等待时间。19:31:56、19:34:00 两批均在首次新增尝试提交成功。
+- 19:37:23 独立确认五路实跑。s101b01 完成 12/12 后于 19:43 自动补入 s102b01，19:45:47 收到新心跳。两组共有 13 轮完整轮询观测到五路运行，换批期间另有 3 轮未满。
+- 19:50 阶段核验覆盖 46 条新预测、14,888 个臂状态、83 个分片的长度，另核对 7 条独立回放与原预测的摘要和轨迹。回放不增加预测数量。64 条回放完成后仍须通过逆序回读。实验矩阵、工作进程、存储及评分规则保持不变。
+
+以下私有 R2 对象均已按 SHA-256 独立回读。
+
+| 对象 | SHA-256 |
+| --- | --- |
+| `s3://ocamo-research/projects/ocamo/geometric-voting/V0.2/138/v02-plan-d28a/admission-repair-v1/rate-v1/queue-v1.json` | `ffabb9b793edfaf180cb2f5bc3f16348dc355ca59863208b4cb7fc4c17f187b7` |
+| `s3://ocamo-research/projects/ocamo/geometric-voting/V0.2/138/v02-plan-d28a/admission-repair-v1/rate-v1/queue-return-445b21d32fc4db.json` | `445b21d32fc4dbc0bf09bdc712f3db2f812f8ac40e782e7e94636ec8dac45b7f` |
